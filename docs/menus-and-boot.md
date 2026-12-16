@@ -1,6 +1,6 @@
 # Menus and boot: every change, line by line
 
-This page covers the menu and start-up side of VML-Lite: the **BLACK + WHITE MENUS** theme, the launch splash, the quiet boot, the silent start menu, the weather fix, the menu video, the loading videos and the loading logo.
+This page covers the menu and start-up side of VML-Lite: the **DARK GRADIENT MENUS** theme, the launch splash, the quiet boot, the silent start menu, the weather fix, the menu video, the loading videos and the loading logo.
 
 Every XAML file here was compared line by line against the game's own copy inside `media/UI.zip` (line endings normalised first, so nothing hides in whitespace). Each table row is one real change. Colours are written the way the game writes them: `#AARRGGBB`, so `#D9000000` is black at 85%.
 
@@ -21,7 +21,7 @@ My palette, so the tables read faster:
 
 ---
 
-## Part 1: BLACK + WHITE MENUS
+## Part 1: DARK GRADIENT MENUS (was BLACK + WHITE MENUS)
 
 Fifteen files. The game's menus are white tiles with black text and a yellow-green accent. I flipped them: dark glass and black panels, white and silver text, one violet focus outline, and a teal-to-violet gradient down every list. The car select screen got the biggest rebuild.
 
@@ -451,6 +451,50 @@ The spinner video (`media/UI/videos/Loading_Spinner.bk2`, override `mediapc/UI/v
 |---|---|---|---|---|
 | 1 | `Loading_Spinner.bk2` | Bink 2, 100 x 100, 30 fps, 143 frames (4.8 s), 47,812 bytes | Bink 2, 1080 x 1080, 60 fps, 240 frames (4.0 s), 520,700 bytes | The spinning vibecheck logo, sharp at any size. |
 | 2 | `hires/Loading_Spinner.bk2` | Bink 2, 200 x 200, 30 fps, 145 frames (4.8 s), 185,992 bytes | the same 1080 x 1080 file | Same at 4K. |
+
+---
+
+## Part 3: What changed in 2.1
+
+### 23. DARK GRADIENT MENUS (renamed from BLACK + WHITE MENUS)
+
+| # | File | Change | Stock | Modded |
+|---|---|---|---|---|
+| 1 | Global_KitParts.xaml | `A_Int32_EnableMotionBlur` | `1` | `0` (menu tiles stop blurring) |
+| 2 | Global_KitParts.xaml, Global_Material.xaml (`A_MotionBlurEffect`), Shared_GridMenus.xaml | every `MotionBlurEffect` | no threshold | `MotionBlurMinThreshold="100000"` (the blur never kicks in; stock already uses this attribute, A_TeamCredits sets it to 2) |
+| 3 | Shared_CarSelect.xaml | name strip under the model | `Margin="8,3,8,1"` | `Margin="8,3,8,3"` |
+| 4 | Shared_CarSelect.xaml | `ManufacturerContainer` | `ClipToBounds="True"` | `ClipToBounds="False"` (the "1993 NISSAN" line no longer clips) |
+
+### 24. NO MOTION BLUR (new)
+
+Every stock UI file that makes its own motion blur and that no other switch ships, with each effect's threshold raised to `100000`: `HUDRewardRevealsControl.xaml` (3), `Global_Transitions.xaml` (3), `Shared_Campaign.xaml` (1), `A_PostJobSummary.xaml` (1), `A_TeamCredits.xaml` (1, was `2`). Plus the garage track settings, `tracks/HomeSpace02TrackSettings.xml` and `tracks/homespace02/TrackSettings.xml`:
+
+| Value | Stock | Modded |
+|---|---|---|
+| `DetailBlurAmount1` / `2` / `3` | 0.06 / 0.12 / 0.18 | 0 / 0 / 0 |
+| `DetailBlurScale` | 0.25 | 0 |
+
+REALISTIC LIGHTING sets the same four values to 0 in `DefaultTrackSettings.xml` (speed blur on the road).
+
+### 25. NO MOTION BLUR + FASTER MENUS (new, either/or with 24)
+
+Same as 24, and the shared menu transition times in `Global_Transitions.xaml` at 60% (never zero):
+
+| Key | Stock | Modded |
+|---|---|---|
+| `ElementIn` / `ElementOut` / `Delay` | 0.3 / 0.2 / 0.15 s | 0.18 / 0.12 / 0.09 s |
+| `TiledMenu_Spread` / `_FastSpread` | 0.25 / 0.125 s | 0.15 / 0.075 s |
+| `TiledMenu_Delay` / `_FastDelay` | 0.45 / 0.325 s | 0.27 / 0.195 s |
+| `TiledMenu_ElementRootMenu` / `_RootDelay` | 0.533 / 0.783 s | 0.32 / 0.47 s |
+| `Spread_PostRace_InOnly` / `Delay_PostRace_InOnly` | 0.3 / 0.3 s | 0.18 / 0.18 s |
+
+### 26. SKIP FESTIVAL CLIPS (new)
+
+`horizon_festival_` and `discover_forte_` `intro` / `loop` / `outro`, normal and `hires/`: 12 clips replaced by the same 2,432-byte blank Bink clip QUIET BOOT uses.
+
+### 27. QUICK WHEELSPINS (new)
+
+The wind-up, landing and lock-in timings of the wheelspin and super wheelspin (`Resources_Tombola.xaml`, `Resources_SuperTombola.xaml`, `Shared_Tombola.xaml`, 32 keys) set to land straight away. The prize is picked by the game, not by the animation, so you win the same things.
 
 ---
 

@@ -1,4 +1,4 @@
-# Gauges and feeds: what I changed, line by line
+# Gauges and feeds
 
 This page covers the parts of the VIBECHECK HUD that sit around your car and your score:
 
@@ -338,7 +338,7 @@ These rows come on top of the sections above (which describe 2.0).
 
 ---
 
-## Numbers
+## Totals
 
 Line counts are physical lines. A changed line counts once in "added" and once in "removed". Several of my lines in the speedo are long single-line blocks (the 31 rev numbers, 186 ticks and 480 notches are written out in full), so the speedo's line count understates how much is in it.
 

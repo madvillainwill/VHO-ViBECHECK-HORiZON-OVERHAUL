@@ -1,4 +1,4 @@
-# Menus and boot: every change, line by line
+# Menus and boot
 
 This page covers the menu and start-up side of VML-Lite: the **DARK GRADIENT MENUS** theme, the launch splash, the quiet boot, the silent start menu, the weather fix, the menu video, the loading videos and the loading logo.
 
@@ -21,7 +21,7 @@ My palette, so the tables read faster:
 
 ---
 
-## Part 1: DARK GRADIENT MENUS (was BLACK + WHITE MENUS)
+## Part 1: DARK GRADIENT MENUS
 
 Fifteen files. The game's menus are white tiles with black text and a yellow-green accent. I flipped them: dark glass and black panels, white and silver text, one violet focus outline, and a violet-to-teal gradient down every list. The car select screen got the biggest rebuild.
 
@@ -498,7 +498,7 @@ The wind-up, landing and lock-in timings of the wheelspin and super wheelspin (`
 
 ---
 
-## Numbers
+## Totals
 
 Lines are counted after normalising line endings. "Out" = stock lines replaced or removed, "In" = modded lines added or replaced in. Change blocks = separate places in the file that differ.
 

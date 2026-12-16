@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest/download/VML-Lite.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
 </p>
-<p align="center"><sub>Xbox app / Game Pass PC · Windows 10/11 · no install, no DLLs</sub></p>
+<p align="center"><sub>Xbox app / Game Pass PC · Windows 10/11 · any resolution or aspect ratio · no install, no DLLs</sub></p>
 
 ---
 
@@ -42,7 +42,7 @@ Every piece is its own switch. Tick what you want, press **APPLY**, untick to pu
 
 - **Works inside the game's own files.** Every mod edits the game's existing UI and configuration files and reuses its own assets. No DLLs, nothing injected, no memory access.
 - **Nothing is lost.** Every file it replaces is backed up first. Untick a mod, or press *Remove everything*, and the game is exactly as it was.
-- **Built for your screen.** The telemetry page and car select are fitted to your monitor and UI scale when you install.
+- **Any resolution, any screen shape.** The HUD is built in the game's own UI units and anchored to the screen corners, so it scales with your resolution, 1080p to 4K and up. The telemetry page, car select and compass are fitted to your monitor's exact shape when you install: 16:9, 16:10, 21:9, 32:9 and anything in between.
 - **Light on your PC.** The animated header is a hardware-decoded video, so it stays smooth on modest PCs.
 
 ## Make it yours

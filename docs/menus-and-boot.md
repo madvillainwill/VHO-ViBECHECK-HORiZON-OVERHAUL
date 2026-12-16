@@ -476,9 +476,9 @@ Every stock UI file that makes its own motion blur and that no other switch ship
 
 REALISTIC LIGHTING sets the same four values to 0 in `DefaultTrackSettings.xml` (speed blur on the road).
 
-### 25. NO MOTION BLUR + FASTER MENUS (new, either/or with 24)
+### 25. QUICK ANIMATIONS and QUICK ANIMATIONS - NO BLUR (new; 24, 25a and 25b are a pick-one)
 
-Same as 24, and the shared menu transition times in `Global_Transitions.xaml` at 60% (never zero):
+25a, QUICK ANIMATIONS: the shared menu transition times in `Global_Transitions.xaml` at 60% (never zero), blur left as stock. 25b, QUICK ANIMATIONS - NO BLUR: the same times plus everything in 24.
 
 | Key | Stock | Modded |
 |---|---|---|

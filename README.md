@@ -1,11 +1,11 @@
 <p align="center"><img src="images/header.webp" width="100%" alt="ViBECHECK night cruise"></p>
 
-<h1 align="center">ViBECHECK MOD LOADER LiTE <sup>2.0 alpha</sup></h1>
+<h1 align="center">ViBECHECK MOD LOADER LiTE <sup>2.1 alpha</sup></h1>
 
 <p align="center"><b>A complete custom HUD, cleaner menus and realistic lighting for Forza Horizon 6. One small installer, one click.</b></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest/download/VML-Lite.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%202.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest/download/VML-Lite.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
 </p>
 <p align="center"><sub>Xbox app / Game Pass PC · Windows 10/11 · no install, no DLLs</sub></p>
 
@@ -15,12 +15,12 @@
 
 | | |
 |---|---|
-| **HUD** | A sharp minimap with chevron cars, compass, navi rows, convoy list, drift radar, rebuilt gauges, skill feed, clean name tags and a readable telemetry page. |
-| **Look** | Black and white menus with a 4-row car select, realistic lighting, realistic nights, no vignette. |
-| **Game** | Photo mode weather that sticks, empty roads, a quiet boot. |
+| **HUD** | A sharp minimap with chevron cars, compass, navi rows, convoy list, drift radar, a clean thin speedo, skill feed with the XP and drift score beside it, clean name tags and a readable telemetry page. |
+| **Look** | Dark gradient menus with a 4-row car select, realistic lighting, realistic nights, no vignette, no motion blur (optionally with faster menus). |
+| **Game** | Photo mode weather that sticks, empty roads, a quiet boot, no festival clips, quick wheelspins. |
 | **Videos** | Club start screen, loading video with tips, spinning loading logo. |
 
-Every piece is its own switch. Tick what you want, press **APPLY**, untick to put the game back.
+Every piece is its own switch. Tick what you want, press **APPLY**, untick to put the game back. A small <b>*</b> next to a name means it has not been tried in game yet.
 
 ## Screenshots
 
@@ -28,10 +28,10 @@ Every piece is its own switch. Tick what you want, press **APPLY**, untick to pu
 <p align="center"><sub><b>HUD</b> · the whole on-screen overhaul in one switch</sub></p>
 
 <p align="center"><a href="images/look.png"><img src="images/look.png" width="100%" alt="Look tab"></a></p>
-<p align="center"><sub><b>LOOK</b> · menus, lighting and nights</sub></p>
+<p align="center"><sub><b>LOOK</b> · menus, lighting, nights and motion blur</sub></p>
 
 <p align="center"><a href="images/game.png"><img src="images/game.png" width="100%" alt="Game tab"></a></p>
-<p align="center"><sub><b>GAME</b> · weather, traffic and start-up</sub></p>
+<p align="center"><sub><b>GAME</b> · weather, traffic, start-up and wheelspins</sub></p>
 
 <p align="center"><a href="images/videos.png"><img src="images/videos.png" width="100%" alt="Videos tab"></a></p>
 <p align="center"><sub><b>VIDEOS</b> · start screen, loading screen and logo</sub></p>

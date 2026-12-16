@@ -538,6 +538,13 @@ All chevrons use the same 36 x 29.5 outline and fade with the game's per-car opa
 
 ---
 
+## 18. What changed in 2.1
+
+| # | File | Change | Stock | Modded | What you see in game |
+|---|---|---|---|---|---|
+| 1 | HUDAnnaControl.xaml | `QuickChatNotificationIcon` | `Visibility="Visible"` | `Visibility="Collapsed"` | No grey tab sliding in behind the COMMS row when a quick-chat message arrives. |
+| 2 | HUDAnnaControl.xaml | quick-chat outline colour | `{StaticResource A_Color_QuickChat_Dynamic}` | `#FF9B30FF` | The message cue stays, as a purple outline. |
+
 ## Totals
 
 | File | Lines stock → modded | Changed | Added | Removed | Rows |

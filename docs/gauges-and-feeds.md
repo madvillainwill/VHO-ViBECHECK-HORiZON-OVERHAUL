@@ -309,6 +309,35 @@ The whole stock `A_ControlTemplate_AnalogSpeedometer` (288 x 288, stock gauge pr
 
 ---
 
+## 8. What changed in 2.1
+
+These rows come on top of the sections above (which describe 2.0).
+
+### 8a. Speedometer, redrawn after a reference layout
+
+| # | Change | 2.0 | 2.1 | What you see in game |
+|---|---|---|---|---|
+| 1 | Dial turn (5 dial frames) | rotated -20° | rotated +5° | The whole scale sits 25° further clockwise: 0 at the lower left, the empty gap centred at the bottom right. The 31 rev numbers counter-turn so they stay upright. |
+| 2 | Major ticks | radius 146-152, dot 2.6 | radius 143-152, dot 2.0 | Longer, thinner dashes. |
+| 3 | Minor ticks | 4 notches per gap | 1 half-step notch, radius 148-152, dot 1.5 | Cleaner scale. |
+| 4 | RPM x 1000 label (10 transforms) | `X="74.5" Y="57.45"` | `X="0" Y="21.4"` | Centred under the hub (same lettering, cap 8). |
+| 5 | Gear, speed digits + glow, MPH, KM/H | as 2.0 | moved -28.6 / +10.4 units | The readout block follows the turned dial. Text boxes checked against each other: no overlaps. |
+
+### 8b. Name tags: no camera icon
+
+| # | Change | Stock | Modded | What you see in game |
+|---|---|---|---|---|
+| 1 | `PhotoIcon` in `AR_OpponentLabel.xaml` | style shows it when `IsPhotoNeeded` | `Visibility="Collapsed"` | No camera icon over cars you have not photographed yet. |
+
+### 8c. A_Hud.xaml: XP pop-up and event score beside the skill feed
+
+| # | Change | 2.0 | 2.1 | What you see in game |
+|---|---|---|---|---|
+| 1 | `VCCC_EventScore` (drift zone / online event score) | `Margin="19.5,350,0,0"` (under the skill feed) | `Margin="291,60,0,0"` | Right of the skill feed, level with its top (feed right edge 279, gap 12). |
+| 2 | `HUDCurrencyAwardControl` (XP pop-up) | Right / Top, `Margin="0,400,30,0"`, origin 1,0 | Left / Top, `Margin="291,192,0,0"`, origin 0,0, scale 0.75 kept | Under the event score, beside the skill feed, instead of floating mid-right. |
+
+---
+
 ## Numbers
 
 Line counts are physical lines. A changed line counts once in "added" and once in "removed". Several of my lines in the speedo are long single-line blocks (the 31 rev numbers, 186 ticks and 480 notches are written out in full), so the speedo's line count understates how much is in it.

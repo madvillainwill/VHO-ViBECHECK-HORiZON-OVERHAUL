@@ -1,0 +1,80 @@
+<p align="center"><img src="images/header.webp" width="100%" alt="ViBECHECK night cruise"></p>
+
+<h1 align="center">ViBECHECK MOD LOADER LiTE <sup>2.0 alpha</sup></h1>
+
+<p align="center"><b>A complete custom HUD, cleaner menus and realistic lighting for Forza Horizon 6. One small installer, one click.</b></p>
+
+<p align="center">
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest/download/VML-Lite.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%202.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
+</p>
+<p align="center"><sub>Xbox app / Game Pass PC · Windows 10/11 · no install, no DLLs</sub></p>
+
+---
+
+## What you get
+
+| | |
+|---|---|
+| **HUD** | A sharp minimap with chevron cars, compass, navi rows, convoy list, drift radar, rebuilt gauges, skill feed, clean name tags and a readable telemetry page. |
+| **Look** | Black and white menus with a 4-row car select, realistic lighting, realistic nights, no vignette. |
+| **Game** | Photo mode weather that sticks, empty roads, a quiet boot. |
+| **Videos** | Club start screen, loading video with tips, spinning loading logo. |
+
+Every piece is its own switch. Tick what you want, press **APPLY**, untick to put the game back.
+
+## Screenshots
+
+<p align="center"><a href="images/hud.png"><img src="images/hud.png" width="100%" alt="HUD tab"></a></p>
+<p align="center"><sub><b>HUD</b> · the whole on-screen overhaul in one switch</sub></p>
+
+<p align="center"><a href="images/look.png"><img src="images/look.png" width="100%" alt="Look tab"></a></p>
+<p align="center"><sub><b>LOOK</b> · menus, lighting and nights</sub></p>
+
+<p align="center"><a href="images/game.png"><img src="images/game.png" width="100%" alt="Game tab"></a></p>
+<p align="center"><sub><b>GAME</b> · weather, traffic and start-up</sub></p>
+
+<p align="center"><a href="images/videos.png"><img src="images/videos.png" width="100%" alt="Videos tab"></a></p>
+<p align="center"><sub><b>VIDEOS</b> · start screen, loading screen and logo</sub></p>
+
+<p align="center"><sub>Click any picture to see it full size.</sub></p>
+
+## How it works
+
+- **Works inside the game's own files.** Every mod edits the game's existing UI and configuration files and reuses its own assets. No DLLs, nothing injected, no memory access.
+- **Nothing is lost.** Every file it replaces is backed up first. Untick a mod, or press *Remove everything*, and the game is exactly as it was.
+- **Built for your screen.** The telemetry page and car select are fitted to your monitor and UI scale when you install.
+- **Light on your PC.** The animated header is a hardware-decoded video, so it stays smooth on modest PCs.
+
+## Make it yours
+
+Every colour, size, position and timing in the pack is a plain value, kept apart from the code that makes it work. Coming updates bring those values into the loader as settings, so you can tune the HUD and menus yourself without touching a file.
+
+## Install
+
+1. Close Forza Horizon 6.
+2. Download **[VML-Lite.zip](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest/download/VML-Lite.zip)**, unzip, run `VML-Lite.exe`. If Windows warns you: *More info → Run anyway*.
+3. Tick what you want, press **APPLY**.
+4. In the game's settings: **HUD scale 66%**, safe zone **all the way out**.
+
+## Under the hood
+
+Every change the pack makes, file by file, stock value next to new value:
+
+| | |
+|---|---|
+| [Map and navigation](docs/map-and-navigation.md) | minimap, chevrons, roads, compass, convoy list, drift radar · 255 changes |
+| [Gauges and feeds](docs/gauges-and-feeds.md) | speedo, tacho, telemetry, skill feed, name tags · 165 changes |
+| [Menus and boot](docs/menus-and-boot.md) | menus, car select, splash, start-up, weather, videos · 185 changes |
+
+The tools I built along the way, and what I learned about how the game stores its UI:
+
+| | |
+|---|---|
+| [tools/](tools/) | game-zip repacker, BC7/BC1 texture codec, FMOD bank builder, a validator run against every stock file, HUD grid |
+| [notes/](notes/) | how the game packs, scales and draws its HUD, map and menus, mapped file by file |
+
+---
+
+<p align="center"><sub><b>Alpha:</b> it runs on my setup every day, but expect rough edges. Bugs or ideas: <a href="mailto:will@vibecheckcarclub.net">will@vibecheckcarclub.net</a><br>
+Unofficial fan project, not affiliated with Playground Games, Xbox Game Studios or Microsoft. Use at your own risk.<br>
+<a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a></sub></p>

@@ -39,6 +39,8 @@ def dds_header(w, h, fourcc, dxgi=None):
 
 
 if __name__ == '__main__':
+    if len(sys.argv) < 3 or sys.argv[1] in ('-h', '--help'):
+        sys.exit(__doc__.strip())
     cmd, path = sys.argv[1], sys.argv[2]
     data = open(path, 'rb').read()
     i = info(data)

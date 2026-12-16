@@ -134,6 +134,8 @@ def verify(buf):
 
 
 def main():
+    if len(sys.argv) < 3 or sys.argv[1] in ('-h', '--help'):
+        sys.exit(__doc__.strip())
     if sys.argv[1] == '--selftest':
         src = open(sys.argv[2], 'rb').read()
         entries, comment = parse(src)

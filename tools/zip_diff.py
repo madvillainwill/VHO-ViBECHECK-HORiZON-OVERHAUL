@@ -21,6 +21,8 @@ def content(e):
 
 
 def main():
+    if len(sys.argv) < 3 or sys.argv[1] in ('-h', '--help'):
+        sys.exit(__doc__.strip())
     a_buf, b_buf = open(sys.argv[1], 'rb').read(), open(sys.argv[2], 'rb').read()
     verify(a_buf)
     verify(b_buf)

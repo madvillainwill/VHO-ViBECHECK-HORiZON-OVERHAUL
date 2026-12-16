@@ -40,6 +40,8 @@ def extras(blob):
 
 
 def main():
+    if len(sys.argv) < 2 or sys.argv[1] in ('-h', '--help'):
+        sys.exit(__doc__.strip())
     path = sys.argv[1]
     want = sys.argv[2].lower() if len(sys.argv) > 2 else None
     buf = open(path, 'rb').read()

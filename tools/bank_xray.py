@@ -55,6 +55,8 @@ def fsb5(d, base):
 
 
 def main():
+    if len(sys.argv) < 2 or sys.argv[1] in ('-h', '--help'):
+        sys.exit(__doc__.strip())
     d = open(sys.argv[1], 'rb').read()
     print(f'{sys.argv[1]}: {len(d)} bytes')
     found = []

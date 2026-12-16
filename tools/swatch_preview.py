@@ -56,6 +56,8 @@ def to_png(rgba, path, scale=1):
 
 
 if __name__ == '__main__':
+    if len(sys.argv) < 7 or sys.argv[1] in ('-h', '--help'):
+        sys.exit(__doc__.strip())
     f, x, y, w, h, out = sys.argv[1], *map(int, sys.argv[2:6]), sys.argv[6]
     scale = int(sys.argv[sys.argv.index('--scale') + 1]) if '--scale' in sys.argv else 1
     to_png(decode_region(open(f, 'rb').read(), x, y, w, h), out, scale)

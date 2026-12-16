@@ -151,6 +151,8 @@ def verify(path, base=None, layout=(True, True), *, required=()):
 
 
 def main():
+    if len(sys.argv) < 2 or sys.argv[1] in ('-h', '--help'):
+        sys.exit(__doc__.strip())
     args, base, layout = sys.argv[1:], None, (True, True)
     stock = None
     stock_names = ()

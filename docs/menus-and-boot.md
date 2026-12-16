@@ -16,14 +16,14 @@ My palette, so the tables read faster:
 | Steel (upgrades) | `#FF5C626A` | upgrade grid tiles |
 | Mid silver | `#FFA3AAB3` | edges, sub headings, tab names |
 | Silver | `#FFD8DCE1` | accent text and icons |
-| Teal | `#FF26E0C4` | top of the menu gradient, friendly radar cars |
-| Violet | `#FFA970FF` | focus outline, bottom of the menu gradient |
+| Teal | `#FF26E0C4` | bottom of the menu gradient, friendly radar cars |
+| Violet | `#FFA970FF` | focus outline, top of the menu gradient |
 
 ---
 
 ## Part 1: DARK GRADIENT MENUS (was BLACK + WHITE MENUS)
 
-Fifteen files. The game's menus are white tiles with black text and a yellow-green accent. I flipped them: dark glass and black panels, white and silver text, one violet focus outline, and a teal-to-violet gradient down every list. The car select screen got the biggest rebuild.
+Fifteen files. The game's menus are white tiles with black text and a yellow-green accent. I flipped them: dark glass and black panels, white and silver text, one violet focus outline, and a violet-to-teal gradient down every list. The car select screen got the biggest rebuild.
 
 ### 1. Global_Colors.xaml
 
@@ -267,8 +267,8 @@ Every plain text list in the game is built on this file: pause lists, settings r
 | # | Change | Stock | Modded | What you see in game |
 |---|---|---|---|---|
 | 1 | Row background in `A_ControlTemplate_TextMenu_WithDropShadow` | `H_Color_Primary_White` | `#D9000000` | Text menu rows (shadowed kind) are 85% black. |
-| 2 | 35 new colours + 7 converters (`VML_Grad_<n>_<i>`, `VML_GradMap_<n>`) | - | one teal-to-violet table per list length 2 to 8 | A gradient table: for a list of N rows, step i runs from `#FF26E0C4` (teal) to `#FFA970FF` (violet). Example, 8 rows: `#FF26E0C4`, `#FF39D0CC`, `#FF4BC0D5`, `#FF5EB0DD`, `#FF71A0E6`, `#FF8490EE`, `#FF9680F7`, `#FFA970FF`. |
-| 3 | New style `VML_Style_StrokeHighlight_TextMenuGradient` (based on the game's `H_Style_StrokeHighlight_Instant_TextMenu`) | - | `InnerColor` bound to the row's `ItemsControl.AlternationIndex` through the 8-row map; 6 `DataTrigger`s on the list's `Items.Count` (2 to 7) pick the matching map | The focus outline changes colour by row: teal on the first row, violet on the last, whatever the length. Lists longer than 8 run the gradient over the first 8 and stay violet after. One binding per row, so submenus open with no lag. |
+| 2 | 35 new colours + 7 converters (`VML_Grad_<n>_<i>`, `VML_GradMap_<n>`) | - | one violet-to-teal table per list length 2 to 8 | A gradient table: for a list of N rows, step i runs from `#FFA970FF` (violet) to `#FF26E0C4` (teal). Example, 8 rows: `#FFA970FF`, `#FF9680F7`, `#FF8490EE`, `#FF71A0E6`, `#FF5EB0DD`, `#FF4BC0D5`, `#FF39D0CC`, `#FF26E0C4`. |
+| 3 | New style `VML_Style_StrokeHighlight_TextMenuGradient` (based on the game's `H_Style_StrokeHighlight_Instant_TextMenu`) | - | `InnerColor` bound to the row's `ItemsControl.AlternationIndex` through the 8-row map; 6 `DataTrigger`s on the list's `Items.Count` (2 to 7) pick the matching map | The focus outline changes colour by row: violet on the first row, teal on the last, whatever the length. Lists longer than 8 run the gradient over the first 8 and stay teal after. One binding per row, so submenus open with no lag. |
 | 4 | Row background in `A_ControlTemplate_TextMenu_Default` | `H_Color_Primary_White` | `#D9000000` | Plain text menu rows 85% black. |
 | 5 | Focus outline style on that row | `H_Style_StrokeHighlight_Instant_TextMenu` | `VML_Style_StrokeHighlight_TextMenuGradient` | Turns the gradient on for every text menu. (The two lines of the tag were also joined into one.) |
 

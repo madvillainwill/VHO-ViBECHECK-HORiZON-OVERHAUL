@@ -1,8 +1,8 @@
-# Notes: how Forza Horizon 6 (PC) builds its UI, HUD and map
+# How Forza Horizon 6 (PC) builds its UI, HUD and map
 
 My reference notes for modding the game's UI and visuals without guessing. Each one was built by reading the stock
-files in full (not samples) and then re-checked in a second pass; each ends with a "Fact-check notes" section listing
-what got corrected. Paths are relative to the game's `Content` folder (`media/...`) or to the root of the UI archive
+files in full (not samples) and then re-checked; each ends with a "Verification" section that says what it was
+checked against. Paths are relative to the game's `Content` folder (`media/...`) or to the root of the UI archive
 `media/UI.zip` (`Controls/...`, `Scenes/...`, `MapProfiles/...`). "(guess)" marks anything not proven by a stock file
 or an in-game test.
 

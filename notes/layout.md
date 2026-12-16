@@ -504,7 +504,7 @@ inside the box ends `Bx + R = 1003.6 + R` units from the screen's right edge; a 
 
 ---
 
-## Fact-check notes
+## Verification
 
 Re-checked against the stock `media/UI.zip`, `media/Stripped/stringtables/EN.zip` and `media/UI/textures/Anthem.zip`,
 with two more scripts of mine (control root attributes; LayoutRoot element classes, line numbers kept with comments
@@ -525,32 +525,7 @@ space maker (`Shared_Hud.xaml:272-287`, 0.15 s); Vibration transforms on `PART_L
 (`HUDAnnaControl.xaml:1429,1449-1450`, `HUDSpeedometerControl.xaml:2568,2592-2593`); all of table 4.2 and the 3.3
 predictions.
 
-Corrected:
-
-1. `ScaleValue` has 19 uses in 7 files, not 28 (28 is every reference to `PART_UIResolutionScaler`).
-2. `Panel.ZIndex`: 114 mentions in 58 files, not 144 in 70 (the old count included the 30 `ZPanel.ZIndex`); value
-   counts redone. `ZPanel.*` counts redone with a stated definition.
-3. `RenderTransform` "1,629 uses" included `RenderTransformOrigin`; split out.
-4. `MultiConverter`: 95 elements, not 86.
-5. `AdjustableSafeFrame`: 8 scenes, not 6 (added `A_RouteBlueprintHud.xaml:83`,
-   `A_RouteBlueprintCheckpointEditor.xaml:43`); opening-tag lines fixed.
-6. HUDPriorities: 167 real `status` entries (170 counted the 3 examples in the header comment).
-7. `A_PauseMenu.xaml` root is at line 405, not 404; FestivalPass comment lines are 6641-6642; horizontal safe-frame
-   slider style is lines 118-135; preview corners 271-297; `H_ReciprocalConverter` ends at 177.
-8. `A_Map.xaml:846` is the map pin's template root, not "map floating panels".
-9. Activation status sits in three regions, not only `LeftCenter*`.
-10. Softened to (guess): "pages honour k" and "negative margins pass the box" rest on the M3 fit, which assumes the
-    px were converted at 1.4815; radar-over-map z order was never explicitly confirmed in game.
-11. Top bar and button hints are not fully "in the box": both keep the 1920 width but are Top / Bottom aligned
-    (`Shared_Bars.xaml:644-646,700-706`), so vertically they follow the screen edges (guess); 2.1, 2.3 and the
-    recipe table updated.
-
-Gaps filled: 75 further elements with LayoutRoot-derived styles under other names; the two `A_Style_Page_Generic`
-definitions (one fixes 1920 x 1080); the unused Playlist padding style; the two PanelWidth roots; a second, rougher
-toast measurement (M1b); `HUDSafeFrameMargin` vs `SafeFrameMargin`; `Corner.swatchbin` size and shape; the PhotoMode
-watermark's bound max size; the formula being fitted at one resolution and one k.
-
-Opportunities checked:
+### Ideas checked against the files
 
 | Idea | Verdict |
 |---|---|

@@ -590,7 +590,7 @@ Textures, videos, banks: follow the layout rules in the docstrings of `tools/che
 
 ---
 
-## Fact-check notes
+## Verification
 
 Re-verified directly against `<game>/Content` (read-only Python `zipfile`/`struct` scans and greps), an
 extracted copy of `UI.zip`, the baseline snapshot and the original copies of mod-replaced files.
@@ -608,36 +608,7 @@ with tab indents, 6,752 trailing-space lines, Blend namespaces 277/281/265, `dev
 comments in 298 files, `/>` 21,152 vs ` />` 24,115, path-form counts); attribute-order figures in 7.3; tool-family
 envelopes for enginesynth, modularcars, avpins, `.tz`, `.soundscape`, `.nt`, `charactercustomisation`, `weather`.
 
-Corrected in place:
-
-1. Repair rewrite: 9,665 `media/` files (+ `appxmanifest.xml`), not 9,668; 9,651 kept their size.
-2. Method-22 archives: 1,094 engine-audio + 8 config zips (7 root + `stripped/EntityModel.zip`), not "+ 7".
-3. Zip dates: only 4 of the 7 plain zips have non-zero dates (213 entries); the other three are 0 too.
-4. Car `.avpins` have no XML declaration (section 1 grouped them with declared tool XML).
-5. `.xaml` entry total is 879; `agg.txt` "ext" (cited as source) only shows 386.
-6. `.om.xml` entries: 7,516 (the 7,517th entry is `source/manifest.xml`).
-7. Car XAML exists in 493 of 691 car zips, not "every car zip".
-8. `.webp`: 155 entries, 154 in `OfflineThumbnails.zip` (143 stored + 11 deflated, lossless VP8L) and 1 in
-   `livery/EntitlementLiveries.zip`.
-9. Loose encrypted envelope files: 166, not 165; the 2 `Compensation.dat` files are high-entropy but not encrypted.
-10. "29,151 of 29,728" payload comparison is out of the 29,672 entries with a valid u32.
-11. `CarBuildTime.txt` is in 686 car zips (5 lack it); monthly counts sum to 686.
-12. `layout_*.xml`: `Registration` is itself one of the 65 `OffDisc` chunks, only 23 chunks have `Languages=`, and
-    `OffDisc` chunks also hold ordinary data (e.g. Id 9 with `zipmanifest.xml`), plus a `Marker="Launch"` chunk.
-13. `hash.manifest` records are 8 bytes + u32 chunk Id (counts match each chunk's FileGroups); `FFFFFFFF` appears in
-    only 12 records.
-14. `Update.AlignmentChunk` is ASCII `0` (0x30).
-15. `MojoConfig.xml` declares `encoding="utf-8"`; the 691 bare `<?xml version="1.0" ?>` declarations in car zips are
-    `LiveryMasks/Masks.xml` (row added).
-16. Depot-path comments: 19 legacy suspension files, not 29. Single-quoted attributes: 40 in 4 files (48/5 unverified).
-17. Comment label counts: 49 / 44 / 7 / 17 files, not 35 / 25 / 7 / 3.
-18. Path references by extension: `.png` 317, not 313 (the four sum to 520).
-19. "2 mixed" loose files explained (`\r\r\n` in `TimeOfDayA/B.xml`); a stale "section 7.6" reference fixed to 7.5.
-20. Added: Bink resolutions beyond the three listed, `.minizip` header counts vs chunk lists, the second
-    `swatchbins.zip`, car-zip folder addressing, `fontsettings.xml` schema (7.6), and the `zip_forge.py` vs
-    `checks/zips.py` difference in checklist items 3 and 6.
-
-Opportunities (sanity check):
+### Ideas checked against the files
 
 - Car dashboard restyle: plausible. The folder rule is confirmed for car zips (7.5), so a loose override would sit at
   `mediapc/cars/<car>/UI/<car>.xaml`. Only 493 of 691 cars have one. Whether the game probes `mediapc/cars/<car>/` is

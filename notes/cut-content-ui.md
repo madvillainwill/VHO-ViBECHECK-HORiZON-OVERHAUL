@@ -426,28 +426,9 @@ Python scripts (run with `-I`) over the extracted stock `UI.zip`, the UI texture
 - string pass: `IDS_*` tokens in each `.str` vs `{Loc Table.IDS_*}` in XAML.
 The game executable could not be read (access denied), so nothing here comes from code.
 
-## Fact-check notes
+## Verification
 
-Second pass, re-run against the extracted stock `UI.zip` (byte-identical to the archive, checked by hash on `Global_KitParts.xaml`), the texture archives read in place and `stripped/stringtables/EN.zip`. About 60 claims were re-checked; most counts and line numbers held (1,535 comments in 298 files, 105 markup blocks, 815 unused keys with the same 564/162/83/6 split, 1,660 live `{Loc}` keys, 6 comment-only `{Loc}` keys, 14,945 texture entries, 187 unshipped live references, 116 HUD status IDs / 44 types / 75 without a control, every debug-scene line count, every commented-markup location sampled, all data-bound per-archive figures except the two that depend on folder-prefix matching).
-
-Corrected:
-- `UI.zip` is dated 2026-11-03; 2026-11-05 is the exe date.
-- Motion-blur switch: it does not reach "everywhere". It covers tile buttons and the wrap-panel lists; 41 direct `A_MotionBlurEffect` uses in 17 files are untouched, and carousel blur is already commented out in stock. It has 22 live references, not only the ones listed (also `Shared_EventBlueprints.xaml:2274-2296`, `A_DestinationMenu.xaml:52`).
-- Cloud-save warning icon: the `SyncAndExitShowWarning` binding is not "live" in any useful sense; it exists only inside a style that only the commented element uses. Confidence lowered to medium.
-- `H_RewardIdToTexture` has 21 entries (5 `brio_*`, 7 `player_house_*`, 9 `MapRegionContentGroup_*`), not 37 `brio_*` entries. The 17 textures figure was right.
-- Playground-games seasonal map art: three resources the commented blocks use are defined nowhere, so uncommenting cannot work on its own; confidence lowered to low and added to Dead ends. The blocks contain no nested comments.
-- `devonly:DevOnly="devonly"` is on all six declaring pages, not two.
-- `MapProfileTest.xml` has one `<Debug>` block with 105 `<Element>` entries, not 105 `<Debug>` elements.
-- 8 unused PostRace storyboards, not 7.
-- `Shared_FestivalPass.xaml` has 18 keys, not one, and `A_FestivalPassScene.xaml` uses keys defined only there, so the "never loads in game" inference was dropped.
-- Infographics: 6 of the 12 bases have a `Mask` (format 19), not all of them.
-- The hires/data_bound gap includes `VideoTiles`; `OptionsPreviews` is in both folders.
-- "Others" row in the unshipped-texture table is 19, not 23 (the rows now add up to 187).
-- HUD statuses: 73 IDs never appear by full name in live XAML, not 5.
-- The `Shared_ClubNoticeboard.xaml:24` comment only adds a scroll binding; the blur is already live at `:25`.
-- `SystemResources.xaml` being editor-only is confirmed (`App.xaml:15` only), no longer a guess.
-
-Added: `A_EffectGallery.xaml` test scene; the missing live `{Loc}` key; the `<statud>` typo in `HUDPriorities.xml`; the 8 photo-mode guide states and their spinner; the `SpeedometerOption` enum the speedo still uses; the theme-file caveat for the bold-font switch; `Tombola/` unreferenced art; `masks/map_crosshair` in `db/Horizon_Map.zip`; the `A_OptionsMenu.xaml:731-744` debug readout; the shipped `E3Objectives` texture; every map profile that names `Map_Debug/Brio` and `DebugOnly/MapPlaceholder`.
+Re-run against the extracted stock `UI.zip` (byte-identical to the archive, checked by hash on `Global_KitParts.xaml`), the texture archives read in place and `stripped/stringtables/EN.zip`. About 60 claims were re-checked; most counts and line numbers held (1,535 comments in 298 files, 105 markup blocks, 815 unused keys with the same 564/162/83/6 split, 1,660 live `{Loc}` keys, 6 comment-only `{Loc}` keys, 14,945 texture entries, 187 unshipped live references, 116 HUD status IDs / 44 types / 75 without a control, every debug-scene line count, every commented-markup location sampled, all data-bound per-archive figures except the two that depend on folder-prefix matching).
 
 Still unverified: whether any of the commented bindings (`Speedometer`, `Rewards`, `MainReward.*`, `SyncAndExitShowWarning`, the car-source flags, gift `Name`) are still provided by code; how the retail loader treats `devonly:`; whether the replay `PART_` buttons are still wired. The small differences between the first-pass and regex recounts (x:Key totals, Visibility/Opacity literals, `Icons/` 696 vs 706, binding paths) come from tokenizer vs regex matching and are noted in place.
 

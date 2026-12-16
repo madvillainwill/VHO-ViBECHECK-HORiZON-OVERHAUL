@@ -26,7 +26,7 @@ Source checked: the 455 entries of `<game>/Content/media/UI.zip` (386 `.xaml`, 6
 - [Type and naming census](#type-and-naming-census)
 - [Recipes](#recipes)
 - [Regenerating](#regenerating)
-- [Fact-check notes](#fact-check-notes)
+- [Verification](#verification)
 
 ## Key numbers
 
@@ -1702,27 +1702,11 @@ Concrete, value-only changes that follow from the tables. None of these have bee
 
 The numbers come from a set of Python scripts I wrote (standard library only) that read the stock `UI.zip` extracted to a scratch folder: a key and reference census, a reach model, a magic-number count, a byte check of the extracted copy against `media/UI.zip`, a 4096 alignment / `0x1123` check of the zip entries, and a strict XML parse. The scripts and their data tables are not published. Rerun after every game update and diff the tables.
 
-## Fact-check notes
+## Verification
 
-A second pass re-checked 40 claims in this file directly against the extracted stock UI (byte-identical to `media/UI.zip`: 455 same, 0 diff) and the full key table, with separate scripts (regex counts with XML comments stripped, and an independent tag-span reach model). Confirmed as written: 386/69 file split; 11,614 keys, 27,177 StaticResource and 216 DynamicResource references (comments excluded); App.xaml lines 12-82 merging 64 dictionaries and AnthemApp's two missing entries; per-dictionary key and type counts for `Global_Colors` (250 = 214 Color + 36 ColorAlias) and `Global_Theme_Default` (430); the theme table (76/124/79/93 changed values, Tritanopia 427 keys); every line number spot-checked in the lookup-order section except one (below); the 10 duplicate keys and 9 keys defined nowhere; 61 `Dynamic` keys with 153 definitions; 530 numeric `CapHeight` attributes; 238 `OffsetKeyTime` and 208 `ColorAlias` definitions; Style counts 1,220 / 957 / 183 and 5,811 style references; the literal 1920 (26 attributes in 18 files) and 1080 (15 in 11) counts; `A_FZMaterialPreset_FlatPanel_Base` 74 `BasedOn` of 108 refs; `A_DropShadowEffect_DefaultHud` 54 refs in 30 files; direct refs of `H_Color_Primary_White` 664 (159), `H_Color_Primary_Yellow` 232 (92, 33 in HUD files), `A_SkewTransform_HUD_Italics` 49 (24); reach of `A_SkewTransform_HUD_Italics_Angle` (25 files, 21 HUD), `A_Thickness_Margin_ButtonBar` (206), `A_CornerRadius_ConsoleButtonBarBackground_All` (207), `A_Duration_Button_Select` (93), `A_CornerRadius_Outer_All` (46), `H_Color_Glass_Purple_40pc` (188) and `_60pc` (15). Other reach figures agree with the independent model within a few files (for example `A_Double_SceneWidth` 244 vs 240, `A_FZMaterialPreset_Glossy` 246 vs 248, `A_CornerRadius_Inner_All` 80 vs 82); the differences come from model details (duplicate-key handling), not from missing files.
+40 claims were re-checked in this file directly against the extracted stock UI (byte-identical to `media/UI.zip`: 455 same, 0 diff) and the full key table, with separate scripts (regex counts with XML comments stripped, and an independent tag-span reach model). Confirmed as written: 386/69 file split; 11,614 keys, 27,177 StaticResource and 216 DynamicResource references (comments excluded); App.xaml lines 12-82 merging 64 dictionaries and AnthemApp's two missing entries; per-dictionary key and type counts for `Global_Colors` (250 = 214 Color + 36 ColorAlias) and `Global_Theme_Default` (430); the theme table (76/124/79/93 changed values, Tritanopia 427 keys); every line number spot-checked in the lookup-order section except one (below); the 10 duplicate keys and 9 keys defined nowhere; 61 `Dynamic` keys with 153 definitions; 530 numeric `CapHeight` attributes; 238 `OffsetKeyTime` and 208 `ColorAlias` definitions; Style counts 1,220 / 957 / 183 and 5,811 style references; the literal 1920 (26 attributes in 18 files) and 1080 (15 in 11) counts; `A_FZMaterialPreset_FlatPanel_Base` 74 `BasedOn` of 108 refs; `A_DropShadowEffect_DefaultHud` 54 refs in 30 files; direct refs of `H_Color_Primary_White` 664 (159), `H_Color_Primary_Yellow` 232 (92, 33 in HUD files), `A_SkewTransform_HUD_Italics` 49 (24); reach of `A_SkewTransform_HUD_Italics_Angle` (25 files, 21 HUD), `A_Thickness_Margin_ButtonBar` (206), `A_CornerRadius_ConsoleButtonBarBackground_All` (207), `A_Duration_Button_Select` (93), `A_CornerRadius_Outer_All` (46), `H_Color_Glass_Purple_40pc` (188) and `_60pc` (15). Other reach figures agree with the independent model within a few files (for example `A_Double_SceneWidth` 244 vs 240, `A_FZMaterialPreset_Glossy` 246 vs 248, `A_CornerRadius_Inner_All` 80 vs 82); the differences come from model details (duplicate-key handling), not from missing files.
 
-Corrected in place:
-- Non-strict files: 23 is 22 `.xaml` + 1 `.xml`; the XAML ones are 2 controls, 4 resource dictionaries and 16 scenes (was "14 scenes"); `HUDRewardRevealsControl.xaml` and the debug map include added.
-- 3,705 is a count of definitions; distinct keys are 3,695. Zero-reference count 499 includes the 10 shadowed duplicate definitions (489 live).
-- `{Roundtangle}`: 156 uses (145 with arguments + 11 bare). `{Loc}`/`{local:Loc}`: 2,449, not 2,446.
-- `Shared_AuctionHouse.xaml:162` is line 163.
-- The stock MiniLeaderboard control uses the row-height key 25 times, not only at the 6 lines listed.
-- DynamicResource table: 132 keys and 206 sites (the 216 total includes the 10 `x:Static` references the text said were left out). "214 of 216 inside keyed resources" recounts as 213 (marked unverified).
-- Theme key sets: Tritanopia has 427 keys, not 430.
-- Inline radii: 198 inline extensions, of which 166 set `CornerRadius` (5 through `H_CornerRadius_All_*` keys); the old text implied every one carries its own radius.
-- `A_Visibility_ShowForHighContrastOnly` reads are 8 element attributes, 1 style setter and 1 DataTrigger, not "10 elements".
-- Yellow/green literal repeats: 15 yellow and 20 green keys repeat the literal; the other 9 and 7 are aliases (the old text counted aliases as literals).
-- The "no definition in reach" table header said "defined nowhere", but most rows are Tombola or element-tree keys that are defined.
-- Recipe line range `Global_Colors.xaml:8-18` is 9-18.
-
-Gaps filled: `HUDMajorNotificationControl.xaml:154` redefines `A_DropShadowEffect_DefaultHud` locally and `A_DropShadowEffect_SkillsHud` uses a literal colour (both escape a global shadow edit).
-
-### Opportunities from the first pass, checked
+### Ideas checked against the files
 
 | Idea | Verdict |
 |---|---|
@@ -1735,6 +1719,6 @@ Gaps filled: `HUDMajorNotificationControl.xaml:154` redefines `A_DropShadowEffec
 | Full-width menus via `A_Double_SceneWidth` | Refs confirmed (`Global_Sizes.xaml:61`, `A_Telemetry.xaml:4`, `A_BucketListWaitForFinish.xaml:39`, `A_FestivalPassScene.xaml:6648`, `AnthemApp.xaml:87`); 26 literal 1920s confirmed (`A_HideSeekAnnouncement.xaml:301`, `Global_KitParts.xaml:4897`, 4 in `AR_FlagRush.xaml`). The page box is also scaled by `ScaleValue` from `PART_UIResolutionScaler` (`Global_Sizes.xaml:74-79`), set by game code, so the outcome is (unverified). Low confidence stands. |
 | Per-screen override via root `*.Resources` | Holds (stock examples verified above). |
 | Snappier button press (`Global_Timings.xaml:7`) | Holds: only key in the file, reach 93 files. |
-| Accent literal repeats | Corrected: 15 yellow and 20 green literal repeats (not 24/27); see [Colour value census](#colour-value-census). |
+| Accent literal repeats | 15 yellow and 20 green literal repeats (not 24/27); see [Colour value census](#colour-value-census). |
 | Square/rounder panels (`Global_Material.xaml:222-249`) | Holds for 46/80 files; Outer is 7 keys (value 8), Inner 4 keys (value 4). None of the 198 inline radii use these keys. |
 | Material change through `A_FZMaterialPreset_FlatPanel_Base` (`Global_Material.xaml:216`) | 74 `BasedOn` of 108 refs confirmed. Which properties the base type accepts is known only from stock use (`Reflectivity`, `ReflectionTextureType`, `AlphaMode` appear on plain `FZMaterialPreset` keys); the effect across 277 files has not been tried in game, so treat as high risk. |

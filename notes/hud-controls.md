@@ -414,7 +414,7 @@ Each section: root and anchor, hosts, named parts, visual states, every data pat
 - Fonts: `Horizon_C` x1
 - Literal colours (1 distinct): `#00000000` x2
 - Localised strings: `AccessibilityAutoDrive.IDS_AutoDrive_On`, `Anna.IDS_QuickChatHistory_Separator`, `InGame.IDS_ANNA`, `InGame.IDS_CHAT`, `Main.IDS_ScreenReader_ActivateAnna_Format`, `Main.IDS_ScreenReader_ActivateQuickChat_Format`, `Main.IDS_ScreenReader_Format_QuickChatItem`, `Main.IDS_ScreenReader_QuickChatOption_Format`, `Main.IDS_ScreenReader_QuickChatOptionsList_Format_1`, `Main.IDS_ScreenReader_QuickChatOptionsList_Format_2`, `Main.IDS_ScreenReader_QuickChatOptionsList_Format_3`, `Main.IDS_ScreenReader_QuickChatOptionsList_Format_4`
-- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<ContentPresenter>` L1785 Opacity=0 (2 descendants, 2 bindings) (fact-check: not dormant, see U7 second table)
+- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<ContentPresenter>` L1785 Opacity=0 (2 descendants, 2 bindings) (not dormant: see U7 second table)
 
 ### HUDAnnouncementControl
 
@@ -660,7 +660,7 @@ Each section: root and anchor, hosts, named parts, visual states, every data pat
 - Fonts: `Horizon_A` x1
 - Literal colours (2 distinct): `#FFFFFFFF` x1, `#66FFFFFF` x1
 - Localised strings: `HelpButtons.IDS_Cancel`
-- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<FZMaterial>` `SlamGlow` L743 Opacity=0 (2 descendants, 0 bindings) (fact-check: not dormant, see U7 second table)
+- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<FZMaterial>` `SlamGlow` L743 Opacity=0 (2 descendants, 0 bindings) (not dormant: see U7 second table)
 
 ### HUDFullscreenTitleControl
 
@@ -709,7 +709,7 @@ Each section: root and anchor, hosts, named parts, visual states, every data pat
 - Textures (8): `Textures/Data_Bound/Hide_Seek/Compass/backing/hider_backing.png`, `Textures/Data_Bound/Hide_Seek/Compass/backing/seeker_backing.png`, `Textures/Data_Bound/Hide_Seek/Compass/compass_blocked.png`, `Textures/Data_Bound/Hide_Seek/Compass/progress_bars/blank_bar.png`, `Textures/Data_Bound/Hide_Seek/Compass/progress_bars/detection_icon.png`, `Textures/Data_Bound/Hide_Seek/Compass/progress_bars/hider_fill.png`, `Textures/Data_Bound/Hide_Seek/Compass/progress_bars/progress_icon.png`, `Textures/Data_Bound/Hide_Seek/Compass/progress_bars/seeker_fill.png`
 - Literal colours (1 distinct): `#00FFFFFF` x1
 - Localised strings: `HideSeek.IDS_ProgressStatus_HiderProgress`, `HideSeek.IDS_ProgressStatus_SeekerProgress`
-- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<FZMaterial>` L442 Visibility=Collapsed (3 descendants, 0 bindings) (fact-check: not dormant, see U7 second table)
+- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<FZMaterial>` L442 Visibility=Collapsed (3 descendants, 0 bindings) (not dormant: see U7 second table)
 
 ### HUDHideSeekProgressControl
 
@@ -1430,7 +1430,7 @@ Each section: root and anchor, hosts, named parts, visual states, every data pat
 - Shared resources referenced (10 distinct, defined outside the file): `H_Color_Primary_White` x2, `H_Color_Glass_Purple_20pc` x2, `A_FZBooleanToVisibilityConverter` x1, `A_SkewTransform_HUD_Italics_Angle` x1, `H_InvertConverter` x1, `H_Color_Primary_Yellow` x1, `A_Style_FZTextBlock_HorizonA` x1, `H_Style_FZMaterial_Event_Zone_Glow` x1, `H_Style_FZMaterial_Event_Hash_Background` x1, `A_SkewTransform_HUD_Italics` x1
 - Textures (3): `Textures/Anthem/Icons/CRIcon/CR_85_FilledCircle.png`, `Textures/Data_Bound/HUD/Chevron.png`, `Textures/Data_Bound/HUD/Chevron_Inner_Stroke.png`
 - Literal colours (1 distinct): `#FFFFFFFF` x1
-- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<FZMaterial>` `Glow` L291 Opacity=0 (0 descendants, 1 bindings); `<FZTextBlock>` `LevelText` L322 Opacity=0 (2 descendants, 0 bindings) (fact-check: not dormant, see U7 second table)
+- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<FZMaterial>` `Glow` L291 Opacity=0 (0 descendants, 1 bindings); `<FZTextBlock>` `LevelText` L322 Opacity=0 (2 descendants, 0 bindings) (not dormant: see U7 second table)
 
 ### HUDStuntPartyProgressControl
 
@@ -1457,7 +1457,7 @@ Each section: root and anchor, hosts, named parts, visual states, every data pat
 - Fonts: `Horizon_A` x1
 - Literal colours (1 distinct): `#FFFFFFFF` x3
 - Localised strings: `InGame.IDS_StuntParty_GroupProgress`
-- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<FZMaterial>` `Glow` L503 Opacity=0 (0 descendants, 0 bindings) (fact-check: not dormant, see U7 second table)
+- Statically hidden elements (literal Visibility/Opacity, not targeted by name in this file): `<FZMaterial>` `Glow` L503 Opacity=0 (0 descendants, 0 bindings) (not dormant: see U7 second table)
 
 ### HUDTestDriveTimeLeftControl
 
@@ -2281,27 +2281,15 @@ Flagged by the script but animated in stock (not dormant):
 - "Statically hidden" and "dormant" also miss three ways stock shows such elements: storyboards with `Storyboard.TargetName="{x:Null}"` started from the element's own style or template triggers, `local:EventFireTrigger.TargetName="<name>"` on `BeginUIStoryboard` / `RaiseFzEvent`, and shared styles defined outside the file (e.g. `Shared_Hud.xaml`). U1 and U7 were rechecked by hand for these.
 - Nothing here was checked in game. Data availability (which paths are filled when) comes only from the XAML that reads it.
 
-## Fact-check notes
+## Verification
 
-Rechecked against the stock `media/UI.zip` extract and its `HUD/HUDPriorities.xml` with grep and short Python counts. 34 claims checked; these were corrected in place:
-
-1. Total line count: 22929 lines (22902 newline characters), not 22948. The per-file "Lines" figures are newline count + 1 (one extra for each of the 19 files that end with a newline); they were left as is and the convention is stated in the counts table.
-2. Binding / `x:Name` / `x:Key` totals were right but undefined: 1819 = bindings outside XML comments; 894 = 885 `x:Name` + 9 `Name`; 1924 = `x:Key` outside comments.
-3. `HUDSkillControl` `Tag="{HUDDataBinding Skills[n]}"`: attribute lines are 1180, 1184, 1215, 1243, 1247, 1278 (the old numbers were element start lines).
-4. `CanShowDestination` occurs 10 times in `HUDAnnaControl.xaml`, not 11.
-5. HUDNetworkStatusControl's state group is at L118-145; L59 is `PART_LayoutRoot`.
-6. ControllerButtonControl: 429 instances in 108 files outside XML comments (432 counted 3 commented-out tags).
-7. `CompareConverter` comparison properties across all stock `media/UI.zip` XAML: `LessThan` 1, `LessThanOrEqual` 4, `GreaterThan` 3, `GreaterThanOrEqual` 2 (was "3 / 2 / 1 / 1"); none in `Controls`.
-8. Status ids with no `HUDData.Type`: 76, not 86. The old list also held the 7 `<bundle>` ids and 3 ids that sit on `Decorator` placeholders (`A_Hud.xaml` L199-201, `A_CarMeetsHud.xaml` L308, `A_CopterHud.xaml` L77).
-9. HUDPressButtonControl in `A_Hud.xaml`: the host sets `Margin="0"` (L183), so the root `0,0,0,14` does not apply there.
-10. U1 ("bound only to statically hidden elements") was wrong for all three rows, and 6 of the 11 U7 "dormant" parts are animated by stock (`EventFireTrigger.TargetName`, targetless storyboards in their own style or template, or the shared `H_Style_FZMaterial_Event_Zone_Glow`). Only the four DVR buttons and Rivals `PanelGlow` remain dormant. The method section now lists these blind spots.
-11. Helper example lines: `Scale=1.25` is at L650 and `Operation=Add` at L2285 (attribute lines). `MultiDataConversion` is used beyond Controls (33 `.Value` uses in 22 stock files).
+Rechecked against the stock `media/UI.zip` extract and its `HUD/HUDPriorities.xml` with grep and short Python counts. 34 claims checked.
 
 Confirmed as written (sample): 46 files and 1833524 bytes; 2 non-strict files (expat: HUDMiniLeaderboardControl L1576 col 169, HUDRewardRevealsControl L100); 106 `{HUDDataBinding}` in 5 files; 38 roots with the `HUDData.Data` DataContext; 3 `local:HUDControl` roots with `DataContext="{x:Null}"`; 402 DataTriggers + MultiDataTriggers (273 + 129); 39 state groups / 130 states, `PART_Hidden` in 37 and `PART_Shown` in 30; 519 unique texture paths (the script's regex); every Lines / Root / Root layout / DT / States cell of the summary table (script recount, 46 of 46 rows); every per-control byte size; helper counts for MappingConverter, CompareConverter, LinearTransformConverter, MathOperationConverter (Add 8, Multiply 10, Divide 2, Subtract 1), StringVisConverter, BindingProxy, PropertyChangeHistory, BlendValue, MultiStringFormatter (word counts); Page-ancestor bindings in 7 files and `PART_UISceneContext` / `PART_UIPlayerData` sources in 6 + 1 files; all `A_Hud.xaml` and `A_NotificationLayer.xaml` line references in the layout table; the radar position converters (L51-67); `statud` typos at `HUDPriorities.xml` L45 and L84; ControllerButtonControl comment L11-17; NetworkCountdownControl in 20 files; the 6 skill `Tag` sources with only `Skills[0]`/`Skills[1]`; mini leaderboard selectors (L1438, L1483); host rows checked for `A_ViewGarage.xaml:36`, `A_CarMeetsHud.xaml:302`, `A_RouteBlueprintCheckpointEditor.xaml:107`.
 
 Not rechecked: the 424 distinct data paths and the per-control data-path tables (script output only).
 
-### Opportunities reviewed
+### Ideas checked against the files
 
 | Idea | Verdict | Notes |
 |---|---|---|

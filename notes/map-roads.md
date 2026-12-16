@@ -184,7 +184,7 @@ Other size elements: `CapSize` (bridge 30, raised 20), `DistanceFromCenter` (0.3
 3. **Three passes per road, the widest wins**: shadow `line_fade_lr(_fow)` 16, alpha pass 11.5, colour pass 11.5.
 4. **The map art has roads painted in it.** Level-3 tiles are 2.69 m per texel and their painted roads are 3-4
    texels wide, i.e. 8-11 m (measured on `Map_Brio_Summer.zip` `3-4-4.swatchbin`; the 2.69 m/texel figure is exact
-   arithmetic, the 3-4 texel road width was not re-measured in the fact-check: unverified). The stock HUD draws no
+   arithmetic, the 3-4 texel road width was not re-measured: unverified). The stock HUD draws no
    art (7.2), but a minimap that draws the level-3 art under the vector roads puts each vector road on a blurry grey
    band.
 5. Map size and HUD scale do **not** change the road/arrow ratio (both scale together).
@@ -561,7 +561,7 @@ questions, 13).
 
 ---
 
-## 14. Fact-check notes
+## 14. Verification
 
 Re-checked against the stock UI archive (all 67 map XML files; 66 parse, the debug include does not), the four
 `Map_Brio_*.zip`, `Horizon_Map.zip`, and the stock `Minimap_OpacityMask*` and `ForteMapIconSheet` textures. Confirmed
@@ -571,33 +571,8 @@ unchanged: all counts in 2.1-2.3 and 3 (638 symbolizers, 35 templates with 32
 5.4, route values and colour-blind colours in 6, tile archive facts in 7.1 (85 entries x 4 seasons, all 1024x1024,
 format 0, 524,428 bytes), the HUD draw-order table in 9 (350 = 183 symbolizers), and the camera values in 11.1.
 
-Corrected:
-- 2.1 / 7.1: the pause profile includes `MapIncludeMainCommon` (`MapProfileBrioPause.xml:25`), so it also draws the
-  level-0 tiles and the far-distance level-2 tiles, not only its own level 3.
-- 3: `sort_group` counts ("default 82 incl. templates") replaced by the real figures (46 direct, 32 template
-  resources, 277 effective).
-- 3.1: road colour roles have two exceptions (touchdown ramp, bottom layer); the Primary/Secondary meaning is guessed.
-- 4.1: photo-challenge evidence downgraded from "proves metres" to "copies a radius tag 1:1"; barn-find row
-  rewritten (the ellipse uses the conditional `boundary_size`; main values are 390/139, not 586); ambient cap lines
-  are 253/265, not 256/269; the `MapProfileRouteIsolated.xml:25` comment is contradicted by the `DynamicSize` on line
-  28; the "main 54" icon size is the unrestricted default.
-- 4.3: painted-road width marked unverified. The 1.42 ratio is observed, not measured precisely.
-- 5.3: main roads are not all two-pass (the shortcut keeps an alpha pass) and 24 of 25 symbolizers carry
-  `VisibleRange`, not all 25. The tunnel row listed colour passes as shadow sizes.
-- 6: icon sort orders span 162-167 across the three route groups.
-- 8: the pause profile's own level-3 tiles have no `NoiseTexture`.
-- 10: restriction counts are per attribute over all element kinds; "later definition wins" cannot be told apart from
-  "more specific wins" in the stock files.
-- 11.1: mask lines (brushes 379-384, style 386-430), mask sizes include the HiRes versions; FOV/elevation blending
-  marked as a guess; the elevation convention is now marked unverified because an in-game observation contradicts the
-  "from straight down" reading.
+### Ideas checked against the files
 
-Gaps filled: only `hud` and `hud_anchored_items` are named literally in XAML (`MapProfile="..."` appears 13 times;
-the other map views bind `MapProfile` / `ActiveMapProfile`), so the mode profiles (`eliminator_hud`, ...) are picked by
-game code (guess). There are 7 `MapViewControllerWindowed` instances in the stock XAML, more than the six files
-listed in 11.2 (`Shared_RaceStandings.xaml`, `A_CampaignSetupRoot.xaml` and others also use it).
-
-Opportunities, sanity check:
 - Thin HUD roads: values are consistent (CapSize 8.5 and 5.7 keep the stock cap/outline ratios 30/16 and 20/14).
   It changes all three HUD profiles, not only `hud`. Confidence medium stands.
 - HUD-only route line: the new `hud` group is both later and more specific, so it wins under either override rule;

@@ -234,7 +234,7 @@ So the free-roam edge arrows only exist for players inside label range; players 
 | `minimap_vehicle_atlas_texture` (`SharedResources` L319) | `MiniMapVehicleSheet.swatchbin` | 512x640 / 1024x1280, 327820 / 1310860 bytes | 9 |
 | single icons | 293 `pos_*` resources with `filepath=` (`load_on_demand="true"`), drawn through `<TextureAtlas resource_key=...>` (268 uses) | per file | |
 
-The XML names the sheets as `Data_Bound\Horizon_Map\icons\MapIcons\<name>.png` (`MapIncludeColorblindModeDefault.xml` L19); the archive holds `.swatchbin` files under those names, so the extension is swapped by the game (guess). Low-res and hires Forte sheets have the same layout: the share of pixels with alpha > 128 per 4x4 cell matches within 0.026 for all 32 cells (largest gaps at cells (0,1) and (1,1); full hires BC7 decode with `tools/bc7.py`, re-run during fact-check).
+The XML names the sheets as `Data_Bound\Horizon_Map\icons\MapIcons\<name>.png` (`MapIncludeColorblindModeDefault.xml` L19); the archive holds `.swatchbin` files under those names, so the extension is swapped by the game (guess). Low-res and hires Forte sheets have the same layout: the share of pixels with alpha > 128 per 4x4 cell matches within 0.026 for all 32 cells (largest gaps at cells (0,1) and (1,1); full hires BC7 decode with `tools/bc7.py`, re-run during verification).
 
 ### 7.2 Slot grids (`SharedResources` L19-26, L320)
 
@@ -421,26 +421,13 @@ So a snake look has to come from the members themselves: chevrons that turn with
 9. Are brand-new texture files (names not in the stock zip) loaded from `mediapc`, so a custom icon could get its own file instead of reusing a cell?
 10. The complete tag vocabulary set by code is unknown: only values used in stock XML are listed (the exe could not be read).
 
-## Fact-check notes
+## Verification
 
-Re-verified against the stock `MapProfiles` (67 files) and the stock `Horizon_Map.zip` sheets (low and hires). About 60 claims checked; most counts, values, line numbers and group filters held. Corrected in place:
+Re-verified against the stock `MapProfiles` (67 files) and the stock `Horizon_Map.zip` sheets (low and hires). About 60 claims checked; most counts, values, line numbers and group filters held.
 
-- `pos_*` resources: 385 (384 distinct), not 367; the old count missed the 18 mascot entries written `Key=`. `pos_finale_shadow` is defined twice.
-- `type` uses: 700 live, 706 only when commented-out elements are counted. Several transform counts in section 9 also included commented-out copies: `TransformIconPosition` 172 (not 177), `TransformViewOrientation` 114 (not 118), `PlacementRatio` 53 (not 54; ratio 1 used 21 times, not 22), `DynamicSnapSize` 41 (18 with `resource_key`, not 19), `~scale` 62 (not 63). The order values seen were incomplete (view orientation also at 50/400, position also at 200/1000, rotate also 180 and orders 5/101).
-- Animation event `ghost`: 62 uses, not 57.
-- `MiniMapAnchoredItemsView` is at `HUDAnnaControl.xaml` L1674, not L1673. The `identity` comment is at `MapProfileBrioHud.xml` L110-111, not L104-106.
-- `InverseFilter` locations: 8, not 6 (added `MainBucketList` L330 and `MainGenericTags` L518).
-- Inline `VisibleRange`: 3 in total across two files (`MainCommon` L52, L63 and `MapIsolated` L35), not 3 in `MapIsolated`.
-- Atlas cells: `pos_remote_eliminator_h2h` (15,5) is empty in the Forte sheet; the "white bar" is the neighbouring (14,5) `pos_road_highlight_caps`. `pos_drivatar` is a grey-white disc with a glyph, not a plain white disc. The convoy cells are lime, not green. Low/hires coverage match is within 0.026, not 0.02.
-- "No `estate` value exists": true only for `game_state`. `custom_type=estate` exists for house icons.
-- "No HUD symbolizer uses `~scale`": false. Shared includes in the HUD closure read `~scale` and `~dynamic_pos`. Only the HUD animations that would write them are empty.
-- Marked as a guess: the conclusion that open-world traffic is not sent as map elements (one in-game test).
+### Ideas checked against the files
 
-Added: the `test` and `brio_map_cache` profiles and the graph profiles; group counts with and without `<Debug>` groups; `remote_player_pos` default (`pos_drivatar`) and Value order on the pause map; empty vehicle cells in the Eliminator / Hide & Seek sheets (route waypoint cell (14,3) blank there); duplicate `ColourPrimary` in the stock group-route hotspot; sheet byte sizes; the `.png` names the XML uses for the swatchbin sheets.
-
-Sanity check of the opportunities proposed from this note:
-
-| Opportunity | Verdict |
+| Idea | Verdict |
 |---|---|
 | Link-skill highlight via symbolizers 181/182 | Both 181 and 182 read `colour_player_remote_link_skill_on` (`MapIncludeHudVehicles.xml` L100), so its alpha controls the star and the flash together. Symbolizer 181 fixes `AtlasSlots` to `atlas_2x2`, so pointing it at the 4x4 cells `pos_radar_ping` (3,2) or `pos_cursor` (3,1) also needs `AtlasSlots atlas_4x4`. Without that, (3,2) in the 2x2 grid is a different 64-px cell. `pos_radar_ping` is only half opaque (alpha max 129). How often `link_skill_state` is set in free roam: (unverified). |
 | Chevrons along the route / group route | Plausible. `profile_type_restriction` on a `Symbolizer` is a stock pattern (25 uses). Correction: `pos_offscreen_player_arrow` is a 1x1 cell and needs `atlas_1x1`, not `atlas_4x4`. Precedents are confirmed: `MapProfileRouteIsolated.xml` L31-39 and the road caps `MainAmbientGameplay` L247-268 (orientation 100, position 200). Fractional ratios: (unverified). |

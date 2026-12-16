@@ -1809,34 +1809,11 @@ Nested extensions are counted too. Spellings column lists the prefixes seen. Par
 
 ---
 
-## Fact-check notes
+## Verification
 
 Re-checked against an extracted copy of `UI.zip` (386 XAML, comments stripped), `media/UI/Fonts.zip`, `media/UI/Effects.zip`
 and `media/UI/Textures/**.zip`. About 70 claims were re-counted or opened at the cited line; most
-held. Corrected in place:
-
-| Claim as written | Checked value |
-|---|---|
-| 232 `<Page>` roots, ~35 scene roots | 234 Page roots (matches A1), 32 scene-specific roots |
-| HUD widgets: 46 `UserControl`s with `x:Class="ForzaUI.HUD*Control"` | 46 files in `Controls/`; 40 are `HUD*Control` (37 UserControl + 3 `local:HUDControl` roots), 6 are other controls |
-| 9,714 / 1,007 / 557 `A_` / `H_` / `PART_` keys "comments stripped" | those numbers include commented-out keys; stripped: 9,708 / 1,005 / 554 |
-| Theme files hold colours only | `Global_Theme_Default.xaml` also keys 2 Double, 2 String, 1 Visibility, 1 Boolean, 1 MappingConverter (393+26+4+7 = 430) |
-| `Global_Material.xaml` keyed list | 4 Double, 1 Color, 1 MappingConverter were missing |
-| OpacityMask "in 47 places" | 47 lines mention it; actual assignments 23 (3 attributes, 13 property elements, 7 Setters) |
-| HUDActivationControl gradient mask as a normal HUD example | it is real, but only shown in high-contrast mode (`A_Visibility_ShowForHighContrastOnly`, line 269) |
-| 35 mask textures in `Anthem.zip` | 34 |
-| FastTextBlock in 3 files incl. `Shared_Hud.xaml` | elements only in 2 files (18 + 27); `Shared_Hud.xaml` holds a Style for it |
-| RU remap at `fontsettings.xml` 103-106 | 103-106 is the PL block; RU is 81-84, EL 92-95; none of them defines `_tf` names |
-| `Horizon_C_tf` 4 uses | 5 |
-| MotionBlurEffect "stock only on menus" | also 3x in `Controls/HUDRewardRevealsControl.xaml` (327, 355, 376) |
-| 1,180 Conditions | 1,182 |
-| RoutedEvent list | added `Selector.SelectionChanged` 5, `FrameworkElement.SizeChanged` 1, `Selector.GotFocus` 1, bare `NextSel`/`PrevSel` |
-| 17 bindings with `NotifyOnTargetUpdated=True` | 18 (17 Binding + 1 HUDDataBinding); 16 EventTriggers listen for it |
-| UIPageTransitionManager preset counts (Menu 89, Popup 25, TiledSubMenu 5, no PauseMenu) | Menu 108, Popup 40, TiledSubMenu 10, PauseMenu 1, ActivityInfoPanel 2; 4 without Preset |
-| HUDDataBinding files incl. `HUDSkillSongControl` | 5 files: RivalsEverywhere 75, Skill 23, SkillToken 6, Anna 1, ProximityBlindspot 1 |
-| `{Margin}` 9 uses | 5 (appendix A3 already said 5) |
-| MultiDataConversion "22 each" | 23 attribute uses + 10 Setters per member; 11 of 33 inside a DataTemplate |
-| Compass angle "bound through a MultiConverter" | static -72 by Style Setter; converter-bound only in the subtitles DataTrigger |
+held.
 
 Verified as written (sample): AnthemApp/App merge counts 62/64 and order (lines 15-29, Shared_Hud 47); namespace file
 counts; prefixed vs bare element counts; RadialGradientBrush 0; DG fonts 0 uses and lines 128-135; Effects.zip 21 entries;
@@ -1847,7 +1824,7 @@ CompareResult 52/25/10; the typos (`{locacl:Loc}` x9 at Shared_Leaderboard 438-4
 and 5 were off by 1-2 lines to the attribute inside the cited element (A_Billboard 13 vs 17, A_LabyrinthAnnouncement
 277 vs 279, Shared_Campaign 288 vs 289, Shared_OptionsScreens 75 vs 76; Global_Material Softness 250 is at 656, key at 655).
 
-Opportunity review:
+### Ideas checked against the files
 
 | Idea | Verdict |
 |---|---|

@@ -16,7 +16,7 @@
 | | |
 |---|---|
 | **HUD** | A sharp minimap with chevron cars, compass, navi rows, convoy list, drift radar, a clean thin speedo, skill feed with the XP and drift score beside it, clean name tags and a readable telemetry page. |
-| **Look** | Dark gradient menus with a 4-row car select, realistic lighting, realistic nights, no vignette, no motion blur, quick animations. |
+| **Look** | Clean, OLED inspired menus with a 4-row car select, realistic lighting, realistic nights, no vignette, no motion blur, quick animations. |
 | **Game** | Photo mode weather that sticks, empty roads, a quiet boot, no festival clips, quick wheelspins. |
 | **Videos** | Club start screen, loading video with tips, spinning loading logo. |
 

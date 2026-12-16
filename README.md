@@ -5,7 +5,7 @@
 <p align="center"><b>A complete custom HUD, cleaner menus and realistic lighting for Forza Horizon 6. One small installer, one click.</b></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b167.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b173.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
 </p>
 <p align="center"><sub>Xbox app / Game Pass PC · Windows 10/11 · any resolution or aspect ratio · no install, no DLLs</sub></p>
 
@@ -15,7 +15,7 @@
 
 | | |
 |---|---|
-| **HUD** | A sharp minimap with chevron cars, compass, navi rows, convoy list, drift radar, a clean thin speedo, skill feed with the XP and drift score beside it, clean name tags and a readable telemetry page. Also comes in hot pink, with the minimap further out. |
+| **HUD** | A sharp minimap with chevron cars, compass, navi rows, convoy list, drift radar, a clean thin speedo, skill feed with the XP and drift score beside it, clean name tags and a readable telemetry page. Also comes in hot pink (GIRLFROMEUROPE), with the minimap further out. |
 | **Look** | Clean, OLED inspired menus with a 4-row car select, realistic lighting, realistic nights, no vignette, no motion blur, quick animations. |
 | **Game** | Photo mode weather that sticks, empty roads, a quiet boot, no festival clips, quick wheelspins. |
 | **Videos** | Club start screen, loading video with tips, spinning loading logo. |
@@ -52,7 +52,7 @@ Every colour, size, position and timing in the pack is a plain value, kept apart
 ## Install
 
 1. Close Forza Horizon 6.
-2. Download **[VML-Lite-2.1-alpha-b167.zip](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b167.zip)**, unzip, run `VML-Lite-2.1-alpha-b167.exe`. If Windows warns you: *More info → Run anyway*.
+2. Download **[VML-Lite-2.1-alpha-b173.zip](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b173.zip)**, unzip, run `VML-Lite-2.1-alpha-b173.exe`. If Windows warns you: *More info → Run anyway*.
 3. Tick what you want, press **APPLY**.
 4. In the game's settings: **HUD scale 66%**, safe zone **all the way out**.
 

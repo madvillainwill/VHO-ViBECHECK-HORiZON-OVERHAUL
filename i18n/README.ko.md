@@ -38,11 +38,15 @@
 1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip)을 별도 폴더에 풉니다.
 2. EXE 파일을 실행하고 **HUD** 탭에서 **VIBECHECK HUD** 항목을 체크한 뒤 **APPLY 1 CHANGE** 버튼을 누릅니다.
 3. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 가장 바깥쪽까지** 옮깁니다.
+4. 안전을 위해 FH6를 실행하기 전에 VML을 닫아 주세요. 지금까지 문제는 없었습니다.
 
 계기판이나 레이더가 보이지 않나요? FH6 설정에서 속도계와 드리프트 레이더를 켜세요.
 
 > [!WARNING]
 > **Weather Fix**가 켜진 상태에서 포토 모드 날씨를 **Default**로 되돌리면 FH6가 비정상적으로 종료될 수 있습니다.
+
+> [!CAUTION]
+> **보증은 없습니다.** 모드를 사용하면 계정이나 PC가 차단될 수 있습니다. 저는 테스트하고 배우는 과정에서 하드웨어 밴을 직접 겪었고, 이것이 제가 찾은 가장 안전한 방법입니다. 사용에 따른 책임은 본인에게 있습니다.
 
 <br clear="right">
 
@@ -54,6 +58,27 @@
 VML은 파일을 교체하기 전에 원본을 백업합니다. 업데이트할 때도 `VML-Lite.state.txt`, `VML-Lite backups`, `mods`를 EXE와 같은 폴더에 두세요. 백업 경고가 표시되면 작업을 중단하세요.
 
 모드 선택을 해제하고 **APPLY**를 누르면 원래대로 돌아갑니다. 모든 모드를 제거하려면 **Remove everything**을 선택하세요.
+
+</details>
+
+<details>
+<summary><b>크레딧</b></summary>
+
+VML Lite는 다른 제작자들이 공개한 FH6 모드의 아이디어에서 시작했습니다. 이후 HUD를 다시 만들고 새 파일과 자체 로더를 갖춘 독자적인 프로젝트로 성장했습니다. 감사드립니다:
+
+| 영감 | 제작자 |
+|---|---|
+| [Dark UI Overhaul - Dark Mode](https://www.nexusmods.com/forzahorizon6/mods/1202) | HUUSTL3R |
+| [Enhanced Minimap HUD more FullScreen Loading](https://www.nexusmods.com/forzahorizon6/mods/1192) | Extressado |
+| [Atmosphere Max](https://www.nexusmods.com/forzahorizon6/mods/432) | MikeSaito |
+| [No Vignette](https://www.nexusmods.com/forzahorizon6/mods/1572) | Bigdaddy2I42 |
+| [Rosy Sunsets And Sunrises](https://www.nexusmods.com/forzahorizon6/mods/1682) | TheBlackHand666 |
+| [Fast Startup](https://www.nexusmods.com/forzahorizon6/mods/522) | TigerHix |
+| [Silent Startup](https://www.nexusmods.com/forzahorizon6/mods/255) | MadMERCY |
+| [True No Traffic](https://www.nexusmods.com/forzahorizon6/mods/541) | ItsReaperGirl |
+| [No Transmission Whine](https://www.nexusmods.com/forzahorizon6/mods/97) | TheCordisDie |
+| [Quick Wheelspins](https://www.nexusmods.com/forzahorizon6/mods/793) | Nelethor |
+| Darker Nights | yamato7775 |
 
 </details>
 

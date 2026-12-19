@@ -38,11 +38,15 @@
 1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip) em uma pasta própria.
 2. Execute o EXE. Na aba **HUD**, marque **VIBECHECK HUD** e clique em **APPLY 1 CHANGE**.
 3. Defina a **escala do HUD em 66%** e **amplie as duas zonas seguras ao máximo**.
+4. Feche o VML antes de abrir o FH6, só por precaução. Até agora não tive problemas.
 
 Os indicadores ou o radar sumiram? Ative o velocímetro e o radar de drift no FH6.
 
 > [!WARNING]
 > Com o **Weather Fix** ativado, voltar o clima do modo foto para **Default** pode fazer o FH6 fechar sozinho.
+
+> [!CAUTION]
+> **Sem garantias.** Modificar o jogo pode resultar em banimento da conta ou do PC. Passei por um banimento de hardware enquanto testava e aprendia, e esta é a forma mais segura que encontrei. Use por sua conta e risco.
 
 <br clear="right">
 
@@ -54,6 +58,27 @@ O asterisco marca opções que ainda precisam de testes no jogo. Os vídeos exig
 O VML faz backup dos arquivos que substitui. Ao atualizar, mantenha `VML-Lite.state.txt`, `VML-Lite backups` e `mods` na mesma pasta do EXE. Se aparecer um aviso sobre o backup, pare.
 
 Para remover um mod, desmarque a opção e clique em **APPLY**. Para remover todos, escolha **Remove everything**.
+
+</details>
+
+<details>
+<summary><b>Créditos</b></summary>
+
+O VML Lite começou com ideias de mods públicos de FH6 de outros criadores. Desde então virou algo próprio: um HUD reconstruído, arquivos novos e seu próprio carregador. Obrigado a:
+
+| Inspirado em | Por |
+|---|---|
+| [Dark UI Overhaul - Dark Mode](https://www.nexusmods.com/forzahorizon6/mods/1202) | HUUSTL3R |
+| [Enhanced Minimap HUD more FullScreen Loading](https://www.nexusmods.com/forzahorizon6/mods/1192) | Extressado |
+| [Atmosphere Max](https://www.nexusmods.com/forzahorizon6/mods/432) | MikeSaito |
+| [No Vignette](https://www.nexusmods.com/forzahorizon6/mods/1572) | Bigdaddy2I42 |
+| [Rosy Sunsets And Sunrises](https://www.nexusmods.com/forzahorizon6/mods/1682) | TheBlackHand666 |
+| [Fast Startup](https://www.nexusmods.com/forzahorizon6/mods/522) | TigerHix |
+| [Silent Startup](https://www.nexusmods.com/forzahorizon6/mods/255) | MadMERCY |
+| [True No Traffic](https://www.nexusmods.com/forzahorizon6/mods/541) | ItsReaperGirl |
+| [No Transmission Whine](https://www.nexusmods.com/forzahorizon6/mods/97) | TheCordisDie |
+| [Quick Wheelspins](https://www.nexusmods.com/forzahorizon6/mods/793) | Nelethor |
+| Darker Nights | yamato7775 |
 
 </details>
 

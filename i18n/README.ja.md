@@ -38,11 +38,15 @@
 1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip)を専用フォルダーに展開します。
 2. EXE を起動し、**HUD** タブで **VIBECHECK HUD** にチェックを入れて **APPLY 1 CHANGE** を押します。
 3. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも一番外側まで**動かします。
+4. 念のため、FH6を起動する前にVMLを閉じてください。今のところ問題は起きていません。
 
 メーターやレーダーが表示されない場合は、FH6 の設定でスピードメーターとドリフトレーダーをオンにしてください。
 
 > [!WARNING]
 > **Weather Fix** が有効な状態でフォトモードの天候を **Default** に戻すと、FH6 がクラッシュすることがあります。
+
+> [!CAUTION]
+> **保証はありません。** MODの使用により、アカウントやPCがBANされる可能性があります。私自身、テストと検証の過程でハードウェアBANを経験しました。そのうえで、これが私の見つけた中で最も安全な方法です。自己責任でご利用ください。
 
 <br clear="right">
 
@@ -54,6 +58,27 @@
 VML はファイルを置き換える前にバックアップを作成します。更新時も `VML-Lite.state.txt`、`VML-Lite backups`、`mods` は EXE と同じフォルダーに残してください。バックアップの警告が出たら作業を中止してください。
 
 Mod のチェックを外して **APPLY** を押すと元に戻せます。すべて削除するには **Remove everything** を選びます。
+
+</details>
+
+<details>
+<summary><b>クレジット</b></summary>
+
+VML Liteは、他のクリエイターが公開しているFH6 MODのアイデアから始まりました。その後、HUDの作り直し、新しいファイル、独自のローダーを備えた独自のものへと成長しました。感謝します:
+
+| 着想元 | 作者 |
+|---|---|
+| [Dark UI Overhaul - Dark Mode](https://www.nexusmods.com/forzahorizon6/mods/1202) | HUUSTL3R |
+| [Enhanced Minimap HUD more FullScreen Loading](https://www.nexusmods.com/forzahorizon6/mods/1192) | Extressado |
+| [Atmosphere Max](https://www.nexusmods.com/forzahorizon6/mods/432) | MikeSaito |
+| [No Vignette](https://www.nexusmods.com/forzahorizon6/mods/1572) | Bigdaddy2I42 |
+| [Rosy Sunsets And Sunrises](https://www.nexusmods.com/forzahorizon6/mods/1682) | TheBlackHand666 |
+| [Fast Startup](https://www.nexusmods.com/forzahorizon6/mods/522) | TigerHix |
+| [Silent Startup](https://www.nexusmods.com/forzahorizon6/mods/255) | MadMERCY |
+| [True No Traffic](https://www.nexusmods.com/forzahorizon6/mods/541) | ItsReaperGirl |
+| [No Transmission Whine](https://www.nexusmods.com/forzahorizon6/mods/97) | TheCordisDie |
+| [Quick Wheelspins](https://www.nexusmods.com/forzahorizon6/mods/793) | Nelethor |
+| Darker Nights | yamato7775 |
 
 </details>
 

@@ -78,7 +78,6 @@ VML Lite 最初源于其他创作者公开发布的 FH6 MOD 中的创意。此�
 | [True No Traffic](https://www.nexusmods.com/forzahorizon6/mods/541) | ItsReaperGirl |
 | [No Transmission Whine](https://www.nexusmods.com/forzahorizon6/mods/97) | TheCordisDie |
 | [Quick Wheelspins](https://www.nexusmods.com/forzahorizon6/mods/793) | Nelethor |
-| Darker Nights | yamato7775 |
 
 </details>
 

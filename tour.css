@@ -10,6 +10,7 @@
 }
 body {
   margin: 0;
+  min-height: 100vh;
   color: var(--ink);
   background: radial-gradient(ellipse 90% 35% at 20% 0%,#211633 0%,transparent 90%), #0b0a12;
   font: 16px/1.45 "Segoe UI", system-ui, sans-serif;
@@ -41,17 +42,15 @@ button { padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; 
   border: 1px solid #736592; border-radius: 9px; overflow: hidden;
   background: #100e1afc; box-shadow: 0 8px 48px #060511a8; pointer-events: none;
 }
-#crop { background: #15121b url(assets/guide.png) no-repeat; margin: 0 auto }
-.copy { border-top: 1px solid var(--edge); padding: 12px 16px 15px; font-size: 15px; color: var(--soft) }
-.copy strong { display: block; color: var(--mint); margin-bottom: 3px; font-size: 17px }
+#crop { background: #15121b url(assets/vml-lite-2.1-alpha-b219-hud-mockup.png) no-repeat; margin: 0 auto }
+#zoom strong { display: block; text-align: center; border-top: 1px solid var(--edge); color: var(--mint); padding: 8px 10px 10px; font-size: 17px }
 ol { padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,1fr); column-gap: 3.2%; counter-reset: parts }
-li { counter-increment: parts; border-top: 1px solid var(--edge); position: relative; padding: 15px 0 17px 43px }
+li { counter-increment: parts; border-top: 1px solid var(--edge); position: relative; padding: 13px 0 13px 40px }
 li::before {
-  content: counter(parts); position: absolute; left: 0; top: 16px; display: grid; place-items: center;
-  background: var(--lilac); border-radius: 50%; color: #140e20; width: 29px; height: 29px; font-weight: 800;
+  content: counter(parts); position: absolute; left: 0; top: 50%; transform: translateY(-50%); display: grid; place-items: center;
+  background: var(--lilac); border-radius: 50%; color: #140e20; width: 26px; height: 26px; font-weight: 800;
 }
-li b { display: block; font-size: 18px; margin-bottom: 3px }
-li span { font-size: 15px; color: var(--soft); display: block; max-width: 49ch }
+li b { display: block; font-size: 17px; font-weight: 650 }
 li button { display: block; width: 100%; text-align: left }
 li button::before { content: ""; position: absolute; inset: 0 }
 li.on { border-color: var(--mint) }
@@ -59,15 +58,9 @@ li.on b { color: var(--mint) }
 li.on::before { background: var(--mint) }
 @media (min-width: 781px) {
   #zoom.strip { width: min(615px, 64%) }
-  #zoom.dial {
-    display: grid; width: clamp(385px,35%,480px);
-    grid-template-columns: 43% 1fr; align-items: center;
-  }
-  #zoom.dial #crop { width: 100% }
-  #zoom.dial .copy { border: none }
+  #zoom.dial { width: clamp(170px,16%,244px) }
 }
 @media (max-width: 950px) {
-  ol { grid-template-columns: 1fr 1fr }
   li b { font-size: 16px }
 }
 @media (max-width: 780px) {
@@ -79,13 +72,11 @@ li.on::before { background: var(--mint) }
   figcaption { font-size: 12.5px }
   #instruction { width: 100%; color: var(--mint) }
 }
-@media (max-width: 580px) {
+@media (max-width: 660px) {
   main { width: 92% }
   header { flex-wrap: wrap }
   h1 { font-size: clamp(18px,5.1vw,23px) }
   a { font-size: 13px }
   ol { grid-template-columns: 1fr }
-  li { padding: 13px 0 15px 39px }
-  li span { max-width: none }
-  li::before { top: 14px; width: 26px; height: 26px }
+  li { padding: 11px 0 11px 39px }
 }

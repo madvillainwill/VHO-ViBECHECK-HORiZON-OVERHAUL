@@ -61,7 +61,6 @@ function show(index) {
   zoom.hidden = index < 0;
   if (zoom.hidden) return;
   zoom.querySelector('strong').textContent = (index + 1) + ' · ' + entries[index].querySelector('b').textContent;
-  zoom.querySelector('p').textContent = entries[index].querySelector('span').textContent;
   positionDetail();
 }
 
@@ -104,8 +103,6 @@ entries.forEach((entry, i) => {
   pin.className = 'pin';
   pin.textContent = i + 1;
   pin.setAttribute('aria-label', (i + 1) + '. ' + entry.querySelector('b').textContent);
-  entry.querySelector('span').id = 'description-' + (i + 1);
-  pin.setAttribute('aria-describedby', 'description-' + (i + 1));
   pin.style.left = x / 1942 * 100 + '%';
   pin.style.top = y / 809 * 100 + '%';
   scene.append(pin);

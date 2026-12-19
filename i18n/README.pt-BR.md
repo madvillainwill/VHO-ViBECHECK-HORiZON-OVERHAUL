@@ -8,35 +8,35 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/guide.png" width="100%" alt="Nove mudanças no HUD. a friend vai à frente do Soarer e another friend vem atrás no Nissan branco com a pintura GReddy."></a><br>
-  <sub>* Simulação do HUD padrão. Os números, os contornos e o logo no canto fazem parte do guia.</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="Simulação do HUD ViBECHECK · VML Lite 2.1 alpha · Compilação 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
+  <sub>* Simulação do HUD ViBECHECK · VML Lite 2.1 alpha · Compilação 219</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explore o HUD ↗</b></a></p>
 
 <details>
-<summary><b>O que mudou no HUD</b> &nbsp; 1–9</summary>
+<summary><b>Elementos do HUD</b> &nbsp; 1–9</summary>
 
-1. **Bússola** — A faixa mais escura facilita a leitura da direção. O norte aparece em violeta.
-2. **Comboio** — A lista fica acima do mapa. Uma estrela identifica o líder e seu nome aparece em branco.
-3. **GPS e bate-papo rápido** — VIBELINK GPS e FORZALINK COMMS ficam em duas linhas da mesma largura acima do mapa.
-4. **Minimapa** — O terreno aparece sob as estradas. A seta violeta é você. As setas verde-menta são o comboio.
-5. **Radar de drift** — O radar acima do velocímetro mostra os carros por perto. A seta turquesa indica que another friend está atrás, à direita.
-6. **Instrumentos** — Velocidade, marcha e rotação ficam no mesmo mostrador. Os números estão maiores e os traços mais finos.
-7. **Nomes** — Nomes brancos e pequenos triângulos turquesa substituem os painéis sobre os carros do comboio.
-8. **Habilidades** — O contorno escuro destaca a pontuação da sequência. Ao somar os pontos, o placar deixa um rastro de faíscas.
-9. **Proximidade traseira** — O arco branco acende do lado de onde vem o outro carro e fica mais forte à medida que ele se aproxima.
+1. **Bússola**
+2. **Lista do comboio**
+3. **GPS e COMMS**
+4. **Minimapa**
+5. **Radar de drift**
+6. **Instrumentos**
+7. **Nomes**
+8. **Habilidades**
+9. **Arco de proximidade traseira**
 
 </details>
 
 ## Início rápido
 
-<img align="right" width="38%" src="../images/vml-lite-b219.png" alt="VML Lite 2.1 alpha b219 com VIBECHECK HUD selecionado e uma alteração pronta para aplicar.">
+<img align="right" width="38%" src="../images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · Compilação 219 · Aba LOOK">
 
-Escolha entre dois HUDs com posições fixas. O guia mostra o **VIBECHECK HUD**.
+<sub>VML Lite 2.1 alpha · Compilação 219 · Aba LOOK</sub>
 
 1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip) em uma pasta própria.
-2. Execute o EXE, marque **VIBECHECK HUD** e clique em **APPLY 1 CHANGE**.
+2. Execute o EXE. Na aba **HUD**, marque **VIBECHECK HUD** e clique em **APPLY 1 CHANGE**.
 3. Defina a **escala do HUD em 66%** e **amplie as duas zonas seguras ao máximo**.
 
 Os indicadores ou o radar sumiram? Ative o velocímetro e o radar de drift no FH6.
@@ -49,7 +49,7 @@ Os indicadores ou o radar sumiram? Ative o velocímetro e o radar de drift no FH
 <details>
 <summary><b>Mods, atualizações e remoção</b></summary>
 
-**GIRLFROMEUROPE** é a versão rosa com uma visão mais ampla do mapa. Um asterisco marca essa e outras opções que ainda precisam de testes no jogo. Iluminação, menus e trânsito têm controles separados. Os vídeos exigem pacotes locais.
+O asterisco marca opções que ainda precisam de testes no jogo. Os vídeos exigem pacotes locais.
 
 O VML faz backup dos arquivos que substitui. Ao atualizar, mantenha `VML-Lite.state.txt`, `VML-Lite backups` e `mods` na mesma pasta do EXE. Se aparecer um aviso sobre o backup, pare.
 

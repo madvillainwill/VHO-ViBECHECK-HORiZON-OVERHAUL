@@ -8,35 +8,35 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/guide.png" width="100%" alt="图中标出了 HUD 的九处改动。a friend 在 Soarer 前方，another friend 驾驶白色 GReddy 涂装的日产车跟在后面。"></a><br>
-  <sub>* 标准 HUD 示意图。编号、高亮边框和右上角的标志仅用于讲解。</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="ViBECHECK HUD 示意图 · VML Lite 2.1 alpha · 构建版本 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
+  <sub>* ViBECHECK HUD 示意图 · VML Lite 2.1 alpha · 构建版本 219</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>查看 HUD 交互指南 ↗</b></a></p>
 
 <details>
-<summary><b>HUD 改动一览</b> &nbsp; 1–9</summary>
+<summary><b>HUD 图例</b> &nbsp; 1–9</summary>
 
-1. **指南针** — 加深了背景色，行驶方向更容易辨认。紫色标记指示北方。
-2. **车队** — 成员列表移到了地图上方。队长名字前有星标，你的名字以亮白色显示。
-3. **GPS 和快捷聊天** — VIBELINK GPS 和 FORZALINK COMMS 在地图上方分两行等宽排列。
-4. **小地图** — 道路下方可以看到地形。紫色箭头代表你的车，薄荷绿色箭头代表队友。
-5. **漂移雷达** — 车速表上方的雷达显示附近车辆。青绿色箭头表示 another friend 位于你的右后方。
-6. **仪表盘** — 车速、挡位和发动机转速集中在同一个表盘上。数字更大，刻度线更细。
-7. **玩家名牌** — 车队车辆上方的大块面板改成了白色名字和青绿色小三角。
-8. **技术得分** — 连招分数加上了深色描边。分数结算时会留下一串火花。
-9. **后方接近提示** — 后方有车靠近时，对应方向的白色弧线会亮起。距离越近，弧线越亮。
+1. **指南针**
+2. **车队列表**
+3. **GPS 和 COMMS**
+4. **小地图**
+5. **漂移雷达**
+6. **仪表盘**
+7. **玩家名牌**
+8. **技术得分**
+9. **后方接近弧线**
 
 </details>
 
 ## 快速上手
 
-<img align="right" width="38%" src="../images/vml-lite-b219.png" alt="VML Lite 2.1 Alpha b219 已选中 VIBECHECK HUD，有一项改动待应用。">
+<img align="right" width="38%" src="../images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · 构建版本 219 · LOOK 选项卡">
 
-可选择两种固定布局的 HUD。这里展示的是 **VIBECHECK HUD**。
+<sub>VML Lite 2.1 alpha · 构建版本 219 · LOOK 选项卡</sub>
 
 1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip)解压到单独的文件夹中。
-2. 运行 EXE 文件，勾选 **VIBECHECK HUD**，点击 **APPLY 1 CHANGE**。
+2. 运行 EXE 文件，在 **HUD** 选项卡中勾选 **VIBECHECK HUD**，点击 **APPLY 1 CHANGE**。
 3. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最外侧**。
 
 看不到仪表盘或雷达？请在 FH6 设置中开启速度表和漂移雷达。
@@ -49,7 +49,7 @@
 <details>
 <summary><b>模组选择、更新与移除</b></summary>
 
-**GIRLFROMEUROPE** 是粉色版本，小地图的显示范围更广。该选项和其他尚未在游戏内测试的选项都标有星号。光照、菜单和车流量可以分别设置。视频需要本地资源包。
+星号表示该选项尚未在游戏内测试。视频需要本地资源包。
 
 VML 会先备份原文件再进行替换。更新时，请将 `VML-Lite.state.txt`、`VML-Lite backups` 和 `mods` 保留在 EXE 所在的文件夹中。若出现备份警告，请停止操作。
 

@@ -8,35 +8,35 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/guide.png" width="100%" alt="Neun Änderungen am HUD. a friend fährt vor dem Soarer, another friend folgt im weißen Nissan mit GReddy-Lackierung."></a><br>
-  <sub>* Nachbildung des Standard-HUDs. Nummern, Rahmen und das Logo in der Ecke gehören zur Anleitung.</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="Nachbildung des ViBECHECK-HUDs · VML Lite 2.1 alpha · Build 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
+  <sub>* Nachbildung des ViBECHECK-HUDs · VML Lite 2.1 alpha · Build 219</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>HUD erkunden ↗</b></a></p>
 
 <details>
-<summary><b>Änderungen am HUD</b> &nbsp; 1–9</summary>
+<summary><b>HUD-Legende</b> &nbsp; 1–9</summary>
 
-1. **Kompass** — Der dunklere Streifen macht die Fahrtrichtung besser lesbar. Norden ist violett markiert.
-2. **Kolonne** — Die Liste sitzt über der Karte. Ein Stern markiert die Kolonnenleitung. Dein Name erscheint in hellem Weiß.
-3. **GPS und Schnellchat** — VIBELINK GPS und FORZALINK COMMS stehen in zwei gleich breiten Zeilen über der Karte.
-4. **Minikarte** — Unter den Straßen ist das Gelände zu sehen. Der violette Pfeil zeigt deine Position, die mintgrünen Pfeile deine Kolonne.
-5. **Driftradar** — Das Radar über dem Tacho zeigt Autos in der Nähe. Der türkise Pfeil zeigt another friend rechts hinter dir.
-6. **Instrumente** — Tempo, Gang und Drehzahl stehen auf einem Zifferblatt. Die Zahlen sind größer und die Teilstriche feiner.
-7. **Namensschilder** — Weiße Namen und kleine türkise Dreiecke ersetzen die großen Tafeln über den Autos der Kolonne.
-8. **Fähigkeiten** — Eine dunkle Kontur hebt die Punktzahl der Kette hervor. Beim Einlösen der Punkte bleibt eine Funkenspur.
-9. **Abstand nach hinten** — Der weiße Bogen leuchtet auf der Seite des herannahenden Autos. Je kleiner der Abstand, desto heller leuchtet er.
+1. **Kompass**
+2. **Kolonnenliste**
+3. **GPS und COMMS**
+4. **Minikarte**
+5. **Driftradar**
+6. **Instrumente**
+7. **Namensschilder**
+8. **Fähigkeiten**
+9. **Abstandsbogen hinten**
 
 </details>
 
 ## Schnellstart
 
-<img align="right" width="38%" src="../images/vml-lite-b219.png" alt="VML Lite 2.1 Alpha b219 mit ausgewähltem VIBECHECK HUD und einer ausstehenden Änderung.">
+<img align="right" width="38%" src="../images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · Build 219 · Reiter LOOK">
 
-Zur Wahl stehen zwei HUDs mit fester Anordnung. Hier siehst du das **VIBECHECK HUD**.
+<sub>VML Lite 2.1 alpha · Build 219 · Reiter LOOK</sub>
 
 1. Schließe FH6 und entpacke die [ZIP-Datei](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip) in einen eigenen Ordner.
-2. Starte die EXE, wähle **VIBECHECK HUD** und klicke auf **APPLY 1 CHANGE**.
+2. Starte die EXE. Wähle im Reiter **HUD** die Option **VIBECHECK HUD** und klicke auf **APPLY 1 CHANGE**.
 3. Stelle die **HUD-Skalierung auf 66 %** und schiebe die Regler für **beide Sicherheitsbereiche ganz nach außen**.
 
 Fehlen die Instrumente oder das Radar? Aktiviere den Tacho und das Drift-Radar in FH6.
@@ -49,7 +49,7 @@ Fehlen die Instrumente oder das Radar? Aktiviere den Tacho und das Drift-Radar i
 <details>
 <summary><b>Mods, Updates und Deinstallation</b></summary>
 
-**GIRLFROMEUROPE** ist die pinke Variante mit größerem Kartenausschnitt. Ein Sternchen markiert diese und weitere Optionen, die noch im Spiel getestet werden müssen. Beleuchtung, Menüs und Verkehr lassen sich einzeln aktivieren. Videos brauchen lokale Pakete.
+Ein Sternchen markiert Optionen, die noch im Spiel getestet werden müssen. Videos benötigen lokale Pakete.
 
 VML sichert alle Dateien, die es ersetzt. Lass bei Updates `VML-Lite.state.txt`, `VML-Lite backups` und `mods` im Ordner der EXE. Brich ab, wenn eine Backup-Warnung erscheint.
 

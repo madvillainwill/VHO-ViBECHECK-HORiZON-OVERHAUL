@@ -8,35 +8,35 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/guide.png" width="100%" alt="Neuf changements du HUD. a friend précède la Soarer et another friend la suit dans la Nissan blanche aux couleurs de GReddy."></a><br>
-  <sub>* Reconstitution du HUD standard. Les numéros, les contours et le logo dans le coin font partie du guide.</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="Reconstitution du HUD ViBECHECK · VML Lite 2.1 alpha · Build 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
+  <sub>* Reconstitution du HUD ViBECHECK · VML Lite 2.1 alpha · Build 219</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explorer le HUD ↗</b></a></p>
 
 <details>
-<summary><b>Les changements du HUD</b> &nbsp; 1–9</summary>
+<summary><b>Légende du HUD</b> &nbsp; 1–9</summary>
 
-1. **Boussole** — Le bandeau plus sombre facilite la lecture du cap. Le nord apparaît en violet.
-2. **Convoi** — La liste se trouve au-dessus de la carte. Une étoile indique qui mène le convoi. Votre nom apparaît en blanc.
-3. **GPS et chat rapide** — VIBELINK GPS et FORZALINK COMMS occupent deux lignes de même largeur au-dessus de la carte.
-4. **Mini-carte** — Le terrain apparaît sous les routes. La flèche violette indique votre position. Les flèches vert menthe représentent le convoi.
-5. **Radar de drift** — Le radar au-dessus du compteur montre les voitures proches. La flèche turquoise situe another friend derrière vous, à droite.
-6. **Compteur** — Vitesse, rapport et régime moteur partagent un cadran. Les chiffres sont plus grands et les graduations plus fines.
-7. **Noms** — Des noms en blanc et de petits triangles turquoise remplacent les grands panneaux au-dessus des voitures du convoi.
-8. **Prouesses** — Un contour sombre détache le score de la chaîne du décor. Une traînée d’étincelles apparaît quand les points sont encaissés.
-9. **Proximité arrière** — L’arc blanc s’allume du côté où arrive l’autre voiture. Il brille de plus en plus à mesure qu’elle se rapproche.
+1. **Boussole**
+2. **Liste du convoi**
+3. **GPS et COMMS**
+4. **Mini-carte**
+5. **Radar de drift**
+6. **Compteur**
+7. **Noms**
+8. **Prouesses**
+9. **Arc de proximité arrière**
 
 </details>
 
 ## Démarrage rapide
 
-<img align="right" width="38%" src="../images/vml-lite-b219.png" alt="VML Lite 2.1 alpha b219 avec VIBECHECK HUD sélectionné et une modification prête à appliquer.">
+<img align="right" width="38%" src="../images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · Build 219 · Onglet LOOK">
 
-Les deux HUD ont une disposition fixe. Ce guide présente **VIBECHECK HUD**.
+<sub>VML Lite 2.1 alpha · Build 219 · Onglet LOOK</sub>
 
 1. Fermez FH6 et décompressez le [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip) dans un dossier dédié.
-2. Lancez le fichier EXE, cochez **VIBECHECK HUD** et cliquez sur **APPLY 1 CHANGE**.
+2. Lancez le fichier EXE. Dans l’onglet **HUD**, cochez **VIBECHECK HUD** et cliquez sur **APPLY 1 CHANGE**.
 3. Réglez **l’échelle du HUD à 66 %** et **agrandissez les deux zones de sécurité au maximum**.
 
 Les compteurs ou le radar ne s’affichent pas ? Activez le compteur de vitesse et le radar de drift dans FH6.
@@ -49,7 +49,7 @@ Les compteurs ou le radar ne s’affichent pas ? Activez le compteur de vitesse
 <details>
 <summary><b>Mods, mises à jour et désinstallation</b></summary>
 
-**GIRLFROMEUROPE** est la variante rose avec une vue plus large de la carte. Un astérisque signale cette option et les autres fonctions qui restent à tester en jeu. L’éclairage, les menus et le trafic se règlent séparément. Les vidéos nécessitent des packs locaux.
+Un astérisque signale les options qui restent à tester en jeu. Les vidéos nécessitent des packs locaux.
 
 VML sauvegarde les fichiers qu’il remplace. Lors des mises à jour, conservez `VML-Lite.state.txt`, `VML-Lite backups` et `mods` dans le même dossier que le fichier EXE. En cas d’alerte sur les sauvegardes, interrompez l’opération.
 

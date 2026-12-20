@@ -3,7 +3,7 @@
 ## In progress
 
 - **Skill feed** — I’m adjusting the gap under the car so long skill names and big scores stay readable.
-- **Map detail** — I’m testing pavement textures and stronger color at Ito, especially in winter. The goal is to tell the runway, service roads and grass apart as the map turns.
+- **Map detail** — The dockyards and Ito use my Gen 1 textures. For the next pass I’m testing different pavement surfaces and stronger color at Ito, especially in winter. The goal is to tell the runway, service roads and grass apart as the map turns.
 
 ## Planned
 

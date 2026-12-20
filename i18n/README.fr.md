@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="Reconstitution du HUD ViBECHECK · VML Lite 2.1 alpha · Build 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
-  <sub>Reconstitution du HUD ViBECHECK · b219</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-gen1.png" width="100%" alt="Aperçu du HUD avec la voiture et le score en haut à droite et les quais de Daikoku sur la mini-carte"></a><br>
+  <sub>Aperçu du HUD · Première génération de textures de carte. De nouvelles textures arrivent bientôt.</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explorer le HUD ↗</b></a></p>

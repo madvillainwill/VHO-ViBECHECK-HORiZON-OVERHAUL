@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="ViBECHECK HUD のイメージ · VML Lite 2.1 alpha · ビルド 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
-  <sub>ViBECHECK HUD のイメージ · b219</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-gen1.png" width="100%" alt="右上に車両とスコア、ミニマップに大黒ふ頭を表示したHUDのプレビュー"></a><br>
+  <sub>HUDプレビュー · 第1世代のマップテクスチャ。新しいテクスチャも近日公開。</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>HUD の各部を見る ↗</b></a></p>

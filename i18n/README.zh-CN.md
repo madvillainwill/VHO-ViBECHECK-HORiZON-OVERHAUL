@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="ViBECHECK HUD 示意图 · VML Lite 2.1 alpha · 构建版本 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
-  <sub>ViBECHECK HUD 示意图 · b219</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-gen1.png" width="100%" alt="HUD 预览，右上角显示车辆和分数，小地图展示大黑码头"></a><br>
+  <sub>HUD 预览 · 第一代地图纹理。新版纹理即将推出。</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>查看 HUD 交互指南 ↗</b></a></p>

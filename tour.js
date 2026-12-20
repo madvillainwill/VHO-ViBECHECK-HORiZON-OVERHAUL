@@ -2,15 +2,15 @@
 
 // Marker and detail rectangles in the 1942 × 809 guide.
 const parts = [
-  [971, 104, 665, 5, 612, 45],
-  [312, 323, 7, 260, 232, 126],
-  [332, 421, 7, 386, 267, 72],
-  [354, 630, 7, 458, 267, 345],
-  [1863, 386, 1787, 455, 155, 151],
-  [1663, 768, 1761, 629, 181, 180],
-  [610, 216, 507, 264, 213, 143],
-  [1410, 146, 1484, 3, 453, 304],
-  [862, 738, 974, 677, 253, 132]
+  [971, 87, 720, 6, 502, 37],
+  [258, 409, 8, 357, 190, 103],
+  [354, 489, 8, 460, 219, 59],
+  [292, 660, 8, 519, 219, 283],
+  [1875, 460, 1813, 518, 124, 123],
+  [1711, 774, 1793, 660, 145, 145],
+  [610, 239, 526, 278, 175, 117],
+  [1504, 121, 1564, 4, 371, 249],
+  [896, 750, 994, 706, 205, 102]
 ];
 const scene = document.querySelector('#scene');
 const art = document.querySelector('#art');
@@ -114,7 +114,7 @@ entries.forEach((entry, i) => {
 
   // Make the outlined HUD area work just like its numbered marker.
   const regions = [[left, top, width, height]];
-  if (i === 6) regions.push([1388, 387, 182, 62]);
+  if (i === 6) regions.push([1404, 398, 149, 51]);
   for (const [a, b, w, h] of regions) {
     const target = document.createElement('div');
     target.setAttribute('aria-hidden', 'true');

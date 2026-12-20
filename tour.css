@@ -35,33 +35,33 @@ figcaption { margin: 9px 0 15px; color: #aaa7bd; font-size: 13px }
 button { padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; border: none; background: none }
 :focus-visible { outline: 3px solid var(--mint); outline-offset: 3px }
 .pin {
-  position: absolute; display: grid; place-items: center; width: max(27px,3.2%); aspect-ratio: 1;
+  position: absolute; display: grid; place-items: center; width: max(27px,2.65%); aspect-ratio: 1;
   border-radius: 50%; transform: translate(-50%,-50%); color: transparent; touch-action: manipulation;
 }
 .pin.on { box-shadow: 0 0 0 3px var(--mint),0 0 20px 4px #33f8d36b; z-index: 1 }
 #zoom {
-  position: absolute; z-index: 3; width: min(344px,41%);
+  position: absolute; z-index: 3; width: min(303px,38%);
   border: 1px solid #736592; border-radius: 9px; overflow: hidden;
   background: #100e1afc; box-shadow: 0 8px 48px #060511a8; pointer-events: none;
 }
-#crop { background: #15121b url(assets/hud-gen1.png) no-repeat; margin: 0 auto }
-#zoom strong { display: block; text-align: center; border-top: 1px solid var(--edge); color: var(--mint); padding: 8px 10px 10px; font-size: 17px }
+#crop { background: #15121b url(assets/hud-gen1.png?v=compact) no-repeat; margin: 0 auto }
+#zoom strong { display: block; text-align: center; border-top: 1px solid var(--edge); color: var(--mint); padding: 6px 8px 7px; font-size: 16px }
 ol { padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,1fr); column-gap: 3.2%; counter-reset: parts }
-li { counter-increment: parts; border-top: 1px solid var(--edge); position: relative; padding: 13px 0 13px 40px }
+li { counter-increment: parts; border-top: 1px solid var(--edge); position: relative; padding: 9px 0 9px 34px }
 li::before {
   content: counter(parts); position: absolute; left: 0; top: 50%; transform: translateY(-50%); display: grid; place-items: center;
-  background: var(--lilac); border-radius: 50%; color: #140e20; width: 26px; height: 26px; font-weight: 800;
+  background: var(--lilac); border-radius: 50%; color: #140e20; width: 22px; height: 22px; font-size: 14px; font-weight: 800;
 }
-li b { display: block; font-size: 17px; font-weight: 650 }
+li b { display: block; font-size: 16px; font-weight: 650 }
 li button { display: block; width: 100%; text-align: left }
 li button::before { content: ""; position: absolute; inset: 0 }
 li.on { border-color: var(--mint) }
 li.on b { color: var(--mint) }
 li.on::before { background: var(--mint) }
 @media (min-width: 781px) {
-  #zoom.card { width: min(494px,42%) }
-  #zoom.strip { width: min(615px, 64%) }
-  #zoom.dial { width: clamp(170px,16%,244px) }
+  #zoom.card { width: min(420px,40%) }
+  #zoom.strip { width: min(535px, 62%) }
+  #zoom.dial { width: clamp(157px,15%,210px) }
 }
 @media (max-width: 950px) {
   li b { font-size: 16px }
@@ -81,5 +81,51 @@ li.on::before { background: var(--mint) }
   h1 { font-size: clamp(18px,5.1vw,23px) }
   a { font-size: 13px }
   ol { grid-template-columns: 1fr }
-  li { padding: 11px 0 11px 39px }
+  li { padding: 10px 0 10px 34px }
+}
+
+.lead { margin: 8px 0 20px; color: #ebe5fa; max-width: 98ch }
+nav { flex-wrap: wrap; gap: 8px 18px }
+nav a:last-child { padding: 7px 12px; background: var(--mint); color: #100b1e; border-radius: 5px }
+li span { display: block; color: var(--soft); font-size: 14px; line-height: 1.35 }
+li::before { top: 10px; transform: none }
+#customize { margin: 24px 0 12px; padding-top: 18px; border-top: 1px solid var(--edge); scroll-margin-top: 10px }
+h2 { font-size: clamp(22px,2vw,29px); margin: 0 0 3px; letter-spacing: -.035em }
+h2 small { color: var(--mint); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; margin-left: 8px; white-space: nowrap }
+#customize p { color: var(--soft); font-size: 15px }
+#customize b { color: var(--ink) }
+.editor { margin: 14px 0 10px; padding: 12px; border: 1px solid #514365; display: grid; gap: 14px; grid-template-columns: minmax(0,1fr) minmax(178px,19%); align-items: center; background: #14101f; border-radius: 12px }
+.workbench { container-type: inline-size }
+#stage { isolation: isolate; position: relative; aspect-ratio: 1942 / 809; background: linear-gradient(#09061e2b,#09061e45), url(assets/drive.webp) center/cover; border-radius: 6px; overflow: hidden }
+.block { position: absolute; display: flex; align-items: center; justify-content: center; color: #fff; background: #090919cb; border: 1px solid #c5adffc4; border-radius: 4px; font-size: clamp(10px,1.36cqw,22px); font-weight: 650; touch-action: none; user-select: none; cursor: grab; white-space: nowrap; line-height: 1; padding: .56em .8em; min-height: 22px; }
+.block:active { cursor: grabbing }
+.block[aria-pressed="true"] { color: #0b1020; border-color: #d1fff4; background: var(--mint); box-shadow: 0 0 14px #43ffdf70; z-index: 2 }
+.controls { display: grid; gap: 8px; font-size: 14px; grid-template-columns: minmax(0,1fr); padding: 2px 4px }
+.controls label { color: var(--soft); font-weight: 600 }
+.controls .check { display: flex; gap: 6px; align-items: center; margin: 3px 0 }
+.controls output { float: right; color: var(--mint); font-variant-numeric: tabular-nums }
+.controls select,.controls button { font: inherit; text-align: left; border-radius: 5px; color: #fff; border: 1px solid #514566; background: #221c32; padding: 8px 10px }
+.controls button:hover,.controls select:hover { border-color: var(--mint) }
+.controls input { accent-color: var(--mint); margin: 0; width: 100% }
+.controls input[type="checkbox"] { width: 17px; height: 17px }
+.controls input[type="range"] { margin-bottom: 6px }
+@media(max-width: 940px) {
+  header { flex-wrap:wrap }
+  .editor { grid-template-columns: 1fr; padding: 8px; gap: 10px }
+  .controls { grid-template-columns: 1fr 1fr; align-items: center; gap: 8px }
+  .controls select { grid-column: 1; grid-row: 2 }
+  .controls .check { grid-column: 2; grid-row: 2; padding: 6px 0 }
+  .controls label[for=size] { grid-row: 3 }
+  .controls input[type=range] { grid-row: 3; margin: 0 }
+  .controls label[for=item] { grid-column:1 / -1 }
+  .controls button { text-align: center }
+}
+@media(max-width: 600px) {
+  nav { gap: 7px 11px }
+
+  nav a:last-child { padding: 5px 7px }
+  .lead { margin-bottom: 12px }
+  .block { padding: 4px 5px }
+  #stage { aspect-ratio: 1.5 }
+  h2 small { font-size: 11px }
 }

@@ -5,27 +5,29 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="ViBECHECK HUD for Forza Horizon 6 · Car panel, skill feed and Gen 1 minimap">
-  <title>ViBECHECK HUD · Car panel, skill feed and Gen 1 minimap</title>
-  <link rel="stylesheet" href="tour.css?v=gen1">
-  <script src="tour.js?v=gen1" defer></script>
+  <meta name="description" content="Mix and match my Forza Horizon 6 mods. Try the drag-and-drop HUD, check out the dockyard maps and download VML Lite.">
+  <title>ViBECHECK Mod Loader Lite · Forza Horizon 6</title>
+  <link rel="stylesheet" href="tour.css?v=gen1-compact">
+  <script src="tour.js?v=gen1-compact" defer></script>
 </head>
 <body>
 <main>
   <header>
-    <h1><span>ViBE<em>CHECK</em></span> HUD guide</h1>
+    <h1><span>ViBE<em>CHECK</em></span> Mod Loader Lite</h1>
     <nav>
+      <a href="#customize">Try Customize HUD ↓</a>
       <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML#readme">Readme</a>
       <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">Download VML Lite <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
+  <p class="lead">Mix and match my Forza Horizon 6 mods. Drag the score under your car, shrink the map or hide the gauges.</p>
   <div class="intro">
-    <p>Forza Horizon 6 <span>·</span> VML Lite 3.0 Alpha <span>·</span> HUD preview</p>
+    <p>HUD preview <span>·</span> VML Lite 3.0 Alpha</p>
     <p id="instruction" hidden>Hover or tap a number for a closer look.</p>
   </div>
   <figure>
     <div id="scene">
-      <img id="art" src="assets/hud-gen1.png" alt="Nine HUD callouts. The Soarer and drift score share the top right. The minimap shows the Daikoku dockyard at the bottom left." width="1942" height="809">
+      <img id="art" src="assets/hud-gen1.png?v=compact" alt="Nine HUD callouts. The Soarer and drift score share the top right. The minimap shows the Daikoku dockyard at the bottom left." width="1942" height="809">
     </div>
     <aside id="zoom" hidden aria-hidden="true">
       <div id="crop"></div>
@@ -33,17 +35,37 @@
     </aside>
     <figcaption>I’m testing the new score style under the car. The map shows my Gen 1 textures, with an update coming soon.</figcaption>
   </figure>
-  <ol aria-label="HUD components">
-    <li><b>Compass</b></li>
-    <li><b>Convoy list</b></li>
-    <li><b>GPS &amp; COMMS</b></li>
-    <li><b>Gen 1 minimap</b></li>
-    <li><b>Drift radar</b></li>
-    <li><b>Gauges</b></li>
-    <li><b>Name tags</b></li>
-    <li><b>Car panel &amp; skill feed</b></li>
-    <li><b>Rear proximity arc</b></li>
+  <ol aria-label="HUD key">
+    <li><b>Compass</b><span>Check your heading without opening the map.</span></li>
+    <li><b>Convoy</b><span>See who’s riding with you and how many spots are filled.</span></li>
+    <li><b>VIBELINKGPS &amp; COMMS</b><span>Find the GPS status and chat shortcut.</span></li>
+    <li><b>Gen 1 minimap</b><span>Follow the route past the tanks and ramps at Daikoku.</span></li>
+    <li><b>Drift radar</b><span>See cars beside you when you’re running tandems.</span></li>
+    <li><b>Gauges</b><span>Read speed, gear and revs in one dial.</span></li>
+    <li><b>Name tags</b><span>Pick out the driver you’re chasing.</span></li>
+    <li><b>Car panel &amp; skill feed</b><span>See your livery, latest skill, multiplier and score.</span></li>
+    <li><b>Rear proximity arc</b><span>Watch the gap to the car on your bumper.</span></li>
   </ol>
+  <section id="customize" aria-labelledby="custom-title">
+    <h2 id="custom-title">Customize HUD <small>Interactive demo</small></h2>
+    <p>Drag a label, use the arrow keys or scroll over it to resize. Try moving the score below the car.</p>
+    <div class="editor">
+      <div class="workbench" aria-label="Example HUD layout">
+        <div id="stage"></div>
+      </div>
+      <div class="controls">
+        <label for="item">HUD item</label>
+        <select id="item"></select>
+        <label class="check"><input type="checkbox" id="visible" checked> Visible</label>
+        <label for="size">Size <output id="percent" for="size"></output></label>
+        <input type="range" id="size" min="60" max="150" step="5" value="100">
+        <button id="resetItem" type="button">Reset item</button>
+        <button id="resetAll" type="button">Restore defaults</button>
+      </div>
+    </div>
+    <p class="hint">This demo stays in your browser. In VML Lite, open <b>HUD → Customize HUD</b>, select <b>Save layout</b>, then press <b>APPLY</b> with the game closed. Positions are approximate.</p>
+  </section>
+  <script src="layout.js?v=1"></script>
 </main>
 </body>
 </html>

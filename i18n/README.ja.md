@@ -1,6 +1,6 @@
 <h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<p align="center">PC 版 Forza Horizon 6 に ViBECHECK HUD やダークメニューなどの Mod を導入・削除できます。</p>
+<p align="center">クルマ好きの視点で、Forza Horizon 6 の UI を全面的に刷新しました。</p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
@@ -9,36 +9,23 @@
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="ViBECHECK HUD のイメージ · VML Lite 2.1 alpha · ビルド 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
-  <sub>* ViBECHECK HUD のイメージ · VML Lite 2.1 alpha · ビルド 219</sub>
+  <sub>ViBECHECK HUD のイメージ · b219</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>HUD の各部を見る ↗</b></a></p>
 
-<details>
-<summary><b>HUD の各部</b> &nbsp; 1–9</summary>
+## 主な機能
 
-1. **コンパス**
-2. **コンボイ一覧**
-3. **GPS と COMMS**
-4. **ミニマップ**
-5. **ドリフトレーダー**
-6. **メーター**
-7. **ネームタグ**
-8. **スキル表示**
-9. **後方接近アーク**
+試験導入中のミニマップでは、大黒周辺の港湾エリア2か所と伊東飛行場を四季に合わせて描き直しました。
 
-</details>
+画面右上には自分のデザインを反映した愛車が表示されます。**Skill Feed Behind Car** を有効にすると、スコア、倍率、XP も同じ場所にまとまります。**CARS** ではソアラの黒い内装とアルテッツァのスモークテールランプを個別に選べます。
 
 ## クイックスタート
 
-<img align="right" width="38%" src="../images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · ビルド 219 · LOOK タブ">
-
-<sub>VML Lite 2.1 alpha · ビルド 219 · LOOK タブ</sub>
-
 1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip)を専用フォルダーに展開します。
-2. EXE を起動し、**HUD** タブで **VIBECHECK HUD** にチェックを入れて **APPLY 1 CHANGE** を押します。
-3. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも一番外側まで**動かします。
-4. 念のため、FH6を起動する前にVMLを閉じてください。今のところ問題は起きていません。
+2. EXE を起動し、**HUD** タブで **VIBECHECK HUD** にチェックを入れて **APPLY** を押します。
+3. VML を閉じて FH6 を起動します。
+4. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも一番外側まで**動かします。
 
 メーターやレーダーが表示されない場合は、FH6 の設定でスピードメーターとドリフトレーダーをオンにしてください。
 
@@ -47,8 +34,6 @@
 
 > [!CAUTION]
 > **保証はありません。** MODの使用により、アカウントやPCがBANされる可能性があります。私自身、テストと検証の過程でハードウェアBANを経験しました。そのうえで、これが私の見つけた中で最も安全な方法です。自己責任でご利用ください。
-
-<br clear="right">
 
 <details>
 <summary><b>Mod の選択・更新・削除</b></summary>

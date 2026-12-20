@@ -1,18 +1,10 @@
 # Feuille de route de VML Lite
 
-Ces changements ne figurent pas dans VML Lite 2.1 alpha (b219). Aucune date de sortie n’est fixée.
+Je règle l’espacement entre la voiture et le score et je teste la visibilité des chaussées à Ito en hiver.
 
-## En développement
+Je souhaite permettre le déplacement des éléments du HUD par glisser-déposer et le réglage de leur position et de leur taille à l’aide de curseurs.
 
-- **Repères sur la mini-carte** — Je redessine la piste d’Ito, les quais de Tokyo, les réservoirs de Daikoku et l’entrée du festival pour qu’on les reconnaisse même à grande vitesse.
-- **Ponts** — Un fin contour sur les voies surélevées devrait permettre de mieux voir quand l’itinéraire GPS passe en dessous.
-- **Éditeur de HUD** — Le prototype permet de déplacer et de redimensionner les éléments du HUD dans un aperçu. Il signale les chevauchements avant l’application des changements.
-- **Mes voitures** — J’ajoute le rapport puissance/poids aux statistiques. Il me reste à vérifier les unités en jeu.
-
-## Pistes pour la suite
-
-- Garder le même niveau de zoom sur la mini-carte quelle que soit la vitesse.
-- Choisir les couleurs du HUD.
+Je prévois de dessiner d’autres zones et de mieux distinguer les voies surélevées. J’envisage aussi des couleurs personnalisables pour le HUD. Aucune date n’est fixée.
 
 [← Retour à VML Lite](README.fr.md)
 

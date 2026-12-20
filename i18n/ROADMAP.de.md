@@ -1,18 +1,10 @@
 # Roadmap für VML Lite
 
-Diese Änderungen sind in VML Lite 2.1 Alpha (b219) noch nicht enthalten. Es gibt noch keine Veröffentlichungstermine.
+Derzeit passe ich den Abstand zwischen Auto und Punktestand an und teste, wie gut die Fahrbahnen in Ito im Winter zu erkennen sind.
 
-## In Arbeit
+Ich möchte HUD-Elemente per Drag-and-drop verschiebbar machen und Schieberegler für Position und Größe ergänzen.
 
-- **Orientierung auf der Minikarte** — Ich zeichne die Landebahn in Ito, die Piers in Tokio, die Tanks in Daikoku und den Festivaleingang neu. So sollen sie auch bei hohem Tempo gut zu erkennen sein.
-- **Brücken** — Eine dünne Umrandung erhöhter Straßen soll zeigen, wann die GPS-Route darunter verläuft.
-- **HUD-Editor** — Im Prototyp lassen sich HUD-Elemente in einer Vorschau verschieben und in der Größe ändern. Er warnt vor Überschneidungen, bevor du die Änderungen übernimmst.
-- **Meine Autos** — Ich ergänze die Fahrzeugdaten um das Verhältnis von Leistung zu Gewicht. Die Einheiten muss ich noch im Spiel prüfen.
-
-## Ideen für später
-
-- Die Zoomstufe der Minikarte unabhängig vom Tempo beibehalten.
-- Eigene HUD-Farben wählen.
+Weitere Orte auf der Karte und deutlichere Überführungen sind geplant. Für eigene HUD-Farben gibt es bisher nur eine Idee. Termine stehen noch nicht fest.
 
 [← Zurück zu VML Lite](README.de.md)
 

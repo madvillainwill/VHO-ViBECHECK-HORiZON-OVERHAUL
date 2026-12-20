@@ -1,5 +1,7 @@
 # Menus and boot
 
+_These tables document an earlier layout. See [current features](../README.md#features) for the latest release._
+
 This page covers the menu and start-up side of VML-Lite: the **DARK GRADIENT MENUS** theme, the launch splash, the quiet boot, the silent start menu, the weather fix, the menu video, the loading videos and the loading logo.
 
 Every XAML file here was compared line by line against the game's own copy inside `media/UI.zip` (line endings normalised first, so nothing hides in whitespace). Each table row is one real change. Colours are written the way the game writes them: `#AARRGGBB`, so `#D9000000` is black at 85%.
@@ -331,7 +333,7 @@ Override: the same two names in the same place. These are package files, so the 
 
 | # | File | Stock | Modded | What you see |
 |---|---|---|---|---|
-| 1 | `SplashScreen.png` | 1920 x 1080 PNG, game key art | 1920 x 1080 PNG, 2,781,189 bytes: a club drift build side-on, white with blue and orange livery, wide wing, bronze and teal wheels, parked with the rest of the crew in front of a temple wall | The big picture while the game starts is one of our club shots. |
+| 1 | `SplashScreen.png` | 1920 x 1080 PNG, game key art | 1920 x 1080 PNG, 2,781,189 bytes: a club drift build side-on, white with blue and orange livery, wide wing, bronze and teal wheels, parked with the rest of the crew in front of a temple wall | I used a photo from a club meet for the startup screen. |
 | 2 | `AppWindowSplash.bmp` | 620 x 300, 24-bit BMP, game key art | 620 x 300, 24-bit BMP, 558,054 bytes: three club cars lined up nose to tail on a snowy track, mountains behind | The small window splash is a club shot too. |
 
 Same size and format as the game's own pair, so Windows shows them exactly where the stock ones go. Windows may cache the old splash for a launch or two.
@@ -398,7 +400,7 @@ The video itself (`media/UI/videos/pgc3556_start_screen_01.bk2`, override `media
 
 | # | File | Stock | Modded | What you see |
 |---|---|---|---|---|
-| 1 | 1080p | Bink 2, 1920 x 1080, 29.97 fps, 1,639 frames (54.7 s), silent, 85.1 MB | Bink 2, 1920 x 800 (21:9), 59.94 fps, 6,555 frames (109.4 s), silent, 157.5 MB | Our welcome video: 21 of my own screenshots in 8 groups, slow Ken Burns moves, crossfades, a seamless loop, the club mascot on a neon sign in the corner. Twice as smooth (60 fps) and twice as long as stock. |
+| 1 | 1080p | Bink 2, 1920 x 1080, 29.97 fps, 1,639 frames (54.7 s), silent, 85.1 MB | Bink 2, 1920 x 800 (21:9), 59.94 fps, 6,555 frames (109.4 s), silent, 157.5 MB | I grouped 21 screenshots into eight sequences with slow pans and crossfades. The video loops at 60 fps, with the club mascot on a neon sign in the corner. |
 | 2 | 4K | Bink 2, 3840 x 2160, 29.97 fps, 54.7 s, 340.2 MB | Bink 2, 3840 x 1600, 59.94 fps, 109.4 s, 218.7 MB | Same video for 4K. On a 3840 x 1600 screen it fills the display pixel for pixel. |
 
 ### 21. LOADING VIDEOS: Loading.xaml and the loading videos
@@ -410,7 +412,7 @@ The loading screen. By default the game shows panning stills here; I swap them f
 
 | # | Change | Stock | Modded | What you see in game |
 |---|---|---|---|---|
-| 1 | Normal-load background (`A_CyclingLoadingBackgrounds`) | cycling still pictures in the 16:9 box, 692 tall | a looping `MediaElement` (`pgc3604_loading_5.bk2`, `UniformToFill`) filling the window | Normal loads play our themed video full-screen instead of the stills. |
+| 1 | Normal-load background (`A_CyclingLoadingBackgrounds`) | cycling still pictures in the 16:9 box, 692 tall | a looping `MediaElement` (`pgc3604_loading_5.bk2`, `UniformToFill`) filling the window | The video fills the loading screen in place of the stills. |
 | 2 | Tips box (new, about 330 lines) | - | 85% black box with a 3-unit white stripe on its left, top centre 36 down; title "ViBECHECK TIP" (Horizon_A, cap 11); 15 tips (Horizon_D, cap 17), each fading in over 0.5 s, holding 5.5 s, fading out over 0.5 s, on a 97.5 s loop; "www.vibecheckcarclub.net" under them at 60% white | One club tip at a time while you load. See the tips list below. |
 | 3 | Video-load background (`A_VideoLoadingBackgrounds`) | in the 16:9 box, 692 tall, `Viewbox` | straight on the page, `UniformToFill` | Season-change loads (which play the video slots directly) also fill the window. |
 | 4 | Load stats (`A_Stats`) | shown | `Opacity="0"` | The game's stat blurbs are hidden, so the video stays clean. |

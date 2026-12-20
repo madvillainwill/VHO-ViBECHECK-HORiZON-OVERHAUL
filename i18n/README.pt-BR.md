@@ -1,6 +1,6 @@
 <h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<p align="center">Instale e remova mods do Forza Horizon 6 no PC, como o HUD ViBECHECK e os menus escuros.</p>
+<p align="center">Uma reformulação completa da interface de Forza Horizon 6 pela perspectiva de um apaixonado por carros.</p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
@@ -9,36 +9,23 @@
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="Simulação do HUD ViBECHECK · VML Lite 2.1 alpha · Compilação 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
-  <sub>* Simulação do HUD ViBECHECK · VML Lite 2.1 alpha · Compilação 219</sub>
+  <sub>Simulação do HUD ViBECHECK · b219</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explore o HUD ↗</b></a></p>
 
-<details>
-<summary><b>Elementos do HUD</b> &nbsp; 1–9</summary>
+## Recursos
 
-1. **Bússola**
-2. **Lista do comboio**
-3. **GPS e COMMS**
-4. **Minimapa**
-5. **Radar de drift**
-6. **Instrumentos**
-7. **Nomes**
-8. **Habilidades**
-9. **Arco de proximidade traseira**
+Para o minimapa experimental, redesenhei as duas áreas portuárias de Daikoku e o aeródromo de Ito nas quatro estações.
 
-</details>
+Seu carro aparece no canto superior direito com a pintura que você escolheu. Ative **Skill Feed Behind Car** para ver ali os pontos, o multiplicador e o XP. Em **CARS**, você pode escolher separadamente o interior preto do Soarer e as lanternas traseiras fumê do Altezza.
 
 ## Início rápido
 
-<img align="right" width="38%" src="../images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · Compilação 219 · Aba LOOK">
-
-<sub>VML Lite 2.1 alpha · Compilação 219 · Aba LOOK</sub>
-
 1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip) em uma pasta própria.
-2. Execute o EXE. Na aba **HUD**, marque **VIBECHECK HUD** e clique em **APPLY 1 CHANGE**.
-3. Defina a **escala do HUD em 66%** e **amplie as duas zonas seguras ao máximo**.
-4. Feche o VML antes de abrir o FH6, só por precaução. Até agora não tive problemas.
+2. Execute o EXE. Na aba **HUD**, marque **VIBECHECK HUD** e clique em **APPLY**.
+3. Feche o VML e abra o FH6.
+4. Defina a **escala do HUD em 66%** e **amplie as duas zonas seguras ao máximo**.
 
 Os indicadores ou o radar sumiram? Ative o velocímetro e o radar de drift no FH6.
 
@@ -47,8 +34,6 @@ Os indicadores ou o radar sumiram? Ative o velocímetro e o radar de drift no FH
 
 > [!CAUTION]
 > **Sem garantias.** Modificar o jogo pode resultar em banimento da conta ou do PC. Passei por um banimento de hardware enquanto testava e aprendia, e esta é a forma mais segura que encontrei. Use por sua conta e risco.
-
-<br clear="right">
 
 <details>
 <summary><b>Mods, atualizações e remoção</b></summary>

@@ -1,6 +1,6 @@
 <h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<p align="center">Install and remove Forza Horizon 6 mods on PC, including the ViBECHECK HUD and dark menus.</p>
+<p align="center">A complete Forza Horizon 6 UI overhaul through the eyes of a car enthusiast.</p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
@@ -8,45 +8,34 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="ViBECHECK HUD mockup · VML Lite 2.1 alpha · Build 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
-  <sub>* ViBECHECK HUD mockup · VML Lite 2.1 alpha · Build 219</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="HUD concept with nine numbered controls around a Soarer and a Nissan"></a><br>
+  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the original HUD concept ↗</a> · b219 mockup</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explore the HUD ↗</b></a></p>
+When I’m sideways at Daikoku, I want to see the next turn, where the other cars are and how close I am to the limiter. That’s why I moved the gauges and navigation out to the edges.
 
-<details>
-<summary><b>HUD key</b> &nbsp; 1–9</summary>
+## Features
 
-1. **Compass**
-2. **Convoy list**
-3. **GPS & COMMS**
-4. **Minimap**
-5. **Drift radar**
-6. **Gauges**
-7. **Name tags**
-8. **Skillfeed**
-9. **Rear proximity arc**
+- **Driving HUD** — A compass across the top, convoy names above the map, drift radar and a combined speedometer and tachometer. The menus use a dark gradient.
+- **Car card** — Your own livery sits in the top right. Long model names wrap along the hood. Turn on **Skill Feed Behind Car** to bring the score, multiplier and XP over to that corner.
+- **Enhanced minimap (experimental)** — I’ve redrawn the Daikoku docks, the neighboring north quay and Ito Airfield for all four seasons. The rest of the map keeps its existing terrain. Choose **Miniature** for a smaller map under the compass or **No minimap** to hide it.
+- **Cars** — A black interior for the 1997 Toyota Soarer 2.5 GT-T and Deep Smoke taillights for the 1999 Toyota Altezza. Both are optional and off by default.
 
-</details>
+## What I’m working on
 
-## What's new in b303
+I’m tightening up the spacing between the car and the score, and testing how the pavement at Ito looks in winter. [See the roadmap](ROADMAP.md).
 
-**Enhanced minimap is experimental.** We started with popular drift spots at Daikoku, the neighboring dockyard and Ito Airfield. These areas have illustrated terrain across all four seasons. We plan to redraw the rest of the map in stages.
+## A closer look at the docks
 
-The car card keeps your livery and wraps long model names along the hood. **Skill Feed Behind Car** moves scores and XP to the upper right. We're still fine-tuning its placement. Leave it off for the standard layout.
+I had four warehouses on the map where the silos should be. On the right you can see the fix in b303, right down to the pipes between the tanks.
 
-Find the Soarer black interior and Altezza Deep Smoke taillights under **CARS**. Both start off.
+![North quay map detail, with four rectangular roofs on the left and four round silos connected by pipes on the right](images/hud/north-quay-b303.png)
 
 ## Quick start
 
-<img align="right" width="38%" src="images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · Build 219 · LOOK tab">
-
-<sub>VML Lite 2.1 alpha · Build 219 · LOOK tab</sub>
-
 1. Close FH6 and extract the [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip) into its own folder. If you’re updating, put the EXE beside your existing state file and backups. Keep `mediapc` intact.
-2. Run the EXE. In the **HUD** tab, tick **VIBECHECK HUD** and review your selections across all tabs. Click **APPLY** once.
-3. Set **HUD scale to 66%** and move **both safe zones fully out**.
-4. Close VML before you launch FH6 to be extra safe. I haven't had any issues yet.
+2. Run the EXE. In the **HUD** tab, tick **VIBECHECK HUD** and choose **Enhanced minimap** for the illustrated terrain. Review your selections across all tabs. Click **APPLY** once.
+3. Close VML and start FH6. Set **HUD scale to 66%** and move **both safe zones fully out**.
 
 Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
@@ -54,9 +43,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 > With **Weather Fix** enabled, switching photo mode weather back to **Default** can crash FH6.
 
 > [!CAUTION]
-> **No guarantees.** Modding can get an account or PC banned. I went through a hardware ban while testing and learning, and this is the safest way I've found to do it. Use at your own risk.
-
-<br clear="right">
+> **No guarantees.** Modding can get an account or PC banned. I received a hardware ban during testing. Use at your own risk.
 
 <details>
 <summary><b>Mods, updates and removal</b></summary>
@@ -69,10 +56,14 @@ Untick a mod and press **APPLY** to restore it, or choose **Remove everything**.
 
 </details>
 
+## How I built it
+
+I drew the landmarks into the terrain so the game can still draw the route over them. For the file formats, coordinates and HUD layout, see my [map notes](docs/map-and-navigation.md), [UI reference](notes/README.md) and [Python tools](tools/README.md).
+
 <details>
 <summary><b>Credits</b></summary>
 
-VML Lite started from ideas in other creators' public FH6 mods. It has since grown into its own thing: a rebuilt HUD, new files and its own loader. Thank you to:
+These FH6 mods inspired my first changes to the game. Thanks to their creators for sharing them.
 
 | Inspired by | By |
 |---|---|

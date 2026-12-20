@@ -1,6 +1,6 @@
 <h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<p align="center">为 PC 版《Forza Horizon 6》安装或移除 ViBECHECK HUD、深色菜单等模组。</p>
+<p align="center">从车迷的视角出发，全面重塑《Forza Horizon 6》的游戏界面。</p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
@@ -9,36 +9,23 @@
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="ViBECHECK HUD 示意图 · VML Lite 2.1 alpha · 构建版本 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
-  <sub>* ViBECHECK HUD 示意图 · VML Lite 2.1 alpha · 构建版本 219</sub>
+  <sub>ViBECHECK HUD 示意图 · b219</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>查看 HUD 交互指南 ↗</b></a></p>
 
-<details>
-<summary><b>HUD 图例</b> &nbsp; 1–9</summary>
+## 主要功能
 
-1. **指南针**
-2. **车队列表**
-3. **GPS 和 COMMS**
-4. **小地图**
-5. **漂移雷达**
-6. **仪表盘**
-7. **玩家名牌**
-8. **技术得分**
-9. **后方接近弧线**
+我为实验版小地图重绘了大黑附近的两处码头和伊东机场，每个地点都有四季版本。
 
-</details>
+右上角会显示你的爱车和涂装。开启 **Skill Feed Behind Car** 后，得分、倍率和经验值也会显示在这里。在 **CARS** 中，你可以分别启用 Soarer 的黑色内饰和 Altezza 的熏黑尾灯。
 
 ## 快速上手
 
-<img align="right" width="38%" src="../images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · 构建版本 219 · LOOK 选项卡">
-
-<sub>VML Lite 2.1 alpha · 构建版本 219 · LOOK 选项卡</sub>
-
 1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip)解压到单独的文件夹中。
-2. 运行 EXE 文件，在 **HUD** 选项卡中勾选 **VIBECHECK HUD**，点击 **APPLY 1 CHANGE**。
-3. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最外侧**。
-4. 为保险起见,请在启动 FH6 前关闭 VML。目前我没有遇到过任何问题。
+2. 运行 EXE 文件，在 **HUD** 选项卡中勾选 **VIBECHECK HUD**，点击 **APPLY**。
+3. 关闭 VML，然后启动 FH6。
+4. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最外侧**。
 
 看不到仪表盘或雷达？请在 FH6 设置中开启速度表和漂移雷达。
 
@@ -47,8 +34,6 @@
 
 > [!CAUTION]
 > **不作任何保证。** 使用 MOD 可能导致账号或电脑被封禁。我在测试和摸索过程中亲身经历过硬件封禁,这是我找到的最安全的方式。使用风险自负。
-
-<br clear="right">
 
 <details>
 <summary><b>模组选择、更新与移除</b></summary>

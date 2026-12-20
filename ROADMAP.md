@@ -1,18 +1,16 @@
-# VML Lite roadmap
+# Roadmap
 
-These changes aren’t in VML Lite 2.1 alpha (b219). No release dates are set.
+## In progress
 
-## In the works
+- **Skill feed** — I’m adjusting the gap under the car so long skill names and big scores stay readable.
+- **Map detail** — I’m testing pavement textures and stronger color at Ito, especially in winter. The goal is to tell the runway, service roads and grass apart as the map turns.
 
-- **Minimap landmarks** — I’m redrawing the runway at Ito, Tokyo’s piers, the tanks at Daikoku and the festival entrance so they’re easier to spot at speed.
-- **Bridges** — A thin outline on elevated roads should make it clearer when your GPS route passes underneath.
-- **HUD editor** — The prototype lets you move and resize parts of the HUD in a preview. It flags overlaps before you apply changes.
-- **My Cars** — I’m adding power-to-weight alongside the other stats. I still need to check the units in game.
+## Planned
 
-## Ideas for later
+- **HUD controls** — I want to let you drag and drop HUD elements, then fine-tune their position and size with sliders.
+- **More landmarks** — Extend the illustrations beyond the two dockyards and Ito. I want to make overpasses easier to read when the GPS route goes underneath.
 
-- Keep the minimap at a fixed zoom as your speed changes.
-- Choose your own HUD colors.
+I’d also like to try custom HUD colors. There’s no release date for these changes.
 
 [← Back to VML Lite](README.md)
 

@@ -1,5 +1,7 @@
 # Gauges and feeds
 
+_These tables document an earlier layout. See [current features](../README.md#features) for the latest release._
+
 This page covers the parts of the VIBECHECK HUD that sit around your car and your score:
 
 - **The speedo.** I threw out the stock analog speedometer and built one combined dial: a tacho with white-to-red rev numbers that stay upright while the dial is turned 20 degrees, 186 rev tick dots and 480 minor notch dots I place myself from the game's own rev data, a thin white needle with a shadow, a slow comet that laps the rim, a big gear number in the middle, the speed in a digital font under it, little `RPM x 1000` and `MPH` / `KM/H` labels, and a red shift alert that flashes the ring and the gear. A teal glow sits behind the speed when you are in the 30 to 49 mph drift band.

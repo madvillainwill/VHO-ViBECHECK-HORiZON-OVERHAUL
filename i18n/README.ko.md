@@ -1,6 +1,6 @@
 <h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<p align="center">PC용 Forza Horizon 6에서 ViBECHECK HUD와 어두운 메뉴 등의 모드를 설치하고 제거할 수 있습니다.</p>
+<p align="center">자동차 애호가의 시선으로 Forza Horizon 6의 UI를 전면 개편했습니다.</p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
@@ -9,36 +9,23 @@
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="ViBECHECK HUD 예시 이미지 · VML Lite 2.1 alpha · 빌드 219 · Toyota Soarer &amp; GReddy Nissan"></a><br>
-  <sub>* ViBECHECK HUD 예시 이미지 · VML Lite 2.1 alpha · 빌드 219</sub>
+  <sub>ViBECHECK HUD 예시 이미지 · b219</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>HUD 자세히 보기 ↗</b></a></p>
 
-<details>
-<summary><b>HUD 구성 요소</b> &nbsp; 1–9</summary>
+## 주요 기능
 
-1. **나침반**
-2. **호송대 목록**
-3. **GPS 및 COMMS**
-4. **미니맵**
-5. **드리프트 레이더**
-6. **계기판**
-7. **이름표**
-8. **스킬 표시**
-9. **후방 접근 표시**
+실험 버전인 미니맵을 위해 다이코쿠 주변의 두 부두와 이토 비행장을 사계절에 맞춰 다시 그렸습니다.
 
-</details>
+오른쪽 위에 내 차의 도색과 디자인이 그대로 표시됩니다. **Skill Feed Behind Car** 를 켜면 점수와 배수, XP도 이곳에 표시됩니다. **CARS** 에서 소아라의 검은색 실내와 알테자의 스모크 테일램프를 각각 선택할 수 있습니다.
 
 ## 빠른 시작
 
-<img align="right" width="38%" src="../images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · 빌드 219 · LOOK 탭">
-
-<sub>VML Lite 2.1 alpha · 빌드 219 · LOOK 탭</sub>
-
 1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip)을 별도 폴더에 풉니다.
-2. EXE 파일을 실행하고 **HUD** 탭에서 **VIBECHECK HUD** 항목을 체크한 뒤 **APPLY 1 CHANGE** 버튼을 누릅니다.
-3. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 가장 바깥쪽까지** 옮깁니다.
-4. 안전을 위해 FH6를 실행하기 전에 VML을 닫아 주세요. 지금까지 문제는 없었습니다.
+2. EXE 파일을 실행하고 **HUD** 탭에서 **VIBECHECK HUD** 항목을 체크한 뒤 **APPLY** 버튼을 누릅니다.
+3. VML을 닫고 FH6를 실행하세요.
+4. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 가장 바깥쪽까지** 옮깁니다.
 
 계기판이나 레이더가 보이지 않나요? FH6 설정에서 속도계와 드리프트 레이더를 켜세요.
 
@@ -47,8 +34,6 @@
 
 > [!CAUTION]
 > **보증은 없습니다.** 모드를 사용하면 계정이나 PC가 차단될 수 있습니다. 저는 테스트하고 배우는 과정에서 하드웨어 밴을 직접 겪었고, 이것이 제가 찾은 가장 안전한 방법입니다. 사용에 따른 책임은 본인에게 있습니다.
-
-<br clear="right">
 
 <details>
 <summary><b>모드 선택, 업데이트 및 제거</b></summary>

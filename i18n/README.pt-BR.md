@@ -3,8 +3,8 @@
 <p align="center">Instale e remova mods do Forza Horizon 6 no PC, como o HUD ViBECHECK e os menus escuros.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b288/VML-Lite-3.0-alpha-b288.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; b288</sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b289/VML-Lite-3.0-alpha-b289.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; b289</sub>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
 
 <sub>VML Lite 2.1 alpha · Compilação 219 · Aba LOOK</sub>
 
-1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b288/VML-Lite-3.0-alpha-b288.zip) em uma pasta própria.
+1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b289/VML-Lite-3.0-alpha-b289.zip) em uma pasta própria.
 2. Execute o EXE. Na aba **HUD**, marque **VIBECHECK HUD** e clique em **APPLY 1 CHANGE**.
 3. Defina a **escala do HUD em 66%** e **amplie as duas zonas seguras ao máximo**.
 4. Feche o VML antes de abrir o FH6, só por precaução. Até agora não tive problemas.

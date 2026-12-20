@@ -1,20 +1,43 @@
 <h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<p align="center">A complete Forza Horizon 6 UI overhaul through the eyes of a car enthusiast.</p>
+<p align="center">Mix and match my Forza Horizon 6 mods, then drag the HUD where you want it.</p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
   <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b303">b303 · Release notes</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/hud-gen1.png" width="100%" alt="HUD preview with the Toyota Soarer and drift score at the top right and the Daikoku dockyard on the minimap"></a><br>
-  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the HUD preview ↗</a> · Gen 1 map textures · New textures coming soon</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/hud-gen1.png" width="100%" alt="HUD preview with a Toyota Soarer alongside a GReddy Nissan 240SX, the car panel and drift score at the top right and the Daikoku dockyard on the minimap"></a><br>
+  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Gen 1 map textures · New textures coming soon</sub>
 </p>
 
-When I’m sideways at Daikoku, I want to see the next turn, where the other cars are and how close I am to the limiter. That’s why I moved the gauges and navigation out to the edges.
+## What’s on screen
 
-## Features
+| HUD key | What it does |
+| --- | --- |
+| [**1 · Compass**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-1) | Check your heading without opening the map. |
+| [**2 · Convoy**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-2) | See who’s riding with you and how many spots are filled. |
+| [**3 · VIBELINKGPS & COMMS**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-3) | Find the GPS status and chat shortcut. |
+| [**4 · Gen 1 minimap**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-4) | Follow the route past the tanks and ramps at Daikoku. |
+| [**5 · Drift radar**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-5) | See cars beside you when you’re running tandems. |
+| [**6 · Gauges**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-6) | Read speed, gear and revs in one dial. |
+| [**7 · Name tags**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-7) | Pick out the driver you’re chasing. |
+| [**8 · Car panel & skill feed**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-8) | See your livery, latest skill, multiplier and score. |
+| [**9 · Rear proximity arc**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-9) | Watch the gap to the car on your bumper. |
+
+## Customize HUD
+
+I keep the score tucked under my car so I can see the next turn. If you’d rather have it on the left, drag it over. You can resize the map or hide a gauge you don’t use.
+
+[![Browser demo of Customize HUD with the skill feed selected, a size slider and a visibility toggle](images/hud/layout-demo.png)](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize)
+
+[Try it in your browser ↗](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize) · The demo uses sample labels. Your game stays untouched.
+
+In b303, open **HUD → Customize HUD**. Drag an item, scroll to resize it or turn off **Visible**. Choose **Save layout**, then **APPLY** with FH6 closed. The preview positions are approximate.
+
+## Mods you can combine
 
 - **Driving HUD** — A compass across the top, convoy names above the map, drift radar and a combined speedometer and tachometer. The menus use a dark gradient.
 - **Car card** — Your own livery sits in the top right. Long model names wrap along the hood. Turn on **Skill Feed Behind Car** to bring the score, multiplier and XP over to that corner.

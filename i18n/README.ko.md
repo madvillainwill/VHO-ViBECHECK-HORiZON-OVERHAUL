@@ -1,6 +1,6 @@
-<h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
+<h2 align="center">내 취향대로 꾸미는 Forza Horizon 6 HUD · ViBECHECK Mod Loader Lite</h2>
 
-<p align="center">자동차 애호가의 시선으로 Forza Horizon 6의 UI를 전면 개편했습니다.</p>
+원하는 모드를 조합하고 **HUD → Customize HUD**에서 항목을 끌어 옮기거나 크기를 조절하거나 숨길 수 있습니다.
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
@@ -12,7 +12,7 @@
   <sub>HUD 미리보기 · 1세대 지도 텍스처. 새 텍스처도 곧 공개할 예정입니다.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>HUD 자세히 보기 ↗</b></a></p>
+<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>HUD 자세히 보기 ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">브라우저에서 배치 체험하기 ↗</a></p>
 
 ## 주요 기능
 

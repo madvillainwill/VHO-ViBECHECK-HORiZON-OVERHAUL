@@ -1,6 +1,6 @@
-<h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
+<h2 align="center">自定义《极限竞速：地平线 6》的 HUD · ViBECHECK Mod Loader Lite</h2>
 
-<p align="center">从车迷的视角出发，全面重塑《Forza Horizon 6》的游戏界面。</p>
+自由组合我制作的模组。在 **HUD → Customize HUD** 中，你可以拖动各项、更改大小或隐藏不需要的内容。
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
@@ -12,7 +12,7 @@
   <sub>HUD 预览 · 第一代地图纹理。新版纹理即将推出。</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>查看 HUD 交互指南 ↗</b></a></p>
+<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>查看 HUD 交互指南 ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">在浏览器中体验布局编辑器 ↗</a></p>
 
 ## 主要功能
 

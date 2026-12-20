@@ -2,8 +2,6 @@
 
 Derzeit passe ich den Abstand zwischen Auto und Punktestand an und teste, wie gut die Fahrbahnen in Ito im Winter zu erkennen sind.
 
-Ich möchte HUD-Elemente per Drag-and-drop verschiebbar machen und Schieberegler für Position und Größe ergänzen.
-
 Weitere Orte auf der Karte und deutlichere Überführungen sind geplant. Für eigene HUD-Farben gibt es bisher nur eine Idee. Termine stehen noch nicht fest.
 
 [← Zurück zu VML Lite](README.de.md)

@@ -2,8 +2,6 @@
 
 Je règle l’espacement entre la voiture et le score et je teste la visibilité des chaussées à Ito en hiver.
 
-Je souhaite permettre le déplacement des éléments du HUD par glisser-déposer et le réglage de leur position et de leur taille à l’aide de curseurs.
-
 Je prévois de dessiner d’autres zones et de mieux distinguer les voies surélevées. J’envisage aussi des couleurs personnalisables pour le HUD. Aucune date n’est fixée.
 
 [← Retour à VML Lite](README.fr.md)

@@ -2,8 +2,6 @@
 
 Estou ajustando o espaço entre o carro e a pontuação e testando a visibilidade do asfalto em Ito no inverno.
 
-Quero que você possa arrastar e soltar os elementos do HUD e ajustar a posição e o tamanho com controles deslizantes.
-
 Também pretendo desenhar outras áreas e destacar melhor os viadutos. Estou considerando cores personalizáveis para o HUD. Ainda não há datas definidas.
 
 [← Voltar ao VML Lite](README.pt-BR.md)

@@ -1,6 +1,6 @@
-<h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
+<h2 align="center">Seu HUD no Forza Horizon 6 · ViBECHECK Mod Loader Lite</h2>
 
-<p align="center">Uma reformulação completa da interface de Forza Horizon 6 pela perspectiva de um apaixonado por carros.</p>
+Combine meus mods do seu jeito. Em **HUD → Customize HUD**, arraste os elementos, ajuste o tamanho ou oculte o que não usa.
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
@@ -12,7 +12,7 @@
   <sub>Prévia do HUD · Texturas de primeira geração do mapa. Novas texturas em breve.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explore o HUD ↗</b></a></p>
+<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explore o HUD ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">Teste o editor no navegador ↗</a></p>
 
 ## Recursos
 

@@ -2,8 +2,6 @@
 
 Sto regolando lo spazio tra l’auto e il punteggio e verificando quanto si distinguono le superfici asfaltate di Ito in inverno.
 
-Vorrei permetterti di trascinare gli elementi dell’HUD e di regolarne posizione e dimensioni con i cursori.
-
 Ho in programma di disegnare altre zone e rendere più chiari i cavalcavia. Sto valutando anche colori personalizzabili per l’HUD. Non ci sono ancora date.
 
 [← Torna a VML Lite](README.it.md)

@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b292/VML-Lite-3.0-alpha-b292.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; b292</sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b292">b292 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -29,14 +29,18 @@
 
 </details>
 
+## New in b292
+
+Find the Soarer black interior and Altezza Deep Smoke taillights under **CARS**. Both start off. In **HUD**, choose **Enhanced minimap** for Daikoku and the new four-season Ito Airfield. **Skill Feed Behind Car** moves the score to the upper right.
+
 ## Quick start
 
 <img align="right" width="38%" src="images/vml-lite-2.1-alpha-b219-look.png" alt="VML Lite 2.1 alpha · Build 219 · LOOK tab">
 
 <sub>VML Lite 2.1 alpha · Build 219 · LOOK tab</sub>
 
-1. Close FH6 and extract the [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b292/VML-Lite-3.0-alpha-b292.zip) into its own folder.
-2. Run the EXE. In the **HUD** tab, tick **VIBECHECK HUD** and click **APPLY 1 CHANGE**.
+1. Close FH6 and extract the [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b292/VML-Lite-3.0-alpha-b292.zip) into its own folder. If you’re updating, put the EXE beside your existing state file and backups. Keep `mediapc` intact.
+2. Run the EXE. In the **HUD** tab, tick **VIBECHECK HUD** and review your selections across all tabs. Click **APPLY** once.
 3. Set **HUD scale to 66%** and move **both safe zones fully out**.
 4. Close VML before you launch FH6 to be extra safe. I haven't had any issues yet.
 

@@ -1,6 +1,7 @@
 <h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<p align="center">Mix and match my Forza Horizon 6 mods, then drag the HUD where you want it.</p>
+<p align="center"><b>The lightweight, all-in-one mod loader for Forza Horizon 6.</b><br>
+Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero code injection.</b></p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>

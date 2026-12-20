@@ -1,4 +1,4 @@
-# Roadmap
+# What I’m working on for VML Lite
 
 ## In progress
 
@@ -7,7 +7,6 @@
 
 ## Planned
 
-- **HUD controls** — I want to let you drag and drop HUD elements, then fine-tune their position and size with sliders.
 - **More landmarks** — Extend the illustrations beyond the two dockyards and Ito. I want to make overpasses easier to read when the GPS route goes underneath.
 
 I’d also like to try custom HUD colors. There’s no release date for these changes.

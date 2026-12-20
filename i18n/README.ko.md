@@ -3,8 +3,8 @@
 <p align="center">PC용 Forza Horizon 6에서 ViBECHECK HUD와 어두운 메뉴 등의 모드를 설치하고 제거할 수 있습니다.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b284/VML-Lite-3.0-alpha-b284.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; b284</sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b285/VML-Lite-3.0-alpha-b285.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; b285</sub>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
 
 <sub>VML Lite 2.1 alpha · 빌드 219 · LOOK 탭</sub>
 
-1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b284/VML-Lite-3.0-alpha-b284.zip)을 별도 폴더에 풉니다.
+1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b285/VML-Lite-3.0-alpha-b285.zip)을 별도 폴더에 풉니다.
 2. EXE 파일을 실행하고 **HUD** 탭에서 **VIBECHECK HUD** 항목을 체크한 뒤 **APPLY 1 CHANGE** 버튼을 누릅니다.
 3. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 가장 바깥쪽까지** 옮깁니다.
 4. 안전을 위해 FH6를 실행하기 전에 VML을 닫아 주세요. 지금까지 문제는 없었습니다.

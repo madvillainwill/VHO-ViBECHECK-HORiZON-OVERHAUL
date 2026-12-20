@@ -3,8 +3,8 @@
 <p align="center">为 PC 版《Forza Horizon 6》安装或移除 ViBECHECK HUD、深色菜单等模组。</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b285/VML-Lite-3.0-alpha-b285.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; b285</sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b286/VML-Lite-3.0-alpha-b286.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; b286</sub>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
 
 <sub>VML Lite 2.1 alpha · 构建版本 219 · LOOK 选项卡</sub>
 
-1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b285/VML-Lite-3.0-alpha-b285.zip)解压到单独的文件夹中。
+1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b286/VML-Lite-3.0-alpha-b286.zip)解压到单独的文件夹中。
 2. 运行 EXE 文件，在 **HUD** 选项卡中勾选 **VIBECHECK HUD**，点击 **APPLY 1 CHANGE**。
 3. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最外侧**。
 4. 为保险起见,请在启动 FH6 前关闭 VML。目前我没有遇到过任何问题。

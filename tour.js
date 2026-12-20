@@ -3,13 +3,13 @@
 // Marker and detail rectangles in the 1942 × 809 guide.
 const parts = [
   [971, 104, 665, 5, 612, 45],
-  [312, 323, 7, 260, 222, 125],
-  [312, 421, 7, 385, 222, 73],
-  [354, 630, 7, 457, 265, 347],
+  [312, 323, 7, 260, 232, 126],
+  [332, 421, 7, 386, 267, 72],
+  [354, 630, 7, 458, 267, 345],
   [1863, 386, 1787, 455, 155, 151],
   [1663, 768, 1761, 629, 181, 180],
   [610, 216, 507, 264, 213, 143],
-  [452, 83, 6, 9, 372, 149],
+  [1410, 146, 1484, 3, 453, 304],
   [862, 738, 974, 677, 253, 132]
 ];
 const scene = document.querySelector('#scene');
@@ -28,10 +28,13 @@ function positionDetail() {
   const dial = current === 4 || current === 5;
   zoom.classList.toggle('dial', dial);
   zoom.classList.toggle('strip', current === 0);
+  zoom.classList.toggle('card', current === 7);
+  crop.style.width = '';
   const width = crop.clientWidth;
-  const scale = Math.min(width / w, 2.15, (narrow.matches ? 261 : scene.clientHeight * .61) / h);
+  const scale = Math.min(width / w, 2.15, (narrow.matches ? 335 : scene.clientHeight * .67) / h);
   const height = Math.ceil(h * scale);
-  const dx = Math.min(Math.max(0, (x + w / 2) * scale - width / 2), 1942 * scale - width);
+  crop.style.width = Math.floor(w * scale) + 'px';
+  const dx = x * scale;
   crop.style.height = height + 'px';
   crop.style.backgroundSize = 1942 * scale + 'px auto';
   crop.style.backgroundPosition = -dx + 'px ' + (-y * scale) + 'px';
@@ -111,7 +114,7 @@ entries.forEach((entry, i) => {
 
   // Make the outlined HUD area work just like its numbered marker.
   const regions = [[left, top, width, height]];
-  if (i === 6) regions.push([1388, 385, 182, 66]);
+  if (i === 6) regions.push([1388, 387, 182, 62]);
   for (const [a, b, w, h] of regions) {
     const target = document.createElement('div');
     target.setAttribute('aria-hidden', 'true');

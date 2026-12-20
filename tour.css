@@ -22,6 +22,8 @@ h1 { font-size: clamp(21px,2.15vw,34px); letter-spacing: -.04em; line-height: 1.
 h1 span { display: inline-block; margin-right: .36em; font: 1000 italic 1.04em/1.2 "Arial Black", sans-serif; letter-spacing: -.065em }
 h1 em { color: var(--lilac) }
 a { color: var(--mint); font-weight: 600; font-size: 15px; text-decoration: none }
+nav { display: flex; align-items: center; gap: 18px }
+nav a:first-child { color: var(--lilac) }
 a:hover { text-decoration: underline; text-underline-offset: 4px }
 .intro { flex-wrap: wrap; margin: 9px 0 16px; color: var(--soft); font-size: 15px }
 .intro p span { color: var(--lilac); margin: 0 .36em }
@@ -42,7 +44,7 @@ button { padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; 
   border: 1px solid #736592; border-radius: 9px; overflow: hidden;
   background: #100e1afc; box-shadow: 0 8px 48px #060511a8; pointer-events: none;
 }
-#crop { background: #15121b url(assets/vml-lite-2.1-alpha-b219-hud-mockup.png) no-repeat; margin: 0 auto }
+#crop { background: #15121b url(assets/hud-gen1.png) no-repeat; margin: 0 auto }
 #zoom strong { display: block; text-align: center; border-top: 1px solid var(--edge); color: var(--mint); padding: 8px 10px 10px; font-size: 17px }
 ol { padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,1fr); column-gap: 3.2%; counter-reset: parts }
 li { counter-increment: parts; border-top: 1px solid var(--edge); position: relative; padding: 13px 0 13px 40px }
@@ -57,6 +59,7 @@ li.on { border-color: var(--mint) }
 li.on b { color: var(--mint) }
 li.on::before { background: var(--mint) }
 @media (min-width: 781px) {
+  #zoom.card { width: min(494px,42%) }
   #zoom.strip { width: min(615px, 64%) }
   #zoom.dial { width: clamp(170px,16%,244px) }
 }

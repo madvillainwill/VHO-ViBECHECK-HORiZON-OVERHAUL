@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/vml-lite-2.1-alpha-b219-hud-mockup.png" width="100%" alt="HUD concept with nine numbered controls around a Soarer and a Nissan"></a><br>
-  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the original HUD concept ↗</a> · b219 mockup</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/hud-gen1.png" width="100%" alt="HUD preview with the Toyota Soarer and drift score at the top right and the Daikoku dockyard on the minimap"></a><br>
+  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the HUD preview ↗</a> · Gen 1 map textures · New textures coming soon</sub>
 </p>
 
 When I’m sideways at Daikoku, I want to see the next turn, where the other cars are and how close I am to the limiter. That’s why I moved the gauges and navigation out to the edges.
@@ -23,7 +23,7 @@ When I’m sideways at Daikoku, I want to see the next turn, where the other car
 
 ## What I’m working on
 
-I’m tightening up the spacing between the car and the score, and testing how the pavement at Ito looks in winter. [See the roadmap](ROADMAP.md).
+The preview shows the new score style I’m testing under the car. I’m also working on the next set of map textures, starting with the pavement at Ito in winter. [See the roadmap](ROADMAP.md).
 
 ## A closer look at the docks
 

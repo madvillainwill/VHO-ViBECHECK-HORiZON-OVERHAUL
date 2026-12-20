@@ -3,8 +3,8 @@
 <p align="center">Install and remove Forza Horizon 6 mods on PC, including the ViBECHECK HUD and dark menus.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b292/VML-Lite-3.0-alpha-b292.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b292">b292 · Release notes</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b303">b303 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -29,9 +29,13 @@
 
 </details>
 
-## New in b292
+## What's new in b303
 
-Find the Soarer black interior and Altezza Deep Smoke taillights under **CARS**. Both start off. In **HUD**, choose **Enhanced minimap** for Daikoku and the new four-season Ito Airfield. **Skill Feed Behind Car** moves the score to the upper right.
+**Enhanced minimap is experimental.** We started with popular drift spots at Daikoku, the neighboring dockyard and Ito Airfield. These areas have illustrated terrain across all four seasons. We plan to redraw the rest of the map in stages.
+
+The car card keeps your livery and wraps long model names along the hood. **Skill Feed Behind Car** moves scores and XP to the upper right. We're still fine-tuning its placement. Leave it off for the standard layout.
+
+Find the Soarer black interior and Altezza Deep Smoke taillights under **CARS**. Both start off.
 
 ## Quick start
 
@@ -39,7 +43,7 @@ Find the Soarer black interior and Altezza Deep Smoke taillights under **CARS**.
 
 <sub>VML Lite 2.1 alpha · Build 219 · LOOK tab</sub>
 
-1. Close FH6 and extract the [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b292/VML-Lite-3.0-alpha-b292.zip) into its own folder. If you’re updating, put the EXE beside your existing state file and backups. Keep `mediapc` intact.
+1. Close FH6 and extract the [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip) into its own folder. If you’re updating, put the EXE beside your existing state file and backups. Keep `mediapc` intact.
 2. Run the EXE. In the **HUD** tab, tick **VIBECHECK HUD** and review your selections across all tabs. Click **APPLY** once.
 3. Set **HUD scale to 66%** and move **both safe zones fully out**.
 4. Close VML before you launch FH6 to be extra safe. I haven't had any issues yet.

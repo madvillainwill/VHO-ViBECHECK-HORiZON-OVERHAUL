@@ -3,8 +3,8 @@
 원하는 모드를 조합하고 **HUD → Customize HUD**에서 항목을 끌어 옮기거나 크기를 조절하거나 숨길 수 있습니다.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b303">b303 · 릴리스 노트</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b317">b317 · 릴리스 노트</a></sub>
 </p>
 
 <p align="center">
@@ -18,14 +18,14 @@
 
 실험 버전인 미니맵을 위해 다이코쿠 주변의 두 부두와 이토 비행장을 사계절에 맞춰 다시 그렸습니다.
 
-오른쪽 위에 내 차의 도색과 디자인이 그대로 표시됩니다. **Skill Feed Behind Car** 를 켜면 점수와 배수, XP도 이곳에 표시됩니다. **CARS** 에서 소아라의 검은색 실내와 알테자의 스모크 테일램프를 각각 선택할 수 있습니다.
+오른쪽 위에 내 차의 도색과 디자인이 그대로 표시됩니다. 제 설정에서는 점수와 배수, XP가 차 아래에 표시됩니다. **CARS** 에서 소아라의 검은색 실내와 알테자의 스모크 테일램프를 각각 선택할 수 있습니다.
 
 ## 빠른 시작
 
-1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip)을 별도 폴더에 풉니다.
+1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip)을 별도 폴더에 풉니다.
 2. EXE 파일을 실행하고 **HUD** 탭에서 **VIBECHECK HUD** 항목을 체크한 뒤 **APPLY** 버튼을 누릅니다.
 3. VML을 닫고 FH6를 실행하세요.
-4. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 가장 바깥쪽까지** 옮깁니다.
+4. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 왼쪽 끝까지** 옮깁니다.
 
 계기판이나 레이더가 보이지 않나요? FH6 설정에서 속도계와 드리프트 레이더를 켜세요.
 

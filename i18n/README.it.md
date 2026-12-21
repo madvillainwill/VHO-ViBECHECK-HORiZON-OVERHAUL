@@ -3,8 +3,8 @@
 Combina le mie mod come preferisci. In **HUD → Customize HUD** puoi trascinare, ridimensionare o nascondere gli elementi.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/SCARICA-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b303">b303 · Note di rilascio</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip"><img src="https://img.shields.io/badge/SCARICA-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b317">b317 · Note di rilascio</a></sub>
 </p>
 
 <p align="center">
@@ -18,14 +18,14 @@ Combina le mie mod come preferisci. In **HUD → Customize HUD** puoi trascinare
 
 Per la minimappa sperimentale ho ridisegnato le due zone portuali di Daikoku e il campo di volo di Ito in tutte e quattro le stagioni.
 
-In alto a destra compare la tua auto con la sua livrea. Attiva **Skill Feed Behind Car** per vedere lì anche punti, moltiplicatore e PE. In **CARS** puoi scegliere separatamente gli interni neri della Soarer e i fanali posteriori fumé dell’Altezza.
+In alto a destra compare la tua auto con la sua livrea. Nel mio layout, punti, moltiplicatore e PE appaiono sotto l’auto. In **CARS** puoi scegliere separatamente gli interni neri della Soarer e i fanali posteriori fumé dell’Altezza.
 
 ## Guida rapida
 
-1. Chiudi FH6 ed estrai il file [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip) in una cartella dedicata.
+1. Chiudi FH6 ed estrai il file [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip) in una cartella dedicata.
 2. Avvia il file EXE. Nella scheda **HUD**, seleziona **VIBECHECK HUD** e premi **APPLY**.
 3. Chiudi VML e avvia FH6.
-4. Imposta la **scala dell’HUD al 66%** ed **estendi al massimo entrambe le aree sicure**.
+4. Imposta la **scala dell’HUD al 66%** e sposta **entrambi i cursori delle aree sicure tutto a sinistra**.
 
 Non vedi gli strumenti o il radar? Attiva il tachimetro e il radar di drift in FH6.
 

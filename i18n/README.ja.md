@@ -3,8 +3,8 @@
 好きな MOD を組み合わせて、**HUD → Customize HUD** で各項目をドラッグして移動できます。サイズの変更や非表示もできます。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b303">b303 · リリースノート</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b317">b317 · リリースノート</a></sub>
 </p>
 
 <p align="center">
@@ -18,14 +18,14 @@
 
 試験導入中のミニマップでは、大黒周辺の港湾エリア2か所と伊東飛行場を四季に合わせて描き直しました。
 
-画面右上には自分のデザインを反映した愛車が表示されます。**Skill Feed Behind Car** を有効にすると、スコア、倍率、XP も同じ場所にまとまります。**CARS** ではソアラの黒い内装とアルテッツァのスモークテールランプを個別に選べます。
+画面右上には自分のデザインを反映した愛車が表示されます。私の設定では、スコア、倍率、XP が車の下に表示されます。**CARS** ではソアラの黒い内装とアルテッツァのスモークテールランプを個別に選べます。
 
 ## クイックスタート
 
-1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip)を専用フォルダーに展開します。
+1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip)を専用フォルダーに展開します。
 2. EXE を起動し、**HUD** タブで **VIBECHECK HUD** にチェックを入れて **APPLY** を押します。
 3. VML を閉じて FH6 を起動します。
-4. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも一番外側まで**動かします。
+4. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも左端まで**動かします。
 
 メーターやレーダーが表示されない場合は、FH6 の設定でスピードメーターとドリフトレーダーをオンにしてください。
 

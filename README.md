@@ -4,14 +4,14 @@
 Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero code injection.</b></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b303">b303 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b317">b317 · Release notes</a></sub>
 </p>
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/hud-gen1.png" width="100%" alt="HUD preview with a Toyota Soarer alongside a GReddy Nissan 240SX, the car panel and drift score at the top right and the Daikoku dockyard on the minimap"></a><br>
-  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Gen 1 map textures · New textures coming soon</sub>
+  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Gen 1 preview · b317 adds artwork at every zoom level</sub>
 </p>
 
 ## What’s on screen
@@ -20,7 +20,7 @@ Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero
 | --- | --- |
 | [**1 · Compass**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-1) | Check your heading without opening the map. |
 | [**2 · Convoy**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-2) | See who’s riding with you and how many spots are filled. |
-| [**3 · VIBELINKGPS & COMMS**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-3) | Find the GPS status and chat shortcut. |
+| [**3 · VIBELINKGPS & FORZALINK**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-3) | Find the GPS status and chat shortcut. |
 | [**4 · Gen 1 minimap**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-4) | Follow the route past the tanks and ramps at Daikoku. |
 | [**5 · Drift radar**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-5) | See cars beside you when you’re running tandems. |
 | [**6 · Gauges**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-6) | Read speed, gear and revs in one dial. |
@@ -36,18 +36,19 @@ I keep the score tucked under my car so I can see the next turn. If you’d rath
 
 [Try it in your browser ↗](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize) · The demo uses sample labels. Your game stays untouched.
 
-In b303, open **HUD → Customize HUD**. Drag an item, scroll to resize it or turn off **Visible**. Choose **Save layout**, then **APPLY** with FH6 closed. The preview positions are approximate.
+Open **HUD → Customize HUD**. Drag an item, scroll to resize it or turn off **Visible**. Choose **Save layout**, then **APPLY** with FH6 closed. The preview positions are approximate.
 
 ## Mods you can combine
 
-- **Driving HUD** — A compass across the top, convoy names above the map, drift radar and a combined speedometer and tachometer. The menus use a dark gradient.
-- **Car card** — Your own livery sits in the top right. Long model names wrap along the hood. Turn on **Skill Feed Behind Car** to bring the score, multiplier and XP over to that corner.
-- **Enhanced minimap (experimental)** — I’ve redrawn the Daikoku docks, the neighboring north quay and Ito Airfield for all four seasons. The rest of the map keeps its existing terrain. Choose **Miniature** for a smaller map under the compass or **No minimap** to hide it.
+- **Driving HUD** — A compass across the top, a compact convoy list in the lower left of the map, drift radar and a combined speedometer and tachometer. The menus use a dark gradient.
+- **Car card** — Your own livery sits in the top right. Long model names wrap along the hood. My layout puts the score, multiplier and XP below the car. Choose **Left feed** in the editor to switch sides.
+- **Enhanced minimap (experimental)** — I’ve redrawn the Daikoku docks, the neighboring north quay and Ito Airfield for all four seasons. The same areas now appear from the first zoom level. The rest of the map keeps its existing terrain. Choose **Miniature** for a smaller map under the compass or **No minimap** to hide it.
+- **Experimental menus** — Put the pause menu across the top or move upgrades and tuning to the edges so you can see the car.
 - **Cars** — A black interior for the 1997 Toyota Soarer 2.5 GT-T and Deep Smoke taillights for the 1999 Toyota Altezza. Both are optional and off by default.
 
 ## What I’m working on
 
-The preview shows the new score style I’m testing under the car. I’m also working on the next set of map textures, starting with the pavement at Ito in winter. [See the roadmap](ROADMAP.md).
+I’m checking long skill names, the spacing under the car and how the pavement looks at Ito in winter. [See the roadmap](ROADMAP.md).
 
 ## A closer look at the docks
 
@@ -57,9 +58,9 @@ I had four warehouses on the map where the silos should be. On the right you can
 
 ## Quick start
 
-1. Close FH6 and extract the [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b303/VML-Lite-3.0-alpha-b303.zip) into its own folder. If you’re updating, put the EXE beside your existing state file and backups. Keep `mediapc` intact.
-2. Run the EXE. In the **HUD** tab, tick **VIBECHECK HUD** and choose **Enhanced minimap** for the illustrated terrain. Review your selections across all tabs. Click **APPLY** once.
-3. Close VML and start FH6. Set **HUD scale to 66%** and move **both safe zones fully out**.
+1. Close FH6 and extract the [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip) into its own folder. If you’re updating, put the EXE beside your existing state file and backups. Keep `mediapc` intact.
+2. Run the EXE. Choose **Use Will’s setup** for my HUD, enhanced map and game settings, or pick individual mods. Review all tabs and click **APPLY** once.
+3. Close VML and start FH6. Set **HUD scale to 66%** and move **both safe zone sliders all the way left**.
 
 Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 

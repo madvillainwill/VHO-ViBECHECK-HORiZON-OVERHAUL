@@ -9,10 +9,10 @@
   const visible = get('visible');
   const clamp = n => Math.max(0, Math.min(1, n));
   const labels = [
-    ['Skill feed', .025, .07],
+    ['Skill feed', .975, .27],
     ['Compass', .5, .04],
     ['Car card', .975, .05],
-    ['Convoy', .025, .53],
+    ['Convoy', .025, .05],
     ['Minimap', .025, .935],
     ['Speedometer', .975, .935]
   ];

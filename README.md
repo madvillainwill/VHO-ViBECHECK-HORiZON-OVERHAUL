@@ -4,9 +4,9 @@
 Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero code injection.</b></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b321/VML-Lite-3.0-alpha-b321.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b321">b321 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b324">b324 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@ Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero
   <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Gen 1 preview · The current layout puts the convoy at the top left</sub>
 </p>
 
-**New in b321** · I darkened the car filter headings and fixed the extra Apply prompt when you use the garage menus with the HUD off. [Quick start](#quick-start) · [Files](#files)
+**Pick your pause layout** · [Side tabs (b323)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b323.zip) or [Bottom L (b324)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip). Download one and turn on **Experimental → Left Stack**. [Quick start](#quick-start) · [Files](#files)
 
 <details>
 <summary><b>HUD key · 9 controls</b></summary>
@@ -56,7 +56,7 @@ I drew both dockyards, the roads between them and Ito Airfield for all four seas
 <details>
 <summary>Which pause layout should I pick?</summary>
 
-- **Left Stack** puts the controls, tabs and tiles side by side under your profile. Horizon Holidays gets the big tile at the bottom left. Settings and Exit stay on the right.
+- **Left Stack** keeps the tiles under your profile. In b323 the short tabs sit beside them. In b324 the tabs and controls run along the bottom. Pick Online to open Horizon Play, Rivals and the other options. Settings and Exit stay at the lower right.
 - **FH4 Style, FH6** keeps the tiles across the top with the regular camera.
 - **FH4 Style, Flyover** uses the same top row with a slow camera orbit where the game supports it.
 
@@ -93,7 +93,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-The installer ZIP contains one Windows app, `VML-Lite-3.0-alpha-b321.exe`. Keep the files you already have when you update.
+Each Windows ZIP contains one app. Use `VML-Lite-3.0-alpha-b323.exe` for Side tabs or `VML-Lite-3.0-alpha-b324.exe` for Bottom L. Keep these files when you switch.
 
 | Keep beside the app | Why |
 | --- | --- |
@@ -103,7 +103,7 @@ The installer ZIP contains one Windows app, `VML-Lite-3.0-alpha-b321.exe`. Keep 
 | `Splash Images/` | Keeps imported launch images. Use 1920 × 1080 for the large image and 620 × 300 for the small one. |
 | `mods/` | Holds optional local video packs. |
 
-[Optional backfire timing pack](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b321/VML-Optional-Backfire-b321.zip) · Extract beside the EXE and turn on **Experimental → Backfire Duration**. I’m testing longer flashes. FH6 still decides when they happen.
+[Optional backfire timing pack](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Optional-Backfire-b324.zip) · Extract beside the EXE and turn on **Experimental → Backfire Duration**. I’m testing longer flashes. FH6 still decides when they happen.
 
 Leave `mediapc` in the game folder. If you see a backup warning, stop before applying changes. To go back to stock, choose **Remove everything**.
 

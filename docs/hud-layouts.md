@@ -6,6 +6,10 @@
 
 **VIBECHECK HUD** gives the car filter dark section headings with light text. It works with every minimap option. If you use just the garage menus, the filter keeps its usual colors.
 
+## Compass
+
+The little horizontal bars mark other drivers. They dim to 44% opacity outside name-tag range. FH6 reports whether a driver is in range, so the change happens in one step.
+
 ## Moving the HUD
 
 Open **HUD → Customize HUD**. Pick a label from the list or grab it on the preview. Drag to move it, use the arrow keys for a smaller adjustment, or scroll over the item to resize it. **Visible** hides or shows the selected item. **Reset item** clears just that adjustment. **Reset this side** restores the selected layout.
@@ -18,7 +22,7 @@ The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#cu
 
 The car in the top right uses your own livery. In **Customize HUD**, choose **Behind car** for the skill name, points, multiplier and total under the car, or **Left feed** for the other side.
 
-The car card uses the same thumbnail and lettering on the road and in the custom pause menus. Long names scroll behind the windshield. The live score is silver. When you bank the chain, the total moves up over the fender and flashes purple and teal.
+The car card uses the same thumbnail and lettering on the road and in the custom pause menus. Long names scroll behind the windshield. The name sits closer to the hood and a short trail follows the rear tire while you drive. The live score is silver. When you bank the chain, the total moves up over the fender and flashes purple and teal.
 
 ## Keep a drift and a race layout
 
@@ -30,7 +34,7 @@ When you edit an installed HUD, the loader saves a snapshot. Use **Restore HUD**
 
 ## Minimap
 
-Quick chat stacks up from the top edge of the map. The convoy list stays in the upper left. The small build number beside GPS appears after the connection animation.
+Quick chat stacks up from the top edge of the map. The convoy list sits on the left with room for 12 names. Join, matchmaking and disconnect notices sit below that space. The online session reminder sits above the minimap. The small build number beside GPS appears after the connection animation.
 
 Choose **Enhanced minimap** for the illustrated docks and airfield. The preview shows the Daikoku interchange and tanks. I drew the terrain under the route so you can still follow the GPS through the docks.
 

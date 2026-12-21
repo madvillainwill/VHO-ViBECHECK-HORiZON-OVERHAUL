@@ -3,8 +3,8 @@
 Choisis les mods qui te plaisent. Dans **HUD → Customize HUD**, tu peux déplacer les éléments à la souris, les redimensionner ou les masquer.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b321/VML-Lite-3.0-alpha-b321.zip"><img src="https://img.shields.io/badge/T%C3%89L%C3%89CHARGER-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b321">b321 · Notes de version</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip"><img src="https://img.shields.io/badge/T%C3%89L%C3%89CHARGER-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b324">b324 · Notes de version</a></sub>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ Choisis les mods qui te plaisent. Dans **HUD → Customize HUD**, tu peux dépla
 
 ## Fonctionnalités
 
-**b321** · Les titres du filtre de voitures passent sur fond sombre. Quand le HUD est désactivé, les menus du garage ne signalent plus de modification à appliquer par erreur.
+**Experimental → Left Stack** · [Onglets à gauche (b323)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b323.zip) · [Deux rangées en bas (b324)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip)
 
 Pour la mini-carte expérimentale, j’ai redessiné les deux zones portuaires de Daikoku et l’aérodrome d’Ito au fil des quatre saisons.
 
@@ -24,7 +24,7 @@ Votre voiture apparaît en haut à droite avec sa livrée. Dans ma configuration
 
 ## Démarrage rapide
 
-1. Fermez FH6 et décompressez le [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b321/VML-Lite-3.0-alpha-b321.zip) dans un dossier dédié.
+1. Fermez FH6 et décompressez le [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip) dans un dossier dédié.
 2. Lancez le fichier EXE. Choisissez ma configuration ou vos mods un par un. Vérifiez tous les onglets et cliquez sur **Appliquer**.
 3. Fermez VML et lancez FH6.
 4. Réglez **l’échelle du HUD à 66 %** et déplacez **les deux curseurs de zone sûre tout à gauche**.

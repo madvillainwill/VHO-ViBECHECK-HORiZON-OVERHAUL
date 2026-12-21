@@ -3,9 +3,9 @@
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b1/VML-Lite-3.1-alpha-b1.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b2/VML-Lite-3.1-alpha-b2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b1">3.1 Alpha, Build 1 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b2">3.1 Alpha, Build 2 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -92,7 +92,9 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-The Windows ZIP contains one file, `VML-Lite-3.1-alpha-b1.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The only file you need is `VML-Lite-3.1-alpha-b2.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+
+If VML finds UI files without a matching record, choose **No** to stop and look for this PC’s original folder. If the record is gone, **Yes** saves and verifies a copy of each listed file before replacing it. Removing the mod restores those copies, which may include older mods. Keep backups on the PC that made them.
 
 | Keep beside the app | Why |
 | --- | --- |

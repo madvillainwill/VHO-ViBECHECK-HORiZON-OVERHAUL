@@ -3,8 +3,8 @@
 Choisis les mods qui te plaisent. Dans **HUD → Customize HUD**, tu peux déplacer les éléments à la souris, les redimensionner ou les masquer.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b1/VML-Lite-3.1-alpha-b1.zip"><img src="https://img.shields.io/badge/T%C3%89L%C3%89CHARGER-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b1">3.1 Alpha, Build 1 · Notes de version</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b2/VML-Lite-3.1-alpha-b2.zip"><img src="https://img.shields.io/badge/T%C3%89L%C3%89CHARGER-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b2">3.1 Alpha, Build 2 · Notes de version</a></sub>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ Votre voiture apparaît en haut à droite avec sa livrée. Dans ma configuration
 
 ## Démarrage rapide
 
-1. Fermez FH6 et décompressez le [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b1/VML-Lite-3.1-alpha-b1.zip) dans un dossier dédié.
+1. Fermez FH6 et décompressez le [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b2/VML-Lite-3.1-alpha-b2.zip) dans un dossier dédié.
 2. Lancez le fichier EXE. Choisissez ma configuration ou vos mods un par un. Vérifiez tous les onglets et cliquez sur **Appliquer**.
 3. Fermez VML et lancez FH6.
 4. Réglez **l’échelle du HUD à 66 %** et déplacez **les deux curseurs de zone sûre tout à gauche**.

@@ -3,8 +3,8 @@
 自由组合我制作的模组。在 **HUD → Customize HUD** 中，你可以拖动各项、更改大小或隐藏不需要的内容。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b318">b318 · 更新说明</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b319/VML-Lite-3.0-alpha-b319.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b319">b319 · 更新说明</a></sub>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## 主要功能
 
-**b318** · 我把车队名单移到了左上角，分数放在车身正下方，还放大了贴纸编辑器里的预览图。可以在实验功能选项卡中试用新的升级和调校菜单。
+**b319** · 在实验功能中试试「左侧菜单」，让暂停菜单不再挡住爱车。聊天消息显示在小地图上方，较长的车型名称会沿着引擎盖滚动。
 
 我为实验版小地图重绘了大黑附近的两处码头和伊东机场，每个地点都有四季版本。
 
@@ -24,7 +24,7 @@
 
 ## 快速上手
 
-1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip)解压到单独的文件夹中。
+1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b319/VML-Lite-3.0-alpha-b319.zip)解压到单独的文件夹中。
 2. 启动 EXE，使用我的预设或自行选择模组。检查所有选项卡后，点击“应用”。
 3. 关闭 VML，然后启动 FH6。
 4. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最左侧**。

@@ -3,8 +3,8 @@
 好きな MOD を組み合わせて、**HUD → Customize HUD** で各項目をドラッグして移動できます。サイズの変更や非表示もできます。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b318">b318 · リリースノート</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b319/VML-Lite-3.0-alpha-b319.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b319">b319 · リリースノート</a></sub>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## 主な機能
 
-**b318** · コンボイの一覧は左上に、スコアは車のすぐ下に移しました。バイナルエディターのプレビューも大きくしました。アップグレードとチューニングの新しいメニューは「実験」で試せます。
+**b319** · 「実験」の「左メニュー」で、車を隠さずにポーズメニューを開けます。チャットはミニマップの上に表示され、長い車名はボンネットに沿ってスクロールします。
 
 試験導入中のミニマップでは、大黒周辺の港湾エリア2か所と伊東飛行場を四季に合わせて描き直しました。
 
@@ -24,7 +24,7 @@
 
 ## クイックスタート
 
-1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip)を専用フォルダーに展開します。
+1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b319/VML-Lite-3.0-alpha-b319.zip)を専用フォルダーに展開します。
 2. EXE を起動し、私の設定を使うか、好きな MOD を選びます。全タブの選択内容を確認して「適用」を押します。
 3. VML を閉じて FH6 を起動します。
 4. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも左端まで**動かします。

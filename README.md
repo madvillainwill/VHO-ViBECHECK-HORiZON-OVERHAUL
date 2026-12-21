@@ -4,9 +4,9 @@
 Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero code injection.</b></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b319/VML-Lite-3.0-alpha-b319.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b318">b318 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b319">b319 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@ Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero
   <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Gen 1 preview · The current layout puts the convoy at the top left</sub>
 </p>
 
-**New in b318** · Bigger vinyl previews, a cleaner upgrade screen and a skill score tucked under the front fender. [Get set up](#quick-start) · [What’s in the ZIP?](#files)
+**New in b319** · Want to see your car while you pause? Try **Experimental → Left Stack**. The menu sits on the left and your car card stays up top on the right. [Get set up](#quick-start) · [What’s in the ZIP?](#files)
 
 <details>
 <summary><b>HUD key · 9 controls</b></summary>
@@ -35,7 +35,7 @@ Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero
 
 ## Customize HUD
 
-I run the score under the car. You can move it across the screen, shrink the map or hide the gauges.
+I keep the live chain under the front fender. When I bank it, the score flashes purple and teal over the car. You can move it across the screen, shrink the map or hide the gauges.
 
 [![Browser demo of Customize HUD with the skill feed selected, a size slider and a visibility toggle](images/hud/layout-demo.png)](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize)
 
@@ -48,10 +48,21 @@ The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#cu
 | **HUD** | Driving gauges, drift radar, convoy list, car card, skill feed and vinyl editor. Pick **Enhanced minimap**, **Miniature** or **No minimap**. |
 | **Game** | Weather Fix and Quick Wheelspins. |
 | **Cars** | Black interior for the 1997 Toyota Soarer 2.5 GT-T and smoked taillights for the 1999 Toyota Altezza. Each is optional. |
-| **Experimental** | Pause layouts, L-shaped upgrades and tuning, HUD Lab, splash screens, traffic and startup options. |
+| **Experimental** | Left Stack, two FH4-style pause layouts, L-shaped upgrades and tuning, HUD Lab, splash screens, traffic and startup options. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
 
 I drew both dockyards, the roads between them and Ito Airfield for all four seasons. The art carries through every zoom level. [What I’m testing next](ROADMAP.md)
+
+<details>
+<summary>Which pause layout should I pick?</summary>
+
+- **Left Stack** puts the tiles under your profile. Settings and Exit stay in the bottom right.
+- **FH4 Style, FH6** keeps the tiles across the top with the regular camera.
+- **FH4 Style, Flyover** uses the same top row with a slow camera orbit where the game supports it.
+
+Choose one under **Experimental**. Leave all three off for the usual tile layout.
+
+</details>
 
 ## A closer look at the docks
 
@@ -82,7 +93,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-The ZIP contains one Windows app, `VML-Lite-3.0-alpha-b318.exe`. Keep the files you already have when you update.
+The ZIP contains one Windows app, `VML-Lite-3.0-alpha-b319.exe`. Keep the files you already have when you update.
 
 | Keep beside the app | Why |
 | --- | --- |

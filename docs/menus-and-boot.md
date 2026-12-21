@@ -1,6 +1,6 @@
 # Menus and boot
 
-_Earlier layout reference. For b318 see [the menu and startup options](../README.md#mods-you-can-combine)._
+_Earlier layout reference. For b319 see [the menu and startup options](../README.md#mods-you-can-combine)._
 
 This page covers the menu and start-up side of VML-Lite: the **DARK GRADIENT MENUS** theme, the launch splash, the quiet boot, the silent start menu, the weather fix, the menu video, the loading videos and the loading logo.
 

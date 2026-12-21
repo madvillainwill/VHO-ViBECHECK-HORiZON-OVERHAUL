@@ -14,7 +14,7 @@ The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#cu
 
 The car in the top right uses your own livery. In **Customize HUD**, choose **Behind car** for the skill name, points, multiplier and total under the car, or **Left feed** for the other side.
 
-In b318 the banked score takes the place of the live chain under the front fender. The year sits just above the make.
+The year and make sit behind the car. Long model names scroll along the hood. The live score is silver. When you bank the chain, the total moves up over the fender and flashes purple and teal.
 
 ## Keep a drift and a race layout
 
@@ -25,6 +25,8 @@ For layer order and text options, enable **HUD Lab** under **Experimental**.
 When you edit an installed HUD, the loader saves a snapshot. Use **Restore HUD** to pick one from `HUD Backups`. Check the preview before applying.
 
 ## Minimap
+
+Quick chat stacks up from the top edge of the map. The convoy list stays in the upper left. The small build number beside GPS appears after the connection animation.
 
 Choose **Enhanced minimap** for the illustrated docks and airfield. The preview shows the Daikoku interchange and tanks. I drew the terrain under the route so you can still follow the GPS through the docks.
 

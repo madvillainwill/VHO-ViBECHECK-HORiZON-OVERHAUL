@@ -3,8 +3,8 @@
 Combine meus mods do seu jeito. Em **HUD → Customize HUD**, arraste os elementos, ajuste o tamanho ou oculte o que não usa.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b318">b318 · Notas da versão</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b319/VML-Lite-3.0-alpha-b319.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b319">b319 · Notas da versão</a></sub>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ Combine meus mods do seu jeito. Em **HUD → Customize HUD**, arraste os element
 
 ## Recursos
 
-**b318** · O comboio fica no canto superior esquerdo e a pontuação aparece logo abaixo do carro. Aumentei as prévias no editor de vinis. Na aba **Experimental**, dá para testar os menus de melhorias e ajustes.
+**b319** · Em **Experimental**, teste **Menu à esquerda** para deixar o carro à vista. As mensagens aparecem acima do minimapa e os nomes longos dos carros rolam sobre o capô.
 
 Para o minimapa experimental, redesenhei as duas áreas portuárias de Daikoku e o aeródromo de Ito nas quatro estações.
 
@@ -24,7 +24,7 @@ Seu carro aparece no canto superior direito com a pintura que você escolheu. No
 
 ## Início rápido
 
-1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip) em uma pasta própria.
+1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b319/VML-Lite-3.0-alpha-b319.zip) em uma pasta própria.
 2. Execute o EXE. Escolha minha configuração ou selecione os mods que quiser. Confira todas as abas e clique em **Aplicar**.
 3. Feche o VML e abra o FH6.
 4. Defina a **escala do HUD em 66%** e mova **os dois controles da zona segura totalmente para a esquerda**.

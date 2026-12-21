@@ -1,6 +1,6 @@
 # Gauges and feeds
 
-_These gauges predate the current HUD. For b326 see [the current car and score layout](hud-layouts.md#car-and-score)._
+_These gauges predate the current HUD. For the latest build see [the current car and score layout](hud-layouts.md#car-and-score)._
 
 This page covers the parts of the VIBECHECK HUD that sit around your car and your score:
 

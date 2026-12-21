@@ -1,12 +1,11 @@
 <h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<p align="center"><b>The lightweight, all-in-one mod loader for Forza Horizon 6.</b><br>
-Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero code injection.</b></p>
+<p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b326.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b1/VML-Lite-3.1-alpha-b1.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b326">b326 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b1">3.1 Alpha, Build 1 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -14,7 +13,7 @@ Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero
   <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Gen 1 preview · The current layout puts the convoy at the top left</sub>
 </p>
 
-**Pick your pause layout** · [Side tabs (b325)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b325.zip) or [Bottom L (b326)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b326.zip). Download one and turn on **Experimental → Left Stack**. [Quick start](#quick-start) · [Files](#files)
+[Quick start](#quick-start) · [Files to keep when updating](#files)
 
 <details>
 <summary><b>HUD key · 9 controls</b></summary>
@@ -35,7 +34,7 @@ Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero
 
 ## Customize HUD
 
-I keep the live chain under the front fender. When I bank it, the score flashes purple and teal over the car. You can move it across the screen, shrink the map or hide the gauges.
+I keep my skill chain under the front fender. When I bank it, the score flashes purple and teal over the car. You can put yours wherever you like.
 
 [![Browser demo of Customize HUD with the skill feed selected, a size slider and a visibility toggle](images/hud/layout-demo.png)](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize)
 
@@ -48,7 +47,7 @@ The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#cu
 | **HUD** | Driving gauges, drift radar, convoy list, car card, skill feed, vinyl editor and dark car filters. Pick **Enhanced minimap**, **Miniature** or **No minimap**. |
 | **Game** | Weather Fix and Quick Wheelspins. |
 | **Cars** | Black interior for the 1997 Toyota Soarer 2.5 GT-T and smoked taillights for the 1999 Toyota Altezza. Each is optional. |
-| **Experimental** | Left Stack, Pause vignette, two FH4-style pause layouts, L-shaped upgrades and tuning, HUD Lab, splash screens, traffic and startup options. |
+| **Experimental** | Three pause layouts, Pause vignette, compact upgrade tabs and tuning, HUD Lab, splash screens, traffic and startup options. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
 
 I drew both dockyards, the roads between them and Ito Airfield for all four seasons. The art carries through every zoom level. [What I’m testing next](ROADMAP.md)
@@ -56,11 +55,11 @@ I drew both dockyards, the roads between them and Ito Airfield for all four seas
 <details>
 <summary>Which pause layout should I pick?</summary>
 
-- **Left Stack** keeps the tiles under your profile. In b325 the short tabs sit beside them. In b326 the tabs and controls run along the bottom. Pick Online to open Horizon Play, Rivals and the other options. Settings and Exit stay at the lower right.
-- **FH4 Style, FH6** keeps the tiles across the top with the regular camera.
-- **FH4 Style, Flyover** uses the same top row with a slow camera orbit where the game supports it.
+- **Left Stack** puts the menu on the left and your car on the right with the regular FH6 camera.
+- **I / Compact tabs** puts short labels under your profile and keeps the standard camera.
+- **I / Profile camera** pairs compact tabs with a side sweep where supported.
 
-Choose one under **Experimental**. Leave all three off for the usual tile layout. **Pause vignette** darkens the edges with any layout.
+Choose one under **Experimental**. Leave all three off for the usual tile layout. **Pause vignette** darkens the edges with any layout. **L / Preview tabs & tuning** gives parts a larger preview and keeps the car visible while tuning.
 
 </details>
 
@@ -72,7 +71,7 @@ I had four warehouses on the map where the silos should be. On the right you can
 
 ## Quick start
 
-1. Close FH6 and extract the Windows ZIP. If you’re updating, put the new EXE beside the old one. Keep the [files below](#files) together.
+1. Close FH6 and extract the Windows ZIP. If you’re updating, put the new EXE beside the old one. Keep your [install record and backups](#files) together.
 2. Click **Use Will’s setup** or pick your own mods. Check every tab before you hit **Apply**. Unchecking a mod removes it.
 3. Start FH6. Set **HUD scale to 66%** and move **both safe zone sliders all the way left**.
 
@@ -93,7 +92,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-Each Windows ZIP contains one app. Use `VML-Lite-3.0-alpha-b325.exe` for Side tabs or `VML-Lite-3.0-alpha-b326.exe` for Bottom L. Keep these files when you switch.
+The Windows ZIP contains one file, `VML-Lite-3.1-alpha-b1.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
 
 | Keep beside the app | Why |
 | --- | --- |
@@ -102,8 +101,6 @@ Each Windows ZIP contains one app. Use `VML-Lite-3.0-alpha-b325.exe` for Side ta
 | `HUD Backups/` | Saves your previous HUD when you edit an installed layout. |
 | `Splash Images/` | Keeps imported launch images. Use 1920 × 1080 for the large image and 620 × 300 for the small one. |
 | `mods/` | Holds optional local video packs. |
-
-[Optional backfire timing pack](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Optional-Backfire-b326.zip) · Extract beside the EXE and turn on **Experimental → Backfire Duration**. I’m testing longer flashes. FH6 still decides when they happen.
 
 Leave `mediapc` in the game folder. If you see a backup warning, stop before applying changes. To go back to stock, choose **Remove everything**.
 

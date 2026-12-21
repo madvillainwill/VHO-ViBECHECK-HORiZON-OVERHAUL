@@ -8,7 +8,7 @@
 
 ## Compass
 
-You’re violet on the map. Friends are teal, other convoy members are amber and everyone else is off-white. The compass bars use the same colors. The proximity radar groups friendly drivers together in teal. They dim to 44% opacity outside name-tag range. FH6 reports whether a driver is in range, so the change happens in one step.
+You’re violet on the map. Friends are teal, other convoy members are mint and everyone else is off-white. The compass bars use the same colors. The proximity radar groups friendly drivers together in teal. They dim to 44% opacity outside name-tag range. FH6 reports whether a driver is in range, so the change happens in one step.
 
 ## Moving the HUD
 
@@ -20,11 +20,11 @@ The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#cu
 
 ## Car and score
 
-The car in the top right uses your own livery. In **Customize HUD**, choose **Behind car** for the skill name, points, multiplier and total under the car, or **Left feed** for the other side.
+The car in the top right uses your own livery. In **Customize HUD**, choose **Below car** for the skill name, points, multiplier and total under the car, or **Left feed** for the other side.
 
 The car card uses the same thumbnail and lettering on the road and in the custom pause menus. Long names scroll behind the windshield. The name sits closer to the hood and a short trail follows the rear tire while you drive. The live score is silver. When you bank the chain, the total moves up over the fender and flashes purple and teal.
 
-Drift Attack, Drift Zone and Drift Run use the same compact readout. With **Behind car** selected, the drift points follow the skill feed. Your best appears below the score when FH6 provides one. Use **Drift score** to adjust the offset or hide the readout.
+Drift Attack, Drift Zone and Drift Run use the same compact readout. With **Below car** selected, the drift points follow the skill feed. Your best appears below the score when FH6 provides one. Use **Drift score** to adjust the offset or hide the readout.
 
 ## Gauges and convoy
 

@@ -3,9 +3,9 @@
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b5/VML-Lite-3.1-alpha-b5.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b8/VML-Lite-3.1-alpha-b8.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b5">3.1 Alpha, Build 5 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b8">3.1 Alpha, Build 8 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 ## Customize HUD
 
-I keep my skill chain under the front fender. When I bank it, the score flashes purple and teal over the car. You can put yours wherever you like.
+I keep my skill chain below the car. When I bank it, the score flashes purple and teal over the car. You can put yours wherever you like.
 
 [![Browser demo of Customize HUD with the skill feed selected, a size slider and a visibility toggle](images/hud/layout-demo.png)](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize)
 
@@ -55,7 +55,7 @@ I drew both dockyards, the roads between them and Ito Airfield for all four seas
 <details>
 <summary>Which pause layout should I pick?</summary>
 
-- **Left Stack** puts the World Map at the bottom left of Campaign, with smaller buttons above it. It keeps the regular camera.
+- **Left Stack** keeps the World Map at the bottom left across pause tabs. Compact category buttons sit beside the map. The garage uses the same left-hand layout and the camera stays unchanged.
 - **Compact tabs** puts short labels under your profile and keeps the standard camera.
 - **Profile camera** uses the same compact tabs and tries a slow side sweep in supported scenes. Camera movement is experimental.
 
@@ -92,7 +92,9 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-For a fresh install, extract the ZIP to a writable folder on this PC. The only file you need is `VML-Lite-3.1-alpha-b5.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The only file you need is `VML-Lite-3.1-alpha-b8.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+
+If a file is read-only, check its permissions before trying again. Keep your original backups until you have removed the mods.
 
 If VML finds overrides for bundled files such as map icons without a matching record, choose **No** to stop and look for this PC’s original folder. If the record is gone, **Yes** saves and verifies a copy of each listed file before replacing it. Removing the mod restores those copies, which may include older mods. Keep backups on the PC that made them.
 

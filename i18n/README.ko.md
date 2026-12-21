@@ -3,8 +3,8 @@
 원하는 모드를 조합하고 **HUD → Customize HUD**에서 항목을 끌어 옮기거나 크기를 조절하거나 숨길 수 있습니다.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b5/VML-Lite-3.1-alpha-b5.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b5">3.1 Alpha, Build 5 · 릴리스 노트</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b8/VML-Lite-3.1-alpha-b8.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b8">3.1 Alpha, Build 8 · 릴리스 노트</a></sub>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 ## 빠른 시작
 
-1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b5/VML-Lite-3.1-alpha-b5.zip)을 별도 폴더에 풉니다.
+1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b8/VML-Lite-3.1-alpha-b8.zip)을 별도 폴더에 풉니다.
 2. EXE 파일을 실행하고 제 설정을 쓰거나 원하는 모드를 고르세요. 모든 탭을 확인한 뒤 **Apply**을 누르세요.
 3. VML을 닫고 FH6를 실행하세요.
 4. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 왼쪽 끝까지** 옮깁니다.

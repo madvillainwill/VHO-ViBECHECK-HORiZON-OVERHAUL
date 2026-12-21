@@ -10,7 +10,7 @@ This is the full teardown of the map side of the VIBECHECK HUD. Every file I shi
 - **A sharp map.** The game draws the map into an offscreen copy and the HUD then scales it up, which blurs it. I make the copy 1.375x bigger and shrink it back down, so the scale-up lands on 1:1 and the roads stay crisp.
 - **A tilted camera.** The map looks across the ground at 35 degrees instead of 60, with your car in the dead centre instead of low in the frame.
 - **Road colours.** Discovered asphalt is a mid grey (#70747A), dirt tracks are terrain brown (#A88258) with a solid black edge, and the real map picture (the game's own satellite-style art, level 3) sits faintly under the roads.
-- **Chevron car icons.** Your car is a violet two-tone chevron drawn by the HUD itself. Friends are teal (#26E0C4), convoy mates are mint (#6EE7B7), everyone else is white. Drivatar racers are smaller grey chevrons. On the pause map everyone gets the same chevron.
+- **Chevron car icons.** Your car is a violet two-tone chevron drawn by the HUD itself. Friends are teal (#00B8AC), other convoy members are mint (#84F8D7) and everyone else is off-white. Drivatar racers are smaller grey chevrons. On the pause map everyone gets the same chevron.
 - **Routes.** Your GPS route is violet (#A970FF); a group route is teal (#26E0C4).
 - **VIBELINK navi stack.** Above the map: a VIBELINK title box, a GPS// row and a COMMS row with signal bars and a 5G tag. The ForzaLink message list opens under them as flat dark rows.
 - **Compass strip.** A heading strip across the top of the screen with ticks, letters, a violet north mark and other players shown as small arrows.
@@ -27,9 +27,10 @@ This is the full teardown of the map side of the VIBECHECK HUD. Every file I shi
 | Violet light | #C9A6FF | Left face of your chevron, join card gamertag |
 | Violet | #A970FF | Your GPS route, your arrow on the pause map |
 | Violet deep | #8A4DFF | Right face of your chevron, compass north mark |
-| Teal | #26E0C4 | Friends, group route, out-of-session players |
+| Teal | #00B8AC | Friends |
+| Route teal | #26E0C4 | Group route, out-of-session players |
 | Teal light | #8EF0DF | Lit face of a friend's chevron on the radar |
-| Mint | #6EE7B7 | Convoy mates who are not on your friends list |
+| Mint | #84F8D7 | Convoy mates who are not on your friends list |
 | Amber | #FFB638 / #FFC660 | The join flash on the convoy card |
 | Asphalt | #70747A | Discovered roads |
 | Terrain | #A88258 | Discovered dirt tracks |

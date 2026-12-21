@@ -3,18 +3,20 @@
 Combine meus mods do seu jeito. Em **HUD → Customize HUD**, arraste os elementos, ajuste o tamanho ou oculte o que não usa.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b317">b317 · Notas da versão</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b318">b318 · Notas da versão</a></sub>
 </p>
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-gen1.png" width="100%" alt="Prévia do HUD com o carro e a pontuação no canto superior direito e as docas de Daikoku no minimapa"></a><br>
-  <sub>Prévia do HUD · Texturas de primeira geração do mapa. Novas texturas em breve.</sub>
+  <sub>Prévia da primeira versão do HUD</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explore o HUD ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">Teste o editor no navegador ↗</a></p>
 
 ## Recursos
+
+**b318** · O comboio fica no canto superior esquerdo e a pontuação aparece logo abaixo do carro. Aumentei as prévias no editor de vinis. Na aba **Experimental**, dá para testar os menus de melhorias e ajustes.
 
 Para o minimapa experimental, redesenhei as duas áreas portuárias de Daikoku e o aeródromo de Ito nas quatro estações.
 
@@ -22,8 +24,8 @@ Seu carro aparece no canto superior direito com a pintura que você escolheu. No
 
 ## Início rápido
 
-1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip) em uma pasta própria.
-2. Execute o EXE. Na aba **HUD**, marque **VIBECHECK HUD** e clique em **APPLY**.
+1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip) em uma pasta própria.
+2. Execute o EXE. Escolha minha configuração ou selecione os mods que quiser. Confira todas as abas e clique em **Aplicar**.
 3. Feche o VML e abra o FH6.
 4. Defina a **escala do HUD em 66%** e mova **os dois controles da zona segura totalmente para a esquerda**.
 
@@ -33,14 +35,14 @@ Os indicadores ou o radar sumiram? Ative o velocímetro e o radar de drift no FH
 > Com o **Weather Fix** ativado, voltar o clima do modo foto para **Default** pode fazer o FH6 fechar sozinho.
 
 > [!CAUTION]
-> **Sem garantias.** Modificar o jogo pode resultar em banimento da conta ou do PC. Passei por um banimento de hardware enquanto testava e aprendia, e esta é a forma mais segura que encontrei. Use por sua conta e risco.
+> Usar mods pode resultar no banimento da conta ou do PC. Meu PC foi banido durante os testes. Use por sua conta e risco.
 
 <details>
 <summary><b>Mods, atualizações e remoção</b></summary>
 
 O asterisco marca opções que ainda precisam de testes no jogo. Os vídeos exigem pacotes locais.
 
-O VML faz backup dos arquivos que substitui. Ao atualizar, mantenha `VML-Lite.state.txt`, `VML-Lite backups` e `mods` na mesma pasta do EXE. Se aparecer um aviso sobre o backup, pare.
+O VML faz backup dos arquivos que substitui. Ao atualizar, mantenha `VML-Lite.state.txt`, `VML-Lite backups`, `HUD Backups`, `Splash Images` e `mods` na mesma pasta do EXE. Se aparecer um aviso sobre o backup, pare.
 
 Para remover um mod, desmarque a opção e clique em **APPLY**. Para remover todos, escolha **Remove everything**.
 

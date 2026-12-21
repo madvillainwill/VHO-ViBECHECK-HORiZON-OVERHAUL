@@ -1,6 +1,6 @@
 # Gauges and feeds
 
-_These tables document an earlier layout. See [current features](../README.md#features) for the latest release._
+_Earlier layout reference. For b318 see [the current car and score layout](hud-layouts.md#car-and-score)._
 
 This page covers the parts of the VIBECHECK HUD that sit around your car and your score:
 

@@ -3,18 +3,20 @@
 원하는 모드를 조합하고 **HUD → Customize HUD**에서 항목을 끌어 옮기거나 크기를 조절하거나 숨길 수 있습니다.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b317">b317 · 릴리스 노트</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b318">b318 · 릴리스 노트</a></sub>
 </p>
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-gen1.png" width="100%" alt="오른쪽 위에 차량과 점수, 미니맵에 다이코쿠 부두가 표시된 HUD 미리보기"></a><br>
-  <sub>HUD 미리보기 · 1세대 지도 텍스처. 새 텍스처도 곧 공개할 예정입니다.</sub>
+  <sub>초기 HUD 미리 보기</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>HUD 자세히 보기 ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">브라우저에서 배치 체험하기 ↗</a></p>
 
 ## 주요 기능
+
+**b318** · 그룹 목록은 왼쪽 위로, 점수는 차량 바로 아래로 옮겼습니다. 비닐 편집기에서 미리 보기도 키웠습니다. **Experimental** 탭에서 업그레이드와 튜닝 메뉴를 써 볼 수 있습니다.
 
 실험 버전인 미니맵을 위해 다이코쿠 주변의 두 부두와 이토 비행장을 사계절에 맞춰 다시 그렸습니다.
 
@@ -22,8 +24,8 @@
 
 ## 빠른 시작
 
-1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip)을 별도 폴더에 풉니다.
-2. EXE 파일을 실행하고 **HUD** 탭에서 **VIBECHECK HUD** 항목을 체크한 뒤 **APPLY** 버튼을 누릅니다.
+1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip)을 별도 폴더에 풉니다.
+2. EXE 파일을 실행하고 제 설정을 쓰거나 원하는 모드를 고르세요. 모든 탭을 확인한 뒤 **Apply**을 누르세요.
 3. VML을 닫고 FH6를 실행하세요.
 4. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 왼쪽 끝까지** 옮깁니다.
 
@@ -33,14 +35,14 @@
 > **Weather Fix**가 켜진 상태에서 포토 모드 날씨를 **Default**로 되돌리면 FH6가 비정상적으로 종료될 수 있습니다.
 
 > [!CAUTION]
-> **보증은 없습니다.** 모드를 사용하면 계정이나 PC가 차단될 수 있습니다. 저는 테스트하고 배우는 과정에서 하드웨어 밴을 직접 겪었고, 이것이 제가 찾은 가장 안전한 방법입니다. 사용에 따른 책임은 본인에게 있습니다.
+> 모드를 사용하면 계정이나 PC가 차단될 수 있습니다. 저도 테스트 도중 하드웨어 차단을 받았습니다. 사용에 따른 책임은 본인에게 있습니다.
 
 <details>
 <summary><b>모드 선택, 업데이트 및 제거</b></summary>
 
 게임에서 아직 테스트하지 않은 항목에는 별표가 붙습니다. 동영상에는 로컬 팩이 필요합니다.
 
-VML은 파일을 교체하기 전에 원본을 백업합니다. 업데이트할 때도 `VML-Lite.state.txt`, `VML-Lite backups`, `mods`를 EXE와 같은 폴더에 두세요. 백업 경고가 표시되면 작업을 중단하세요.
+VML은 파일을 교체하기 전에 원본을 백업합니다. 업데이트할 때도 `VML-Lite.state.txt`, `VML-Lite backups`, `HUD Backups`, `Splash Images`, `mods`를 EXE와 같은 폴더에 두세요. 백업 경고가 표시되면 작업을 중단하세요.
 
 모드 선택을 해제하고 **APPLY**를 누르면 원래대로 돌아갑니다. 모든 모드를 제거하려면 **Remove everything**을 선택하세요.
 

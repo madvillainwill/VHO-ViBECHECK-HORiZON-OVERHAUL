@@ -14,7 +14,15 @@ The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#cu
 
 The car in the top right uses your own livery. In **Customize HUD**, choose **Behind car** for the skill name, points, multiplier and total under the car, or **Left feed** for the other side.
 
-The b317 score is smaller than the one in the preview and sits at an angle below the car.
+In b318 the banked score takes the place of the live chain under the front fender. The year sits just above the make.
+
+## Keep a drift and a race layout
+
+Open **Customize HUD**. Use **Save as…** to name a preset and **Load** to bring it back. Choose **Save layout**, then **Apply** with FH6 closed.
+
+For layer order and text options, enable **HUD Lab** under **Experimental**.
+
+When you edit an installed HUD, the loader saves a snapshot. Use **Restore HUD** to pick one from `HUD Backups`. Check the preview before applying.
 
 ## Minimap
 

@@ -3,18 +3,20 @@
 自由组合我制作的模组。在 **HUD → Customize HUD** 中，你可以拖动各项、更改大小或隐藏不需要的内容。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b317">b317 · 更新说明</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b318">b318 · 更新说明</a></sub>
 </p>
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-gen1.png" width="100%" alt="HUD 预览，右上角显示车辆和分数，小地图展示大黑码头"></a><br>
-  <sub>HUD 预览 · 第一代地图纹理。新版纹理即将推出。</sub>
+  <sub>初版 HUD 预览</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>查看 HUD 交互指南 ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">在浏览器中体验布局编辑器 ↗</a></p>
 
 ## 主要功能
+
+**b318** · 我把车队名单移到了左上角，分数放在车身正下方，还放大了贴纸编辑器里的预览图。可以在实验功能选项卡中试用新的升级和调校菜单。
 
 我为实验版小地图重绘了大黑附近的两处码头和伊东机场，每个地点都有四季版本。
 
@@ -22,8 +24,8 @@
 
 ## 快速上手
 
-1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip)解压到单独的文件夹中。
-2. 运行 EXE 文件，在 **HUD** 选项卡中勾选 **VIBECHECK HUD**，点击 **APPLY**。
+1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip)解压到单独的文件夹中。
+2. 启动 EXE，使用我的预设或自行选择模组。检查所有选项卡后，点击“应用”。
 3. 关闭 VML，然后启动 FH6。
 4. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最左侧**。
 
@@ -33,14 +35,14 @@
 > 启用 **Weather Fix** 后，在拍照模式下将天气调回 **Default** 可能会导致 FH6 崩溃。
 
 > [!CAUTION]
-> **不作任何保证。** 使用 MOD 可能导致账号或电脑被封禁。我在测试和摸索过程中亲身经历过硬件封禁,这是我找到的最安全的方式。使用风险自负。
+> 使用模组可能导致账号或设备被封禁。我在测试时也遇到过硬件封禁。请自行承担风险。
 
 <details>
 <summary><b>模组选择、更新与移除</b></summary>
 
 星号表示该选项尚未在游戏内测试。视频需要本地资源包。
 
-VML 会先备份原文件再进行替换。更新时，请将 `VML-Lite.state.txt`、`VML-Lite backups` 和 `mods` 保留在 EXE 所在的文件夹中。若出现备份警告，请停止操作。
+VML 会先备份原文件再进行替换。更新时，请将 `VML-Lite.state.txt`、`VML-Lite backups`, `HUD Backups`, `Splash Images` 和 `mods` 保留在 EXE 所在的文件夹中。若出现备份警告，请停止操作。
 
 取消勾选模组并点击 **APPLY** 即可还原。要移除所有模组，请选择 **Remove everything**。
 

@@ -1,6 +1,6 @@
 # Feuille de route de VML Lite
 
-Je règle l’espacement entre la voiture et le score et je teste la visibilité des chaussées à Ito en hiver.
+Je teste les longues chaînes de prouesses et la navigation à la manette dans l’éditeur de vinyles. Je garde les ombres fixes des quais. J’aimerais donner le même relief à la piste d’Ito.
 
 Je prévois de dessiner d’autres zones et de mieux distinguer les voies surélevées. J’envisage aussi des couleurs personnalisables pour le HUD. Aucune date n’est fixée.
 

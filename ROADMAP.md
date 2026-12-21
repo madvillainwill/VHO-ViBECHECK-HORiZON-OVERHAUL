@@ -1,15 +1,14 @@
 # What I’m working on for VML Lite
 
-## In progress
+## On my next drive
 
-- **Skill feed** — I’m adjusting the gap under the car so long skill names and big scores stay readable.
-- **Map detail** — The dockyards and Ito use my Gen 1 textures. For the next pass I’m testing different pavement surfaces and stronger color at Ito, especially in winter. The goal is to tell the runway, service roads and grass apart as the map turns.
+- **Skill chains** — Check long names and six-digit scores under the fender.
+- **Garage** — Check controller focus and paging in the larger vinyl galleries.
+- **Ito Airfield** — The round tanks and raised roads at the docks stand out even in winter. I want that same depth at the runway. I’m keeping the fixed shadows.
 
-## Planned
+## Further out
 
-- **More landmarks** — Extend the illustrations beyond the two dockyards and Ito. I want to make overpasses easier to read when the GPS route goes underneath.
-
-I’d also like to try custom HUD colors. There’s no release date for these changes.
+More landmarks, clearer overpasses and a way to pick your own HUD colors.
 
 [← Back to VML Lite](README.md)
 

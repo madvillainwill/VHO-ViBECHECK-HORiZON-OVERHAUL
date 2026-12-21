@@ -1,15 +1,10 @@
-# Tools
+# FH6 file tools
 
-A selection of the Python tools behind the loader: the ones that deal with the game's own file formats and stand on
-their own. None of them need anything from the game's developers; every format here was worked out from the stock
-files.
+I use these Python scripts to inspect the game archives, check my edits and preview map textures. You can run VML Lite without them.
 
-**Needs:** Python 3.10+. `numpy` for the texture tools, `scipy` for `menu_music_swap.py`, `ffmpeg` on the PATH for
-previews. Run them with `python -I tools/<name>.py`.
-
-**Finding the game:** tools that read stock files use `game_finder.py`. Set `FH6_GAME_PATH` to the folder that holds
-`forzahorizon6.exe` (or the install folder above it); without it the tool searches Xbox app libraries and Steam folders
-on every drive.
+- Use Python 3.10 or newer. Run a script with `python -I tools/<name>.py`.
+- Install `numpy` for textures and `scipy` for `menu_music_swap.py`. Audio previews use `ffmpeg` on your PATH.
+- To select an install, set `FH6_GAME_PATH` to the folder containing `forzahorizon6.exe` or its parent. Otherwise `game_finder.py` checks Xbox and Steam libraries.
 
 ## Game archives
 

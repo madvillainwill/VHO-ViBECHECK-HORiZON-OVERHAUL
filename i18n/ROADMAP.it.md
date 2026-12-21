@@ -1,6 +1,6 @@
 # Piani di sviluppo di VML Lite
 
-Sto regolando lo spazio tra l’auto e il punteggio e verificando quanto si distinguono le superfici asfaltate di Ito in inverno.
+Sto provando le catene di abilità più lunghe e i comandi del controller nell’editor di vinili. Mantengo le ombre fisse sulle banchine. Vorrei dare lo stesso senso di profondità alla pista di Ito.
 
 Ho in programma di disegnare altre zone e rendere più chiari i cavalcavia. Sto valutando anche colori personalizzabili per l’HUD. Non ci sono ancora date.
 

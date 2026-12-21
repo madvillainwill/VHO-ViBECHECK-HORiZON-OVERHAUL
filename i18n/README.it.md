@@ -3,18 +3,20 @@
 Combina le mie mod come preferisci. In **HUD → Customize HUD** puoi trascinare, ridimensionare o nascondere gli elementi.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip"><img src="https://img.shields.io/badge/SCARICA-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b317">b317 · Note di rilascio</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip"><img src="https://img.shields.io/badge/SCARICA-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b318">b318 · Note di rilascio</a></sub>
 </p>
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-gen1.png" width="100%" alt="Anteprima dell’HUD con auto e punteggio in alto a destra e i moli di Daikoku sulla minimappa"></a><br>
-  <sub>Anteprima dell’HUD · Texture della mappa di prima generazione. Nuove texture in arrivo.</sub>
+  <sub>Anteprima della prima versione dell’HUD</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Esplora l’HUD ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">Prova la demo nel browser ↗</a></p>
 
 ## Funzioni
+
+**b318** · Il convoglio è in alto a sinistra e il punteggio appare subito sotto l’auto. Ho ingrandito le anteprime nell’editor di vinili. I menu per i potenziamenti e la messa a punto sono in **Experimental**.
 
 Per la minimappa sperimentale ho ridisegnato le due zone portuali di Daikoku e il campo di volo di Ito in tutte e quattro le stagioni.
 
@@ -22,8 +24,8 @@ In alto a destra compare la tua auto con la sua livrea. Nel mio layout, punti, m
 
 ## Guida rapida
 
-1. Chiudi FH6 ed estrai il file [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b317/VML-Lite-3.0-alpha-b317.zip) in una cartella dedicata.
-2. Avvia il file EXE. Nella scheda **HUD**, seleziona **VIBECHECK HUD** e premi **APPLY**.
+1. Chiudi FH6 ed estrai il file [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b318/VML-Lite-3.0-alpha-b318.zip) in una cartella dedicata.
+2. Avvia il file EXE. Scegli le mie impostazioni o seleziona le singole mod. Controlla tutte le schede e premi **Apply**.
 3. Chiudi VML e avvia FH6.
 4. Imposta la **scala dell’HUD al 66%** e sposta **entrambi i cursori delle aree sicure tutto a sinistra**.
 
@@ -33,14 +35,14 @@ Non vedi gli strumenti o il radar? Attiva il tachimetro e il radar di drift in F
 > Con **Weather Fix** attivo, riportare il meteo della modalità foto su **Default** può causare la chiusura improvvisa di FH6.
 
 > [!CAUTION]
-> **Nessuna garanzia.** Il modding può portare al ban di un account o di un PC. Ho subito un ban hardware mentre testavo e imparavo, e questo è il modo più sicuro che ho trovato. Usalo a tuo rischio.
+> Le mod possono causare il ban del tuo account o del PC. Durante i test ho ricevuto un ban hardware. Usale a tuo rischio.
 
 <details>
 <summary><b>Mod, aggiornamenti e rimozione</b></summary>
 
 Un asterisco indica le opzioni ancora da provare in gioco. I video richiedono pacchetti locali.
 
-VML crea una copia di sicurezza dei file che sostituisce. Quando aggiorni, tieni `VML-Lite.state.txt`, `VML-Lite backups` e `mods` nella stessa cartella del file EXE. Se compare un avviso relativo al backup, fermati.
+VML crea una copia di sicurezza dei file che sostituisce. Quando aggiorni, tieni `VML-Lite.state.txt`, `VML-Lite backups`, `HUD Backups`, `Splash Images` e `mods` nella stessa cartella del file EXE. Se compare un avviso relativo al backup, fermati.
 
 Per rimuovere una mod, togli la spunta e premi **APPLY**. Per rimuoverle tutte, scegli **Remove everything**.
 

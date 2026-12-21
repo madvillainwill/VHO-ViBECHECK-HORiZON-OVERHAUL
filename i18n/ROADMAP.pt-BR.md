@@ -1,6 +1,6 @@
 # Planos para o VML Lite
 
-Estou ajustando o espaço entre o carro e a pontuação e testando a visibilidade do asfalto em Ito no inverno.
+Estou testando sequências longas de habilidades e o uso do controle no editor de vinis. Vou manter as sombras fixas nas docas. Quero dar a mesma sensação de profundidade à pista de Ito.
 
 Também pretendo desenhar outras áreas e destacar melhor os viadutos. Estou considerando cores personalizáveis para o HUD. Ainda não há datas definidas.
 

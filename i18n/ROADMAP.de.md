@@ -1,6 +1,6 @@
 # Roadmap für VML Lite
 
-Derzeit passe ich den Abstand zwischen Auto und Punktestand an und teste, wie gut die Fahrbahnen in Ito im Winter zu erkennen sind.
+Ich teste lange Skill-Ketten und die Steuerung im Folieneditor. Die festen Schatten an den Docks bleiben. Die Landebahn in Ito soll genauso plastisch wirken.
 
 Weitere Orte auf der Karte und deutlichere Überführungen sind geplant. Für eigene HUD-Farben gibt es bisher nur eine Idee. Termine stehen noch nicht fest.
 

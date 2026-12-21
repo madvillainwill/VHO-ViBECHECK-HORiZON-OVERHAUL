@@ -4,9 +4,9 @@
 Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero code injection.</b></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b326.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b324">b324 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b326">b326 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@ Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero
   <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Gen 1 preview · The current layout puts the convoy at the top left</sub>
 </p>
 
-**Pick your pause layout** · [Side tabs (b323)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b323.zip) or [Bottom L (b324)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip). Download one and turn on **Experimental → Left Stack**. [Quick start](#quick-start) · [Files](#files)
+**Pick your pause layout** · [Side tabs (b325)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b325.zip) or [Bottom L (b326)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b326.zip). Download one and turn on **Experimental → Left Stack**. [Quick start](#quick-start) · [Files](#files)
 
 <details>
 <summary><b>HUD key · 9 controls</b></summary>
@@ -22,13 +22,13 @@ Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero
 | On screen | What it does |
 | --- | --- |
 | [**1 · Compass**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-1) | Check your heading without opening the map. |
-| [**2 · Convoy**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-2) | See who’s riding with you and how many spots are filled. |
+| [**2 · Convoy**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-2) | Read the time splits to the right of each driver. |
 | [**3 · VIBELINKGPS & FORZALINK**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-3) | Find the GPS status and chat shortcut. |
 | [**4 · Gen 1 minimap**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-4) | Follow the route past the tanks and ramps at Daikoku. |
 | [**5 · Drift radar**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-5) | See cars beside you when you’re running tandems. |
 | [**6 · Gauges**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-6) | Read speed, gear and revs in one dial. |
 | [**7 · Name tags**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-7) | Pick out the driver you’re chasing. |
-| [**8 · Car panel & skill feed**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-8) | See your livery, latest skill, multiplier and score. |
+| [**8 · Car panel & skill feed**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-8) | See your livery, skill chain, drift points and personal best. |
 | [**9 · Rear proximity arc**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-9) | Watch the gap to the car on your bumper. |
 
 </details>
@@ -56,7 +56,7 @@ I drew both dockyards, the roads between them and Ito Airfield for all four seas
 <details>
 <summary>Which pause layout should I pick?</summary>
 
-- **Left Stack** keeps the tiles under your profile. In b323 the short tabs sit beside them. In b324 the tabs and controls run along the bottom. Pick Online to open Horizon Play, Rivals and the other options. Settings and Exit stay at the lower right.
+- **Left Stack** keeps the tiles under your profile. In b325 the short tabs sit beside them. In b326 the tabs and controls run along the bottom. Pick Online to open Horizon Play, Rivals and the other options. Settings and Exit stay at the lower right.
 - **FH4 Style, FH6** keeps the tiles across the top with the regular camera.
 - **FH4 Style, Flyover** uses the same top row with a slow camera orbit where the game supports it.
 
@@ -93,7 +93,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-Each Windows ZIP contains one app. Use `VML-Lite-3.0-alpha-b323.exe` for Side tabs or `VML-Lite-3.0-alpha-b324.exe` for Bottom L. Keep these files when you switch.
+Each Windows ZIP contains one app. Use `VML-Lite-3.0-alpha-b325.exe` for Side tabs or `VML-Lite-3.0-alpha-b326.exe` for Bottom L. Keep these files when you switch.
 
 | Keep beside the app | Why |
 | --- | --- |
@@ -103,7 +103,7 @@ Each Windows ZIP contains one app. Use `VML-Lite-3.0-alpha-b323.exe` for Side ta
 | `Splash Images/` | Keeps imported launch images. Use 1920 × 1080 for the large image and 620 × 300 for the small one. |
 | `mods/` | Holds optional local video packs. |
 
-[Optional backfire timing pack](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Optional-Backfire-b324.zip) · Extract beside the EXE and turn on **Experimental → Backfire Duration**. I’m testing longer flashes. FH6 still decides when they happen.
+[Optional backfire timing pack](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Optional-Backfire-b326.zip) · Extract beside the EXE and turn on **Experimental → Backfire Duration**. I’m testing longer flashes. FH6 still decides when they happen.
 
 Leave `mediapc` in the game folder. If you see a backup warning, stop before applying changes. To go back to stock, choose **Remove everything**.
 

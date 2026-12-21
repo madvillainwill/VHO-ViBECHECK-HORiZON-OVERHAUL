@@ -3,8 +3,8 @@
 Combina mis mods a tu gusto. En **HUD → Customize HUD**, arrastra los elementos, cambia su tamaño u ocúltalos.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip"><img src="https://img.shields.io/badge/DESCARGAR-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b324">b324 · Notas de la versión</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b326.zip"><img src="https://img.shields.io/badge/DESCARGAR-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b326">b326 · Notas de la versión</a></sub>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ Combina mis mods a tu gusto. En **HUD → Customize HUD**, arrastra los elemento
 
 ## Funciones
 
-**Experimental → Left Stack** · [Pestañas laterales (b323)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b323.zip) · [Dos filas abajo (b324)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip)
+**Experimental → Left Stack** · [Pestañas laterales (b325)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b325.zip) · [Dos filas abajo (b326)](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b326.zip)
 
 Para el minimapa experimental he redibujado las dos zonas portuarias de Daikoku y el aeródromo de Ito en las cuatro estaciones.
 
@@ -24,7 +24,7 @@ Arriba a la derecha aparece tu coche con su diseño. Mi diseño coloca los punto
 
 ## Inicio rápido
 
-1. Cierra FH6 y extrae el [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b324/VML-Lite-3.0-alpha-b324.zip) en una carpeta propia.
+1. Cierra FH6 y extrae el [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b326/VML-Lite-3.0-alpha-b326.zip) en una carpeta propia.
 2. Ejecuta el EXE. Elige mi configuración o selecciona los mods que quieras. Revisa todas las pestañas y pulsa **Aplicar**.
 3. Cierra VML y abre FH6.
 4. Ajusta la **escala del HUD al 66 %** y mueve **ambos controles de zona segura hasta el extremo izquierdo**.

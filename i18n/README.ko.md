@@ -3,8 +3,8 @@
 원하는 모드를 조합하고 **HUD → Customize HUD**에서 항목을 끌어 옮기거나 크기를 조절하거나 숨길 수 있습니다.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b319/VML-Lite-3.0-alpha-b319.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b319">b319 · 릴리스 노트</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b320/VML-Lite-3.0-alpha-b320.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b320">b320 · 릴리스 노트</a></sub>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## 주요 기능
 
-**b319** · **Experimental** 탭에서 **Left Stack**을 선택하면 메뉴가 왼쪽에 모여 차량을 가리지 않습니다. 채팅은 미니맵 위에 표시되고 긴 차명은 보닛을 따라 흐릅니다.
+**b320** · **Left Stack**을 켜면 탭과 조작 안내가 타일 왼쪽에 표시됩니다. 일시 정지할 때 화면 가장자리를 어둡게 할 수도 있습니다.
 
 실험 버전인 미니맵을 위해 다이코쿠 주변의 두 부두와 이토 비행장을 사계절에 맞춰 다시 그렸습니다.
 
@@ -24,7 +24,7 @@
 
 ## 빠른 시작
 
-1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b319/VML-Lite-3.0-alpha-b319.zip)을 별도 폴더에 풉니다.
+1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b320/VML-Lite-3.0-alpha-b320.zip)을 별도 폴더에 풉니다.
 2. EXE 파일을 실행하고 제 설정을 쓰거나 원하는 모드를 고르세요. 모든 탭을 확인한 뒤 **Apply**을 누르세요.
 3. VML을 닫고 FH6를 실행하세요.
 4. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 왼쪽 끝까지** 옮깁니다.

@@ -1,6 +1,6 @@
 # Map and navigation
 
-_This page covers an earlier map layout. For b320 see [current minimap options](hud-layouts.md#minimap)._
+_This page covers an earlier map layout. For b321 see [current minimap options](hud-layouts.md#minimap)._
 
 This is the full teardown of the map side of the VIBECHECK HUD. Every file I ship for the minimap, the navi rows, the compass, the car icons, the road colours, the convoy list, the convoy join card and the drift radar is compared here against the stock file it replaces. Nothing is summarised away: every block the diff finds is a row in a table below.
 

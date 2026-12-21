@@ -4,9 +4,9 @@
 Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero code injection.</b></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b320/VML-Lite-3.0-alpha-b320.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b321/VML-Lite-3.0-alpha-b321.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.0%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b320">b320 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.0-alpha-b321">b321 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@ Custom HUD. Hand-drawn maps. Built on in-game assets and file overrides. <b>Zero
   <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Gen 1 preview · The current layout puts the convoy at the top left</sub>
 </p>
 
-**New in b320** · I moved the tabs and controls to the left so you can see more of your car. Try **Experimental → Left Stack**. [Quick start](#quick-start) · [Files](#files)
+**New in b321** · I darkened the car filter headings and fixed the extra Apply prompt when you use the garage menus with the HUD off. [Quick start](#quick-start) · [Files](#files)
 
 <details>
 <summary><b>HUD key · 9 controls</b></summary>
@@ -45,7 +45,7 @@ The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#cu
 
 | Tab | What you can change |
 | --- | --- |
-| **HUD** | Driving gauges, drift radar, convoy list, car card, skill feed and vinyl editor. Pick **Enhanced minimap**, **Miniature** or **No minimap**. |
+| **HUD** | Driving gauges, drift radar, convoy list, car card, skill feed, vinyl editor and dark car filters. Pick **Enhanced minimap**, **Miniature** or **No minimap**. |
 | **Game** | Weather Fix and Quick Wheelspins. |
 | **Cars** | Black interior for the 1997 Toyota Soarer 2.5 GT-T and smoked taillights for the 1999 Toyota Altezza. Each is optional. |
 | **Experimental** | Left Stack, Pause vignette, two FH4-style pause layouts, L-shaped upgrades and tuning, HUD Lab, splash screens, traffic and startup options. |
@@ -93,7 +93,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-The installer ZIP contains one Windows app, `VML-Lite-3.0-alpha-b320.exe`. Keep the files you already have when you update.
+The installer ZIP contains one Windows app, `VML-Lite-3.0-alpha-b321.exe`. Keep the files you already have when you update.
 
 | Keep beside the app | Why |
 | --- | --- |
@@ -103,7 +103,7 @@ The installer ZIP contains one Windows app, `VML-Lite-3.0-alpha-b320.exe`. Keep 
 | `Splash Images/` | Keeps imported launch images. Use 1920 × 1080 for the large image and 620 × 300 for the small one. |
 | `mods/` | Holds optional local video packs. |
 
-[Optional backfire timing pack](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b320/VML-Optional-Backfire-b320.zip) · Extract beside the EXE and turn on **Experimental → Backfire Duration**. I’m testing longer flashes. FH6 still decides when they happen.
+[Optional backfire timing pack](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.0-alpha-b321/VML-Optional-Backfire-b321.zip) · Extract beside the EXE and turn on **Experimental → Backfire Duration**. I’m testing longer flashes. FH6 still decides when they happen.
 
 Leave `mediapc` in the game folder. If you see a backup warning, stop before applying changes. To go back to stock, choose **Remove everything**.
 

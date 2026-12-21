@@ -2,6 +2,10 @@
 
 [Explore the numbered HUD preview](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/) · [Back to VML Lite](../README.md)
 
+## Car filters
+
+**VIBECHECK HUD** gives the car filter dark section headings with light text. It works with every minimap option. If you use just the garage menus, the filter keeps its usual colors.
+
 ## Moving the HUD
 
 Open **HUD → Customize HUD**. Pick a label from the list or grab it on the preview. Drag to move it, use the arrow keys for a smaller adjustment, or scroll over the item to resize it. **Visible** hides or shows the selected item. **Reset item** clears just that adjustment. **Reset this side** restores the selected layout.

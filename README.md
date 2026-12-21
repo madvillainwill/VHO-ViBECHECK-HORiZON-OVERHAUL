@@ -3,9 +3,9 @@
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b9/VML-Lite-3.1-alpha-b9.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b13/VML-Lite-3.1-alpha-b13.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b9">3.1 Alpha, Build 9 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b13">3.1 Alpha, Build 13 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -38,16 +38,17 @@ I keep my skill chain below the car. When I bank it, the score flashes purple an
 
 [![Browser demo of Customize HUD with the skill feed selected, a size slider and a visibility toggle](images/hud/layout-demo.png)](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize)
 
-The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize) uses sample labels. In the loader, go to **HUD → Customize HUD**. Drag to move, scroll to resize, then choose **Save layout**. [Presets and backups](docs/hud-layouts.md)
+The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize) uses sample labels. In the loader, go to **HUD Customizer**. Drag to move, scroll to resize, then choose **Save layout**. [Presets and backups](docs/hud-layouts.md)
 
 ## Mods you can combine
 
 | Tab | What you can change |
 | --- | --- |
 | **HUD** | Driving gauges, drift radar, convoy list, car card, skill feed, vinyl editor and dark car filters. Pick **Enhanced minimap**, **Miniature** or **No minimap**. |
-| **Game** | Weather Fix and Quick Wheelspins. |
 | **Cars** | Black interior for the 1997 Toyota Soarer 2.5 GT-T and smoked taillights for the 1999 Toyota Altezza. Each is optional. |
-| **Experimental** | Three pause layouts, Pause vignette, compact upgrade tabs and tuning, HUD Lab, splash screens, traffic and startup options. |
+| **HUD Customizer** | Arrange, resize or hide HUD elements and save your layout. |
+| **Game** | Weather Fix and Quick Wheelspins. |
+| **Experimental** | Three pause layouts, compact upgrade tabs and tuning, splash screens, traffic and startup options. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
 
 I drew both dockyards, the roads between them and Ito Airfield for all four seasons. The art carries through every zoom level. [What I’m testing next](ROADMAP.md)
@@ -55,11 +56,11 @@ I drew both dockyards, the roads between them and Ito Airfield for all four seas
 <details>
 <summary>Which pause layout should I pick?</summary>
 
-- **Left Stack** keeps the World Map at the bottom left across pause tabs. Compact category buttons sit beside the map. The garage uses the same left-hand layout and the camera stays unchanged.
+- **Tree menu** keeps the World Map at the bottom left across pause tabs. Compact category buttons sit beside the map. The garage uses the same left-hand layout and the camera stays unchanged.
 - **Compact tabs** puts short labels under your profile and keeps the standard camera.
-- **Profile camera** uses the same compact tabs and tries a slow side sweep in supported scenes. Camera movement is experimental.
+- **Tree menu + Flyby** uses the tree layout and tries a slow side sweep in supported scenes. Camera movement is experimental.
 
-Choose one under **Experimental**. Leave all three off for the usual tile layout. **Pause vignette** darkens the edges with any layout. **L / Preview tabs & tuning** gives parts a larger preview and keeps the car visible while tuning.
+Choose one under **Experimental**. Leave all three off for the usual tile layout. The pause vignette applies automatically with any mod. **L / Preview tabs & tuning** gives parts a larger preview and keeps the car visible while tuning.
 
 </details>
 
@@ -92,7 +93,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-For a fresh install, extract the ZIP to a writable folder on this PC. The only file you need is `VML-Lite-3.1-alpha-b9.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The only file you need is `VML-Lite-3.1-alpha-b13.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
 
 **Matching files (external)** means the Toyota files already match VML and this install does not own them. Apply and Remove leave those files in place.
 

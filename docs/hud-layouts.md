@@ -12,7 +12,7 @@ You’re violet on the map. Friends are teal, other convoy members are mint and 
 
 ## Moving the HUD
 
-Open **HUD → Customize HUD**. Pick a label from the list or grab it on the preview. Drag to move it, use the arrow keys for a smaller adjustment, or scroll over the item to resize it. **Visible** hides or shows the selected item. **Reset item** clears just that adjustment. **Reset this side** restores the selected layout.
+Open **HUD Customizer**. Pick a label from the list or grab it on the preview. Drag to move it, use the arrow keys for a smaller adjustment, or scroll over the item to resize it. **Visible** hides or shows the selected item. **Reset item** clears just that adjustment. **Reset this side** restores the selected layout.
 
 Choose **Save layout** and return to the installer. Close FH6 before pressing **APPLY**. Check the result in the car, since the editor only approximates the in-game position.
 
@@ -34,7 +34,7 @@ I made both dials 15% larger and kept the gap between them. The minimap is easie
 
 Open **Customize HUD**. Use **Save as…** to name a preset and **Load** to bring it back. Choose **Save layout**, then **Apply** with FH6 closed.
 
-For layer order and text options, enable **HUD Lab** under **Experimental**.
+Layer order and text options are available in the editor.
 
 When you edit an installed HUD, the loader saves a snapshot. Use **Restore HUD** to pick one from `HUD Backups`. Check the preview before applying.
 

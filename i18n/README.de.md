@@ -3,8 +3,8 @@
 Kombiniere meine Mods nach deinem Geschmack. Unter **HUD Customizer** kannst du Elemente verschieben, vergrößern, verkleinern oder ausblenden.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b13/VML-Lite-3.1-alpha-b13.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b13">3.1 Alpha, Build 13 · Versionshinweise</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b16/VML-Lite-3.1-alpha-b16.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b16">3.1 Alpha, Build 16 · Versionshinweise</a></sub>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ Oben rechts siehst du dein Auto mit deiner Lackierung. In meinem Layout stehen P
 
 ## Schnellstart
 
-1. Schließe FH6 und entpacke die [ZIP-Datei](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b13/VML-Lite-3.1-alpha-b13.zip) in einen eigenen Ordner.
+1. Schließe FH6 und entpacke die [ZIP-Datei](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b16/VML-Lite-3.1-alpha-b16.zip) in einen eigenen Ordner.
 2. Starte die EXE. Wähle meine Einstellungen oder einzelne Mods. Prüfe alle Tabs und klicke auf **Anwenden**.
 3. Schließe VML und starte FH6.
 4. Stelle die **HUD-Skalierung auf 66 %** und schiebe **beide Regler für den Sicherheitsbereich ganz nach links**.

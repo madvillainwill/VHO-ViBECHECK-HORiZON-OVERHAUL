@@ -3,8 +3,8 @@
 自由组合我制作的模组。在 **HUD → HUD Maker** 中，你可以拖动各项、更改大小或隐藏不需要的内容。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build35/VHO-v1.0-beta-build35.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build35 · 更新说明</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build36/VHO-v1.0-beta-build36.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build36 · 更新说明</a></sub>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 **Experimental** · Tree menu · Splash screens
 
-我为实验版小地图重绘了大黑附近的两处码头、伊东机场、Red Road 和箱根，每个地点都有四季版本。Red Road 和箱根是 Build 35 新增的内容，仍待游戏内确认。
+我为实验版小地图重绘了大黑附近的两处码头、伊东机场，以及包括 Red Road 和箱根在内的 18 个漂移区周边的道路，每个地点都有四季版本。大部分道路是 Build 36 新增的内容，仍待游戏内确认。
 
 **[Cars](../README.md#mods-you-can-combine)** · Smoked tails (8) · Dark interiors (6) · Both (14) · Restore cars · Tire Shine (Satin / Gloss / Wet Look) · 1995 Corvette ZR-1 White LCD\*
 
@@ -32,7 +32,7 @@ Build 32 隐藏了 Tree 菜单中多余的 Previous/Next 导航栏。手柄导�
 
 ## 快速上手
 
-1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build35/VHO-v1.0-beta-build35.zip)解压到单独的文件夹中。
+1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build36/VHO-v1.0-beta-build36.zip)解压到单独的文件夹中。
 2. 启动 EXE，使用我的预设或自行选择模组。检查所有选项卡后，点击“应用”。
 3. 关闭 VML，然后启动 FH6。
 4. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最左侧**。

@@ -3,9 +3,9 @@
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build35/VHO-v1.0-beta-build35.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build36/VHO-v1.0-beta-build36.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build35 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build36 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -48,9 +48,10 @@ Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll
 | **Experimental** | Tree menu for pause, garage, upgrades and tuning. Splash screens are separate. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
 
-**New in Build 35**
+**New in Builds 35 and 36**
 
-- Red Road and the Hakone switchbacks are redrawn in all four seasons, with clean dark asphalt, red corners, bridges and dirt tracks. I haven’t driven them with the new map yet.
+- The roads around 18 drift zones are redrawn in all four seasons, from Red Road and Hakone to Mt. Haruna, Thunderbird and Sunflower Fields: clean dark asphalt, red corners, bridges and dirt tracks. I haven’t driven them with the new map yet.
+- Tokyo City Docks keeps the dockyard art it already had, and Inner City Run keeps the game’s own city streets.
 
 **New in Builds 33 and 34**
 
@@ -81,7 +82,7 @@ Select **Experimental → Tree menu** for categories on the left and choices bes
 
 ### Ito Airfield
 
-The enhanced minimap includes Tokyo North Quay, Daikoku, Ito Airfield, Main Festival, Red Road and Hakone across all four seasons. Select **Cell-shade redraw, desaturated** for standard Industrial with clearer class-specific road outlines and improved terrain opacity. **Industrial HD (4K area detail)** adds optional higher-resolution runway and dockyard details. It keeps the original two lower mip levels and is experimental pending live texture-loading and performance checks. The high-contrast map style remains available. The illustrated map comparison below comes from Build 17.
+The enhanced minimap includes Tokyo North Quay, Daikoku, Ito Airfield, Main Festival and the roads around 18 drift zones across all four seasons. Select **Cell-shade redraw, desaturated** for standard Industrial with clearer class-specific road outlines and improved terrain opacity. **Industrial HD (4K area detail)** adds optional higher-resolution runway and dockyard details. It keeps the original two lower mip levels and is experimental pending live texture-loading and performance checks. The high-contrast map style remains available. The illustrated map comparison below comes from Build 17.
 
 ![Ito Airfield runway and hangars with the four seasonal variants below](images/hud/ito-b17.png)
 
@@ -108,7 +109,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build35.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build36.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
 
 **Matching files (external)** means the vehicle files already match VML and this install does not own them. Apply and Remove leave those files in place.
 

@@ -599,3 +599,12 @@ format 0, 524,428 bytes), the HUD draw-order table in 9 (350 = 183 symbolizers),
   lacks are the cross-country lines (through the stadium pitch, straight through forest, dirt trails). So the network
   is the better source for drawing roads; the route traces only add off-road tracks.
 - `media\LegacyNavNodeIndexToIdMappings.xml` maps node index to id (37,879+ entries).
+
+## Where the art puts the roads
+
+The painted roads sit about 1 to 3 pixels (3 to 8 m) away from the road network's own coordinates in the level 3 tiles.
+I measured it at about 3,600 points: across a road, the painted strip is the smooth part between two rough ones, so the
+smoothest offset is where the art has it. The gap changes slowly over the map (about +2 px in x in the northeast, about
++3 px in y in the south), so one smooth curve covers it; half of the points it was fitted to are within 0.4 px of that curve. The
+network is in world coordinates, like the car marker, so that's where a redraw belongs. It has to paint the old road out
+first, or a sliver of it shows beside the new one.

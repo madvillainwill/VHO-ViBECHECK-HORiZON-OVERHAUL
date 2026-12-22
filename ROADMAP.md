@@ -4,7 +4,7 @@
 
 - **Menus** — Confirm the Build 33 Tree menu fix by moving left and right between every category. Check controller navigation, focus and Back behavior, especially when entering and leaving nested menus.
 - **Online HUD** — Check countdowns, inactivity and matchmaking alerts, drift scores, roster clearance, results and podium screens.
-- **Red Road and Hakone** — Check the redrawn roads on the driving map and the pause map in every season.
+- **Drift zone roads** — Check the redrawn roads on the driving map and the pause map in every season.
 - **Industrial HD** — Compare the new optional 4K runway and dockyard detail with the standard map in all four seasons, including the driving and pause-map views.
 
 ## Further out

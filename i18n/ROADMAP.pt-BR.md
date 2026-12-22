@@ -1,8 +1,8 @@
 # Planos para o VHO
 
-Estou testando sequências longas de habilidades e o uso do controle no editor de vinis. Vou manter as sombras fixas nas docas. Quero dar a mesma sensação de profundidade à pista de Ito.
+Na próxima sessão vou testar a navegação e o retorno nos menus pelo controle, os cronômetros e resultados online e o mapa opcional Industrial HD em diferentes estações.
 
-Também pretendo desenhar outras áreas e destacar melhor os viadutos. Estou considerando cores personalizáveis para o HUD. Ainda não há datas definidas.
+Também estou pesquisando um menu de pausa em cascata mais rápido, um minimapa menor, novas áreas do mapa e texturas de vegetação mais nítidas. As mudanças dependem dos testes no FH6. Ainda não há datas.
 
 [← Voltar ao VHO](README.pt-BR.md)
 

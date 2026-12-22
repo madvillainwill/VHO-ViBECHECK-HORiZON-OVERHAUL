@@ -3,8 +3,8 @@
 好きな MOD を組み合わせて、**HUD → HUD Maker** で各項目をドラッグして移動できます。サイズの変更や非表示もできます。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build31/VHO-v1.0-beta-build31.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build31 · リリースノート</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build32 · リリースノート</a></sub>
 </p>
 
 <p align="center">
@@ -24,9 +24,11 @@
 
 **[Cars](../README.md#mods-you-can-combine)** · Smoked tails (8) · Dark interiors (6) · Both (14) · Restore cars · Tire Shine (Satin / Gloss / Wet Look) · 1995 Corvette ZR-1 White LCD\*
 
+**マップ** · Industrial の道路の輪郭と地形の不透明度を調整しました。**Industrial HD (4K area detail)** は伊東の飛行場と二つの港湾エリア向けの試験的なオプションです。標準の Industrial も引き続き選べます。
+
 ## クイックスタート
 
-1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build31/VHO-v1.0-beta-build31.zip)を専用フォルダーに展開します。
+1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip)を専用フォルダーに展開します。
 2. EXE を起動し、私の設定を使うか、好きな MOD を選びます。全タブの選択内容を確認して「適用」を押します。
 3. VML を閉じて FH6 を起動します。
 4. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも左端まで**動かします。

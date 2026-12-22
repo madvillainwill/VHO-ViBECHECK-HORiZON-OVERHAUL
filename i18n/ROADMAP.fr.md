@@ -1,8 +1,8 @@
 # Feuille de route de VHO
 
-Je teste les longues chaînes de prouesses et la navigation à la manette dans l’éditeur de vinyles. Je garde les ombres fixes des quais. J’aimerais donner le même relief à la piste d’Ito.
+Lors de ma prochaine session, je testerai la navigation et le retour dans les menus à la manette, les chronomètres et résultats en ligne, ainsi que la carte Industrial HD selon les saisons.
 
-Je prévois de dessiner d’autres zones et de mieux distinguer les voies surélevées. J’envisage aussi des couleurs personnalisables pour le HUD. Aucune date n’est fixée.
+J'étudie aussi un menu de pause en cascade plus rapide, une mini-carte plus compacte, de nouvelles zones et des textures de végétation plus nettes. Les changements dépendront des essais dans FH6. Aucune date n'est annoncée.
 
 [← Retour à VHO](README.fr.md)
 

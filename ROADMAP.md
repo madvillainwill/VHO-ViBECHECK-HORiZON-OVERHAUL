@@ -2,13 +2,13 @@
 
 ## On my next drive
 
-- **Skill chains** — Check long names and six-digit scores under the fender.
-- **Garage** — Check controller focus and paging in the larger vinyl galleries.
-- **Ito Airfield** — The round tanks and raised roads at the docks stand out even in winter. I want that same depth at the runway. I’m keeping the fixed shadows.
+- **Menus** — Check controller navigation, focus and Back behavior, especially when entering and leaving nested menus.
+- **Online HUD** — Check countdowns, inactivity and matchmaking alerts, drift scores, roster clearance, results and podium screens.
+- **Industrial HD** — Compare the new optional 4K runway and dockyard detail with the standard map in all four seasons, including the driving and pause-map views.
 
 ## Further out
 
-More landmarks, clearer overpasses and a way to pick your own HUD colors.
+I’m researching faster cascading pause-menu navigation, compact minimap options, more landmarks, clearer overpasses and improved foliage textures. FH6 gameplay tests will determine which changes ship. There is no date yet.
 
 [← Back to VHO](README.md)
 

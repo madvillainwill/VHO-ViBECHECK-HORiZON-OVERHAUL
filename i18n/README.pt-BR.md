@@ -3,8 +3,8 @@
 Combine meus mods do seu jeito. Em **HUD → HUD Maker**, arraste os elementos, ajuste o tamanho ou oculte o que não usa.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build31/VHO-v1.0-beta-build31.zip"><img src="https://img.shields.io/badge/BAIXAR-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build31 · Notas da versão</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip"><img src="https://img.shields.io/badge/BAIXAR-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build32 · Notas da versão</a></sub>
 </p>
 
 <p align="center">
@@ -24,9 +24,11 @@ Para o minimapa experimental, redesenhei as duas áreas portuárias de Daikoku e
 
 **[Cars](../README.md#mods-you-can-combine)** · Smoked tails (8) · Dark interiors (6) · Both (14) · Restore cars · Tire Shine (Satin / Gloss / Wet Look) · 1995 Corvette ZR-1 White LCD\*
 
+**Mapa** · Industrial oferece contornos de estrada mais claros e maior opacidade do terreno. **Industrial HD (4K area detail)** é uma opção experimental para o aeródromo de Ito e as duas áreas portuárias. Industrial padrão continua disponível.
+
 ## Início rápido
 
-1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build31/VHO-v1.0-beta-build31.zip) em uma pasta própria.
+1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip) em uma pasta própria.
 2. Execute o EXE. Escolha minha configuração ou selecione os mods que quiser. Confira todas as abas e clique em **Aplicar**.
 3. Feche o VML e abra o FH6.
 4. Defina a **escala do HUD em 66%** e mova **os dois controles da zona segura totalmente para a esquerda**.

@@ -2,7 +2,7 @@
 
 [Explore the numbered HUD preview](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/) · [Back to VHO](../README.md)
 
-Current reference for the VHO beta, Build 31. The browser tour illustrates the earlier Build 17 layout.
+Current reference for the VHO beta, Build 32. The browser tour illustrates the earlier Build 17 layout.
 
 ## Car filters
 
@@ -44,6 +44,8 @@ When you edit an installed HUD, the loader saves a snapshot. Use **Restore HUD**
 
 The HUD offers enhanced terrain, clear, miniature and hidden map modes. The miniature map fits beneath the compass. The compass is 15% shorter than the previous design. The convoy list has room for 12 names. The VIBELINKGPS and FORZALINK rows sit with the map. Online status, timer and disconnect placements are under gameplay review.
 
-Load **Will’s preset** for the illustrated docks and airfield. The preview shows the Daikoku interchange and tanks. I drew the terrain under the route so you can still follow the GPS through the docks.
+In the HUD tab, choose the standard **Cell-shade redraw, desaturated** style for revised Industrial road outlines and terrain opacity. **Industrial HD (4K area detail)** adds a 4096 BC1 top level to five surveyed tiles across four seasons. Its previous 2048 and 1024 levels remain intact. The new top levels add up to 40 MiB if all five tiles in a season are resident. Use either Industrial style with the regular or miniature map, or switch back to the standard style to restore its earlier texture size. Mixed keeps the high-contrast map. Actual in-game HD loading, LOD transitions and performance still need testing.
+
+Load **VHO HUD** for the illustrated docks and airfield. The preview shows the Daikoku interchange and tanks. I drew the terrain under the route so you can still follow the GPS through the docks.
 
 I’m testing larger arrows for other drivers when the map pulls back. Your violet arrow stays the same size.

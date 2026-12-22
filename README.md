@@ -3,9 +3,9 @@
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build31/VHO-v1.0-beta-build31.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build31 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build32 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 
 Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll to resize. Choose **Save layout**, then **Apply** with FH6 closed. [Try the browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize) · [Presets and backups](docs/hud-layouts.md)
 
-![Build 17 HUD Maker with the minimap selected](images/hud/maker-b17.png)
+![Build 32 HUD Maker with the minimap selected](images/hud/maker-b32.png)
 
 ## Mods you can combine
 
@@ -48,6 +48,8 @@ Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll
 | **Experimental** | Tree menu for pause, garage, upgrades and tuning. Splash screens are separate. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
 
+Build 32 hides the redundant Tree-menu pager visuals while keeping the native controls, and updates the Industrial map styles.
+
 In this beta, long Tree-menu labels can wrap, the compass is shorter, online event and results layouts have been revised, and the car name fits a dedicated area with scrolling for exceptionally long text. Installer checks passed. The new appearance changes, online HUD placements and sporadic menu crash still need in-game testing.
 
 **No Traffic** removes traffic and Drivatars in free roam and can affect street races. The pause vignette applies automatically with any mod.
@@ -55,11 +57,11 @@ In this beta, long Tree-menu labels can wrap, the compass is shorter, online eve
 <details>
 <summary>See the installer and car lists</summary>
 
-![Build 17 HUD preset and HUD Maker](images/hud/preset-b17.png)
+![Build 32 HUD tab with the three enhanced minimap styles and HUD Maker](images/hud/preset-b32.png)
 
 Selecting one car group restores the other managed group on Apply. Choose **Restore cars** to remove both groups. Tire Shine and the Corvette LCD have independent controls. Choose Satin, Gloss or Wet Look for sidewalls and uncheck the option to restore the original finish. The optional LCD preserves the existing needle colors. Check brake, indicator and reverse lights while parked. The Corvette LCD is marked with an asterisk because its appearance still needs in-game testing.
 
-![Build 31 Cars tab showing Tire Shine, the white Corvette LCD option and the three vehicle presets](images/hud/cars-b31.png)
+![Build 32 Cars tab showing Tire Shine, the white Corvette LCD option and the three vehicle presets](images/hud/cars-b32.png)
 
 </details>
 
@@ -69,14 +71,14 @@ Select **Experimental → Tree menu** for categories on the left and choices bes
 
 ### Ito Airfield
 
-The enhanced minimap covers both dockyards and Ito Airfield. The refined Industrial map uses muted seasonal grass, brighter runway markings and shaded roofs. The comparison shows the original Industrial design on the left and the shipped version on the right.
+The enhanced minimap includes Tokyo North Quay, Daikoku, Ito Airfield and Main Festival across all four seasons. Select **Cell-shade redraw, desaturated** for standard Industrial with clearer class-specific road outlines and improved terrain opacity. **Industrial HD (4K area detail)** adds optional higher-resolution runway and dockyard details. It keeps the original two lower mip levels and is experimental pending live texture-loading and performance checks. The high-contrast map style remains available. The illustrated map comparison below comes from Build 17.
 
 ![Ito Airfield runway and hangars with the four seasonal variants below](images/hud/ito-b17.png)
 
 ## Quick start
 
 1. Close FH6 and extract the Windows ZIP. If you’re updating, put the new EXE beside the old one. Keep your [install record and backups](#files) together.
-2. Choose **Load Will’s preset** or select individual options from other tabs. Check every tab before you hit **Apply**. Unchecking a mod removes it.
+2. Choose **Load VHO HUD** or select individual options from other tabs. Check every tab before you hit **Apply**. Unchecking a mod removes it.
 3. Start FH6. Set **HUD scale to 66%** and move **both safe zone sliders all the way left**.
 
 <details>
@@ -96,7 +98,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build31.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build32.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
 
 **Matching files (external)** means the vehicle files already match VML and this install does not own them. Apply and Remove leave those files in place.
 

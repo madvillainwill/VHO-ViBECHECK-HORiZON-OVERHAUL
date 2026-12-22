@@ -1,8 +1,8 @@
 # Roadmap für VHO
 
-Ich teste lange Skill-Ketten und die Steuerung im Folieneditor. Die festen Schatten an den Docks bleiben. Die Landebahn in Ito soll genauso plastisch wirken.
+Auf meiner nächsten Fahrt prüfe ich die Controller-Navigation und das Zurückkehren in Menüs, die Online-Timer und Ergebnisanzeigen sowie die optionale Industrial-HD-Karte bei verschiedenen Jahreszeiten.
 
-Weitere Orte auf der Karte und deutlichere Überführungen sind geplant. Für eigene HUD-Farben gibt es bisher nur eine Idee. Termine stehen noch nicht fest.
+Ich untersuche außerdem ein schnelleres, kaskadierendes Pausenmenü, eine kleinere Minikarte, zusätzliche Kartenbereiche und schärfere Vegetationstexturen. Die endgültigen Änderungen hängen von den Tests in FH6 ab. Es gibt noch keine Termine.
 
 [← Zurück zu VHO](README.de.md)
 

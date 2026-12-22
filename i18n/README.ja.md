@@ -3,8 +3,8 @@
 好きな MOD を組み合わせて、**HUD → HUD Maker** で各項目をドラッグして移動できます。サイズの変更や非表示もできます。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build34/VHO-v1.0-beta-build34.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build34 · リリースノート</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build35/VHO-v1.0-beta-build35.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build35 · リリースノート</a></sub>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 **Experimental** · Tree menu · Splash screens
 
-試験導入中のミニマップでは、大黒周辺の港湾エリア2か所と伊東飛行場を四季に合わせて描き直しました。
+試験導入中のミニマップでは、大黒周辺の港湾エリア2か所、伊東飛行場、Red Road、箱根を四季に合わせて描き直しました。Red Road と箱根は Build 35 で追加したもので、ゲーム内での確認はこれからです。
 
 **[Cars](../README.md#mods-you-can-combine)** · Smoked tails (8) · Dark interiors (6) · Both (14) · Restore cars · Tire Shine (Satin / Gloss / Wet Look) · 1995 Corvette ZR-1 White LCD\*
 
@@ -32,7 +32,7 @@ Build 32 では Tree メニューの余分な Previous/Next バーを非表示�
 
 ## クイックスタート
 
-1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build34/VHO-v1.0-beta-build34.zip)を専用フォルダーに展開します。
+1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build35/VHO-v1.0-beta-build35.zip)を専用フォルダーに展開します。
 2. EXE を起動し、私の設定を使うか、好きな MOD を選びます。全タブの選択内容を確認して「適用」を押します。
 3. VML を閉じて FH6 を起動します。
 4. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも左端まで**動かします。

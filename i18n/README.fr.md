@@ -3,8 +3,8 @@
 Choisis les mods qui te plaisent. Dans **HUD → HUD Maker**, tu peux déplacer les éléments à la souris, les redimensionner ou les masquer.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build34/VHO-v1.0-beta-build34.zip"><img src="https://img.shields.io/badge/T%C3%89L%C3%89CHARGER-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build34 · Notes de version</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build35/VHO-v1.0-beta-build35.zip"><img src="https://img.shields.io/badge/T%C3%89L%C3%89CHARGER-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build35 · Notes de version</a></sub>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@ Choisis les mods qui te plaisent. Dans **HUD → HUD Maker**, tu peux déplacer 
 
 **Experimental** · Tree menu · Splash screens
 
-Pour la mini-carte expérimentale, j’ai redessiné les deux zones portuaires de Daikoku et l’aérodrome d’Ito au fil des quatre saisons.
+Pour la mini-carte expérimentale, j’ai redessiné les deux zones portuaires de Daikoku, l’aérodrome d’Ito, Red Road et Hakone au fil des quatre saisons. Red Road et Hakone sont nouveaux dans le Build 35 et restent à tester en jeu.
 
 **[Cars](../README.md#mods-you-can-combine)** · Smoked tails (8) · Dark interiors (6) · Both (14) · Restore cars · Tire Shine (Satin / Gloss / Wet Look) · 1995 Corvette ZR-1 White LCD\*
 
@@ -32,7 +32,7 @@ Build 32 masque la barre Previous/Next redondante du menu Tree. La navigation à
 
 ## Démarrage rapide
 
-1. Fermez FH6 et décompressez le [ZIP](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build34/VHO-v1.0-beta-build34.zip) dans un dossier dédié.
+1. Fermez FH6 et décompressez le [ZIP](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build35/VHO-v1.0-beta-build35.zip) dans un dossier dédié.
 2. Lancez le fichier EXE. Choisissez ma configuration ou vos mods un par un. Vérifiez tous les onglets et cliquez sur **Appliquer**.
 3. Fermez VML et lancez FH6.
 4. Réglez **l’échelle du HUD à 66 %** et déplacez **les deux curseurs de zone sûre tout à gauche**.

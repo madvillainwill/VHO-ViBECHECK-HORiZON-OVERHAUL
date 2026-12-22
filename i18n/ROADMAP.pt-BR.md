@@ -1,10 +1,10 @@
-# Planos para o VML Lite
+# Planos para o VHO
 
 Estou testando sequências longas de habilidades e o uso do controle no editor de vinis. Vou manter as sombras fixas nas docas. Quero dar a mesma sensação de profundidade à pista de Ito.
 
 Também pretendo desenhar outras áreas e destacar melhor os viadutos. Estou considerando cores personalizáveis para o HUD. Ainda não há datas definidas.
 
-[← Voltar ao VML Lite](README.pt-BR.md)
+[← Voltar ao VHO](README.pt-BR.md)
 
 ---
 

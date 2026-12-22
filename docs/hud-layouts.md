@@ -1,6 +1,8 @@
 # Setting up your driving HUD
 
-[Explore the numbered HUD preview](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/) · [Back to VML Lite](../README.md)
+[Explore the numbered HUD preview](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/) · [Back to VHO](../README.md)
+
+Current reference for the VHO beta, Build 31. The browser tour illustrates the earlier Build 17 layout.
 
 ## Car filters
 
@@ -22,7 +24,7 @@ The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#cu
 
 The car in the top right uses your own livery. In **Customize HUD**, choose **Below car** for the skill name, points, multiplier and total under the car.
 
-The car card uses the same thumbnail and lettering on the road and in the custom pause menus. Long names scroll behind the windshield. The name sits closer to the hood and a short trail follows the rear tire while you drive. The live score is silver. When you bank the chain, the total moves up over the fender and flashes purple and teal.
+Make and model have a dedicated text area on the driving car card. Longer names scale within that area, with a scrolling fallback for unusually long model names. The live feed and banked score share the space beneath the thumbnail. Check the fit of long names and six-digit scores in your own layout.
 
 Drift Attack, Drift Zone and Drift Run use the same compact readout. With **Below car** selected, the drift points follow the skill feed. Your best appears below the score when FH6 provides one. Use **Drift score** to adjust the offset or hide the readout.
 
@@ -40,7 +42,7 @@ When you edit an installed HUD, the loader saves a snapshot. Use **Restore HUD**
 
 ## Minimap
 
-Quick chat stacks up from the top edge of the map. The convoy list sits on the left with room for 12 names. Join, matchmaking and disconnect notices sit below that space. The online session reminder sits above the minimap. The small build number beside GPS appears after the connection animation.
+The HUD offers enhanced terrain, clear, miniature and hidden map modes. The miniature map fits beneath the compass. The compass is 15% shorter than the previous design. The convoy list has room for 12 names. The VIBELINKGPS and FORZALINK rows sit with the map. Online status, timer and disconnect placements are under gameplay review.
 
 Load **Will’s preset** for the illustrated docks and airfield. The preview shows the Daikoku interchange and tanks. I drew the terrain under the route so you can still follow the GPS through the docks.
 

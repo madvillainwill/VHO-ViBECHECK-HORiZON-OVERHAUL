@@ -1,10 +1,10 @@
-# Piani di sviluppo di VML Lite
+# Piani di sviluppo di VHO
 
 Sto provando le catene di abilità più lunghe e i comandi del controller nell’editor di vinili. Mantengo le ombre fisse sulle banchine. Vorrei dare lo stesso senso di profondità alla pista di Ito.
 
 Ho in programma di disegnare altre zone e rendere più chiari i cavalcavia. Sto valutando anche colori personalizzabili per l’HUD. Non ci sono ancora date.
 
-[← Torna a VML Lite](README.it.md)
+[← Torna a VHO](README.it.md)
 
 ---
 

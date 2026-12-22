@@ -1,10 +1,10 @@
-# Hoja de ruta de VML Lite
+# Hoja de ruta de VHO
 
 Estoy probando cadenas de habilidades largas y el mando en el editor de vinilos. Voy a mantener las sombras fijas de los muelles. Quiero darle a la pista de Ito esa misma sensación de profundidad.
 
 También quiero dibujar más zonas y distinguir mejor los pasos elevados. Estoy valorando la opción de personalizar los colores del HUD. Aún no hay fechas.
 
-[← Volver a VML Lite](README.es.md)
+[← Volver a VHO](README.es.md)
 
 ---
 

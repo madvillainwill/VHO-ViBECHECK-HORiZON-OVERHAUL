@@ -1,4 +1,4 @@
-# What I’m working on for VML Lite
+# What I’m working on for VHO
 
 ## On my next drive
 
@@ -10,7 +10,7 @@
 
 More landmarks, clearer overpasses and a way to pick your own HUD colors.
 
-[← Back to VML Lite](README.md)
+[← Back to VHO](README.md)
 
 ---
 

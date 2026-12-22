@@ -1,16 +1,16 @@
-<h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
+<h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b17/VML-Lite-3.1-alpha-b17.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build31/VHO-v1.0-beta-build31.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b17">3.1 Alpha, Build 17 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build31 · Release notes</a></sub>
 </p>
 
 <p align="center">
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/hud-b17.png" width="100%" alt="HUD preview with a Toyota Soarer alongside a GReddy Nissan 240SX, the car panel and drift score at the top right and the Daikoku dockyard on the minimap"></a><br>
-  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Illustrated guide to Will’s preset</sub>
+  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Illustrated Build 17 guide to Will’s preset</sub>
 </p>
 
 [Quick start](#quick-start) · [Files to keep when updating](#files)
@@ -43,10 +43,12 @@ Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll
 | Tab | What you can change |
 | --- | --- |
 | **HUD** | Will’s preset includes the enhanced minimap, gauges, radar, convoy list, car card, skill feed, No Traffic, Quiet Boot, Skip Festival Clips and Quick Wheelspins. HUD Maker sits below the preset. |
-| **Cars** | Choose Smoked tails (8 cars), Dark interiors (6 cars) or Both (14 cars). |
-| **Game** | Weather Fix. |
+| **Cars** | Smoked tails (8 cars), Dark interiors (6 cars), Both (14 cars), optional Tire Shine and the optional white center LCD for the 1995 Corvette ZR-1\*. |
+| **Game** | Weather Fix and Quick Wheelspins. |
 | **Experimental** | Tree menu for pause, garage, upgrades and tuning. Splash screens are separate. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
+
+In this beta, long Tree-menu labels can wrap, the compass is shorter, online event and results layouts have been revised, and the car name fits a dedicated area with scrolling for exceptionally long text. Installer checks passed. The new appearance changes, online HUD placements and sporadic menu crash still need in-game testing.
 
 **No Traffic** removes traffic and Drivatars in free roam and can affect street races. The pause vignette applies automatically with any mod.
 
@@ -55,15 +57,15 @@ Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll
 
 ![Build 17 HUD preset and HUD Maker](images/hud/preset-b17.png)
 
-Selecting one car group restores the other managed group on Apply. Choose **Restore cars** to remove both while keeping your other selections. Check brake, indicator and reverse lights while parked.
+Selecting one car group restores the other managed group on Apply. Choose **Restore cars** to remove both groups. Tire Shine and the Corvette LCD have independent controls. Choose Satin, Gloss or Wet Look for sidewalls and uncheck the option to restore the original finish. The optional LCD preserves the existing needle colors. Check brake, indicator and reverse lights while parked. The Corvette LCD is marked with an asterisk because its appearance still needs in-game testing.
 
-![Build 17 Cars tab showing the three presets, supported vehicles and Restore cars](images/hud/cars-b17.png)
+![Build 31 Cars tab showing Tire Shine, the white Corvette LCD option and the three vehicle presets](images/hud/cars-b31.png)
 
 </details>
 
 ### Tree menu
 
-Select **Experimental → Tree menu** for categories on the left and choices beside them. The upgrade parts picker uses a vertical list. The World Map stays at the bottom left across pause tabs. Leave Tree menu off to keep the usual tile layout.
+Select **Experimental → Tree menu** for categories on the left and choices beside them. The upgrade parts picker uses a vertical list. The World Map remains available from the pause menu. Leave Tree menu off to keep the usual tile layout.
 
 ### Ito Airfield
 
@@ -94,7 +96,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-For a fresh install, extract the ZIP to a writable folder on this PC. The only file you need is `VML-Lite-3.1-alpha-b17.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build31.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
 
 **Matching files (external)** means the vehicle files already match VML and this install does not own them. Apply and Remove leave those files in place.
 

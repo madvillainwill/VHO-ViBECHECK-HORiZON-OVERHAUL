@@ -1,10 +1,10 @@
-# Feuille de route de VML Lite
+# Feuille de route de VHO
 
 Je teste les longues chaînes de prouesses et la navigation à la manette dans l’éditeur de vinyles. Je garde les ombres fixes des quais. J’aimerais donner le même relief à la piste d’Ito.
 
 Je prévois de dessiner d’autres zones et de mieux distinguer les voies surélevées. J’envisage aussi des couleurs personnalisables pour le HUD. Aucune date n’est fixée.
 
-[← Retour à VML Lite](README.fr.md)
+[← Retour à VHO](README.fr.md)
 
 ---
 

@@ -1,10 +1,10 @@
-# Roadmap für VML Lite
+# Roadmap für VHO
 
 Ich teste lange Skill-Ketten und die Steuerung im Folieneditor. Die festen Schatten an den Docks bleiben. Die Landebahn in Ito soll genauso plastisch wirken.
 
 Weitere Orte auf der Karte und deutlichere Überführungen sind geplant. Für eigene HUD-Farben gibt es bisher nur eine Idee. Termine stehen noch nicht fest.
 
-[← Zurück zu VML Lite](README.de.md)
+[← Zurück zu VHO](README.de.md)
 
 ---
 

@@ -26,6 +26,8 @@ Pour la mini-carte expérimentale, j’ai redessiné les deux zones portuaires d
 
 **Carte** · Industrial renforce les contours des routes et l’opacité du terrain. **Industrial HD (4K area detail)** est une option expérimentale pour l’aérodrome d’Ito et les deux zones portuaires. Industrial standard reste disponible.
 
+Build 32 masque la barre Previous/Next redondante du menu Tree. La navigation à la manette, le compte à rebours de course et la position des notifications de matchmaking et de déconnexion doivent encore être testés en jeu.
+
 ## Démarrage rapide
 
 1. Fermez FH6 et décompressez le [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip) dans un dossier dédié.

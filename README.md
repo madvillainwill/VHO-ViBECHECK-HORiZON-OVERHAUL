@@ -50,7 +50,7 @@ Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll
 
 Build 32 hides the redundant Tree-menu pager visuals while keeping the native controls, and updates the Industrial map styles.
 
-In this beta, long Tree-menu labels can wrap, the compass is shorter, online event and results layouts have been revised, and the car name fits a dedicated area with scrolling for exceptionally long text. Installer checks passed. The new appearance changes, online HUD placements and sporadic menu crash still need in-game testing.
+In this beta, long Tree-menu labels can wrap, the compass is shorter, online event and results layouts have been revised, and the car name fits a dedicated area with scrolling for exceptionally long text. Installer checks passed. The new appearance changes, race countdown, matchmaking and disconnect placement, controller navigation and sporadic menu crash still need in-game testing.
 
 **No Traffic** removes traffic and Drivatars in free roam and can affect street races. The pause vignette applies automatically with any mod.
 

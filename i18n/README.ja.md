@@ -26,6 +26,8 @@
 
 **マップ** · Industrial の道路の輪郭と地形の不透明度を調整しました。**Industrial HD (4K area detail)** は伊東の飛行場と二つの港湾エリア向けの試験的なオプションです。標準の Industrial も引き続き選べます。
 
+Build 32 では Tree メニューの余分な Previous/Next バーを非表示にしました。コントローラー操作、レースのカウントダウン、マッチメイキングと切断通知の位置は引き続き実際のゲームで確認する必要があります。
+
 ## クイックスタート
 
 1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip)を専用フォルダーに展開します。

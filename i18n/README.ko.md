@@ -26,6 +26,8 @@
 
 **지도** · Industrial은 도로 윤곽을 더 선명하게 하고 지형의 불투명도를 높였습니다. **Industrial HD (4K area detail)** 는 이토 비행장과 두 항만 지역을 위한 선택형 실험 옵션입니다. 기존 Industrial도 계속 사용할 수 있습니다.
 
+Build 32에서는 Tree 메뉴의 중복된 Previous/Next 표시를 숨겼습니다. 컨트롤러 탐색, 레이스 카운트다운, 매치메이킹 및 연결 끊김 알림 위치에는 추가 게임 내 테스트가 필요합니다.
+
 ## 빠른 시작
 
 1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip)을 별도 폴더에 풉니다.

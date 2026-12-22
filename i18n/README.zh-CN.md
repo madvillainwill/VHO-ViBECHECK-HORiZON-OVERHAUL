@@ -26,6 +26,8 @@
 
 **地图** · Industrial 改进了道路轮廓并提高地形不透明度。**Industrial HD (4K area detail)** 是面向伊东机场及两个港区的可选实验功能。标准 Industrial 地图仍可使用。
 
+Build 32 隐藏了 Tree 菜单中多余的 Previous/Next 导航栏。手柄导航、比赛倒计时，以及匹配和断开连接提示的位置仍需实机测试。
+
 ## 快速上手
 
 1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip)解压到单独的文件夹中。

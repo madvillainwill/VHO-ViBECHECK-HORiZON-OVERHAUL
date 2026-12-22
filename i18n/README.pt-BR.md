@@ -26,6 +26,8 @@ Para o minimapa experimental, redesenhei as duas áreas portuárias de Daikoku e
 
 **Mapa** · Industrial oferece contornos de estrada mais claros e maior opacidade do terreno. **Industrial HD (4K area detail)** é uma opção experimental para o aeródromo de Ito e as duas áreas portuárias. Industrial padrão continua disponível.
 
+O Build 32 oculta a barra Previous/Next redundante do menu Tree. A navegação pelo controle, a contagem regressiva de corrida e a posição dos avisos de matchmaking e desconexão ainda precisam de testes no jogo.
+
 ## Início rápido
 
 1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip) em uma pasta própria.

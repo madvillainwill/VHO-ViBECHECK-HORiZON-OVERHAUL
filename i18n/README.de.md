@@ -26,6 +26,8 @@ Für die experimentelle Minikarte habe ich beide Hafengebiete bei Daikoku und de
 
 **Karte** · Industrial bietet klarere Straßenkonturen und eine etwas kräftigere Geländeansicht. **Industrial HD (4K area detail)** ist eine optionale Testversion für den Flugplatz Ito und beide Hafengebiete. Die bisherige Auflösung bleibt als Standard verfügbar.
 
+Build 32 blendet die überflüssige Previous/Next-Leiste des Tree-Menüs aus. Controller-Navigation, Renn-Countdown sowie Matchmaking- und Verbindungsabbruchmeldungen brauchen noch Tests im Spiel.
+
 ## Schnellstart
 
 1. Schließe FH6 und entpacke die [ZIP-Datei](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip) in einen eigenen Ordner.

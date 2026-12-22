@@ -1,8 +1,8 @@
 # Setting up your driving HUD
 
-[Explore the numbered HUD preview](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/) · [Back to VHO](../README.md)
+[Explore the numbered HUD preview](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/) · [Back to VHO](../README.md)
 
-Current reference for the VHO beta, Build 32. The browser tour illustrates the earlier Build 17 layout.
+Current reference for the VHO beta, Build 33. The browser tour illustrates the earlier Build 17 layout.
 
 ## Car filters
 
@@ -18,7 +18,7 @@ Open **HUD → HUD Maker**. Pick a label from the list or grab it on the preview
 
 Choose **Save layout** and return to the installer. Close FH6 before pressing **APPLY**. Check the result in the car, since the editor only approximates the in-game position.
 
-The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize) uses six sample labels. It can’t write to your game or save a VML preset.
+The [browser demo](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize) uses six sample labels. It can’t write to your game or save a VML preset.
 
 ## Car and score
 

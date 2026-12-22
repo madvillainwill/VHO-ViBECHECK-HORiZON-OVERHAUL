@@ -2,7 +2,7 @@
 
 ## On my next drive
 
-- **Menus** — Check controller navigation, focus and Back behavior, especially when entering and leaving nested menus.
+- **Menus** — Confirm the Build 33 Tree menu fix by moving left and right between every category. Check controller navigation, focus and Back behavior, especially when entering and leaving nested menus.
 - **Online HUD** — Check countdowns, inactivity and matchmaking alerts, drift scores, roster clearance, results and podium screens.
 - **Industrial HD** — Compare the new optional 4K runway and dockyard detail with the standard map in all four seasons, including the driving and pause-map views.
 

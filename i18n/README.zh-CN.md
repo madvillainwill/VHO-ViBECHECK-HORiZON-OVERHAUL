@@ -3,16 +3,16 @@
 自由组合我制作的模组。在 **HUD → HUD Maker** 中，你可以拖动各项、更改大小或隐藏不需要的内容。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build32 · 更新说明</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build33/VHO-v1.0-beta-build33.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build33 · 更新说明</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-b17.png" width="100%" alt="HUD 预览，右上角显示车辆和分数，小地图展示大黑码头"></a><br>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b17.png" width="100%" alt="HUD 预览，右上角显示车辆和分数，小地图展示大黑码头"></a><br>
   <sub>ViBECHECK HUD · 3.1 Alpha, Build 17</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>查看 HUD 交互指南 ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">在浏览器中体验布局编辑器 ↗</a></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>查看 HUD 交互指南 ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">在浏览器中体验布局编辑器 ↗</a></p>
 
 ## 主要功能
 
@@ -26,11 +26,13 @@
 
 **地图** · Industrial 改进了道路轮廓并提高地形不透明度。**Industrial HD (4K area detail)** 是面向伊东机场及两个港区的可选实验功能。标准 Industrial 地图仍可使用。
 
+Build 33 统一了 Tree 菜单所有类别的网格行数，修正了切换类别时崩溃的可能原因，仍待游戏内确认。修复或更新游戏后，现在也可以正常移除和重新应用模组；VHO 还会在 `%LOCALAPPDATA%\VML-Lite` 保存安装记录和原始文件的第二份副本。
+
 Build 32 隐藏了 Tree 菜单中多余的 Previous/Next 导航栏。手柄导航、比赛倒计时，以及匹配和断开连接提示的位置仍需实机测试。
 
 ## 快速上手
 
-1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip)解压到单独的文件夹中。
+1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build33/VHO-v1.0-beta-build33.zip)解压到单独的文件夹中。
 2. 启动 EXE，使用我的预设或自行选择模组。检查所有选项卡后，点击“应用”。
 3. 关闭 VML，然后启动 FH6。
 4. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最左侧**。
@@ -50,7 +52,7 @@ Build 32 隐藏了 Tree 菜单中多余的 Previous/Next 导航栏。手柄导�
 
 VML 会先备份原文件再进行替换。更新时，请将 `VML-Lite.state.txt`、`VML-Lite backups`, `HUD Backups`, `Splash Images` 和 `mods` 保留在 EXE 所在的文件夹中。若出现备份警告，请停止操作。
 
-取消勾选模组并点击 **APPLY** 即可还原。要移除所有模组，请选择 **Remove everything**。
+取消勾选模组并点击 **APPLY** 即可还原。要移除所有模组，请选择 **Tools → Remove installed mods**。
 
 </details>
 

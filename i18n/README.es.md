@@ -3,16 +3,16 @@
 Combina mis mods a tu gusto. En **HUD → HUD Maker**, arrastra los elementos, cambia su tamaño u ocúltalos.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip"><img src="https://img.shields.io/badge/DESCARGAR-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build32 · Notas de la versión</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build33/VHO-v1.0-beta-build33.zip"><img src="https://img.shields.io/badge/DESCARGAR-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build33 · Notas de la versión</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-b17.png" width="100%" alt="Vista previa del HUD con el coche y la puntuación arriba a la derecha y los muelles de Daikoku en el minimapa"></a><br>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b17.png" width="100%" alt="Vista previa del HUD con el coche y la puntuación arriba a la derecha y los muelles de Daikoku en el minimapa"></a><br>
   <sub>ViBECHECK HUD · 3.1 Alpha, Build 17</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explora el HUD ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">Prueba el editor en el navegador ↗</a></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>Explora el HUD ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">Prueba el editor en el navegador ↗</a></p>
 
 ## Funciones
 
@@ -26,11 +26,13 @@ Para el minimapa experimental he redibujado las dos zonas portuarias de Daikoku 
 
 **Mapa** · Industrial ofrece bordes de carretera más claros y mayor opacidad del terreno. **Industrial HD (4K area detail)** es una opción experimental para el aeródromo de Ito y los dos puertos. Industrial estándar sigue disponible.
 
+Build 33 iguala la cuadrícula de todas las categorías del menú Tree. Eso corrige la causa más probable de un cierre al cambiar de categoría, aún sin confirmar en el juego. Quitar y volver a aplicar también funciona después de reparar o actualizar el juego, y VHO guarda una segunda copia del registro y de los originales en `%LOCALAPPDATA%\VML-Lite`.
+
 Build 32 oculta la barra Previous/Next redundante del menú Tree. La navegación con mando, la cuenta atrás de carrera y la posición de los avisos de matchmaking y desconexión aún requieren pruebas dentro del juego.
 
 ## Inicio rápido
 
-1. Cierra FH6 y extrae el [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip) en una carpeta propia.
+1. Cierra FH6 y extrae el [ZIP](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build33/VHO-v1.0-beta-build33.zip) en una carpeta propia.
 2. Ejecuta el EXE. Elige mi configuración o selecciona los mods que quieras. Revisa todas las pestañas y pulsa **Aplicar**.
 3. Cierra VML y abre FH6.
 4. Ajusta la **escala del HUD al 66 %** y mueve **ambos controles de zona segura hasta el extremo izquierdo**.
@@ -50,7 +52,7 @@ El asterisco marca las opciones pendientes de prueba en el juego. Los vídeos ne
 
 VML hace una copia de seguridad de los archivos que sustituye. Al actualizar, conserva `VML-Lite.state.txt`, `VML-Lite backups`, `HUD Backups`, `Splash Images` y `mods` en la misma carpeta que el EXE. Si aparece un aviso sobre las copias de seguridad, detente.
 
-Para quitar un mod, desmárcalo y pulsa **APPLY**. Para quitarlos todos, elige **Remove everything**.
+Para quitar un mod, desmárcalo y pulsa **APPLY**. Para quitarlos todos, elige **Tools → Remove installed mods**.
 
 </details>
 

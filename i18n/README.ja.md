@@ -3,16 +3,16 @@
 好きな MOD を組み合わせて、**HUD → HUD Maker** で各項目をドラッグして移動できます。サイズの変更や非表示もできます。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/latest">v1.0 (beta) build32 · リリースノート</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build33/VHO-v1.0-beta-build33.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build33 · リリースノート</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-b17.png" width="100%" alt="右上に車両とスコア、ミニマップに大黒ふ頭を表示したHUDのプレビュー"></a><br>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b17.png" width="100%" alt="右上に車両とスコア、ミニマップに大黒ふ頭を表示したHUDのプレビュー"></a><br>
   <sub>ViBECHECK HUD · 3.1 Alpha, Build 17</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>HUD の各部を見る ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">ブラウザーで配置を試す ↗</a></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>HUD の各部を見る ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">ブラウザーで配置を試す ↗</a></p>
 
 ## 主な機能
 
@@ -26,11 +26,13 @@
 
 **マップ** · Industrial の道路の輪郭と地形の不透明度を調整しました。**Industrial HD (4K area detail)** は伊東の飛行場と二つの港湾エリア向けの試験的なオプションです。標準の Industrial も引き続き選べます。
 
+Build 33 では Tree メニューの全カテゴリーのグリッドを同じ行数にそろえました。カテゴリー切り替え時のクラッシュの原因と考えられる部分の修正で、ゲーム内での確認はこれからです。ゲームの修復や更新の後でも削除と再適用ができるようになり、導入記録と元ファイルの予備を `%LOCALAPPDATA%\VML-Lite` に保存します。
+
 Build 32 では Tree メニューの余分な Previous/Next バーを非表示にしました。コントローラー操作、レースのカウントダウン、マッチメイキングと切断通知の位置は引き続き実際のゲームで確認する必要があります。
 
 ## クイックスタート
 
-1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v1.0-beta-build32/VHO-v1.0-beta-build32.zip)を専用フォルダーに展開します。
+1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build33/VHO-v1.0-beta-build33.zip)を専用フォルダーに展開します。
 2. EXE を起動し、私の設定を使うか、好きな MOD を選びます。全タブの選択内容を確認して「適用」を押します。
 3. VML を閉じて FH6 を起動します。
 4. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも左端まで**動かします。
@@ -50,7 +52,7 @@ Build 32 では Tree メニューの余分な Previous/Next バーを非表示�
 
 VML はファイルを置き換える前にバックアップを作成します。更新時も `VML-Lite.state.txt`、`VML-Lite backups`, `HUD Backups`, `Splash Images`、`mods` は EXE と同じフォルダーに残してください。バックアップの警告が出たら作業を中止してください。
 
-Mod のチェックを外して **APPLY** を押すと元に戻せます。すべて削除するには **Remove everything** を選びます。
+Mod のチェックを外して **APPLY** を押すと元に戻せます。すべて削除するには **Tools → Remove installed mods** を選びます。
 
 </details>
 

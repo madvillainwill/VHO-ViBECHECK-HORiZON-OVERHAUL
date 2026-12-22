@@ -3,8 +3,8 @@
 Combine meus mods do seu jeito. Em **HUD → HUD Maker**, arraste os elementos, ajuste o tamanho ou oculte o que não usa.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build33/VHO-v1.0-beta-build33.zip"><img src="https://img.shields.io/badge/BAIXAR-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build33 · Notas da versão</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build34/VHO-v1.0-beta-build34.zip"><img src="https://img.shields.io/badge/BAIXAR-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build34 · Notas da versão</a></sub>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ O Build 32 oculta a barra Previous/Next redundante do menu Tree. A navegação p
 
 ## Início rápido
 
-1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build33/VHO-v1.0-beta-build33.zip) em uma pasta própria.
+1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build34/VHO-v1.0-beta-build34.zip) em uma pasta própria.
 2. Execute o EXE. Escolha minha configuração ou selecione os mods que quiser. Confira todas as abas e clique em **Aplicar**.
 3. Feche o VML e abra o FH6.
 4. Defina a **escala do HUD em 66%** e mova **os dois controles da zona segura totalmente para a esquerda**.

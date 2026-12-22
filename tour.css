@@ -44,7 +44,7 @@ button { padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; 
   border: 1px solid #736592; border-radius: 9px; overflow: hidden;
   background: #100e1afc; box-shadow: 0 8px 48px #060511a8; pointer-events: none;
 }
-#crop { background: #15121b url(assets/hud-gen1.png?v=240sx) no-repeat; margin: 0 auto }
+#crop { background: #15121b url(assets/hud-b17.png?v=b17) no-repeat; margin: 0 auto }
 #zoom strong { display: block; text-align: center; border-top: 1px solid var(--edge); color: var(--mint); padding: 6px 8px 7px; font-size: 16px }
 ol { padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,1fr); column-gap: 3.2%; counter-reset: parts }
 li { counter-increment: parts; border-top: 1px solid var(--edge); position: relative; padding: 9px 0 9px 34px }

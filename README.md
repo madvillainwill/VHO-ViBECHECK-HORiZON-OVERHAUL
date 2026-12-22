@@ -3,14 +3,14 @@
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b16/VML-Lite-3.1-alpha-b16.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b17/VML-Lite-3.1-alpha-b17.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b16">3.1 Alpha, Build 16 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b17">3.1 Alpha, Build 17 · Release notes</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/hud-gen1.png" width="100%" alt="HUD preview with a Toyota Soarer alongside a GReddy Nissan 240SX, the car panel and drift score at the top right and the Daikoku dockyard on the minimap"></a><br>
-  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Gen 1 preview · The current layout puts the convoy at the top left</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="images/hud/hud-b17.png" width="100%" alt="HUD preview with a Toyota Soarer alongside a GReddy Nissan 240SX, the car panel and drift score at the top right and the Daikoku dockyard on the minimap"></a><br>
+  <sub><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/">Explore the nine HUD callouts ↗</a> · Illustrated guide to Will’s preset</sub>
 </p>
 
 [Quick start](#quick-start) · [Files to keep when updating](#files)
@@ -23,7 +23,7 @@
 | [**1 · Compass**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-1) | Check your heading without opening the map. |
 | [**2 · Convoy**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-2) | Read the time splits to the right of each driver. |
 | [**3 · VIBELINKGPS & FORZALINK**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-3) | Find the GPS status and chat shortcut. |
-| [**4 · Gen 1 minimap**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-4) | Follow the route past the tanks and ramps at Daikoku. |
+| [**4 · Enhanced minimap**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-4) | Follow the route past the tanks and ramps at Daikoku. |
 | [**5 · Drift radar**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-5) | See cars beside you when you’re running tandems. |
 | [**6 · Gauges**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-6) | Read speed, gear and revs in one dial. |
 | [**7 · Name tags**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#hud-7) | Pick out the driver you’re chasing. |
@@ -32,54 +32,55 @@
 
 </details>
 
-## Customize HUD
+## HUD Maker
 
-I keep my skill chain below the car. When I bank it, the score flashes purple and teal over the car. You can put yours wherever you like.
+Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll to resize. Choose **Save layout**, then **Apply** with FH6 closed. [Try the browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize) · [Presets and backups](docs/hud-layouts.md)
 
-[![Browser demo of Customize HUD with the skill feed selected, a size slider and a visibility toggle](images/hud/layout-demo.png)](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize)
-
-The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize) uses sample labels. In the loader, go to **HUD Customizer**. Drag to move, scroll to resize, then choose **Save layout**. [Presets and backups](docs/hud-layouts.md)
+![Build 17 HUD Maker with the minimap selected](images/hud/maker-b17.png)
 
 ## Mods you can combine
 
 | Tab | What you can change |
 | --- | --- |
-| **HUD** | Driving gauges, drift radar, convoy list, car card, skill feed, vinyl editor and dark car filters. Pick **Enhanced minimap**, **Miniature** or **No minimap**. |
-| **Cars** | Black interior for the 1997 Toyota Soarer 2.5 GT-T and smoked taillights for the 1999 Toyota Altezza. Each is optional. |
-| **HUD Customizer** | Arrange, resize or hide HUD elements and save your layout. |
-| **Game** | Weather Fix and Quick Wheelspins. |
-| **Experimental** | Three pause layouts, compact upgrade tabs and tuning, splash screens, traffic and startup options. |
+| **HUD** | Will’s preset includes the enhanced minimap, gauges, radar, convoy list, car card, skill feed, No Traffic, Quiet Boot, Skip Festival Clips and Quick Wheelspins. HUD Maker sits below the preset. |
+| **Cars** | Choose Smoked tails (8 cars), Dark interiors (6 cars) or Both (14 cars). |
+| **Game** | Weather Fix. |
+| **Experimental** | Tree menu for pause, garage, upgrades and tuning. Splash screens are separate. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
 
-I drew both dockyards, the roads between them and Ito Airfield for all four seasons. The art carries through every zoom level. [What I’m testing next](ROADMAP.md)
+**No Traffic** removes traffic and Drivatars in free roam and can affect street races. The pause vignette applies automatically with any mod.
 
 <details>
-<summary>Which pause layout should I pick?</summary>
+<summary>See the installer and car lists</summary>
 
-- **Tree menu** keeps the World Map at the bottom left across pause tabs. Compact category buttons sit beside the map. The garage uses the same left-hand layout and the camera stays unchanged.
-- **Compact tabs** puts short labels under your profile and keeps the standard camera.
-- **Tree menu + Flyby** uses the tree layout and tries a slow side sweep in supported scenes. Camera movement is experimental.
+![Build 17 HUD preset and HUD Maker](images/hud/preset-b17.png)
 
-Choose one under **Experimental**. Leave all three off for the usual tile layout. The pause vignette applies automatically with any mod. **L / Preview tabs & tuning** gives parts a larger preview and keeps the car visible while tuning.
+Selecting one car group restores the other managed group on Apply. Choose **Restore cars** to remove both while keeping your other selections. Check brake, indicator and reverse lights while parked.
+
+![Build 17 Cars tab showing the three presets, supported vehicles and Restore cars](images/hud/cars-b17.png)
 
 </details>
 
-## A closer look at the docks
+### Tree menu
 
-I had four warehouses on the map where the silos should be. On the right you can see the fix in b303, right down to the pipes between the tanks.
+Select **Experimental → Tree menu** for categories on the left and choices beside them. The upgrade parts picker uses a vertical list. The World Map stays at the bottom left across pause tabs. Leave Tree menu off to keep the usual tile layout.
 
-![North quay map detail, with four rectangular roofs on the left and four round silos connected by pipes on the right](images/hud/north-quay-b303.png)
+### Ito Airfield
+
+The enhanced minimap covers both dockyards and Ito Airfield. The refined Industrial map uses muted seasonal grass, brighter runway markings and shaded roofs. The comparison shows the original Industrial design on the left and the shipped version on the right.
+
+![Ito Airfield runway and hangars with the four seasonal variants below](images/hud/ito-b17.png)
 
 ## Quick start
 
 1. Close FH6 and extract the Windows ZIP. If you’re updating, put the new EXE beside the old one. Keep your [install record and backups](#files) together.
-2. Click **Use Will’s setup** or pick your own mods. Check every tab before you hit **Apply**. Unchecking a mod removes it.
+2. Choose **Load Will’s preset** or select individual options from other tabs. Check every tab before you hit **Apply**. Unchecking a mod removes it.
 3. Start FH6. Set **HUD scale to 66%** and move **both safe zone sliders all the way left**.
 
 <details>
 <summary>What’s in my setup?</summary>
 
-My HUD, enhanced minimap, Weather Fix, No Traffic, Quick Wheelspins, Quiet Boot, Skip Festival Clips and Splash Screens. Pick the Toyota mods and garage menus separately.
+The HUD includes the enhanced minimap, No Traffic, Quick Wheelspins, Quiet Boot and Skip Festival Clips. Choose Weather Fix, car presets, Tree menu and splash screens separately.
 
 </details>
 
@@ -93,9 +94,9 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-For a fresh install, extract the ZIP to a writable folder on this PC. The only file you need is `VML-Lite-3.1-alpha-b16.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The only file you need is `VML-Lite-3.1-alpha-b17.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
 
-**Matching files (external)** means the Toyota files already match VML and this install does not own them. Apply and Remove leave those files in place.
+**Matching files (external)** means the vehicle files already match VML and this install does not own them. Apply and Remove leave those files in place.
 
 If a file is read-only, check its permissions before trying again. Keep your original backups until you have removed the mods.
 

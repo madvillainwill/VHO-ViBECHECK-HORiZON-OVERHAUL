@@ -1,30 +1,32 @@
 <h2 align="center">自定义《极限竞速：地平线 6》的 HUD · ViBECHECK Mod Loader Lite</h2>
 
-自由组合我制作的模组。在 **HUD Customizer** 中，你可以拖动各项、更改大小或隐藏不需要的内容。
+自由组合我制作的模组。在 **HUD → HUD Maker** 中，你可以拖动各项、更改大小或隐藏不需要的内容。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b16/VML-Lite-3.1-alpha-b16.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b16">3.1 Alpha, Build 16 · 更新说明</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b17/VML-Lite-3.1-alpha-b17.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b17">3.1 Alpha, Build 17 · 更新说明</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-gen1.png" width="100%" alt="HUD 预览，右上角显示车辆和分数，小地图展示大黑码头"></a><br>
-  <sub>初版 HUD 预览</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-b17.png" width="100%" alt="HUD 预览，右上角显示车辆和分数，小地图展示大黑码头"></a><br>
+  <sub>ViBECHECK HUD · 3.1 Alpha, Build 17</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>查看 HUD 交互指南 ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">在浏览器中体验布局编辑器 ↗</a></p>
 
 ## 主要功能
 
-**Experimental** · Compact tabs · Tree menu · Tree menu + Flyby
+**HUD** · Will’s preset · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+
+**Experimental** · Tree menu · Splash screens
 
 我为实验版小地图重绘了大黑附近的两处码头和伊东机场，每个地点都有四季版本。
 
-右上角会显示你的爱车和涂装。在我的布局中，得分、倍率和经验值显示在车的下方。在 **CARS** 中，你可以分别启用 Soarer 的黑色内饰和 Altezza 的熏黑尾灯。
+**[Cars](../README.md#mods-you-can-combine)** · Smoked tails (8) · Dark interiors (6) · Both (14) · Restore cars
 
 ## 快速上手
 
-1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b16/VML-Lite-3.1-alpha-b16.zip)解压到单独的文件夹中。
+1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b17/VML-Lite-3.1-alpha-b17.zip)解压到单独的文件夹中。
 2. 启动 EXE，使用我的预设或自行选择模组。检查所有选项卡后，点击“应用”。
 3. 关闭 VML，然后启动 FH6。
 4. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最左侧**。

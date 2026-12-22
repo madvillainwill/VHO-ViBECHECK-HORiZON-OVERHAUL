@@ -4,7 +4,7 @@
 
 ## Car filters
 
-**VIBECHECK HUD** gives the car filter dark section headings with light text. It works with every minimap option. If you use just the garage menus, the filter keeps its usual colors.
+**VIBECHECK HUD** gives the car filter dark section headings with light text. If you use just the garage menus, the filter keeps its usual colors.
 
 ## Compass
 
@@ -12,7 +12,7 @@ You’re violet on the map. Friends are teal, other convoy members are mint and 
 
 ## Moving the HUD
 
-Open **HUD Customizer**. Pick a label from the list or grab it on the preview. Drag to move it, use the arrow keys for a smaller adjustment, or scroll over the item to resize it. **Visible** hides or shows the selected item. **Reset item** clears just that adjustment. **Reset this side** restores the selected layout.
+Open **HUD → HUD Maker**. Pick a label from the list or grab it on the preview. Drag to move it, use the arrow keys for a smaller adjustment, or scroll over the item to resize it. **Visible** hides or shows the selected item. **Reset item** clears just that adjustment. **Reset this side** restores the selected layout.
 
 Choose **Save layout** and return to the installer. Close FH6 before pressing **APPLY**. Check the result in the car, since the editor only approximates the in-game position.
 
@@ -20,7 +20,7 @@ The [browser demo](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#cu
 
 ## Car and score
 
-The car in the top right uses your own livery. In **Customize HUD**, choose **Below car** for the skill name, points, multiplier and total under the car, or **Left feed** for the other side.
+The car in the top right uses your own livery. In **Customize HUD**, choose **Below car** for the skill name, points, multiplier and total under the car.
 
 The car card uses the same thumbnail and lettering on the road and in the custom pause menus. Long names scroll behind the windshield. The name sits closer to the hood and a short trail follows the rear tire while you drive. The live score is silver. When you bank the chain, the total moves up over the fender and flashes purple and teal.
 
@@ -42,8 +42,6 @@ When you edit an installed HUD, the loader saves a snapshot. Use **Restore HUD**
 
 Quick chat stacks up from the top edge of the map. The convoy list sits on the left with room for 12 names. Join, matchmaking and disconnect notices sit below that space. The online session reminder sits above the minimap. The small build number beside GPS appears after the connection animation.
 
-Choose **Enhanced minimap** for the illustrated docks and airfield. The preview shows the Daikoku interchange and tanks. I drew the terrain under the route so you can still follow the GPS through the docks.
+Load **Will’s preset** for the illustrated docks and airfield. The preview shows the Daikoku interchange and tanks. I drew the terrain under the route so you can still follow the GPS through the docks.
 
 I’m testing larger arrows for other drivers when the map pulls back. Your violet arrow stays the same size.
-
-**Miniature** puts a smaller map under the compass. **No minimap** hides the map and keeps the compass.

@@ -1,30 +1,32 @@
 <h2 align="center">Seu HUD no Forza Horizon 6 · ViBECHECK Mod Loader Lite</h2>
 
-Combine meus mods do seu jeito. Em **HUD Customizer**, arraste os elementos, ajuste o tamanho ou oculte o que não usa.
+Combine meus mods do seu jeito. Em **HUD → HUD Maker**, arraste os elementos, ajuste o tamanho ou oculte o que não usa.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b16/VML-Lite-3.1-alpha-b16.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b16">3.1 Alpha, Build 16 · Notas da versão</a></sub>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b17/VML-Lite-3.1-alpha-b17.zip"><img src="https://img.shields.io/badge/BAIXAR-VML%20LITE%203.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/tag/v3.1-alpha-b17">3.1 Alpha, Build 17 · Notas da versão</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-gen1.png" width="100%" alt="Prévia do HUD com o carro e a pontuação no canto superior direito e as docas de Daikoku no minimapa"></a><br>
-  <sub>Prévia da primeira versão do HUD</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/hud-b17.png" width="100%" alt="Prévia do HUD com o carro e a pontuação no canto superior direito e as docas de Daikoku no minimapa"></a><br>
+  <sub>ViBECHECK HUD · 3.1 Alpha, Build 17</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Explore o HUD ↗</b></a> · <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#customize">Teste o editor no navegador ↗</a></p>
 
 ## Recursos
 
-**Experimental** · Compact tabs · Tree menu · Tree menu + Flyby
+**HUD** · Will’s preset · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+
+**Experimental** · Tree menu · Splash screens
 
 Para o minimapa experimental, redesenhei as duas áreas portuárias de Daikoku e o aeródromo de Ito nas quatro estações.
 
-Seu carro aparece no canto superior direito com a pintura que você escolheu. No meu layout, os pontos, o multiplicador e o XP aparecem abaixo do carro. Em **CARS**, você pode escolher separadamente o interior preto do Soarer e as lanternas traseiras fumê do Altezza.
+**[Cars](../README.md#mods-you-can-combine)** · Smoked tails (8) · Dark interiors (6) · Both (14) · Restore cars
 
 ## Início rápido
 
-1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b16/VML-Lite-3.1-alpha-b16.zip) em uma pasta própria.
+1. Feche o FH6 e extraia o [ZIP](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v3.1-alpha-b17/VML-Lite-3.1-alpha-b17.zip) em uma pasta própria.
 2. Execute o EXE. Escolha minha configuração ou selecione os mods que quiser. Confira todas as abas e clique em **Aplicar**.
 3. Feche o VML e abra o FH6.
 4. Defina a **escala do HUD em 66%** e mova **os dois controles da zona segura totalmente para a esquerda**.

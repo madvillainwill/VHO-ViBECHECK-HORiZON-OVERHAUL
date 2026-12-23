@@ -3,9 +3,9 @@
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build37/VHO-v1.0-beta-build37.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build38/VHO-v1.0-beta-build38.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build37 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build38 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -48,6 +48,14 @@ Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll
 | **Experimental** | Tree menu for pause, garage, upgrades and tuning. Splash screens are separate. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
 
+**New in Build 38**
+
+- Bigger car card, skill feed, convoy list, GPS and FORZALINK rows, distance number and car arrows. The car card gets wind streaks at speed and a night look with headlights on.
+- Tree menu: options open when you pick a category and close when you pick it again. Left and right move between the two columns, names stay on one line, and Settings and the Creative Hub pages open on the left too.
+- The map fades out softly toward the top right, and the pause map is the same size as the driving map.
+- Purple scroll bars, plain arrows, and the milestone banner sits in the corner of the world map.
+- I haven’t played this one yet. If a menu misbehaves, turn **Tree menu** off under **Experimental** and select **Apply**.
+
 **New in Build 37**
 
 - Start screen: the menu is a small tree under your welcome line, and the club site sits below the button hints. ViBunny replaces the small loading spinner.
@@ -69,7 +77,7 @@ Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll
 - If a game update changes a car, VHO skips that car and installs everything else.
 - VHO keeps a second copy of your install record and original files, and opens in one window at a time.
 
-In this beta, long Tree-menu labels can wrap, the compass is shorter, online event and results layouts have been revised, and the car name fits a dedicated area with scrolling for exceptionally long text. Installer checks passed. The new appearance changes, race countdown, matchmaking and disconnect placement, controller navigation and sporadic menu crash still need in-game testing.
+In this beta, Tree-menu labels stay on one line, the compass is shorter on 16:9 screens, online event and results layouts have been revised, and the car name fits a dedicated area with scrolling for exceptionally long text. Installer checks passed. The new appearance changes, race countdown, matchmaking and disconnect placement, controller navigation and sporadic menu crash still need in-game testing.
 
 **No Traffic** removes traffic and Drivatars in free roam and can affect street races. The pause vignette applies automatically with any mod.
 
@@ -117,7 +125,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build37.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build38.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
 
 **Matching files (external)** means the vehicle files already match VML and this install does not own them. Apply and Remove leave those files in place.
 

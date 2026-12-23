@@ -284,7 +284,7 @@ Both pack copies of this file are identical.
 |---|---|---|---|---|
 | 1 | Chevron colours | - | Hidden (alpha 0), teal 38, 224, 196, mint 110, 231, 183, white 255, 255, 255 | The player palette |
 | 2 | Chevron tint switch | - | White by default; teal for friends; mint for convoy mates (in convoy or convoy race) who are not friends | One rule picks every player's colour |
-| 3 | Chevron sizes | - | Mine 16.8, others 12.6; friends and convoy mates use 16.8 | Friends and convoy are as big as you, everyone else 25% smaller |
+| 3 | Chevron sizes | - | 17 for everyone since Build 38 | Every car arrow is the same size, about a third bigger than in Build 37 |
 | 4 | Link skill star | 255, 255, 255, 255 | 255, 255, 255, 0 | The link skill star no longer draws over players |
 | 5 | Your car's map icon size | `all_sunrise_dynamic_size_4x4` | 0.01 | The map's own arrow for you vanishes; the HUD draws yours (section 1, rows 73 to 75) |
 | 6 | Your car's map icon colours | None | Both hidden | Belt and braces for row 5 |
@@ -386,7 +386,7 @@ Why one flat fill: map icons draw small with no mip levels. A shaded two-tone ve
 | 22 | Compact drift radar under the car | - | 186 x 186 grid with chevrons for every radar car (yours #8A4DFF on #FF15100B, others #F1F4F2 on #12181E) | Ships collapsed (both its setter and trigger say Collapsed); the rear arc replaced it |
 | 23 | Rear arc | - | 1092 x 654 bottom-centre, 17 up from the edge, masked to the bottom 38% (clear at 61.87%, #A0 at 78.07%, solid at 97.86%); for each nearby player, eight copies of a two-tone arc (#99FFFFFF and #FFFFFFFF) shown through a soft 480 x 300 window at that car's position; only with the RightBottom radar setting | A wide white arc along the bottom of the screen lights up in the direction of cars behind you. Closer cars fall inside more of the eight bands, so they light brighter |
 | 24 | Creation info | In the default list | Moved to left, bottom `561.654545,0,0,10` and collapsed | Hidden |
-| 25 | Convoy list | Default spot | Holder at scale 1.1 from the bottom-left; left, bottom `7.950,0,0,655.798306`; scale 0.92; nudge 3.867194, -3.774231 | The convoy list sits above the map, lined up with the navi boxes |
+| 25 | Convoy list | Default spot | Holder at scale 1.1 from the bottom-left; left, bottom `9.29752,0,0,717.235924`; scale 1.242; grows upward | Since Build 38 the convoy list is a third bigger and sits right above the map, lined up with the navi boxes |
 | 26 | Major notification | Default spot | Right, top `0,200,30,0`, scale 0.75 | Smaller, in the right column |
 | 27 | Minor notification | In a later block | Moved here, right, top `0,120,30,0`, scale 0.75 | Smaller, in the right column |
 | 28 | Announcement | Default spot | Right, top `0,40,30,0`, scale 0.75 | Smaller, top of the right column |

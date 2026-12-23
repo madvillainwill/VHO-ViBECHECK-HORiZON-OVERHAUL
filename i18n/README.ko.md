@@ -8,15 +8,15 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b17.png" width="100%" alt="오른쪽 위에 차량과 점수, 미니맵에 다이코쿠 부두가 표시된 HUD 미리보기"></a><br>
-  <sub>ViBECHECK HUD · 3.1 Alpha, Build 17</sub>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b38.jpg" width="100%" alt="게임 스크린샷 위에 표시한 HUD 미리보기"></a><br>
+  <sub>VHO 1.0 Beta, Build 38 · 미리보기</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>HUD 자세히 보기 ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">브라우저에서 배치 체험하기 ↗</a></p>
 
 ## 주요 기능
 
-**HUD** · Will’s preset · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+**HUD** · VHO 권장 설정 · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
 
 **Experimental** · Tree menu · Splash screens
 
@@ -33,7 +33,7 @@ Build 32에서는 Tree 메뉴의 중복된 Previous/Next 표시를 숨겼습니�
 ## 빠른 시작
 
 1. FH6를 종료하고 [ZIP 파일](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build38/VHO-v1.0-beta-build38.zip)을 별도 폴더에 풉니다.
-2. EXE 파일을 실행하고 제 설정을 쓰거나 원하는 모드를 고르세요. 모든 탭을 확인한 뒤 **Apply**을 누르세요.
+2. EXE 파일을 실행하고 VHO 권장 설정을 쓰거나 원하는 모드를 고르세요. 모든 탭을 확인한 뒤 **Apply**을 누르세요.
 3. VML을 닫고 FH6를 실행하세요.
 4. **HUD 크기를 66%로 설정**하고 **안전 영역 슬라이더 두 개를 모두 왼쪽 끝까지** 옮깁니다.
 

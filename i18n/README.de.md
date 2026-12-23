@@ -8,15 +8,15 @@ Kombiniere meine Mods nach deinem Geschmack. Unter **HUD → HUD Maker** kannst 
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b17.png" width="100%" alt="HUD-Vorschau mit Fahrzeug und Punkten oben rechts und den Docks von Daikoku auf der Minikarte"></a><br>
-  <sub>ViBECHECK HUD · 3.1 Alpha, Build 17</sub>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b38.jpg" width="100%" alt="HUD-Vorschau über einem Screenshot aus dem Spiel"></a><br>
+  <sub>VHO 1.0 Beta, Build 38 · Vorschau</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>HUD erkunden ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">HUD im Browser ausprobieren ↗</a></p>
 
 ## Funktionen
 
-**HUD** · Will’s preset · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+**HUD** · Empfohlenes VHO-Setup · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
 
 **Experimental** · Tree menu · Splash screens
 
@@ -33,7 +33,7 @@ Build 32 blendet die überflüssige Previous/Next-Leiste des Tree-Menüs aus. Co
 ## Schnellstart
 
 1. Schließe FH6 und entpacke die [ZIP-Datei](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build38/VHO-v1.0-beta-build38.zip) in einen eigenen Ordner.
-2. Starte die EXE. Wähle meine Einstellungen oder einzelne Mods. Prüfe alle Tabs und klicke auf **Anwenden**.
+2. Starte die EXE. Wähle das empfohlene VHO-Setup oder einzelne Mods. Prüfe alle Tabs und klicke auf **Anwenden**.
 3. Schließe VML und starte FH6.
 4. Stelle die **HUD-Skalierung auf 66 %** und schiebe **beide Regler für den Sicherheitsbereich ganz nach links**.
 

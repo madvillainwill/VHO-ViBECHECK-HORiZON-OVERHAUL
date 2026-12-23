@@ -8,15 +8,15 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b17.png" width="100%" alt="HUD 预览，右上角显示车辆和分数，小地图展示大黑码头"></a><br>
-  <sub>ViBECHECK HUD · 3.1 Alpha, Build 17</sub>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b38.jpg" width="100%" alt="叠加在游戏截图上的 HUD 预览"></a><br>
+  <sub>VHO 1.0 Beta, Build 38 · 预览</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>查看 HUD 交互指南 ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">在浏览器中体验布局编辑器 ↗</a></p>
 
 ## 主要功能
 
-**HUD** · Will’s preset · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+**HUD** · VHO 推荐设置 · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
 
 **Experimental** · Tree menu · Splash screens
 
@@ -33,7 +33,7 @@ Build 32 隐藏了 Tree 菜单中多余的 Previous/Next 导航栏。手柄导�
 ## 快速上手
 
 1. 关闭 FH6，将 [ZIP 压缩包](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build38/VHO-v1.0-beta-build38.zip)解压到单独的文件夹中。
-2. 启动 EXE，使用我的预设或自行选择模组。检查所有选项卡后，点击“应用”。
+2. 启动 EXE，使用 VHO 推荐设置或自行选择模组。检查所有选项卡后，点击“应用”。
 3. 关闭 VML，然后启动 FH6。
 4. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最左侧**。
 

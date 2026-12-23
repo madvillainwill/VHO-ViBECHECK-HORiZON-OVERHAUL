@@ -2,7 +2,7 @@
 
 [Explore the numbered HUD preview](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/) · [Back to VHO](../README.md)
 
-Current reference for the VHO beta, Build 38. The browser tour illustrates the earlier Build 17 layout.
+Current reference for the VHO beta, Build 38. The browser tour shows a Build 38 preview.
 
 ## Car filters
 

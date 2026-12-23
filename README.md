@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-b17.png" width="100%" alt="HUD preview with a Toyota Soarer alongside a GReddy Nissan 240SX, the car panel and drift score at the top right and the Daikoku dockyard on the minimap"></a><br>
-  <sub><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore the nine HUD callouts ↗</a> · Illustrated Build 17 guide to Will’s preset</sub>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-b38.jpg" width="100%" alt="Driving HUD over a game screenshot: convoy list and minimap on the left, compass at the top, car card and skill feed at the top right, radar and speedometer at the bottom right"></a><br>
+  <sub><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore the HUD callouts ↗</a> · Build 38 preview of the recommended VHO setup, drawn over a real game screenshot</sub>
 </p>
 
-[Quick start](#quick-start) · [Files to keep when updating](#files)
+[Quick start](#quick-start) · [Changelog](CHANGELOG.md) · [Files to keep when updating](#files)
 
 <details>
 <summary><b>HUD key · 9 controls</b></summary>
@@ -26,9 +26,9 @@
 | [**4 · Enhanced minimap**](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#hud-4) | Follow the route past the tanks and ramps at Daikoku. |
 | [**5 · Drift radar**](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#hud-5) | See cars beside you when you’re running tandems. |
 | [**6 · Gauges**](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#hud-6) | Read speed, gear and revs in one dial. |
-| [**7 · Name tags**](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#hud-7) | Pick out the driver you’re chasing. |
-| [**8 · Car panel & skill feed**](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#hud-8) | See your livery, skill chain, drift points and personal best. |
-| [**9 · Rear proximity arc**](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#hud-9) | Watch the gap to the car on your bumper. |
+| [**7 · Car panel & skill feed**](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#hud-7) | See your livery, skill chain, drift points and personal best. |
+| **Name tags** | Pick out the driver you’re chasing. |
+| **Rear proximity arc** | Watch the gap to the car on your bumper. |
 
 </details>
 
@@ -36,46 +36,27 @@
 
 Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll to resize. Choose **Save layout**, then **Apply** with FH6 closed. [Try the browser demo](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize) · [Presets and backups](docs/hud-layouts.md)
 
-![Build 32 HUD Maker with the minimap selected](images/hud/maker-b32.png)
+![HUD Maker with the minimap selected](images/hud/maker-b38.png)
 
 ## Mods you can combine
 
 | Tab | What you can change |
 | --- | --- |
-| **HUD** | Will’s preset includes the enhanced minimap, gauges, radar, convoy list, car card, skill feed, No Traffic, Quiet Boot, Skip Festival Clips and Quick Wheelspins. HUD Maker sits below the preset. |
+| **HUD** | The recommended VHO setup includes the enhanced minimap, gauges, radar, convoy list, car card, skill feed, No Traffic, Quiet Boot, Skip Festival Clips and Quick Wheelspins. It’s the tested base the other options build on. HUD Maker sits below it. |
 | **Cars** | Smoked tails (8 cars), Dark interiors (6 cars), Both (14 cars), optional Tire Shine and the optional white center LCD for the 1995 Corvette ZR-1\*. |
 | **Game** | Weather Fix and Quick Wheelspins. |
 | **Experimental** | Tree menu for pause, garage, upgrades and tuning. Splash screens are separate. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
 
-**New in Build 38**
+**What it looks like**
 
-- Bigger car card, skill feed, convoy list, GPS and FORZALINK rows, distance number and car arrows. The car card gets wind streaks at speed and a night look with headlights on.
-- Tree menu: options open when you pick a category and close when you pick it again. Left and right move between the two columns, names stay on one line, and Settings and the Creative Hub pages open on the left too.
-- The map fades out softly toward the top right, and the pause map is the same size as the driving map.
-- Purple scroll bars, plain arrows, and the milestone banner sits in the corner of the world map.
-- I haven’t played this one yet. If a menu misbehaves, turn **Tree menu** off under **Experimental** and select **Apply**.
+![Hakone and the roads around it on the minimap, before and after the redraw, in spring and winter](images/changelog/map-hakone.jpg)
 
-**New in Build 37**
+The roads around 18 drift zones, from Red Road and Hakone to Mt. Haruna and Thunderbird, are redrawn in all four seasons (Builds 35 and 36).
 
-- Start screen: the menu is a small tree under your welcome line, and the club site sits below the button hints. ViBunny replaces the small loading spinner.
-- Loading screens: just ViBunny in the top left corner, with no tips, and calmer guide pictures.
-- The radio card stays off the driving HUD.
-- Failed installs and removals no longer leave empty folders behind.
-- I haven’t seen the new screens in the game yet.
+![Smoked tail lights on the 1999 Toyota Altezza](images/changelog/smoked-tails.jpg)
 
-**New in Builds 35 and 36**
-
-- The roads around 18 drift zones are redrawn in all four seasons, from Red Road and Hakone to Mt. Haruna, Thunderbird and Sunflower Fields: clean dark asphalt, red corners, bridges and dirt tracks. I haven’t driven them with the new map yet.
-- Tokyo City Docks keeps the dockyard art it already had, and Inner City Run keeps the game’s own city streets.
-
-**New in Builds 33 and 34**
-
-- Tree menu: every category now uses the same number of rows. Moving from a long category to a shorter one is the likely cause of a crash in earlier builds. It still needs confirming in the game.
-- A game repair or update no longer blocks Apply. VHO takes the game’s new file as the original.
-- Removing mods works even when another tool changed a file. That file stays where it is.
-- If a game update changes a car, VHO skips that car and installs everything else.
-- VHO keeps a second copy of your install record and original files, and opens in one window at a time.
+See the [changelog](CHANGELOG.md) for the highlights with pictures, and the [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest) for every change in the current build. I haven’t played Build 38 yet. If a menu misbehaves, turn **Tree menu** off under **Experimental** and select **Apply**.
 
 In this beta, Tree-menu labels stay on one line, the compass is shorter on 16:9 screens, online event and results layouts have been revised, and the car name fits a dedicated area with scrolling for exceptionally long text. Installer checks passed. The new appearance changes, race countdown, matchmaking and disconnect placement, controller navigation and sporadic menu crash still need in-game testing.
 
@@ -84,11 +65,11 @@ In this beta, Tree-menu labels stay on one line, the compass is shorter on 16:9 
 <details>
 <summary>See the installer and car lists</summary>
 
-![Build 32 HUD tab with the three enhanced minimap styles and HUD Maker](images/hud/preset-b32.png)
+![HUD tab with the three enhanced minimap styles and HUD Maker](images/hud/preset-b38.png)
 
 Selecting one car group restores the other managed group on Apply. Choose **Restore cars** to remove both groups. Tire Shine and the Corvette LCD have independent controls. Choose Satin, Gloss or Wet Look for sidewalls and uncheck the option to restore the original finish. The optional LCD preserves the existing needle colors. Check brake, indicator and reverse lights while parked. The Corvette LCD is marked with an asterisk because its appearance still needs in-game testing.
 
-![Build 32 Cars tab showing Tire Shine, the white Corvette LCD option and the three vehicle presets](images/hud/cars-b32.png)
+![Cars tab showing Tire Shine, the white Corvette LCD option and the three vehicle presets](images/hud/cars-b38.png)
 
 </details>
 
@@ -98,9 +79,9 @@ Select **Experimental → Tree menu** for categories on the left and choices bes
 
 ### Ito Airfield
 
-The enhanced minimap includes Tokyo North Quay, Daikoku, Ito Airfield, Main Festival and the roads around 18 drift zones across all four seasons. Select **Cell-shade redraw, desaturated** for standard Industrial with clearer class-specific road outlines and improved terrain opacity. **Industrial HD (4K area detail)** adds optional higher-resolution runway and dockyard details. It keeps the original two lower mip levels and is experimental pending live texture-loading and performance checks. The high-contrast map style remains available. The illustrated map comparison below comes from Build 17.
+The enhanced minimap includes Tokyo North Quay, Daikoku, Ito Airfield, Main Festival and the roads around 18 drift zones across all four seasons. Select **Cell-shade redraw, desaturated** for standard Industrial with clearer class-specific road outlines and improved terrain opacity. **Industrial HD (4K area detail)** adds optional higher-resolution runway and dockyard details. It keeps the original two lower mip levels and is experimental pending live texture-loading and performance checks. The high-contrast map style remains available.
 
-![Ito Airfield runway and hangars with the four seasonal variants below](images/hud/ito-b17.png)
+![Ito Airfield runway and hangars with the four seasonal variants below](images/hud/ito-airfield.png)
 
 ## Quick start
 
@@ -109,7 +90,7 @@ The enhanced minimap includes Tokyo North Quay, Daikoku, Ito Airfield, Main Fest
 3. Start FH6. Set **HUD scale to 66%** and move **both safe zone sliders all the way left**.
 
 <details>
-<summary>What’s in my setup?</summary>
+<summary>What’s in the recommended setup?</summary>
 
 The HUD includes the enhanced minimap, No Traffic, Quick Wheelspins, Quiet Boot and Skip Festival Clips. Choose Weather Fix, car presets, Tree menu and splash screens separately.
 

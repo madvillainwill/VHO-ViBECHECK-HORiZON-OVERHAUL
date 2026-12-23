@@ -1,6 +1,6 @@
 # FH6 file tools
 
-I use these Python scripts to inspect the game archives, check my edits and preview map textures. You can run VML Lite without them.
+I use these Python scripts to inspect the game archives, check my edits and preview map textures. You can run VHO without them.
 
 - Use Python 3.10 or newer. Run a script with `python -I tools/<name>.py`.
 - Install `numpy` for textures and `scipy` for `menu_music_swap.py`. Audio previews use `ffmpeg` on your PATH.

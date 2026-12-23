@@ -3,13 +3,13 @@
 Kombiniere meine Mods nach deinem Geschmack. Unter **HUD → HUD Maker** kannst du Elemente verschieben, vergrößern, verkleinern oder ausblenden.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build38/VHO-v1.0-beta-build38.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build38 · Versionshinweise</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build39/VHO-v1.0-beta-build39.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build39 · Versionshinweise</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b38.jpg" width="100%" alt="HUD-Vorschau über einem Screenshot aus dem Spiel"></a><br>
-  <sub>VHO 1.0 Beta, Build 38 · Vorschau</sub>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b39.jpg" width="100%" alt="HUD-Vorschau über einem Screenshot aus dem Spiel"></a><br>
+  <sub>VHO 1.0 Beta, Build 39 · Vorschau</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>HUD erkunden ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">HUD im Browser ausprobieren ↗</a></p>
@@ -26,15 +26,17 @@ Für die experimentelle Minikarte habe ich beide Hafengebiete bei Daikoku, den F
 
 **Karte** · Industrial bietet klarere Straßenkonturen und eine etwas kräftigere Geländeansicht. **Industrial HD (4K area detail)** ist eine optionale Testversion für den Flugplatz Ito und beide Hafengebiete. Die bisherige Auflösung bleibt als Standard verfügbar.
 
+Build 39 zeigt die Fahrkarte 25 % näher und die Pfeile der anderen Fahrer größer. Build 38 vergrößert das HUD und baut das Tree-Menü neu auf. Im Spiel ist beides noch nicht getestet.
+
 Build 33 gleicht die Raster aller Tree-Kategorien an. Das behebt die wahrscheinliche Ursache eines Absturzes beim Wechsel zwischen Kategorien, ist im Spiel aber noch nicht bestätigt. Entfernen und erneutes Anwenden funktionieren jetzt auch nach einer Reparatur oder einem Update des Spiels, und VHO speichert eine zweite Kopie des Protokolls und der Originale unter `%LOCALAPPDATA%\VML-Lite`.
 
 Build 32 blendet die überflüssige Previous/Next-Leiste des Tree-Menüs aus. Controller-Navigation, Renn-Countdown sowie Matchmaking- und Verbindungsabbruchmeldungen brauchen noch Tests im Spiel.
 
 ## Schnellstart
 
-1. Schließe FH6 und entpacke die [ZIP-Datei](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build38/VHO-v1.0-beta-build38.zip) in einen eigenen Ordner.
+1. Schließe FH6 und entpacke die [ZIP-Datei](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build39/VHO-v1.0-beta-build39.zip) in einen eigenen Ordner.
 2. Starte die EXE. Wähle das empfohlene VHO-Setup oder einzelne Mods. Prüfe alle Tabs und klicke auf **Anwenden**.
-3. Schließe VML und starte FH6.
+3. Schließe VHO und starte FH6.
 4. Stelle die **HUD-Skalierung auf 66 %** und schiebe **beide Regler für den Sicherheitsbereich ganz nach links**.
 
 Fehlen die Instrumente oder das Radar? Aktiviere den Tacho und das Drift-Radar in FH6.
@@ -50,7 +52,7 @@ Fehlen die Instrumente oder das Radar? Aktiviere den Tacho und das Drift-Radar i
 
 Ein Sternchen markiert Optionen, die noch im Spiel getestet werden müssen. Videos benötigen lokale Pakete.
 
-VML sichert alle Dateien, die es ersetzt. Lass bei Updates `VML-Lite.state.txt`, `VML-Lite backups`, `HUD Backups`, `Splash Images` und `mods` im Ordner der EXE. Brich ab, wenn eine Backup-Warnung erscheint.
+VHO sichert alle Dateien, die es ersetzt. Lass bei Updates `VML-Lite.state.txt`, `VML-Lite backups`, `HUD Backups`, `Splash Images` und `mods` im Ordner der EXE. Brich ab, wenn eine Backup-Warnung erscheint.
 
 Entferne das Häkchen bei einem Mod und drücke **APPLY**, um ihn rückgängig zu machen. Mit **Tools → Remove installed mods** entfernst du alle Mods.
 
@@ -59,7 +61,7 @@ Entferne das Häkchen bei einem Mod und drücke **APPLY**, um ihn rückgängig z
 <details>
 <summary><b>Danksagung</b></summary>
 
-VML Lite begann mit Ideen aus öffentlichen FH6-Mods anderer Ersteller. Inzwischen ist es etwas Eigenständiges: ein neu gebautes HUD, neue Dateien und ein eigener Loader. Danke an:
+VHO begann mit Ideen aus öffentlichen FH6-Mods anderer Ersteller. Inzwischen ist es etwas Eigenständiges: ein neu gebautes HUD, neue Dateien und ein eigener Loader. Danke an:
 
 | Inspiriert von | Von |
 |---|---|

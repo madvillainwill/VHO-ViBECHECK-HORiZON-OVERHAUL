@@ -2,7 +2,7 @@
 
 _This page covers an earlier map layout. For the latest build see [current minimap options](hud-layouts.md#minimap)._
 
-This is the full teardown of the map side of the VIBECHECK HUD. Every file I ship for the minimap, the navi rows, the compass, the car icons, the road colours, the convoy list, the convoy join card and the drift radar is compared here against the stock file it replaces. Nothing is summarised away: every block the diff finds is a row in a table below.
+This is the full teardown of the map side of the VHO HUD. Every file I ship for the minimap, the navi rows, the compass, the car icons, the road colours, the convoy list, the convoy join card and the drift radar is compared here against the stock file it replaces. Nothing is summarised away: every block the diff finds is a row in a table below.
 
 ## What you see in game
 
@@ -104,7 +104,7 @@ The diff finds 48 hunks (92 separate change blocks). Part A covers every edit to
 | 44 | Region text | Max width 300, cap height 15 | Max width 180, cap height 9.6 | Smaller region name |
 | 45 | Camera tilt (min and max elevation) | 60 / 60 | 35 / 35 | The map looks across the land more, with a visible horizon |
 | 46 | Car position in the map (vertical) | -0.3 | 0 | Your car sits in the dead centre |
-| 47 | Other camera values | Speed 2 to 50, distance 500 to 700, FOV 55, projection cap 2400 | Unchanged | Kept stock on purpose: closer zooms made the game drop other players from the map inside estates |
+| 47 | Other camera values | Speed 2 to 50, distance 500 to 700, FOV 55, projection cap 2400 | Distance 400 at every speed since Build 39, the rest unchanged | The map draws 25% closer than in Build 38 (distance 500). Much closer tests, at 150 to 170 with a tight projection cap, made the game drop other players from the map inside estates, so the speed range and the cap stay stock |
 | 48 | Root shake transform | Rotate and translate bound to the game's vibration values | Removed | The map no longer shakes on impacts |
 | 49 | Stock button row | AnnaButton and ChatButton in a 330-wide bottom row (~92 lines in two hunks) | Removed here, rebuilt inside the navi stack (Part B) | ForzaLink and COMMS live in the stack above the map |
 | 50 | Region entered text | Its own element above the map | Removed (replaced by the NOW ENTERING card) | Region names show as a card over the map |
@@ -135,7 +135,7 @@ The diff finds 48 hunks (92 separate change blocks). Part A covers every edit to
 | 70 | NOW ENTERING card | - | #B8000000 over the map, "NOW ENTERING" at 7.68 in #CCFFFFFF, a 150 x 1.5 white rule, region name at cap height 16; uses the game's own region timing | Region names appear as a title card |
 | 71 | Boot screen | - | VIBELINK V6.0, ACQUIRING SIGNAL / SIGNAL FOUND, a skewed (-10) VIBECHECK / CAR / CLUB mark | Ships dormant: its styles hold it at opacity 0 with no trigger |
 | 72 | Load chase | - | Four edge comets on a 1.12 s run | Ships collapsed |
-| 73 | Your car marker | Drawn by the map as an icon | A 56 x 56 HUD element at 168.8, 235 (the map centre), scale 0.962106 | Your arrow is pinned to the exact map centre and drawn by the HUD, so it is crisp |
+| 73 | Your car marker | Drawn by the map as an icon | A 56 x 56 HUD element at 168.8, 235 (the map centre), scale 1.202633 (0.962106 in Build 38) | Your arrow is pinned to the exact map centre and drawn by the HUD, so it is crisp |
 | 74 | Marker halo | - | 32 x 32 #51A970FF with a radial fade | A soft violet glow under your arrow |
 | 75 | Marker chevron | - | Three paths at 0.76 scale: shadow #C0000000, left face #FFC9A6FF, right face #FF8A4DFF | A two-tone violet chevron with a dark edge |
 | 76 | Compass strip | - | 949 x 36 strip, scale 0.909, moved out of the map block to the top-centre of the screen (X offset set per screen shape by the installer), hidden in drone view | A heading strip across the top of the screen |
@@ -284,7 +284,7 @@ Both pack copies of this file are identical.
 |---|---|---|---|---|
 | 1 | Chevron colours | - | Hidden (alpha 0), teal 38, 224, 196, mint 110, 231, 183, white 255, 255, 255 | The player palette |
 | 2 | Chevron tint switch | - | White by default; teal for friends; mint for convoy mates (in convoy or convoy race) who are not friends | One rule picks every player's colour |
-| 3 | Chevron sizes | - | 17 for everyone since Build 38 | Every car arrow is the same size, about a third bigger than in Build 37 |
+| 3 | Chevron sizes | - | 17 for everyone since Build 38 | Every car arrow is the same size, about a third bigger than in Build 37. The closer camera in Build 39 should draw them bigger still; I haven’t confirmed that in the game |
 | 4 | Link skill star | 255, 255, 255, 255 | 255, 255, 255, 0 | The link skill star no longer draws over players |
 | 5 | Your car's map icon size | `all_sunrise_dynamic_size_4x4` | 0.01 | The map's own arrow for you vanishes; the HUD draws yours (section 1, rows 73 to 75) |
 | 6 | Your car's map icon colours | None | Both hidden | Belt and braces for row 5 |

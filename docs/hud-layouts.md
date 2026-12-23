@@ -2,11 +2,11 @@
 
 [Explore the numbered HUD preview](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/) · [Back to VHO](../README.md)
 
-Current reference for the VHO beta, Build 38. The browser tour shows a Build 38 preview.
+Current reference for the VHO beta, Build 39. The browser tour shows a Build 39 preview.
 
 ## Car filters
 
-**VIBECHECK HUD** gives the car filter dark section headings with light text. If you use just the garage menus, the filter keeps its usual colors.
+**VHO HUD** gives the car filter dark section headings with light text. If you use just the garage menus, the filter keeps its usual colors.
 
 ## Compass
 
@@ -18,7 +18,7 @@ Open **HUD → HUD Maker**. Pick a label from the list or grab it on the preview
 
 Choose **Save layout** and return to the installer. Close FH6 before pressing **APPLY**. Check the result in the car, since the editor only approximates the in-game position.
 
-The [browser demo](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize) uses six sample labels. It can’t write to your game or save a VML preset.
+The [browser demo](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize) uses six sample labels. It can’t write to your game or save a VHO preset.
 
 ## Car and score
 
@@ -48,4 +48,4 @@ In the HUD tab, choose the standard **Cell-shade redraw, desaturated** style for
 
 Load **VHO HUD** for the illustrated docks and airfield. The preview shows the Daikoku interchange and tanks. I drew the terrain under the route so you can still follow the GPS through the docks.
 
-I’m testing larger arrows for other drivers when the map pulls back. Your violet arrow stays the same size.
+Every driver’s arrow is the same size as yours, and other drivers stay arrows until they’re almost off the map.

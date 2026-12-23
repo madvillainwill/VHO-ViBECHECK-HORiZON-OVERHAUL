@@ -2,11 +2,19 @@
 
 The big changes, with pictures. For every change in a build, read its [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases).
 
+## Closer map · Build 39
+
+![The minimap in Build 38 and, 25% closer, in Build 39](images/changelog/map-closer.jpg)
+
+*Preview drawn over a real game screenshot.*
+
+The driving map is 25% closer, and the car arrows should grow with it. Other drivers stay arrows with a heading until they are almost off the map, instead of turning into small edge pointers well inside it.
+
 ## Bigger HUD · Build 38
 
-![Driving HUD over a game screenshot: convoy list and minimap on the left, compass at the top, car card and skill feed at the top right, radar and speedometer at the bottom right](images/hud/hud-b38.jpg)
+![Driving HUD over a game screenshot: convoy list and minimap on the left, compass at the top, car card and skill feed at the top right, radar and speedometer at the bottom right](images/hud/hud-b39.jpg)
 
-*Preview: Build 38 sizes drawn over a real game screenshot.*
+*Preview: current sizes drawn over a real game screenshot.*
 
 The car card, skill feed, convoy list and the GPS and FORZALINK rows are about a third bigger. The convoy list sits right on top of the map, with a free row for join notes. The map fades out softly toward the top right, and the car arrows are bigger too.
 
@@ -46,8 +54,9 @@ Tokyo North Quay, Daikoku, Ito Airfield and the Main Festival have their own han
 
 The start menu is a small tree under your welcome line. Loading screens show ViBunny in the corner and calmer guide pictures, with no tips.
 
-## Safer installs · Builds 33 to 37
+## Safer installs · Builds 33 to 39
 
 - A game repair or update no longer blocks **Apply**.
-- VHO keeps a second copy of your install record and original files.
+- VHO keeps a second copy of your install record and original files. Build 39 checks every backup before it puts it back, so a damaged one never goes into the game.
+- If a game update redraws part of the map, only those areas go back to the game’s own art. The rest of the HUD keeps working.
 - Removing mods works even when another tool changed a file, and it cleans up empty folders.

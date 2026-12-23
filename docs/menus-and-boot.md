@@ -2,7 +2,7 @@
 
 _These notes cover the older menus. For the latest build see [the menu and startup options](../README.md#mods-you-can-combine)._
 
-This page covers the menu and start-up side of VML-Lite: the **DARK GRADIENT MENUS** theme, the launch splash, the quiet boot, the silent start menu, the weather fix, the menu video, the loading videos and the loading logo.
+This page covers the menu and start-up side of VHO, from when it was still called VML Lite: the **DARK GRADIENT MENUS** theme, the launch splash, the quiet boot, the silent start menu, the weather fix, the menu video, the loading videos and the loading logo.
 
 Every XAML file here was compared line by line against the game's own copy inside `media/UI.zip` (line endings normalised first, so nothing hides in whitespace). Each table row is one real change. Colours are written the way the game writes them: `#AARRGGBB`, so `#D9000000` is black at 85%.
 
@@ -408,7 +408,9 @@ The video itself (`media/UI/videos/pgc3556_start_screen_01.bk2`, override `media
 `media/UI.zip → Scenes/Anthem/Loading.xaml`
 Override: `mediapc/UI/Scenes/Anthem/Loading.xaml`
 
-The loading screen. By default the game shows panning stills here; I swap them for a looping video and add a tips box.
+_Older builds only. VHO now shows three still guide pictures here, with ViBunny Kisses as an option. The tips box is gone and the videos aren’t part of the download._
+
+The loading screen. By default the game shows panning stills here; the older builds swapped them for a looping video and added a tips box.
 
 | # | Change | Stock | Modded | What you see in game |
 |---|---|---|---|---|
@@ -421,7 +423,7 @@ The loading screen. By default the game shows panning stills here; I swap them f
 
 The 15 tips, in order: a stream plug; "You're the amber chevron on the map. Friends and convoy are cyan, everyone else grey."; an invite to add me on Xbox; "Tandem rule one: match the lead's line, not their speed."; "Set Proximity Radar to Right Bottom in HUD settings: it becomes a compass in the navi."; "Clean entries beat big angle. Every time."; "Lost your lead? Don't chase the bumper, chase the line."; a shout-out to post and tag your livery; "Game updated or repaired? Open the installer and press F to put the mods back."; "Meet's at the spot. Park nose out, hazards optional."; "No rams, no ghosting, no drama. Just vibes and smoke."; "Best seat in the house is door to door."; "Something feels off? In the installer, K goes back to the known-good set."; "Low and slow in the city, wide open on the mountain."; "vibecheck car club: drive clean, park cleaner."
 
-The videos. The game has six loading slots; VML-Lite ships the one `Loading.xaml` points at, `pgc3604_loading_5` (theme "red-line": everything red, from the Mustang to the red Supras and S13s). The full mod folder has a themed video in all six.
+The videos. The game has six loading slots; the older builds shipped the one `Loading.xaml` points at, `pgc3604_loading_5` (theme "red-line": everything red, from the Mustang to the red Supras and S13s). The full mod folder has a themed video in all six.
 
 | # | File | Stock | Modded | What you see |
 |---|---|---|---|---|

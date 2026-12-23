@@ -2,7 +2,7 @@
 
 _These gauges predate the current HUD. For the latest build see [the current car and score layout](hud-layouts.md#car-and-score)._
 
-This page covers the parts of the VIBECHECK HUD that sit around your car and your score:
+This page covers the parts of the VHO HUD that sit around your car and your score:
 
 - **The speedo.** I threw out the stock analog speedometer and built one combined dial: a tacho with white-to-red rev numbers that stay upright while the dial is turned 20 degrees, 186 rev tick dots and 480 minor notch dots I place myself from the game's own rev data, a thin white needle with a shadow, a slow comet that laps the rim, a big gear number in the middle, the speed in a digital font under it, little `RPM x 1000` and `MPH` / `KM/H` labels, and a red shift alert that flashes the ring and the gear. A teal glow sits behind the speed when you are in the 30 to 49 mph drift band.
 - **The telemetry page.** The General page of the game's telemetry screen becomes one compact glass panel that lines up with the minimap: a rotating steering wheel, an H-pattern gear gate whose knob jumps to your gear, a slanted VIBECHECK watermark that echoes on every shift, and nine live rows (throttle, brake, clutch, e-brake, speed, RPM, power, torque, boost).

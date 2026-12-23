@@ -3,20 +3,22 @@
 好きな MOD を組み合わせて、**HUD → HUD Maker** で各項目をドラッグして移動できます。サイズの変更や非表示もできます。
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build39/VHO-v1.0-beta-build39.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build39 · リリースノート</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build40/VHO-v1.0-beta-build40.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="ダウンロード"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build40 · リリースノート</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b39.jpg" width="100%" alt="ゲームのスクリーンショットに重ねた HUD のプレビュー"></a><br>
-  <sub>VHO 1.0 Beta, Build 39 · プレビュー</sub>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b40.jpg" width="100%" alt="ゲームのスクリーンショットに重ねた HUD のプレビュー"></a><br>
+  <sub>VHO 1.0 Beta, Build 40 · プレビュー</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>HUD の各部を見る ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">ブラウザーで配置を試す ↗</a></p>
 
 ## 主な機能
 
-**HUD** · VHO 推奨設定 · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+**HUD** · VHO 推奨設定 · HUD Maker · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+
+**Game** · Weather Fix · No Traffic · ViBunny Kisses
 
 **Experimental** · Tree menu · Splash screens
 
@@ -26,6 +28,8 @@
 
 **マップ** · Industrial の道路の輪郭と地形の不透明度を調整しました。**Industrial HD (4K area detail)** は伊東の飛行場と二つの港湾エリア向けの試験的なオプションです。標準の Industrial も引き続き選べます。
 
+Build 40 では No Traffic を **ゲーム** タブで個別に切り替えられます。Load VHO HUD では引き続きオンになります。
+
 Build 39 では走行マップを 25% 拡大し、ほかのドライバーの矢印も大きくしました。Build 38 では HUD を大きくし、Tree メニューを作り直しました。どちらもゲーム内での確認はこれからです。
 
 Build 33 では Tree メニューの全カテゴリーのグリッドを同じ行数にそろえました。カテゴリー切り替え時のクラッシュの原因と考えられる部分の修正で、ゲーム内での確認はこれからです。ゲームの修復や更新の後でも削除と再適用ができるようになり、導入記録と元ファイルの予備を `%LOCALAPPDATA%\VML-Lite` に保存します。
@@ -34,7 +38,7 @@ Build 32 では Tree メニューの余分な Previous/Next バーを非表示�
 
 ## クイックスタート
 
-1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build39/VHO-v1.0-beta-build39.zip)を専用フォルダーに展開します。
+1. FH6 を終了し、[ZIP ファイル](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build40/VHO-v1.0-beta-build40.zip)を専用フォルダーに展開します。
 2. EXE を起動し、VHO 推奨設定を使うか、好きな MOD を選びます。全タブの選択内容を確認して「適用」を押します。
 3. VHO を閉じて FH6 を起動します。
 4. **HUD スケールを 66% に設定**し、**セーフゾーンのスライダーを両方とも左端まで**動かします。

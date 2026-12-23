@@ -3,14 +3,14 @@
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build39/VHO-v1.0-beta-build39.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build40/VHO-v1.0-beta-build40.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build39 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build40 · Release notes</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-b39.jpg" width="100%" alt="Driving HUD over a game screenshot: convoy list and minimap on the left, compass at the top, car card and skill feed at the top right, radar and speedometer at the bottom right"></a><br>
-  <sub><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore the HUD callouts ↗</a> · Build 39 preview of the recommended VHO setup, drawn over a real game screenshot</sub>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-b40.jpg" width="100%" alt="Driving HUD over a game screenshot: convoy list and minimap on the left, compass at the top, car card and skill feed at the top right, radar and speedometer at the bottom right"></a><br>
+  <sub><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore the HUD callouts ↗</a> · Build 40 preview of the recommended VHO setup, drawn over a real game screenshot</sub>
 </p>
 
 [Quick start](#quick-start) · [Changelog](CHANGELOG.md) · [Files to keep when updating](#files)
@@ -36,15 +36,15 @@
 
 Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll to resize. Choose **Save layout**, then **Apply** with FH6 closed. [Try the browser demo](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize) · [Presets and backups](docs/hud-layouts.md)
 
-![HUD Maker with the minimap selected](images/hud/maker-b39.png)
+![HUD Maker with the minimap selected](images/hud/maker-b40.png)
 
 ## Mods you can combine
 
 | Tab | What you can change |
 | --- | --- |
-| **HUD** | The recommended VHO setup includes the enhanced minimap, gauges, radar, convoy list, car card, skill feed, No Traffic, Quiet Boot, Skip Festival Clips and Quick Wheelspins. It’s the base I test first, and the other options build on it. HUD Maker sits below it. |
+| **HUD** | The recommended VHO setup includes the enhanced minimap, gauges, radar, convoy list, car card, skill feed, Quiet Boot, Skip Festival Clips and Quick Wheelspins. It’s the base I test first, and the other options build on it. HUD Maker sits below it. |
 | **Cars** | Smoked tails (8 cars), Dark interiors (6 cars), Both (14 cars), optional Tire Shine and the optional white center LCD for the 1995 Corvette ZR-1\*. |
-| **Game** | Weather Fix, and ViBunny Kisses on the loading screens. |
+| **Game** | Weather Fix, No Traffic\*, and ViBunny Kisses on the loading screens. |
 | **Experimental** | Tree menu for pause, garage, upgrades and tuning. Splash screens are separate. |
 | **Videos** | Menu video, loading videos and loading logo. This tab only appears if you already have the matching video packs. They aren’t part of the download. |
 
@@ -56,20 +56,22 @@ The roads around 18 drift zones, from Red Road and Hakone to Mt. Haruna and Thun
 
 ![Smoked tail lights on the 1999 Toyota Altezza](images/changelog/smoked-tails.jpg)
 
-See the [changelog](CHANGELOG.md) for the highlights with pictures, and the [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest) for every change in the current build. I’ve driven Build 37. Builds 38 and 39 have only passed the checks outside the game. If a menu misbehaves, turn **Tree menu** off under **Experimental** and select **Apply**.
+See the [changelog](CHANGELOG.md) for the highlights with pictures, and the [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest) for every change in the current build. I’ve driven Build 37. Builds 38 to 40 have only passed the checks outside the game. If a menu misbehaves, turn **Tree menu** off under **Experimental** and select **Apply**.
 
 In this beta, Tree-menu labels stay on one line, the compass is shorter on 16:9 screens, online event and results layouts have been revised, and the car name fits a dedicated area with scrolling for exceptionally long text. Installer checks passed. The new appearance changes, race countdown, matchmaking and disconnect placement, controller navigation and sporadic menu crash still need in-game testing.
 
-**No Traffic** removes traffic and Drivatars in free roam and can affect street races. The pause vignette applies automatically with any mod.
+**No Traffic** removes traffic and Drivatars in free roam and can affect street races. **Load VHO HUD** turns it on. Since Build 40 it has its own switch under **Game**, so uncheck it there and select **Apply** if you want traffic. The pause vignette applies automatically with any mod.
 
 <details>
 <summary>See the installer and car lists</summary>
 
-![HUD tab with the three enhanced minimap styles and HUD Maker](images/hud/preset-b39.png)
+![HUD tab with the three enhanced minimap styles and HUD Maker](images/hud/preset-b40.png)
+
+![Game tab with Weather Fix, No Traffic and ViBunny Kisses](images/hud/game-b40.png)
 
 Selecting one car group restores the other managed group on Apply. Choose **Restore cars** to remove both groups. Tire Shine and the Corvette LCD have independent controls. Choose Satin, Gloss or Wet Look for sidewalls and uncheck the option to restore the original finish. The optional LCD preserves the existing needle colors. Check brake, indicator and reverse lights while parked. The Corvette LCD is marked with an asterisk because its appearance still needs in-game testing.
 
-![Cars tab showing Tire Shine, the white Corvette LCD option and the three vehicle presets](images/hud/cars-b39.png)
+![Cars tab showing Tire Shine, the white Corvette LCD option and the three vehicle presets](images/hud/cars-b40.png)
 
 </details>
 
@@ -92,7 +94,7 @@ The enhanced minimap includes Tokyo North Quay, Daikoku, Ito Airfield, Main Fest
 <details>
 <summary>What’s in the recommended setup?</summary>
 
-The HUD includes the enhanced minimap, No Traffic, Quick Wheelspins, Quiet Boot and Skip Festival Clips. Choose Weather Fix, car presets, Tree menu and splash screens separately.
+**Load VHO HUD** selects the enhanced minimap with Quick Wheelspins, Quiet Boot and Skip Festival Clips, and turns on No Traffic under **Game**. Choose Weather Fix, car presets, Tree menu and splash screens separately.
 
 </details>
 
@@ -106,7 +108,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build39.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build40.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
 
 **Matching files (external)** means the vehicle files already match VHO’s and this install does not own them. Apply and Remove leave those files in place.
 

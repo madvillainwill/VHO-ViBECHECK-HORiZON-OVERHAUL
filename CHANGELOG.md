@@ -2,6 +2,12 @@
 
 The big changes, with pictures. For every change in a build, read its [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases).
 
+## Traffic is your call · Build 40
+
+![Game tab with Weather Fix, No Traffic and ViBunny Kisses, each with its own checkbox](images/hud/game-b40.png)
+
+No Traffic has its own switch under **Game** now. **Load VHO HUD** still turns it on. Uncheck it and the game's own traffic files are used again.
+
 ## Closer map · Build 39
 
 ![The minimap in Build 38 and, 25% closer, in Build 39](images/changelog/map-closer.jpg)
@@ -12,7 +18,7 @@ The driving map is 25% closer, and the car arrows should grow with it. Other dri
 
 ## Bigger HUD · Build 38
 
-![Driving HUD over a game screenshot: convoy list and minimap on the left, compass at the top, car card and skill feed at the top right, radar and speedometer at the bottom right](images/hud/hud-b39.jpg)
+![Driving HUD over a game screenshot: convoy list and minimap on the left, compass at the top, car card and skill feed at the top right, radar and speedometer at the bottom right](images/hud/hud-b40.jpg)
 
 *Preview: current sizes drawn over a real game screenshot.*
 

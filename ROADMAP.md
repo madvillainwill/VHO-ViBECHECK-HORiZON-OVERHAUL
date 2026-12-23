@@ -3,6 +3,7 @@
 ## On my next drive
 
 - **Closer map** — Build 39 draws the driving map 25% closer. Check that other drivers stay on it, inside estates most of all.
+- **No Traffic switch** — Turn it off in Build 40 and check that traffic and Drivatars come back in free roam.
 - **Menus** — Try the Tree menu Build 38 rebuilt: open, close, left, right and Back in every category, with a controller, a keyboard and the mouse.
 - **Online HUD** — Check countdowns, inactivity and matchmaking alerts, drift scores, roster clearance, results and podium screens.
 - **Drift zone roads** — Check the redrawn roads on the driving map and the pause map in every season.

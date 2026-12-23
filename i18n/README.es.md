@@ -3,20 +3,22 @@
 Combina mis mods a tu gusto. En **HUD → HUD Maker**, arrastra los elementos, cambia su tamaño u ocúltalos.
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build39/VHO-v1.0-beta-build39.zip"><img src="https://img.shields.io/badge/DESCARGAR-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build39 · Notas de la versión</a></sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build40/VHO-v1.0-beta-build40.zip"><img src="https://img.shields.io/badge/DESCARGAR-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build40 · Notas de la versión</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b39.jpg" width="100%" alt="Vista previa del HUD sobre una captura del juego"></a><br>
-  <sub>VHO 1.0 Beta, Build 39 · Vista previa</sub>
+  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b40.jpg" width="100%" alt="Vista previa del HUD sobre una captura del juego"></a><br>
+  <sub>VHO 1.0 Beta, Build 40 · Vista previa</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>Explora el HUD ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">Prueba el editor en el navegador ↗</a></p>
 
 ## Funciones
 
-**HUD** · Configuración VHO recomendada · HUD Maker · No Traffic · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+**HUD** · Configuración VHO recomendada · HUD Maker · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+
+**Game** · Weather Fix · No Traffic · ViBunny Kisses
 
 **Experimental** · Tree menu · Splash screens
 
@@ -26,6 +28,8 @@ Para el minimapa experimental he redibujado las dos zonas portuarias de Daikoku,
 
 **Mapa** · Industrial ofrece bordes de carretera más claros y mayor opacidad del terreno. **Industrial HD (4K area detail)** es una opción experimental para el aeródromo de Ito y los dos puertos. Industrial estándar sigue disponible.
 
+En Build 40, No Traffic tiene su propio interruptor en **Juego**. Load VHO HUD lo sigue activando.
+
 Build 39 acerca el mapa de conducción un 25 % y agranda las flechas de los demás pilotos. Build 38 amplía el HUD y rehace el menú Tree. Aún falta probarlo todo en el juego.
 
 Build 33 iguala la cuadrícula de todas las categorías del menú Tree. Eso corrige la causa más probable de un cierre al cambiar de categoría, aún sin confirmar en el juego. Quitar y volver a aplicar también funciona después de reparar o actualizar el juego, y VHO guarda una segunda copia del registro y de los originales en `%LOCALAPPDATA%\VML-Lite`.
@@ -34,7 +38,7 @@ Build 32 oculta la barra Previous/Next redundante del menú Tree. La navegación
 
 ## Inicio rápido
 
-1. Cierra FH6 y extrae el [ZIP](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build39/VHO-v1.0-beta-build39.zip) en una carpeta propia.
+1. Cierra FH6 y extrae el [ZIP](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build40/VHO-v1.0-beta-build40.zip) en una carpeta propia.
 2. Ejecuta el EXE. Elige la configuración VHO recomendada o selecciona los mods que quieras. Revisa todas las pestañas y pulsa **Aplicar**.
 3. Cierra VHO y abre FH6.
 4. Ajusta la **escala del HUD al 66 %** y mueve **ambos controles de zona segura hasta el extremo izquierdo**.

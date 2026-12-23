@@ -2,15 +2,13 @@
 
 // Marker and detail rectangles in the 1942 × 809 guide.
 const parts = [
-  [971, 87, 720, 6, 502, 37],
-  [288, 160, 9, 101, 218, 118],
-  [354, 489, 8, 460, 219, 59],
-  [292, 660, 8, 519, 219, 283],
-  [1875, 460, 1813, 518, 124, 123],
-  [1711, 774, 1793, 660, 145, 145],
-  [610, 239, 526, 278, 175, 117],
-  [1504, 121, 1577, 6, 356, 220],
-  [825, 716, 923, 672, 205, 102]
+  [971, 58, 697, 3, 548, 28],
+  [285, 370, 5, 318, 242, 125],
+  [285, 470, 8, 450, 227, 52],
+  [307, 640, 5, 447, 268, 358],
+  [1756, 500, 1790, 475, 148, 148],
+  [1725, 690, 1759, 627, 179, 179],
+  [1490, 60, 1530, 3, 408, 180]
 ];
 const scene = document.querySelector('#scene');
 const art = document.querySelector('#art');
@@ -28,7 +26,7 @@ function positionDetail() {
   const dial = current === 4 || current === 5;
   zoom.classList.toggle('dial', dial);
   zoom.classList.toggle('strip', current === 0);
-  zoom.classList.toggle('card', current === 7);
+  zoom.classList.toggle('card', current === 6);
   crop.style.width = '';
   const width = crop.clientWidth;
   const scale = Math.min(width / w, 2.15, (narrow.matches ? 335 : scene.clientHeight * .67) / h);
@@ -45,7 +43,7 @@ function positionDetail() {
   if (dial) {
     left = 1840 * k - zoom.offsetWidth;
     top = 362 * k - zoom.offsetHeight;
-  } else if (current === 0 || current === 8) {
+  } else if (current === 0) {
     left = (art.clientWidth - zoom.offsetWidth) / 2;
     top = 156 * k;
   }
@@ -114,7 +112,6 @@ entries.forEach((entry, i) => {
 
   // Make the outlined HUD area work just like its numbered marker.
   const regions = [[left, top, width, height]];
-  if (i === 6) regions.push([1404, 398, 149, 51]);
   for (const [a, b, w, h] of regions) {
     const target = document.createElement('div');
     target.setAttribute('aria-hidden', 'true');

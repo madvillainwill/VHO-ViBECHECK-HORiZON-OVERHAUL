@@ -373,7 +373,7 @@ Why one flat fill: map icons draw small with no mip levels. A shaded two-tone ve
 | 9 | Night dim | Root always opacity 1 | Opacity 0.7 while your headlights are on | The whole HUD dims at night |
 | 10 | Location banner | Left, bottom, margin `25,0,0,452` | Right, top, margin `0,58,7,0` | The banner moves to the top-right corner |
 | 11 | Car chip | - | Top-right at `0,7,7,0`, height 26, opacity 0.85: class badge plus car short name in Horizon_A 14, tracking 0.12, white with a black edge; fades out when the map is hidden | Your car's class and name in the top-right corner |
-| 12 | Radio | Default spot | Right, top, `0,280,30,0` | Radio card in the right column |
+| 12 | Radio | Default spot | Collapsed | The radio card stays off since Build 37 |
 | 13 | Event score box | Stunt, rivals and ambient-event controls in the default spot | A 530 x 150 box at `19.5,350,0,0`, scaled 0.8, holding those three controls | Event scores sit in the left column |
 | 14 | Info feed | Default spot | Right, top, `0,480,30,0`, scale 1.2 | Info feed in the right column |
 | 15 | Size holders (top-left and XP) | - | Holders at scale 1 for the top-left column and the XP popup | Lets the installer's HUD size setting scale them from their corner |

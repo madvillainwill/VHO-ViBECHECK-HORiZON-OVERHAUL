@@ -3,9 +3,9 @@
 <p align="center">I built this for Forza Horizon 6 on PC. Move the gauges, change the pause menu or try my hand-drawn maps.<br>It uses file overrides and in-game assets. No code injection.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build36/VHO-v1.0-beta-build36.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build37/VHO-v1.0-beta-build37.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
   <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize"><b>Try the drag-and-drop HUD demo ↗</b></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build36 · Release notes</a></sub>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build37 · Release notes</a></sub>
 </p>
 
 <p align="center">
@@ -47,6 +47,14 @@ Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll
 | **Game** | Weather Fix and Quick Wheelspins. |
 | **Experimental** | Tree menu for pause, garage, upgrades and tuning. Splash screens are separate. |
 | **Videos** | Menu video, loading videos and loading logo. This tab appears when you have the matching local files. |
+
+**New in Build 37**
+
+- Start screen: the menu is a small tree under your welcome line, and the club site sits below the button hints. ViBunny replaces the small loading spinner.
+- Loading screens: just ViBunny in the top left corner, with no tips, and calmer guide pictures.
+- The radio card stays off the driving HUD.
+- Failed installs and removals no longer leave empty folders behind.
+- I haven’t seen the new screens in the game yet.
 
 **New in Builds 35 and 36**
 
@@ -109,7 +117,7 @@ Missing gauges or radar? Enable Speedometer and Drift Radar in FH6.
 
 ## Files
 
-For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build36.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
+For a fresh install, extract the ZIP to a writable folder on this PC. The current ZIP contains the standalone `VHO-v1.0-beta-build37.exe`. If you’re updating, put it in the folder that already has `VML-Lite.state.txt`.
 
 **Matching files (external)** means the vehicle files already match VML and this install does not own them. Apply and Remove leave those files in place.
 

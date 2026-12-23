@@ -1,19 +1,23 @@
-# What I’m working on for VHO
-
-## On my next drive
-
-- **Closer map** — Build 39 draws the driving map 25% closer. Check that other drivers stay on it, inside estates most of all.
-- **No Traffic switch** — Turn it off in Build 40 and check that traffic and Drivatars come back in free roam.
-- **Menus** — Try the Tree menu Build 38 rebuilt: open, close, left, right and Back in every category, with a controller, a keyboard and the mouse.
-- **Online HUD** — Check countdowns, inactivity and matchmaking alerts, drift scores, roster clearance, results and podium screens.
-- **Drift zone roads** — Check the redrawn roads on the driving map and the pause map in every season.
-- **Industrial HD** — Compare the new optional 4K runway and dockyard detail with the standard map in all four seasons, including the driving and pause-map views.
-
-## Further out
-
-I’m researching compact minimap options, more landmarks, clearer overpasses and improved foliage textures. FH6 gameplay tests will determine which changes ship. There is no date yet.
+# What I'm working on for VHO
 
 [← Back to VHO](README.md)
+
+**On my next drive**
+
+- Tree menus: every page, with a controller, a keyboard and the mouse.
+- The new stack over the map: names, join line, messages.
+- The sliders, and my own loading screen.
+- Other drivers on the map inside estates.
+- The redrawn roads in every season.
+
+**Further out**
+
+- Typing a letter to jump to a car.
+- A sharper map picture.
+- More landmarks, clearer overpasses.
+- The Steam version of the game.
+
+There's no date yet. What works in the game ships.
 
 ---
 

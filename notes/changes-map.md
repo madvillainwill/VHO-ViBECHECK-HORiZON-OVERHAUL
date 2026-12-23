@@ -1,6 +1,6 @@
 # Map and navigation
 
-_This page covers an earlier map layout. For the latest build see [current minimap options](hud-layouts.md#minimap)._
+_This page covers an earlier map layout. For the latest build see [current minimap options](../docs/hud-maker.md#minimap)._
 
 This is the full teardown of the map side of the VHO HUD. Every file I ship for the minimap, the navi rows, the compass, the car icons, the road colours, the convoy list, the convoy join card and the drift radar is compared here against the stock file it replaces. Nothing is summarised away: every block the diff finds is a row in a table below.
 
@@ -37,7 +37,7 @@ This is the full teardown of the map side of the VHO HUD. Every file I ship for 
 
 ## How to read the tables
 
-- **Game path** is where the stock file lives. `media/UI.zip → X` means entry `X` inside `media/UI.zip`.
+- **Game path** is where the stock file lives. `media/UI.zip â†’ X` means entry `X` inside `media/UI.zip`.
 - **Ships at** is the loose override. The game reads loose files in `mediapc/` in place of the same entry in the zip.
 - **Stock / Modded** are exact values from the two files. A dash means the thing does not exist on that side.
 - Some pieces ship switched off (collapsed or at opacity 0). I list them anyway and say so, because they are in the file.
@@ -46,7 +46,7 @@ This is the full teardown of the map side of the VHO HUD. Every file I ship for 
 
 ## 1. HUDAnnaControl.xaml (the minimap and navi block)
 
-- **Game path:** `media/UI.zip → Controls/HUDAnnaControl.xaml`
+- **Game path:** `media/UI.zip â†’ Controls/HUDAnnaControl.xaml`
 - **Ships at:** `mediapc/UI/Controls/HUDAnnaControl.xaml`
 - **In game:** the whole bottom-left block: minimap, ForzaLink buttons, message list, chat history, destination distance, region text.
 
@@ -71,7 +71,7 @@ The diff finds 48 hunks (92 separate change blocks). Part A covers every edit to
 | 11 | North marker X converter scale | -125 | -212 | North marker tracks the bigger map |
 | 12 | North marker Y converter scale | -92 | -312 | Same, vertical |
 | 13 | New compass converter | - | Scale -3.611, Add -1475.5 | Turns the game's north angle into strip position: 3.611 units per degree, one full turn = 1,300 units |
-| 14 | New storyboards | - | Region pulse (1.0 s, white → #D1D1D1 → white), auto-drive glow on/off (0.4 s), destination glow on/off (0.5 s), open bounce (scale 0 → 1.06 at 0.35 s → 1.0 at 0.5 s), quick-chat entrance slide (0.35 s) | The map pops open with a small overshoot; the outline pulses on region change, auto-drive and new destination |
+| 14 | New storyboards | - | Region pulse (1.0 s, white â†’ #D1D1D1 â†’ white), auto-drive glow on/off (0.4 s), destination glow on/off (0.5 s), open bounce (scale 0 â†’ 1.06 at 0.35 s â†’ 1.0 at 0.5 s), quick-chat entrance slide (0.35 s) | The map pops open with a small overshoot; the outline pulses on region change, auto-drive and new destination |
 | 15 | Map outline style triggers | None | Region, auto-drive and destination triggers added | Wires row 14's pulses to the game's events |
 | 16 | Destination cutout | Visible | Collapsed | No notch cut into the map; the distance chip has its own box |
 | 17 | Quick-chat container minimum width | - | 34 | The COMMS button never collapses to nothing |
@@ -84,7 +84,7 @@ The diff finds 48 hunks (92 separate change blocks). Part A covers every edit to
 | 24 | Destination stack | Min height 24, centred, margin `0,8,0,0` | Min height 14, left, margin `14,84,0,0` | Distance chip sits inside the map's top-left |
 | 25 | Destination stack while a ForzaLink page is open | Visible | Collapsed (HasPage trigger) | The chip gets out of the way of the message list |
 | 26 | Destination text | Cap height 19, font Horizon_A_tf | Cap height 7.68, font Horizon_C, text edge | Small condensed distance readout |
-| 27 | New link gradient presets | - | Two square presets, #E64E545C → #E6E0E0E0 and #F27A818A → #F2E0E0E0 | Available to the navi rows |
+| 27 | New link gradient presets | - | Two square presets, #E64E545C â†’ #E6E0E0E0 and #F27A818A â†’ #F2E0E0E0 | Available to the navi rows |
 | 28 | Message row background | Glass with an image mask and 5 colour triggers | Flat square #B8050508 | Messages sit on plain dark boxes |
 | 29 | Message row outline | Image-based border, dynamic and kudos colour triggers | Hairline square stroke #FF000000; triggers removed; selected rows stay #FF000000 | Thin black edge on every row, no colour flashes |
 | 30 | Message row layout | Right-aligned, margins 73 and 13,0,11,0 | Stretch, margin `4,0,7,0` | Rows fill the column |
@@ -139,7 +139,7 @@ The diff finds 48 hunks (92 separate change blocks). Part A covers every edit to
 | 74 | Marker halo | - | 32 x 32 #51A970FF with a radial fade | A soft violet glow under your arrow |
 | 75 | Marker chevron | - | Three paths at 0.76 scale: shadow #C0000000, left face #FFC9A6FF, right face #FF8A4DFF | A two-tone violet chevron with a dark edge |
 | 76 | Compass strip | - | 949 x 36 strip, scale 0.909, moved out of the map block to the top-centre of the screen (X offset set per screen shape by the installer), hidden in drone view | A heading strip across the top of the screen |
-| 77 | Compass backing | - | Black square with a horizontal mask #33 → #80 → #33 | A faint dark band behind the strip |
+| 77 | Compass backing | - | Black square with a horizontal mask #33 â†’ #80 â†’ #33 | A faint dark band behind the strip |
 | 78 | Compass ticks | - | 73 ticks every 54.167 units, each a 1-wide white line over a 2.6-wide black one; every third is tall (25 at 10.6, 48 at 6.6), letters S, SW, W, NW, N, NE, E, SE repeated, all scrolled by row 13's converter | A sliding scale that follows your heading |
 | 79 | Compass north | - | 2.8 x 14 #FF8A4DFF centre mark; N letters (cap 16, #FFE4D6FF) shown only in a 38 to 62% window; a 175.2-wide #FFC9A6FF glow behind N | North glows violet when you face it |
 | 80 | Compass players | - | A second map view (anchored, heading-rotated) with its own map profile (see section 2) | Other players show as small arrows on the strip |
@@ -149,7 +149,7 @@ The diff finds 48 hunks (92 separate change blocks). Part A covers every edit to
 | 84 | VIBELINK title box | - | 152 x 23 at 7, 4; #E6000000 fill with the navi fade, 0.72 black outline, two white sweep lines on the top and bottom edges | The header box above the rows |
 | 85 | VIBELINK title text | - | Horizon_A, cap 11.5, tracking 0.08; a #8CFFFFFF glitch layer, three trailing afterimages and a black outline (8 copies at 0.55) on a 10 s slide loop | The title slides and leaves a short afterimage every 10 s |
 | 86 | Title extras | - | ONLINE tag, fading title line, white tag-line comet (3 s), build tag "V6.0 / 683" (cap 4.6, #99FFFFFF) | Ship collapsed |
-| 87 | GPS row | - | "GPS//" Horizon_C 9.36 white with a blinking 6 x 6 square (1.4 s, 1 → 0.15 → 1); "ACTIVE" tag collapsed | A live GPS line |
+| 87 | GPS row | - | "GPS//" Horizon_C 9.36 white with a blinking 6 x 6 square (1.4 s, 1 â†’ 0.15 â†’ 1); "ACTIVE" tag collapsed | A live GPS line |
 | 88 | Satellite | - | Five-frame satellite tumble (4.5 s), red satellite for the lost state | Shown only inside the GPS connect sequence |
 | 89 | Box chase | - | 152 x 23 at 7, 29; a 40-long comet runs top, right, bottom on a 3 s loop; hidden while a page is open | A comet laps the COMMS box |
 | 90 | COMMS button | Stock chat button in the bottom row | 728-wide button row scaled 0.6216 at 7, 29; first column 244.53; label "COMMS" at cap 14.295534 with text edge; the controller key at 0.386 scale after the label; the game's cooldown icon kept | The COMMS button with its key glyph at the end |
@@ -161,17 +161,17 @@ The diff finds 48 hunks (92 separate change blocks). Part A covers every edit to
 | 96 | Chat history cards | Below the buttons | 300 x 100 at 7, 321.41 (7, 368.65 when the map is visible), max height 100, clipped | Live chat cards sit under the stack, inside the map |
 | 97 | Messages grid | Present | Kept, margin 30 | No change in use |
 | 98 | Collapsed sets | - | Status row (alternate layout), COMMS signal rows (SIGNAL// OFF / SYNC / UP), comms indicator, rising sparks, tag chase, pings, ticks, glint, flash, chase, corner brackets | All present, all switched off |
-| 99 | Other new styles | - | Bar dips on the GPS (11 s, dips at 4.0 and 8.3 s) and COMMS (13 s) bars, satellite flash 0.6 s, link chase 4 s (-40 → 126 over 0.05 to 0.85 s), trail fade-in 0.4 to 0.9 s while moving, buttons out/in 0.25 s on a page change, fifth bar 11.3 s, satellite pan 4.5 s, dish swing 10 s, glitch 5.6 s, edge chases 2.4 s, flash 0.8 s, boot hide 0.08 to 0.20 s | The timing library behind the stack |
+| 99 | Other new styles | - | Bar dips on the GPS (11 s, dips at 4.0 and 8.3 s) and COMMS (13 s) bars, satellite flash 0.6 s, link chase 4 s (-40 â†’ 126 over 0.05 to 0.85 s), trail fade-in 0.4 to 0.9 s while moving, buttons out/in 0.25 s on a page change, fifth bar 11.3 s, satellite pan 4.5 s, dish swing 10 s, glitch 5.6 s, edge chases 2.4 s, flash 0.8 s, boot hide 0.08 to 0.20 s | The timing library behind the stack |
 
 208 resource keys exist only in the modded file. No stock key or element name is removed.
 
-**Numbers:** 1,805 lines stock → 10,184 lines modded. 123 lines changed, 8,660 added, 281 removed, in 48 hunks.
+**Numbers:** 1,805 lines stock â†’ 10,184 lines modded. 123 lines changed, 8,660 added, 281 removed, in 48 hunks.
 
 ---
 
 ## 2. MapProfileHudAnchoredItems.xml (compass profile)
 
-- **Game path:** `media/UI.zip → MapProfiles/MapProfileHudAnchoredItems.xml`
+- **Game path:** `media/UI.zip â†’ MapProfiles/MapProfileHudAnchoredItems.xml`
 - **Ships at:** `mediapc/UI/MapProfiles/MapProfileHudAnchoredItems.xml`
 - **In game:** map profiles for the icons pinned to the minimap edge. I add a second profile for the compass strip.
 
@@ -183,13 +183,13 @@ Both pack copies of this file are identical.
 | 2 | HUD-restricted size group in that profile | - | `all_sunrise_dynamic_size_1x1` = 36, `vccc_compass_boost` = 3 | Icons that use the 1x1 size draw 3x bigger on the strip. The group is restricted to HUD on purpose: a plain group loses to the shared HUD value. The boost key is declared but no symbolizer reads it yet |
 | 3 | Remote player slot in that profile | - | `remote_player` x 7, y 3, 22 x 8 slots | Points the compass at the player arrow sprite |
 
-**Numbers:** 23 lines stock → 49 lines modded. 0 changed, 26 added, 0 removed, in 1 hunk.
+**Numbers:** 23 lines stock â†’ 49 lines modded. 0 changed, 26 added, 0 removed, in 1 hunk.
 
 ---
 
 ## 3. MapIncludeHudRoads.xml (minimap roads)
 
-- **Game path:** `media/UI.zip → MapProfiles/MapIncludes/MapIncludeHudRoads.xml`
+- **Game path:** `media/UI.zip â†’ MapProfiles/MapIncludes/MapIncludeHudRoads.xml`
 - **Ships at:** `mediapc/UI/MapProfiles/MapIncludes/MapIncludeHudRoads.xml`
 - **In game:** road colours and widths on the driving minimap.
 
@@ -200,13 +200,13 @@ Both pack copies of this file are identical.
 | 3 | Discovered off-road colour | 255, 125, 80 (orange) | 168, 130, 88 (#A88258) | Dirt tracks read as terrain brown |
 | 4 | Edge colour of the 16-wide dirt shadow band | `color_secondary_road_shadow` | `vml_dirt_edge` | Dirt tracks get a crisp black edge |
 
-**Numbers:** 407 lines stock → 408 lines modded. 3 changed, 1 added, 0 removed.
+**Numbers:** 407 lines stock â†’ 408 lines modded. 3 changed, 1 added, 0 removed.
 
 ---
 
 ## 4. MapIncludeMainRoads.xml (world and pause map roads)
 
-- **Game path:** `media/UI.zip → MapProfiles/MapIncludes/MapIncludeMainRoads.xml`
+- **Game path:** `media/UI.zip â†’ MapProfiles/MapIncludes/MapIncludeMainRoads.xml`
 - **Ships at:** `mediapc/UI/MapProfiles/MapIncludes/MapIncludeMainRoads.xml`
 - **In game:** the same road rules for the big map, so both maps match.
 
@@ -218,13 +218,13 @@ Both pack copies of this file are identical.
 | 4 | Discovered off-road colour | 255, 125, 80 | 168, 130, 88 | Terrain brown |
 | 5 | Edge colour of the size 7 fade line (sort 90) | `color_secondary_road_shadow` | `vml_dirt_edge` | Black edge on that layer |
 
-**Numbers:** 425 lines stock → 426 lines modded. 4 changed, 1 added, 0 removed.
+**Numbers:** 425 lines stock â†’ 426 lines modded. 4 changed, 1 added, 0 removed.
 
 ---
 
 ## 5. MapProfileBrioHud.xml (map picture under the roads)
 
-- **Game path:** `media/UI.zip → MapProfiles/MapProfileBrioHud.xml`
+- **Game path:** `media/UI.zip â†’ MapProfiles/MapProfileBrioHud.xml`
 - **Ships at:** `mediapc/UI/MapProfiles/MapProfileBrioHud.xml`
 - **In game:** the driving minimap's profile. Stock draws vector roads over glass only, with no map picture.
 
@@ -233,13 +233,13 @@ Both pack copies of this file are identical.
 | 1 | Tile resources | - | Season swap string `[season]`, size 22035, offset x -12548 z -11281, an 8 x 8 grid, texture `Data_Bound\Map_Brio_[season]\3.png` (the same values the pause map uses) | Points the minimap at the game's own level-3 map art for the current season |
 | 2 | Tile layer in the fog-of-war group | - | A `tiles_fow` symbolizer at sort order 0, tinted 125, 125, 130 at alpha 176 | The real map picture shows faintly under the roads, and still respects fog of war |
 
-**Numbers:** 115 lines stock → 116 lines modded. 1 changed, 1 added, 0 removed.
+**Numbers:** 115 lines stock â†’ 116 lines modded. 1 changed, 1 added, 0 removed.
 
 ---
 
 ## 6. MapIncludeColorblindModeDefault.xml (route colours)
 
-- **Game path:** `media/UI.zip → MapProfiles/MapIncludes/MapIncludeColorblindModeDefault.xml`
+- **Game path:** `media/UI.zip â†’ MapProfiles/MapIncludes/MapIncludeColorblindModeDefault.xml`
 - **Ships at:** `mediapc/UI/MapProfiles/MapIncludes/MapIncludeColorblindModeDefault.xml`
 - **In game:** route line colours with colourblind mode off.
 
@@ -250,13 +250,13 @@ Both pack copies of this file are identical.
 | 3 | Your route end point | 62, 237, 255 | 169, 112, 255 | The destination dot matches |
 | 4 | Trailing comment | - | One marker comment at the end of the file | Nothing |
 
-**Numbers:** 43 lines stock → 44 lines modded. 3 changed, 1 added, 0 removed.
+**Numbers:** 43 lines stock â†’ 44 lines modded. 3 changed, 1 added, 0 removed.
 
 ---
 
 ## 7. MapIncludeSharedResources.xml (icon sizes)
 
-- **Game path:** `media/UI.zip → MapProfiles/MapIncludes/MapIncludeSharedResources.xml`
+- **Game path:** `media/UI.zip â†’ MapProfiles/MapIncludes/MapIncludeSharedResources.xml`
 - **Ships at:** `mediapc/UI/MapProfiles/MapIncludes/MapIncludeSharedResources.xml`
 - **In game:** shared sizes and offsets for every map icon, split into plain, pause and HUD groups.
 
@@ -265,18 +265,18 @@ Both pack copies of this file are identical.
 | 1 | New plain resources | - | Chevron sheet path `Data_Bound\Horizon_Map\icons\MapIcons\ForteMapIconSheet.png`; full sizes 1x1 14.5, 2x2 28, 4x4 54 | My own size keys, so player icons keep a size when I shrink the shared ones |
 | 2 | New pause-map sizes | - | 1x1 25, 2x2 45, 4x4 75 | Player icons on the pause map |
 | 3 | New HUD sizes | - | 1x1 12, 2x2 22, 4x4 40 (the old stock HUD sizes) | Player icons on the minimap keep their stock size |
-| 4 | Star and laurel offsets (HUD) | Middle z 23, left/right x ±18, laurel z 26, laurel size 19 | z 16.56, x ±12.96, laurel z 18.72, size 13.68 | Event stars shrink with the icons (x0.72) |
+| 4 | Star and laurel offsets (HUD) | Middle z 23, left/right x Â±18, laurel z 26, laurel size 19 | z 16.56, x Â±12.96, laurel z 18.72, size 13.68 | Event stars shrink with the icons (x0.72) |
 | 5 | Tick offsets and size (HUD) | Laurel tick z 34, barn-find z -18, gold z 24, size 17 | z 24.48, -12.96, 17.28, size 12.24 | Completion ticks shrink with the icons |
 | 6 | Shared HUD icon sizes | 1x1 12, 2x2 22, 4x4 40, 4x8 80, 8x8 80 | 4.32, 7.92, 14.4, 28.8, 28.8 | Event and activity icons on the minimap are about a third of stock size, so they stop covering roads |
 | 7 | Milestone offsets and size (HUD) | z 73, 73, 63, size 65 | z 52.56, 52.56, 45.36, size 46.8 | Milestone icons shrink (x0.72) |
 
-**Numbers:** 908 lines stock → 908 lines modded. 22 changed, 0 added, 0 removed.
+**Numbers:** 908 lines stock â†’ 908 lines modded. 22 changed, 0 added, 0 removed.
 
 ---
 
 ## 8. MapIncludeHudVehicles.xml (cars on the minimap)
 
-- **Game path:** `media/UI.zip → MapProfiles/MapIncludes/MapIncludeHudVehicles.xml`
+- **Game path:** `media/UI.zip â†’ MapProfiles/MapIncludes/MapIncludeHudVehicles.xml`
 - **Ships at:** `mediapc/UI/MapProfiles/MapIncludes/MapIncludeHudVehicles.xml`
 - **In game:** how your car, players and Drivatar racers are drawn on the driving minimap.
 
@@ -284,7 +284,7 @@ Both pack copies of this file are identical.
 |---|---|---|---|---|
 | 1 | Chevron colours | - | Hidden (alpha 0), teal 38, 224, 196, mint 110, 231, 183, white 255, 255, 255 | The player palette |
 | 2 | Chevron tint switch | - | White by default; teal for friends; mint for convoy mates (in convoy or convoy race) who are not friends | One rule picks every player's colour |
-| 3 | Chevron sizes | - | 17 for everyone since Build 38 | Every car arrow is the same size, about a third bigger than in Build 37. The closer camera in Build 39 should draw them bigger still; I haven’t confirmed that in the game |
+| 3 | Chevron sizes | - | 17 for everyone since Build 38 | Every car arrow is the same size, about a third bigger than in Build 37. The closer camera in Build 39 should draw them bigger still; I havenâ€™t confirmed that in the game |
 | 4 | Link skill star | 255, 255, 255, 255 | 255, 255, 255, 0 | The link skill star no longer draws over players |
 | 5 | Your car's map icon size | `all_sunrise_dynamic_size_4x4` | 0.01 | The map's own arrow for you vanishes; the HUD draws yours (section 1, rows 73 to 75) |
 | 6 | Your car's map icon colours | None | Both hidden | Belt and braces for row 5 |
@@ -292,13 +292,13 @@ Both pack copies of this file are identical.
 | 8 | Remote players | Stock player sprite and size, faces the camera, white | Chevron sprite, size from row 3, turns with its heading, colour from row 2 | Players are chevrons in teal, mint or white |
 | 9 | Showcase players | `all_sunrise_dynamic_size_2x2` | 11 | Keeps its size after the shared sizes shrank |
 
-**Numbers:** 577 lines stock → 597 lines modded. 15 changed, 20 added, 0 removed.
+**Numbers:** 577 lines stock â†’ 597 lines modded. 15 changed, 20 added, 0 removed.
 
 ---
 
 ## 9. MapIncludeMainVehicles.xml (cars on the pause map)
 
-- **Game path:** `media/UI.zip → MapProfiles/MapIncludes/MapIncludeMainVehicles.xml`
+- **Game path:** `media/UI.zip â†’ MapProfiles/MapIncludes/MapIncludeMainVehicles.xml`
 - **Ships at:** `mediapc/UI/MapProfiles/MapIncludes/MapIncludeMainVehicles.xml`
 - **In game:** cars on the world and pause map, seen from above.
 
@@ -316,13 +316,13 @@ Both pack copies of this file are identical.
 | 10 | Free-roam filter | Players shown in race, rivals and similar states only | `free_roam` added to that list | Players in free roam show on the pause map too |
 | 11 | Out-of-session players | Stock sprite, white | Chevron at my 4x4 size x0.32, colour from row 2 | Same arrow as everyone else (no heading is sent, so it points north) |
 
-**Numbers:** 377 lines stock → 397 lines modded. 40 changed, 20 added, 0 removed.
+**Numbers:** 377 lines stock â†’ 397 lines modded. 40 changed, 20 added, 0 removed.
 
 ---
 
 ## 10. MapIncludeHUDAnchoredItems.xml (players past the minimap edge)
 
-- **Game path:** `media/UI.zip → MapProfiles/MapIncludes/MapIncludeHUDAnchoredItems.xml`
+- **Game path:** `media/UI.zip â†’ MapProfiles/MapIncludes/MapIncludeHUDAnchoredItems.xml`
 - **Ships at:** `mediapc/UI/MapProfiles/MapIncludes/MapIncludeHUDAnchoredItems.xml`
 - **In game:** the little arrows on the minimap edge that point at players off the map.
 
@@ -333,13 +333,13 @@ Both pack copies of this file are identical.
 | 3 | Out-of-session edge arrow size | Shared 1x1 size | Fixed 9 | Same |
 | 4 | Out-of-session edge arrow colour | 202, 255, 2 (lime) | 38, 224, 196 (teal) | Teal instead of lime |
 
-**Numbers:** 163 lines stock → 163 lines modded. 6 changed, 0 added, 0 removed.
+**Numbers:** 163 lines stock â†’ 163 lines modded. 6 changed, 0 added, 0 removed.
 
 ---
 
 ## 11. ForteMapIconSheet.swatchbin (the chevron sprite)
 
-- **Game paths:** `media/UI/Textures/data_bound/Horizon_Map.zip → icons/MapIcons/ForteMapIconSheet.swatchbin` and `media/UI/Textures/hires/data_bound/Horizon_Map.zip → icons/MapIcons/ForteMapIconSheet.swatchbin`
+- **Game paths:** `media/UI/Textures/data_bound/Horizon_Map.zip â†’ icons/MapIcons/ForteMapIconSheet.swatchbin` and `media/UI/Textures/hires/data_bound/Horizon_Map.zip â†’ icons/MapIcons/ForteMapIconSheet.swatchbin`
 - **Ships at:** `mediapc/UI/Textures/data_bound/Horizon_Map/icons/MapIcons/ForteMapIconSheet.swatchbin` and `mediapc/UI/Textures/hires/data_bound/Horizon_Map/icons/MapIcons/ForteMapIconSheet.swatchbin`
 - **In game:** the atlas every map icon is cut from. It is BC7 compressed, 1 byte per pixel, no mip levels.
 
@@ -356,7 +356,7 @@ Why one flat fill: map icons draw small with no mip levels. A shaded two-tone ve
 
 ## 12. A_Hud.xaml (HUD layout)
 
-- **Game path:** `media/UI.zip → Scenes/Anthem/A_Hud.xaml`
+- **Game path:** `media/UI.zip â†’ Scenes/Anthem/A_Hud.xaml`
 - **Ships at:** `mediapc/UI/Scenes/Anthem/A_Hud.xaml`
 - **In game:** the scene that places every HUD piece on screen. This is where the map block, radar, convoy list and notifications get their spots and sizes.
 
@@ -380,7 +380,7 @@ Why one flat fill: map icons draw small with no mip levels. A shaded two-tone ve
 | 16 | Skill feed | Default spot | Left, top, 235 x 260 at `19.234,60,0,0`, scale 1.105 | Skill feed slimmer, on the left column |
 | 17 | Skill token and skill song | Visible | Collapsed | The spinning multiplier token is gone |
 | 18 | Proximity radar | Its own grid at the game's spot | Removed here, re-added inside the radar viewport (row 21) | Same radar, new home |
-| 19 | Minimap block | Plain control | Holder at scale 1.1 (from the bottom-left), the control at scale 1.25, fed three values from the speedometer: stopped (speed ≤ 1), the rev gauge numbers and headlights on | Bigger map; the map knows when you stop (idle screen) and when it is night |
+| 19 | Minimap block | Plain control | Holder at scale 1.1 (from the bottom-left), the control at scale 1.25, fed three values from the speedometer: stopped (speed â‰¤ 1), the rev gauge numbers and headlights on | Bigger map; the map knows when you stop (idle screen) and when it is night |
 | 20 | Speedometer | Stock spot and size | Named, margin `0,0,-12.6,15.52`, scale 1.44, in a holder at scale 1 from the bottom-right | Speedo on the same corner padding as the map |
 | 21 | Radar viewport | - | Grid that shifts right when docked, the size hold, then the radar with converter-driven margin and scale | Puts the radar above the speedo, right edges aligned |
 | 22 | Compact drift radar under the car | - | 186 x 186 grid with chevrons for every radar car (yours #8A4DFF on #FF15100B, others #F1F4F2 on #12181E) | Ships collapsed (both its setter and trigger say Collapsed); the rear arc replaced it |
@@ -394,13 +394,13 @@ Why one flat fill: map icons draw small with no mip levels. A shaded two-tone ve
 | 30 | Objective tracker | Visible | Collapsed | The challenge tracker is off |
 | 31 | Old block of minor notification, stunt, rivals and ambient event | Present | Removed (moved to rows 13 and 27) | Nothing lost, just moved |
 
-**Numbers:** 205 lines stock → 354 lines modded. 15 changed, 162 added, 13 removed. One line (the rear arc, row 23) is about 92,000 characters on its own.
+**Numbers:** 205 lines stock â†’ 354 lines modded. 15 changed, 162 added, 13 removed. One line (the rear arc, row 23) is about 92,000 characters on its own.
 
 ---
 
 ## 13. A_NotificationLayer.xaml (pop-up position and FPS counter)
 
-- **Game path:** `media/UI.zip → Scenes/Anthem/A_NotificationLayer.xaml`
+- **Game path:** `media/UI.zip â†’ Scenes/Anthem/A_NotificationLayer.xaml`
 - **Ships at:** `mediapc/UI/Scenes/Anthem/A_NotificationLayer.xaml`
 - **In game:** the layer over the HUD that holds pop-ups like convoy joins, plus the FPS counter.
 
@@ -410,13 +410,13 @@ Why one flat fill: map icons draw small with no mip levels. A shaded two-tone ve
 | 2 | Convoy pop-up control | Default size | Right, top, max width 300, scale 1.15, soft shadow (blur 9, #24000000) | Card fills its box |
 | 3 | FPS counter | Top-right, margin 5 | Bottom-right, margin `0,0,9,7.6`, cap height 11.52, opacity 0.5 | A small, faint FPS number on the corner padding |
 
-**Numbers:** 1,020 lines stock → 1,018 lines modded. 5 changed, 0 added, 2 removed.
+**Numbers:** 1,020 lines stock â†’ 1,018 lines modded. 5 changed, 0 added, 2 removed.
 
 ---
 
 ## 14. HUDMiniLeaderboardControl.xaml (convoy list)
 
-- **Game path:** `media/UI.zip → Controls/HUDMiniLeaderboardControl.xaml`
+- **Game path:** `media/UI.zip â†’ Controls/HUDMiniLeaderboardControl.xaml`
 - **Ships at:** `mediapc/UI/Controls/HUDMiniLeaderboardControl.xaml`
 - **In game:** the convoy member list and the in-event mini leaderboard.
 
@@ -446,13 +446,13 @@ Why one flat fill: map icons draw small with no mip levels. A shaded two-tone ve
 | 22 | Member count | In the green header | "N/12" above the list in Horizon_C 13.5, white with a black edge, only in convoy mode | A plain member count over the rows |
 | 23 | Trailing comment | - | Marker comment at the end | Nothing |
 
-**Numbers:** 1,692 lines stock → 1,669 lines modded. 58 changed, 3 added, 26 removed.
+**Numbers:** 1,692 lines stock â†’ 1,669 lines modded. 58 changed, 3 added, 26 removed.
 
 ---
 
 ## 15. NotificationPopupControl.xaml (convoy join card)
 
-- **Game path:** `media/UI.zip → Controls/NotificationPopupControl.xaml`
+- **Game path:** `media/UI.zip â†’ Controls/NotificationPopupControl.xaml`
 - **Ships at:** `mediapc/UI/Controls/NotificationPopupControl.xaml`
 - **In game:** the pop-up card for convoy joins, invites and other social events.
 
@@ -496,13 +496,13 @@ Why one flat fill: map icons draw small with no mip levels. A shaded two-tone ve
 
 Note: the join flash and the short JOINED / LEFT labels match the English text the game sends. In other languages the card still works, it just keeps the game's own wording and skips the flash.
 
-**Numbers:** 851 lines stock → 898 lines modded. 64 changed, 65 added, 18 removed.
+**Numbers:** 851 lines stock â†’ 898 lines modded. 64 changed, 65 added, 18 removed.
 
 ---
 
 ## 16. HUDProximityBlindspotControl.xaml (drift radar face)
 
-- **Game path:** `media/UI.zip → Controls/HUDProximityBlindspotControl.xaml`
+- **Game path:** `media/UI.zip â†’ Controls/HUDProximityBlindspotControl.xaml`
 - **Ships at:** `mediapc/UI/Controls/HUDProximityBlindspotControl.xaml`
 - **In game:** the radar's background and the blind-spot warning shapes.
 
@@ -510,18 +510,18 @@ Note: the join flash and the short JOINED / LEFT labels match the English text t
 |---|---|---|---|---|
 | 1 | New presets | - | Square panel, ring stroke (radius 93, thickness 0.83), disc (radius 93) | Shapes for the new face |
 | 2 | Sweep style | - | 3 s full turn, forever | Declared but not used: no sweep on the radar |
-| 3 | Radar background | Textured background (`Radar_BG.png`), markings (`Full_Radar_V1.png`) and a themed border image | A disc that is #57000000 at rest, #8C000000 when any side reports a close car, #C0000000 when any side reports a really close car, masked left to right #40 → #B3 → #FF | A black face like the speedo's, darker as cars close in |
+| 3 | Radar background | Textured background (`Radar_BG.png`), markings (`Full_Radar_V1.png`) and a themed border image | A disc that is #57000000 at rest, #8C000000 when any side reports a close car, #C0000000 when any side reports a really close car, masked left to right #40 â†’ #B3 â†’ #FF | A black face like the speedo's, darker as cars close in |
 | 4 | Bezel ticks | - | 12 ticks every 30 degrees: at 0/90/180/270 2 x 11 in #AEFFFFFF, the rest 1.5 x 6 in #5CFFFFFF | A clean instrument bezel |
 | 5 | Ring | Part of the border image | Ring preset at #00000000 | Present but clear |
 | 6 | Blind-spot opacity grid | Visible | Collapsed | The game's white blind-spot cones are off; the face darkening does that job |
 
-**Numbers:** 128 lines stock → 143 lines modded. 15 changed, 22 added, 7 removed.
+**Numbers:** 128 lines stock â†’ 143 lines modded. 15 changed, 22 added, 7 removed.
 
 ---
 
 ## 17. HUDProximityRadarControl.xaml (cars on the drift radar)
 
-- **Game path:** `media/UI.zip → Controls/HUDProximityRadarControl.xaml`
+- **Game path:** `media/UI.zip â†’ Controls/HUDProximityRadarControl.xaml`
 - **Ships at:** `mediapc/UI/Controls/HUDProximityRadarControl.xaml`
 - **In game:** the car shapes on the radar.
 
@@ -537,7 +537,7 @@ Note: the join flash and the short JOINED / LEFT labels match the English text t
 
 All chevrons use the same 36 x 29.5 outline and fade with the game's per-car opacity. The game only tells the radar Player, Friendly, Opponent or Traffic, so convoy mates who are not friends show as opponents here. Two of the new switches (the own-car image switch and the light/shade maps) are declared but not used by any shape.
 
-**Numbers:** 74 lines stock → 86 lines modded. 2 changed, 12 added, 0 removed.
+**Numbers:** 74 lines stock â†’ 86 lines modded. 2 changed, 12 added, 0 removed.
 
 ---
 
@@ -550,24 +550,24 @@ All chevrons use the same 36 x 29.5 outline and fade with the game's per-car opa
 
 ## Totals
 
-| File | Lines stock → modded | Changed | Added | Removed | Rows |
+| File | Lines stock â†’ modded | Changed | Added | Removed | Rows |
 |---|---|---|---|---|---|
-| HUDAnnaControl.xaml | 1,805 → 10,184 | 123 | 8,660 | 281 | 99 |
-| MapProfileHudAnchoredItems.xml | 23 → 49 | 0 | 26 | 0 | 3 |
-| MapIncludeHudRoads.xml | 407 → 408 | 3 | 1 | 0 | 4 |
-| MapIncludeMainRoads.xml | 425 → 426 | 4 | 1 | 0 | 5 |
-| MapProfileBrioHud.xml | 115 → 116 | 1 | 1 | 0 | 2 |
-| MapIncludeColorblindModeDefault.xml | 43 → 44 | 3 | 1 | 0 | 4 |
-| MapIncludeSharedResources.xml | 908 → 908 | 22 | 0 | 0 | 7 |
-| MapIncludeHudVehicles.xml | 577 → 597 | 15 | 20 | 0 | 9 |
-| MapIncludeMainVehicles.xml | 377 → 397 | 40 | 20 | 0 | 11 |
-| MapIncludeHUDAnchoredItems.xml | 163 → 163 | 6 | 0 | 0 | 4 |
+| HUDAnnaControl.xaml | 1,805 â†’ 10,184 | 123 | 8,660 | 281 | 99 |
+| MapProfileHudAnchoredItems.xml | 23 â†’ 49 | 0 | 26 | 0 | 3 |
+| MapIncludeHudRoads.xml | 407 â†’ 408 | 3 | 1 | 0 | 4 |
+| MapIncludeMainRoads.xml | 425 â†’ 426 | 4 | 1 | 0 | 5 |
+| MapProfileBrioHud.xml | 115 â†’ 116 | 1 | 1 | 0 | 2 |
+| MapIncludeColorblindModeDefault.xml | 43 â†’ 44 | 3 | 1 | 0 | 4 |
+| MapIncludeSharedResources.xml | 908 â†’ 908 | 22 | 0 | 0 | 7 |
+| MapIncludeHudVehicles.xml | 577 â†’ 597 | 15 | 20 | 0 | 9 |
+| MapIncludeMainVehicles.xml | 377 â†’ 397 | 40 | 20 | 0 | 11 |
+| MapIncludeHUDAnchoredItems.xml | 163 â†’ 163 | 6 | 0 | 0 | 4 |
 | ForteMapIconSheet.swatchbin (x2) | 1,024 + 4,096 BC7 blocks | - | - | - | 2 |
-| A_Hud.xaml | 205 → 354 | 15 | 162 | 13 | 31 |
-| A_NotificationLayer.xaml | 1,020 → 1,018 | 5 | 0 | 2 | 3 |
-| HUDMiniLeaderboardControl.xaml | 1,692 → 1,669 | 58 | 3 | 26 | 23 |
-| NotificationPopupControl.xaml | 851 → 898 | 64 | 65 | 18 | 35 |
-| HUDProximityBlindspotControl.xaml | 128 → 143 | 15 | 22 | 7 | 6 |
-| HUDProximityRadarControl.xaml | 74 → 86 | 2 | 12 | 0 | 7 |
+| A_Hud.xaml | 205 â†’ 354 | 15 | 162 | 13 | 31 |
+| A_NotificationLayer.xaml | 1,020 â†’ 1,018 | 5 | 0 | 2 | 3 |
+| HUDMiniLeaderboardControl.xaml | 1,692 â†’ 1,669 | 58 | 3 | 26 | 23 |
+| NotificationPopupControl.xaml | 851 â†’ 898 | 64 | 65 | 18 | 35 |
+| HUDProximityBlindspotControl.xaml | 128 â†’ 143 | 15 | 22 | 7 | 6 |
+| HUDProximityRadarControl.xaml | 74 â†’ 86 | 2 | 12 | 0 | 7 |
 
 "Changed" counts lines replaced one for one; "added" and "removed" count the rest. Line counts ignore line-ending style.

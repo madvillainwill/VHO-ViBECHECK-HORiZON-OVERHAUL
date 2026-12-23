@@ -1,10 +1,23 @@
-# Planos para o VHO
+# No que estou trabalhando
 
-Na próxima sessão vou testar a navegação e o retorno nos menus pelo controle, os cronômetros e resultados online e o mapa opcional Industrial HD em diferentes estações.
+[← VHO](README.pt-BR.md)
 
-Também estou pesquisando um menu de pausa em cascata mais rápido, um minimapa menor, novas áreas do mapa e texturas de vegetação mais nítidas. As mudanças dependem dos testes no FH6. Ainda não há datas.
+**No meu próximo teste**
 
-[← Voltar ao VHO](README.pt-BR.md)
+- Menus em árvore: todas as páginas, com controle, teclado e mouse.
+- A nova pilha sobre o mapa: nomes, avisos de entrada e mensagens.
+- Os controles de opacidade e minha própria tela de carregamento.
+- Os outros motoristas no mapa dentro das propriedades.
+- As estradas redesenhadas em cada estação.
+
+**Mais adiante**
+
+- Digitar uma letra para pular até um carro.
+- Um mapa mais nítido.
+- Mais pontos de referência e viadutos mais claros.
+- A versão do jogo na Steam.
+
+Ainda não há data.
 
 ---
 

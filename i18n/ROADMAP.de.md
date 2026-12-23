@@ -1,10 +1,23 @@
-# Roadmap für VHO
+# Woran ich arbeite
 
-Auf meiner nächsten Fahrt prüfe ich die Controller-Navigation und das Zurückkehren in Menüs, die Online-Timer und Ergebnisanzeigen sowie die optionale Industrial-HD-Karte bei verschiedenen Jahreszeiten.
+[← VHO](README.de.md)
 
-Ich untersuche außerdem ein schnelleres, kaskadierendes Pausenmenü, eine kleinere Minikarte, zusätzliche Kartenbereiche und schärfere Vegetationstexturen. Die endgültigen Änderungen hängen von den Tests in FH6 ab. Es gibt noch keine Termine.
+**Bei meiner nächsten Fahrt**
 
-[← Zurück zu VHO](README.de.md)
+- Baum-Menüs: jede Seite, mit Controller, Tastatur und Maus.
+- Der neue Stapel über der Karte: Namen, Beitritte und Nachrichten.
+- Die Regler und mein eigener Ladebildschirm.
+- Andere Fahrer auf der Karte in Anwesen.
+- Die neu gezeichneten Straßen in jeder Jahreszeit.
+
+**Später**
+
+- Einen Buchstaben tippen und zum Auto springen.
+- Ein schärferes Kartenbild.
+- Mehr Orte und klarere Überführungen.
+- Die Steam-Version des Spiels.
+
+Noch kein Datum.
 
 ---
 

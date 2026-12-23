@@ -1,14 +1,64 @@
 # Changelog
 
-The big changes, with pictures. For every change in a build, read its [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases).
+The big changes, with pictures. Every change is in the [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest).
 
-## Traffic is your call · Build 40
+## Build 42
 
-![Game tab with Weather Fix, No Traffic and ViBunny Kisses, each with its own checkbox](images/hud/game-b40.png)
+### Tree menus
 
-No Traffic has its own switch under **Game** now. **Load VHO HUD** still turns it on. Uncheck it and the game's own traffic files are used again.
+![Start menu with Options opened into Settings and its video options](images/hud/menus-b42.jpg)
 
-## Closer map · Build 39
+Turn them on under **GAME → Tree menus**. Pick something and the next level folds out beside it, with a line that shows where you are. Start screen, settings, pause, garage, upgrades, tuning, the auction house and pop-up lists all work the same way now.
+
+![Pause menu and garage as trees](images/hud/pause-b42.jpg)
+
+<sub>Drawn from the mod's own pages.</sub>
+
+### Your own screens
+
+![The Custom tab with smoked tails, dark interiors, splash screen and loader icon](images/hud/custom-b42.png)
+
+Bring your own splash screen, loader icon, loading pictures, loading video and menu video. [How to](docs/custom.md)
+
+Without them, loading is just the small loader on black.
+
+### A tidier HUD
+
+![Driving HUD: convoy count, names, the join line and messages stacked over the minimap](images/hud/hud-b42.jpg)
+
+<sub>Drawn over a real game screenshot.</sub>
+
+From the top down: how many are in your convoy, their names, who just joined, messages, then the map. The place you drive into shows up inside the map.
+
+![The car card by day with wind streaks, and at night with a soft glow on the headlights and a faint red one behind the car](images/changelog/car-card.jpg)
+
+At night the car card gets a soft glow instead of the long beams.
+
+### A new VHO window
+
+![The HUD tab with its presets, HUD Maker and the opacity slider](images/hud/installer-b42.png)
+
+Four tabs: HUD, CUSTOM, GAME and TOOLS. Sliders fade the HUD or the menus, and you can save the whole build under a name. It opens faster, and the download is smaller.
+
+### Readable dark menus
+
+![Leaderboard rows and a price in Build 40, black on black, and in Build 42, in white](images/changelog/readable-menus.jpg)
+
+Leaderboards, the marketplace, the garage and more had dark words on dark panels. They're light now.
+
+## Older builds
+
+<details>
+<summary><b>Traffic is your call Â· Build 40</b></summary>
+
+![Game tab with No Traffic on its own switch](images/hud/game-b42.png)
+
+No Traffic has its own switch under **Game** now. The suggested setup still turns it on. Uncheck it and the game's own traffic files are used again.
+
+</details>
+
+<details>
+<summary><b>Closer map Â· Build 39</b></summary>
 
 ![The minimap in Build 38 and, 25% closer, in Build 39](images/changelog/map-closer.jpg)
 
@@ -16,27 +66,32 @@ No Traffic has its own switch under **Game** now. **Load VHO HUD** still turns i
 
 The driving map is 25% closer, and the car arrows should grow with it. Other drivers stay arrows with a heading until they are almost off the map, instead of turning into small edge pointers well inside it.
 
-## Bigger HUD · Build 38
+</details>
 
-![Driving HUD over a game screenshot: convoy list and minimap on the left, compass at the top, car card and skill feed at the top right, radar and speedometer at the bottom right](images/hud/hud-b40.jpg)
-
-*Preview: current sizes drawn over a real game screenshot.*
+<details>
+<summary><b>Bigger HUD Â· Build 38</b></summary>
 
 The car card, skill feed, convoy list and the GPS and FORZALINK rows are about a third bigger. The convoy list sits right on top of the map, with a free row for join notes. The map fades out softly toward the top right, and the car arrows are bigger too.
 
 ![The car card at speed with wind streaks, and at night with the headlights on](images/changelog/car-card.jpg)
 
-*Rendered from the mod files.* Wind streaks run past your car as you speed up, and the card gets a night look with your headlights on.
+*Preview.* Wind streaks run past your car as you speed up, and the card gets a night look with your headlights on.
 
-## New Tree menu · Build 38
+</details>
+
+<details>
+<summary><b>New Tree menu Â· Build 38</b></summary>
 
 Options stay closed until you pick a category, and picking it again closes them. Left and right move between the two columns, names stay on one line, and Settings and the Creative Hub pages open on the left with the same frame. The pause map is now the same size as the driving map.
 
-## Redrawn minimap · Builds 35 and 36
+</details>
+
+<details>
+<summary><b>Redrawn minimap Â· Builds 35 and 36</b></summary>
 
 ![Hakone and the roads around it before and after the redraw, in spring and winter](images/changelog/map-hakone.jpg)
 
-The roads around 18 drift zones are redrawn for all four seasons: clean dark asphalt, red corners, bridges and dirt tracks, so the hairpins stay readable while you’re sideways.
+The roads around 18 drift zones are redrawn for all four seasons: clean dark asphalt, red corners, bridges and dirt tracks, so the hairpins stay readable while youâ€™re sideways.
 
 ![Six more drift zones before and after the redraw](images/changelog/map-drift-zones.jpg)
 
@@ -46,7 +101,10 @@ Tokyo North Quay, Daikoku, Ito Airfield and the Main Festival have their own han
 
 ![Ito Airfield runway and hangars with the four seasonal variants](images/hud/ito-airfield.png)
 
-## Smoked tails and dark interiors
+</details>
+
+<details>
+<summary><b>Smoked tails and dark interiors</b></summary>
 
 ![Smoked tail lights on the 1999 Toyota Altezza](images/changelog/smoked-tails.jpg)
 
@@ -56,13 +114,21 @@ Tokyo North Quay, Daikoku, Ito Airfield and the Main Festival have their own han
 
 *In-game screenshot, slightly brightened.* Dark interiors for six cars, including the 1997 Soarer. Factory wood trim stays.
 
-## Start and loading screens · Build 37
+</details>
+
+<details>
+<summary><b>Start and loading screens Â· Build 37</b></summary>
 
 The start menu is a small tree under your welcome line. Loading screens show ViBunny in the corner and calmer guide pictures, with no tips.
 
-## Safer installs · Builds 33 to 39
+</details>
 
-- A game repair or update no longer blocks **Apply**.
+<details>
+<summary><b>Safer installs Â· Builds 33 to 39</b></summary>
+
+- A game repair or update no longer blocks **APPLY**.
 - VHO keeps a second copy of your install record and original files. Build 39 checks every backup before it puts it back, so a damaged one never goes into the game.
-- If a game update redraws part of the map, only those areas go back to the game’s own art. The rest of the HUD keeps working.
+- If a game update redraws part of the map, only those areas go back to the gameâ€™s own art. The rest of the HUD keeps working.
 - Removing mods works even when another tool changed a file, and it cleans up empty folders.
+
+</details>

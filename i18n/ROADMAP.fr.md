@@ -1,10 +1,23 @@
-# Feuille de route de VHO
+# Ce sur quoi je travaille
 
-Lors de ma prochaine session, je testerai la navigation et le retour dans les menus à la manette, les chronomètres et résultats en ligne, ainsi que la carte Industrial HD selon les saisons.
+[← VHO](README.fr.md)
 
-J'étudie aussi un menu de pause en cascade plus rapide, une mini-carte plus compacte, de nouvelles zones et des textures de végétation plus nettes. Les changements dépendront des essais dans FH6. Aucune date n'est annoncée.
+**À ma prochaine session**
 
-[← Retour à VHO](README.fr.md)
+- Menus en arborescence : chaque page, à la manette, au clavier et à la souris.
+- La nouvelle pile au-dessus de la carte : noms, arrivées et messages.
+- Les curseurs d'opacité et mon propre écran de chargement.
+- Les autres conducteurs sur la carte dans les domaines.
+- Les routes redessinées à chaque saison.
+
+**Plus tard**
+
+- Taper une lettre pour aller à une voiture.
+- Une carte plus nette.
+- Plus de lieux et des ponts plus lisibles.
+- La version Steam du jeu.
+
+Pas encore de date.
 
 ---
 

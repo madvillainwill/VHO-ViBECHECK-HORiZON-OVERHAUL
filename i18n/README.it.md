@@ -1,84 +1,65 @@
-<h2 align="center">Il tuo HUD per Forza Horizon 6 · ViBECHECK HORiZON OVERHAUL</h2>
+<h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-Combina le mie mod come preferisci. In **HUD → HUD Maker** puoi trascinare, ridimensionare o nascondere gli elementi.
-
-<p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build40/VHO-v1.0-beta-build40.zip"><img src="https://img.shields.io/badge/SCARICA-VHO%201.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica"></a><br>
-  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">v1.0 (beta) build40 · Note di rilascio</a></sub>
-</p>
+<p align="center">Un nuovo HUD, mappe disegnate a mano e menu ad albero per Forza Horizon 6 su PC.</p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b40.jpg" width="100%" alt="Anteprima dell’HUD su uno screenshot del gioco"></a><br>
-  <sub>VHO 1.0 Beta, Build 40 · Anteprima</sub>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build42/VHO-v1.0-beta-build42.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2042-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica Build 42"></a><br>
+  <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><b>Esplora l’HUD ↗</b></a> · <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize">Prova la demo nel browser ↗</a></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b42.jpg" width="100%" alt="HUD di guida sopra uno screenshot del gioco"></a><br><sub>Build 42 disegnato sopra un vero screenshot del gioco. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Esplora l'HUD ↗</a></sub></p>
 
-## Funzioni
+<a id="quick-start"></a>
 
-**HUD** · Configurazione VHO consigliata · HUD Maker · Quiet Boot · Skip Festival Clips · Quick Wheelspins
+1. Chiudi il gioco ed estrai lo ZIP.
+2. Apri VHO. La configurazione consigliata è già scelta.
+3. Premi **APPLY**, poi avvia il gioco.
 
-**Game** · Weather Fix · No Traffic · ViBunny Kisses
+<sub>In FH6, imposta la scala dell'interfaccia utente al 66% e i due cursori della zona sicura tutti a sinistra.</sub>
 
-**Experimental** · Tree menu · Splash screens
+**Attenzione:** le mod possono far bannare un account o un PC. A me è successo durante i test, quindi usale a tuo rischio.
 
-Per la minimappa sperimentale ho ridisegnato le due zone portuali di Daikoku, il campo di volo di Ito e le strade di 18 zone drift, tra cui Red Road e Hakone, in tutte e quattro le stagioni. La maggior parte delle strade è una novità della Build 36 e va ancora provata nel gioco.
+**Vuoi toglierlo?** **TOOLS → Remove installed mods** rimette i tuoi file originali.
 
-**[Cars](../README.md#mods-you-can-combine)** · Smoked tails (8) · Dark interiors (6) · Both (14) · Restore cars · Tire Shine (Satin / Gloss / Wet Look) · 1995 Corvette ZR-1 White LCD\*
-
-**Mappa** · Industrial offre contorni stradali più definiti e maggiore opacità del terreno. **Industrial HD (4K area detail)** è un'opzione sperimentale per l'aerodromo di Ito e le due zone portuali. Industrial standard resta disponibile.
-
-Nella Build 40, No Traffic ha un interruttore tutto suo in **Game**. Load VHO HUD lo attiva comunque.
-
-Build 39 avvicina la mappa di guida del 25% e ingrandisce le frecce degli altri piloti. Build 38 ingrandisce l'HUD e rifà il menu Tree. Resta tutto da provare in gioco.
-
-Build 33 uniforma la griglia di tutte le categorie del menu Tree. Questo corregge la causa probabile di un arresto anomalo nel cambio di categoria, ancora da confermare in gioco. Rimozione e nuova applicazione funzionano anche dopo una riparazione o un aggiornamento del gioco, e VHO conserva una seconda copia del registro e degli originali in `%LOCALAPPDATA%\VML-Lite`.
-
-Build 32 nasconde la barra Previous/Next ridondante del menu Tree. La navigazione con il controller, il conto alla rovescia della gara e la posizione degli avvisi di matchmaking e disconnessione richiedono ancora prove in gioco.
-
-## Guida rapida
-
-1. Chiudi FH6 ed estrai il file [ZIP](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build40/VHO-v1.0-beta-build40.zip) in una cartella dedicata.
-2. Avvia il file EXE. Scegli la configurazione VHO consigliata o seleziona le singole mod. Controlla tutte le schede e premi **Apply**.
-3. Chiudi VHO e avvia FH6.
-4. Imposta la **scala dell’HUD al 66%** e sposta **entrambi i cursori delle aree sicure tutto a sinistra**.
-
-Non vedi gli strumenti o il radar? Attiva il tachimetro e il radar di drift in FH6.
-
-> [!WARNING]
-> Con **Weather Fix** attivo, riportare il meteo della modalità foto su **Default** può causare la chiusura improvvisa di FH6.
-
-> [!CAUTION]
-> Le mod possono causare il ban del tuo account o del PC. Durante i test ho ricevuto un ban hardware. Usale a tuo rischio.
+---
 
 <details>
-<summary><b>Mod, aggiornamenti e rimozione</b></summary>
+<summary><b>Novità di Build 42</b></summary>
 
-Un asterisco indica le opzioni ancora da provare in gioco. I video richiedono pacchetti locali.
+![Ogni menu ora è un albero.](../images/hud/menus-b42.jpg)
 
-VHO crea una copia di sicurezza dei file che sostituisce. Quando aggiorni, tieni `VML-Lite.state.txt`, `VML-Lite backups`, `HUD Backups`, `Splash Images` e `mods` nella stessa cartella del file EXE. Se compare un avviso relativo al backup, fermati.
+- **Ogni menu ora è un albero.** Scegli qualcosa e il livello successivo si apre accanto. Si attivano in **GAME → Tree menus**.
+- **Caricamenti tranquilli.** Solo la piccola icona su sfondo nero, a meno che tu non aggiunga le tue immagini o il tuo video.
+- **Fallo tuo.** La tua schermata di avvio, icona di caricamento, immagini e video.
+- **Due cursori.** L'HUD può sparire del tutto, i menu scendono fino al 30%.
+- **Salva tutta la configurazione.** Torna all'ultima, o tienine fino a 10 con un nome.
+- **Si apre più in fretta e il download è più leggero.**
 
-Per rimuovere una mod, togli la spunta e premi **APPLY**. Per rimuoverle tutte, scegli **Tools → Remove installed mods**.
+Ha superato tutti i controlli fuori dal gioco. Manca la prima prova su strada. [Tutte le modifiche (in inglese) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
 
 </details>
 
 <details>
-<summary><b>Crediti</b></summary>
+<summary><b>Toglierlo, o qualcosa non va</b></summary>
 
-VHO è nato da idee presenti in mod FH6 pubbliche di altri creatori. Da allora è diventato qualcosa di tutto suo: un HUD ricostruito, file nuovi e un proprio loader. Grazie a:
+- **Toglierlo:** TOOLS → Remove installed mods.
+- **Windows avvisa sull'EXE:** non ha ancora una firma digitale.
+- **VHO chiede i permessi di amministratore:** Windows non gli lascia scrivere nella cartella del gioco.
+- **Mancano strumenti o radar:** attiva tachimetro e radar drift in FH6.
+- **Un menu non va:** scheda GAME, scegli **Stock menus**, poi **APPLY**.
+- **Niente traffico:** è l'opzione No Traffic nella scheda GAME.
+- **Aggiornare:** avvia il nuovo EXE da dove vuoi e tieni la vecchia cartella. Lì ci sono i tuoi backup.
 
-| Ispirato a | Di |
-|---|---|
-| [Dark UI Overhaul - Dark Mode](https://www.nexusmods.com/forzahorizon6/mods/1202) | HUUSTL3R |
-| [Enhanced Minimap HUD more FullScreen Loading](https://www.nexusmods.com/forzahorizon6/mods/1192) | Extressado |
-| [Atmosphere Max](https://www.nexusmods.com/forzahorizon6/mods/432) | MikeSaito |
-| [No Vignette](https://www.nexusmods.com/forzahorizon6/mods/1572) | Bigdaddy2I42 |
-| [Rosy Sunsets And Sunrises](https://www.nexusmods.com/forzahorizon6/mods/1682) | TheBlackHand666 |
-| [Fast Startup](https://www.nexusmods.com/forzahorizon6/mods/522) | TigerHix |
-| [Silent Startup](https://www.nexusmods.com/forzahorizon6/mods/255) | MadMERCY |
-| [True No Traffic](https://www.nexusmods.com/forzahorizon6/mods/541) | ItsReaperGirl |
-| [No Transmission Whine](https://www.nexusmods.com/forzahorizon6/mods/97) | TheCordisDie |
-| [Quick Wheelspins](https://www.nexusmods.com/forzahorizon6/mods/793) | Nelethor |
+</details>
+
+<details>
+<summary><b>Altre pagine (in inglese)</b></summary>
+
+- [HUD Maker](../docs/hud-maker.md)
+- [Menu](../docs/menus-and-boot.md)
+- [Le tue schermate, icone e video](../docs/custom.md)
+- [Registro delle modifiche](../CHANGELOG.md)
+- [README](../README.md)
 
 </details>
 
@@ -86,4 +67,4 @@ VHO è nato da idee presenti in mod FH6 pubbliche di altri creatori. Da allora �
 
 <p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<p align="center"><sub><a href="ROADMAP.it.md">Piani di sviluppo</a> &nbsp; · &nbsp; <a href="mailto:will@vibecheckcarclub.net">Segnala un problema</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Progetto amatoriale non ufficiale, senza legami con Playground Games, Xbox Game Studios o Microsoft. Usalo a tuo rischio.</sub></p>
+<p align="center"><sub><a href="ROADMAP.it.md">Piani</a> &nbsp;·&nbsp; <a href="mailto:will@vibecheckcarclub.net">Segnala un problema</a> &nbsp;·&nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Progetto amatoriale non ufficiale. Nessun legame con Playground Games, Xbox Game Studios o Microsoft.</sub></p>

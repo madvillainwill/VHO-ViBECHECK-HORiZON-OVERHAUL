@@ -50,7 +50,9 @@ Open **HUD → HUD Maker → Customize HUD**. Drag an item to move it and scroll
 
 **What it looks like**
 
-![Hakone and the roads around it on the minimap, before and after the redraw, in spring and winter](images/changelog/map-hakone.jpg)
+![Minimap with no terrain, with gen 1 terrain and with the current terrain around the Tokyo City silos. The no-terrain shot is a different spot](images/changelog/map-industrial.jpg)
+
+<sub>No terrain → gen 1 → current. The first shot is a different spot.</sub>
 
 The roads around 18 drift zones, from Red Road and Hakone to Mt. Haruna and Thunderbird, are redrawn in all four seasons (Builds 35 and 36).
 

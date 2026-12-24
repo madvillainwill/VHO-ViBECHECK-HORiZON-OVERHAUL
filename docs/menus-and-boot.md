@@ -7,7 +7,7 @@
 ![The pause menu as a list on the left, with World Map picked](../images/hud/pause-b48.jpg)
 
 - The left column is the tabs, the right column is what's in the open one.
-- The map at the bottom left has the same size, angle and icons as the one you drive with.
+- The map stays at the bottom left, where it is when you drive. In Build 48 its arrow is too big and the terrain is missing.
 - The garage, upgrades, settings and pop-ups are the game's own.
 
 ![My Cars](../images/hud/cars-b48.jpg)

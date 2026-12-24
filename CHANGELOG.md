@@ -12,7 +12,7 @@ Your car sits closer to the right edge with a bigger name, and the headlight glo
 
 ![The pause menu as a list on the left](images/hud/pause-b48.jpg)
 
-Only the pause menu is still a list on the left, now called **Pause list** in the **GAME** tab. Its map matches the one you drive with. The garage, upgrades, settings and pop-ups are the game's own again, because the garage tree could crash.
+Only the pause menu is still a list on the left, now called **Pause list** in the **GAME** tab. Its map sits where it does when you drive, but the arrow is still too big and the terrain is missing. The garage, upgrades, settings and pop-ups are the game's own again, because the garage tree could crash.
 
 ### Loading screens
 

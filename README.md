@@ -28,7 +28,7 @@
 
 ![The pause menu as a list on the left, over the game](images/hud/pause-b48.jpg)
 
-- **Pause menu.** A list on the left, and its map now matches the one you drive with: same size, angle and icons.
+- **Pause menu.** A list on the left, with the map in the same spot as when you drive. The arrow on it is still too big in this build.
 - **The game's own menus are back.** Garage, upgrades, settings and pop-ups. The tree versions from Build 42 are gone, because the garage could crash.
 - **Your car.** Closer to the right edge, a bigger name, and the headlight glow stays inside the lamps. Air and dust move in waves behind it and get thicker with speed.
 - **Loading screens.** ViBunny and her hearts, bigger.

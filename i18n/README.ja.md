@@ -1,13 +1,13 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">PC版 Forza Horizon 6 のための新しいHUD、手描きのマップ、ツリーメニュー。</p>
+<p align="center">PC版 Forza Horizon 6 のための新しいHUD、手描きのマップ、すっきりしたポーズメニュー。</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build42/VHO-v1.0-beta-build42.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2042-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 42 をダウンロード"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build48/VHO-v1.0-beta-build48.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2048-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 48 をダウンロード"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b42.jpg" width="100%" alt="ゲームのスクリーンショットに重ねた走行HUD"></a><br><sub>実際のゲーム画面に Build 42 を重ねたものです。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUDを見てみる ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="走行HUD、ゲーム内スクリーンショット"></a><br><sub>ゲーム内スクリーンショット、Build 48、1080p。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUDを見てみる ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -24,18 +24,18 @@
 ---
 
 <details>
-<summary><b>Build 42 の新機能</b></summary>
+<summary><b>Build 48 の新機能</b></summary>
 
-![すべてのメニューがツリーに。](../images/hud/menus-b42.jpg)
+![ポーズメニューは左側のリスト。](../images/hud/pause-b48.jpg)
 
-- **すべてのメニューがツリーに。** 項目を選ぶと、次の階層が横に開きます。**ゲーム → ツリーメニュー** でオンにします。
-- **静かなロード画面。** 自分の画像や動画を入れなければ、黒い背景に小さなアイコンだけです。
+- **ポーズメニューは左側のリスト。** **ゲーム → リスト型ポーズ** でオンにします。ガレージ、アップグレード、設定、ポップアップはゲーム本来のものに戻りました。
+- **ロード画面。** ViBunnyとハートが大きくなりました。
 - **自分だけの画面に。** 起動画面、ロードアイコン、画像、動画を自分のものにできます。
 - **2つのスライダー。** HUDは完全に消えるまで、メニューは30%まで薄くできます。
 - **設定をまるごと保存。** 前回の設定に戻すことも、名前を付けて10個まで残すこともできます。
 - **起動が速くなり、ダウンロードも小さくなりました。**
 
-ゲーム外の確認はすべて合格しました。実際に走っての確認はこれからです。 [すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
+[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build48)
 
 </details>
 
@@ -43,7 +43,7 @@
 <summary><b>削除と困ったとき</b></summary>
 
 - **削除：** ツール → 導入済みの Mod を削除。
-- **WindowsがEXEに警告を出す：** まだデジタル署名がありません。
+- **WindowsがEXEに警告を出す：** vibecheck, LLC のデジタル署名がありますが、新しいビルドのうちは警告が出ることがあります。
 - **管理者権限を求められる：** Windowsがゲームフォルダーへの書き込みを止めています。
 - **メーターやレーダーが出ない：** FH6でスピードメーターとドリフトレーダーをオンにしてください。
 - **メニューの動きがおかしい：** ゲームのタブで元のメニューを選び、**適用** を押してください。

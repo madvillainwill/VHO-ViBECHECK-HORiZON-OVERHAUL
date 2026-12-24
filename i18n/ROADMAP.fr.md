@@ -4,7 +4,6 @@
 
 **À ma prochaine session**
 
-- Menus en arborescence : chaque page, à la manette, au clavier et à la souris.
 - La nouvelle pile au-dessus de la carte : noms, arrivées et messages.
 - Les curseurs d'opacité et mon propre écran de chargement.
 - Les autres conducteurs sur la carte dans les domaines.

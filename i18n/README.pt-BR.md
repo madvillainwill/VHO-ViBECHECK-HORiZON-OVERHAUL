@@ -1,13 +1,13 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">Um HUD novo, mapas desenhados à mão e menus em árvore para Forza Horizon 6 no PC.</p>
+<p align="center">Um HUD novo, mapas desenhados à mão e um menu de pausa mais limpo para Forza Horizon 6 no PC.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build42/VHO-v1.0-beta-build42.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2042-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar Build 42"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build48/VHO-v1.0-beta-build48.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2048-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar Build 48"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b42.jpg" width="100%" alt="HUD de direção sobre uma captura do jogo"></a><br><sub>Build 42 desenhado sobre uma captura real do jogo. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore o HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="HUD de direção, captura do jogo"></a><br><sub>Captura do jogo, Build 48 em 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore o HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -24,18 +24,18 @@
 ---
 
 <details>
-<summary><b>Novidades do Build 42</b></summary>
+<summary><b>Novidades do Build 48</b></summary>
 
-![Todos os menus agora são uma árvore.](../images/hud/menus-b42.jpg)
+![O menu de pausa é uma lista à esquerda.](../images/hud/pause-b48.jpg)
 
-- **Todos os menus agora são uma árvore.** Você escolhe algo e o próximo nível abre ao lado. Ative em **JOGO → Menus em árvore**.
-- **Carregamento tranquilo.** Só o ícone pequeno no preto, a não ser que você adicione suas imagens ou seu vídeo.
+- **O menu de pausa é uma lista à esquerda.** Ative em **JOGO → Pausa em lista**. A garagem, as melhorias, as configurações e os pop-ups voltaram a ser os do jogo.
+- **Telas de carregamento.** ViBunny e seus corações, maiores.
 - **Deixe do seu jeito.** Sua tela de abertura, ícone de carregamento, imagens e vídeos.
 - **Dois controles.** Deixe o HUD mais transparente até sumir, ou os menus até 30%.
 - **Salve a configuração inteira.** Volte à última ou guarde até 10 com nome.
 - **Abre mais rápido e o download é menor.**
 
-Passou em todas as verificações fora do jogo. Falta o primeiro teste dirigindo. [Todas as mudanças (inglês) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
+[Todas as mudanças (inglês) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build48)
 
 </details>
 
@@ -43,7 +43,7 @@ Passou em todas as verificações fora do jogo. Falta o primeiro teste dirigindo
 <summary><b>Remover, ou algo deu errado</b></summary>
 
 - **Remover:** FERRAMENTAS → Remover mods instalados.
-- **O Windows avisa sobre o EXE:** ele ainda não tem assinatura digital.
+- **O Windows avisa sobre o EXE:** ele é assinado por vibecheck, LLC, mas o aviso ainda pode aparecer enquanto a build for nova.
 - **O VHO pede permissão de administrador:** o Windows não deixa gravar na pasta do jogo.
 - **Faltam medidores ou radar:** ative o velocímetro e o radar de drift no FH6.
 - **Um menu falha:** aba JOGO, escolha os menus originais e clique em **APLICAR**.

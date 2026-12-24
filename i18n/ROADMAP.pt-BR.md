@@ -4,7 +4,6 @@
 
 **No meu próximo teste**
 
-- Menus em árvore: todas as páginas, com controle, teclado e mouse.
 - A nova pilha sobre o mapa: nomes, avisos de entrada e mensagens.
 - Os controles de opacidade e minha própria tela de carregamento.
 - Os outros motoristas no mapa dentro das propriedades.

@@ -2,17 +2,17 @@
 
 [← Back to VHO](../README.md)
 
-**GAME → Tree menus** turns every menu into a tree on the left. **Stock menus** keeps the game's own.
+**GAME → Pause list** opens the pause menu as a list on the left. **Stock menus** keeps the game's own.
 
-![Start menu with Options opened into Settings and its video options](../images/hud/menus-b42.jpg)
+![The pause menu as a list on the left, with World Map picked](../images/hud/pause-b48.jpg)
 
-- A chevron to the right means closed, down means open. Teal is where you are.
-- Left and right move between the levels. **Back** closes one.
-- It covers the start screen, settings, pause menu, garage, upgrades, tuning, the auction house and pop-up lists.
+- The left column is the tabs, the right column is what's in the open one.
+- The map at the bottom left has the same size, angle and icons as the one you drive with.
+- The garage, upgrades, settings and pop-ups are the game's own.
 
-![Pause menu and garage](../images/hud/pause-b42.jpg)
+![My Cars](../images/hud/cars-b48.jpg)
 
-<sub>Drawn from the mod's own pages.</sub>
+<sub>In-game screenshots, Build 48 at 1080p.</sub>
 
 **Menu opacity** fades the panels down to 30%. Words and pop-ups stay solid.
 

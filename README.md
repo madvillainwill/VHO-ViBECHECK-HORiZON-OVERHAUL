@@ -1,13 +1,13 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">A new HUD, hand-drawn maps and tree menus for Forza Horizon 6 on PC.</p>
+<p align="center">A new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build42/VHO-v1.0-beta-build42.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2042-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download Build 42"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build48/VHO-v1.0-beta-build48.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2048-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download Build 48"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-b42.jpg" width="100%" alt="Driving HUD over a game screenshot: convoy list, messages and minimap on the left, compass at the top, car card and skill feed at the top right, radar and speedometer at the bottom right"></a><br><sub>Build 42 drawn over a real game screenshot. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-b48.jpg" width="100%" alt="Driving in the Hokubu Region: compass at the top, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, Build 48 at 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -24,18 +24,21 @@
 ---
 
 <details>
-<summary><b>What's new in Build 42</b></summary>
+<summary><b>What's new in Build 48</b></summary>
 
-![The start menu with Options opened into a tree: Settings, its categories and the video options](images/hud/menus-b42.jpg)
+![The pause menu as a list on the left, over the game](images/hud/pause-b48.jpg)
 
-- **Every menu can be a tree.** Turn it on under **GAME → Tree menus**. Pick something and the next level folds out beside it: start screen, settings, pause, garage, upgrades, tuning, auctions and pop-up lists.
-- **Loading screens are quiet.** Just the small loader on black, unless you add your own pictures or video.
-- **Make it yours.** Your own splash screen, loader, loading pictures and videos.
-- **Two sliders.** Fade the HUD down to nothing, or the menus down to 30%.
-- **Save the whole build.** Go back to your last setup, or keep up to 10 named ones.
-- **Opens faster and downloads smaller.**
+- **Pause menu.** A list on the left, and its map now matches the one you drive with: same size, angle and icons.
+- **The game's own menus are back.** Garage, upgrades, settings and pop-ups. The tree versions from Build 42 are gone, because the garage could crash.
+- **Your car.** Closer to the right edge, a bigger name, and the headlight glow stays inside the lamps. Air and dust move in waves behind it and get thicker with speed.
+- **Loading screens.** ViBunny and her hearts, bigger.
+- **Less clutter.** The Daily Wheelspin pop-up and rival scores are hidden while you drive. You still get the spin.
 
-It passed every check outside the game. My first drive with it is next. [Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
+![My Cars with the maker's logo and stats on the left](images/hud/cars-b48.jpg)
+
+<sub>In-game screenshots, Build 48 at 1080p.</sub>
+
+[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build48)
 
 </details>
 
@@ -61,6 +64,10 @@ It passed every check outside the game. My first drive with it is next. [Every c
 <summary><b>Map</b></summary>
 
 The docks, the airfield, the festival and the roads around 18 drift zones are redrawn by hand in all four seasons. Don't want it? Pick **VHO, no terrain**.
+
+![The full map zoomed in on Tokyo City, with a route in teal](images/hud/map-b48.jpg)
+
+<sub>In-game, Build 48 at 1080p.</sub>
 
 ![Minimap with no terrain, with the first redraw and with the current one around the Tokyo City silos](images/changelog/map-industrial.jpg)
 
@@ -94,9 +101,9 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 <details>
 <summary><b>Menus</b></summary>
 
-Turn them on under **GAME → Tree menus**. **Stock menus** keeps the game's own layout. [More](docs/menus-and-boot.md)
+**GAME → Pause list** opens the pause menu as a list on the left. **Stock menus** keeps the game's own. Every other menu is the game's own. [More](docs/menus-and-boot.md)
 
-![Pause menu and garage as trees, with the open category in the middle and its choices beside it](images/hud/pause-b42.jpg)
+![The pause menu as a list on the left](images/hud/pause-b48.jpg)
 
 </details>
 
@@ -130,7 +137,7 @@ Smoked tails for 8 cars, black interiors for 6, shinier tires, and a white cente
 <a id="files"></a>
 
 - **Remove it:** Tools → Remove installed mods. Or uncheck one thing and press **APPLY**.
-- **Windows warns about the EXE:** it isn't digitally signed yet.
+- **Windows warns about the EXE:** it's signed by vibecheck, LLC, but the warning can still show up while the build is new.
 - **VHO asks for admin:** Windows doesn't let it write to your game folder. Pick **Save, close, run as admin** and your picks come along.
 - **Gauges or radar missing:** turn on Speedometer and Drift Radar in FH6.
 - **A menu acts up:** GAME → Stock menus, then **APPLY**.
@@ -165,7 +172,7 @@ Lost the folder? VHO keeps a second copy in `%LOCALAPPDATA%\VML-Lite\records` an
 
 What changed, with pictures: [Changelog](CHANGELOG.md)
 
-Only the newest build is up for download. Every change in it: [release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
+Downloads and notes for each build: [releases ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases)
 
 </details>
 

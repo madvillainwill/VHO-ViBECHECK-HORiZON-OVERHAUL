@@ -1,13 +1,13 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">PC용 Forza Horizon 6를 위한 새 HUD, 손으로 그린 지도, 트리 메뉴.</p>
+<p align="center">PC용 Forza Horizon 6를 위한 새 HUD, 손으로 그린 지도, 더 깔끔한 일시정지 메뉴.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build42/VHO-v1.0-beta-build42.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2042-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 42 다운로드"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build48/VHO-v1.0-beta-build48.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2048-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 48 다운로드"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b42.jpg" width="100%" alt="게임 스크린샷 위에 그린 주행 HUD"></a><br><sub>실제 게임 스크린샷 위에 그린 Build 42입니다. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 스크린샷, Build 48, 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -24,18 +24,18 @@
 ---
 
 <details>
-<summary><b>Build 42의 새로운 점</b></summary>
+<summary><b>Build 48의 새로운 점</b></summary>
 
-![모든 메뉴가 트리입니다.](../images/hud/menus-b42.jpg)
+![일시정지 메뉴는 왼쪽 목록입니다.](../images/hud/pause-b48.jpg)
 
-- **모든 메뉴가 트리입니다.** 항목을 고르면 다음 단계가 옆에 펼쳐집니다. **GAME → Tree menus**에서 켭니다.
-- **조용한 로딩 화면.** 내 사진이나 영상을 넣지 않으면 검은 화면에 작은 아이콘만 나옵니다.
+- **일시정지 메뉴는 왼쪽 목록입니다.** **GAME → Pause list**에서 켭니다. 차고, 업그레이드, 설정, 팝업은 다시 게임 원래 메뉴입니다.
+- **로딩 화면.** ViBunny와 하트가 더 커졌습니다.
 - **내 마음대로.** 시작 화면, 로딩 아이콘, 사진, 영상을 내 것으로 바꿀 수 있습니다.
 - **슬라이더 두 개.** HUD는 완전히 사라질 때까지, 메뉴는 30%까지 흐리게 할 수 있습니다.
 - **전체 설정 저장.** 마지막 설정으로 돌아가거나 이름을 붙여 10개까지 보관하세요.
 - **더 빨리 열리고 다운로드도 작아졌습니다.**
 
-게임 밖에서 하는 검사는 모두 통과했습니다. 실제 주행 확인은 아직입니다. [모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
+[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build48)
 
 </details>
 
@@ -43,7 +43,7 @@
 <summary><b>지우기, 문제 해결</b></summary>
 
 - **지우기:** TOOLS → Remove installed mods.
-- **Windows가 EXE를 경고함:** 아직 디지털 서명이 없습니다.
+- **Windows가 EXE를 경고함:** vibecheck, LLC의 디지털 서명이 있지만, 새 빌드일 때는 경고가 나올 수 있습니다.
 - **관리자 권한을 요청함:** Windows가 게임 폴더에 쓰지 못하게 막고 있습니다.
 - **계기판이나 레이더가 없음:** FH6에서 속도계와 드리프트 레이더를 켜세요.
 - **메뉴가 이상함:** GAME 탭에서 **Stock menus**를 고르고 **APPLY**를 누르세요.

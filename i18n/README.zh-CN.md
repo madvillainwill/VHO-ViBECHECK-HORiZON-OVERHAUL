@@ -1,13 +1,13 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">为 PC 版《极限竞速：地平线 6》打造的新 HUD、手绘地图和树状菜单。</p>
+<p align="center">为 PC 版《极限竞速：地平线 6》打造的新 HUD、手绘地图和更清爽的暂停菜单。</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build42/VHO-v1.0-beta-build42.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2042-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Build 42"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build48/VHO-v1.0-beta-build48.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2048-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Build 48"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b42.jpg" width="100%" alt="叠加在游戏截图上的驾驶 HUD"></a><br><sub>在真实游戏截图上绘制的 Build 42。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">逐项查看 HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="驾驶 HUD，游戏内截图"></a><br><sub>游戏内截图，Build 48，1080p。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">逐项查看 HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -24,18 +24,18 @@
 ---
 
 <details>
-<summary><b>Build 42 的新内容</b></summary>
+<summary><b>Build 48 的新内容</b></summary>
 
-![所有菜单都变成了树状。](../images/hud/menus-b42.jpg)
+![暂停菜单是左侧的列表。](../images/hud/pause-b48.jpg)
 
-- **所有菜单都变成了树状。** 选中一项，下一级就在旁边展开。在 **游戏 → 树状菜单** 中打开。
-- **安静的加载画面。** 除非你加入自己的图片或视频，否则只有黑底上的小图标。
+- **暂停菜单是左侧的列表。** 在 **游戏 → 列表暂停** 中打开。车库、升级、设置和弹窗恢复为游戏自带的菜单。
+- **加载画面。** ViBunny 和她的爱心，更大了。
 - **换成你自己的。** 启动画面、加载图标、图片和视频都可以自定义。
 - **两个滑块。** HUD 可以淡到完全消失，菜单可以淡到 30%。
 - **保存整套配置。** 可以回到上一次的配置，也可以命名保存最多 10 套。
 - **打开更快，下载更小。**
 
-游戏外的检查已全部通过，还没有实际上路测试。 [全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
+[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build48)
 
 </details>
 
@@ -43,7 +43,7 @@
 <summary><b>卸载或遇到问题</b></summary>
 
 - **卸载：** 工具 → 移除已安装的模组。
-- **Windows 对 EXE 发出警告：** 它还没有数字签名。
+- **Windows 对 EXE 发出警告：** 它有 vibecheck, LLC 的数字签名，但新版本刚发布时仍可能出现警告。
 - **VHO 请求管理员权限：** Windows 不允许它写入游戏文件夹。
 - **没有仪表或雷达：** 在 FH6 中打开车速表和漂移雷达。
 - **菜单不正常：** 在游戏标签中选择原版菜单，然后点击 **应用**。

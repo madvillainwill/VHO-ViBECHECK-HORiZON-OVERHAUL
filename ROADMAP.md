@@ -4,7 +4,6 @@
 
 **On my next drive**
 
-- Tree menus: every page, with a controller, a keyboard and the mouse.
 - The new stack over the map: names, join line, messages.
 - The sliders, and my own loading screen.
 - Other drivers on the map inside estates.

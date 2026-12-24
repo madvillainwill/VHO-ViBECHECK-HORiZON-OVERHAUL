@@ -1,6 +1,24 @@
 # Changelog
 
-The big changes, with pictures. Every change is in the [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest).
+The big changes, with pictures. Every change is in the [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases).
+
+## Build 48
+
+![Driving in the Hokubu Region with the compass, car card, minimap, drift radar and gauges](images/hud/hud-b48.jpg)
+
+Your car sits closer to the right edge with a bigger name, and the headlight glow stays inside the lamps. Air and dust move in waves behind it and get thicker with speed. The Daily Wheelspin pop-up and rival scores are hidden while you drive.
+
+### Menus
+
+![The pause menu as a list on the left](images/hud/pause-b48.jpg)
+
+Only the pause menu is still a list on the left, now called **Pause list** in the **GAME** tab. Its map matches the one you drive with. The garage, upgrades, settings and pop-ups are the game's own again, because the garage tree could crash.
+
+### Loading screens
+
+ViBunny and her hearts, bigger. She still has a box around her in this build. The release notes said it was gone, and that was my mistake.
+
+<sub>In-game screenshots at 1080p. This covers Builds 43 to 48. [Notes for each one](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases)</sub>
 
 ## Build 42
 

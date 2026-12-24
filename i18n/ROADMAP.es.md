@@ -4,7 +4,6 @@
 
 **En mi próxima sesión**
 
-- Menús en árbol: todas las páginas, con mando, teclado y ratón.
 - La nueva pila sobre el mapa: nombres, avisos de entrada y mensajes.
 - Los controles de opacidad y mi propia pantalla de carga.
 - Los demás conductores en el mapa dentro de las fincas.

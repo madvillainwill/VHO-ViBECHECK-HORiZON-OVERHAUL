@@ -4,7 +4,6 @@
 
 **Alla mia prossima prova**
 
-- Menu ad albero: ogni pagina, con controller, tastiera e mouse.
 - La nuova pila sopra la mappa: nomi, ingressi e messaggi.
 - I cursori dell'opacità e la mia schermata di caricamento.
 - Gli altri piloti sulla mappa dentro le tenute.

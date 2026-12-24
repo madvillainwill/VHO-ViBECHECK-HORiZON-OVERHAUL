@@ -4,7 +4,6 @@
 
 **Bei meiner nächsten Fahrt**
 
-- Baum-Menüs: jede Seite, mit Controller, Tastatur und Maus.
 - Der neue Stapel über der Karte: Namen, Beitritte und Nachrichten.
 - Die Regler und mein eigener Ladebildschirm.
 - Andere Fahrer auf der Karte in Anwesen.

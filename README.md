@@ -187,7 +187,7 @@ These FH6 mods inspired my first changes to the game. Thanks to their creators f
 | [No Transmission Whine](https://www.nexusmods.com/forzahorizon6/mods/97) | TheCordisDie |
 | [Quick Wheelspins](https://www.nexusmods.com/forzahorizon6/mods/793) | Nelethor |
 
-How I built it: [map notes and UI reference](notes/README.md) · [Python tools](tools/README.md)
+How I built it: [map notes and UI reference](notes/README.md) · [colors, effects and animations (PDF)](notes/interface-reference.pdf) · [Python tools](tools/README.md)
 
 </details>
 

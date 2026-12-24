@@ -17,6 +17,7 @@ or an in-game test.
 | [map-icons.md](map-icons.md) | Map rendering part 2: players, vehicles and icons, the filter grammar and tag vocabulary, and why map icons pop in and out. |
 | [xaml-toolkit.md](xaml-toolkit.md) | What the game's XAML dialect actually supports: materials, masks, text, effects, storyboards, converters, limits found in game, and a cookbook. |
 | [global-knobs.md](global-knobs.md) | All 11,614 shared resources and how far each one reaches, so one value can restyle many screens. |
+| [interface-reference.pdf](interface-reference.pdf) | The look of the UI on 109 pages: named colors, fades, text styles, effects, panel shapes, animation lengths and speed curves, plus the names of the fonts and icons. No game fonts or pictures are in it. |
 | [cut-content-ui.md](cut-content-ui.md) | Cut, hidden and debug content left in the stock UI, ranked by what is worth turning back on. |
 | [cut-content-data.md](cut-content-data.md) | Cut and tunable visual data outside the UI (time of day, weather, lens flares, colour grades), and which of those files the game really opens. |
 | [changes-map.md](changes-map.md), [changes-gauges.md](changes-gauges.md), [changes-menus.md](changes-menus.md) | What I changed in version 2.1, file by file and line by line. Older than the current build, but still a good map of where things live. |

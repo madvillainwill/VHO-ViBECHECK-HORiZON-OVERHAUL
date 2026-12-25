@@ -1,6 +1,8 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">A new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC.</p>
+<p align="center"><b>Small and light. No injection. Built on the game's own assets.</b><br>One 56 MB download with a new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC. No DLLs, and nothing runs while you play.</p>
+
+<p align="center"><sub>The app is in 7 languages. This page is in 9:<br><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download VHO 5.0 Beta"></a><br>
@@ -8,13 +10,15 @@
   <sub>Digitally signed by vibecheck, LLC. To check, right-click the EXE → Properties → Digital Signatures.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-b48.jpg" width="100%" alt="Driving in the Hokubu Region: compass at the top, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, Build 48 at 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/features-b51.jpg" width="100%" alt="Driving with VHO: compass at the top, convoy list at the left, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot from Build 51. The HUD parts are enlarged so you can read them, and the other names are changed. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
 1. Close the game and extract the ZIP.
 2. Open VHO. The suggested setup is already picked.
 3. Press **APPLY**, then start the game.
+
+**Updating?** Download the new ZIP and do the same 3 steps. Don't delete your old VHO folder. Your backups are in it.
 
 <sub>In FH6, set User Interface Scale to 66% and both safe zone sliders all the way left.</sub>
 
@@ -34,9 +38,9 @@
 - **Loading screens.** ViBunny is smaller and faces the other way, with bigger hearts.
 - **Tires, wheels and backfire.** Wet Look tires, a wheel blur fix and more frequent backfire come with the HUD.
 
-![My Cars with the maker's logo and stats on the left](images/hud/cars-b48.jpg)
+![The car card with a burnout score under it](images/hud/card-b51.jpg)
 
-<sub>In-game screenshot, Build 48 at 1080p.</sub>
+<sub>In-game, Build 51. The card is 20% smaller in 5.0.</sub>
 
 [Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.0-beta)
 
@@ -103,7 +107,9 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 
 **GAME → Pause list** opens the pause menu as a list on the left. **Stock menus** keeps the game's own. Every other menu is the game's own. [More](docs/menus-and-boot.md)
 
-![The pause menu as a list on the left](images/hud/pause-b48.jpg)
+![The pause menu as a list on the left, with Store open](images/hud/pause-b51.jpg)
+
+<sub>In-game, Build 51 at 1080p.</sub>
 
 </details>
 
@@ -150,7 +156,7 @@ Smoked tails for 8 cars, black interiors for 6, shinier tires, and a white cente
 <details>
 <summary><b>Files to keep</b></summary>
 
-Extract the ZIP to a normal folder on this PC. When you update, run the new EXE from anywhere and keep the old folder: your backups are in it.
+Extract the ZIP to a normal folder on this PC. When you update, you can run the new EXE from any folder. Don't delete the old folder. Your backups are in it.
 
 | Next to the app | Why |
 | --- | --- |
@@ -200,6 +206,5 @@ How I built it: [map notes and UI reference](notes/README.md) · [colors, effect
 
 ---
 
-<p align="center"><sub><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center"><sub><a href="ROADMAP.md">Roadmap</a> &nbsp;·&nbsp; <a href="mailto:will@vibecheckcarclub.net">Report a bug</a> &nbsp;·&nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Unofficial fan project. No affiliation with Playground Games, Xbox Game Studios or Microsoft.</sub></p>

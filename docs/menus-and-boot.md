@@ -4,7 +4,7 @@
 
 **GAME → Pause list** opens the pause menu as a list on the left. **Stock menus** keeps the game's own.
 
-![The pause menu as a list on the left, with World Map picked](../images/hud/pause-b48.jpg)
+![The pause menu as a list on the left, with Store open](../images/hud/pause-b51.jpg)
 
 - Only the main rows show at first. Enter or Right opens a row's list beside it, Left or Esc folds it.
 - The map stays at the bottom left, where it is when you drive.
@@ -12,7 +12,7 @@
 
 ![My Cars](../images/hud/cars-b48.jpg)
 
-<sub>In-game screenshots, Build 48 at 1080p.</sub>
+<sub>In-game at 1080p. Pause menu from Build 51, My Cars from Build 48.</sub>
 
 **Menu opacity** fades the panels down to 30%. Words and pop-ups stay solid.
 

@@ -1,6 +1,8 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">Um HUD novo, mapas desenhados à mão e um menu de pausa mais limpo para Forza Horizon 6 no PC.</p>
+<p align="center"><b>Pequeno e leve. Sem injeção. Feito com base nos recursos do próprio jogo.</b><br>Um download de 56 MB com um HUD novo, mapas desenhados à mão e um menu de pausa mais limpo para Forza Horizon 6 no PC. Sem DLLs, e nada fica rodando enquanto você joga.</p>
+
+<p align="center"><sub>O app está em 7 idiomas. Esta página está em 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar VHO 5.0 Beta"></a><br>
@@ -8,13 +10,15 @@
   <sub>Assinado digitalmente por vibecheck, LLC. Para conferir: clique direito no EXE → Propriedades → Assinaturas Digitais.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="HUD de direção, captura do jogo"></a><br><sub>Captura do jogo, Build 48 em 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore o HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/features-b51.jpg" width="100%" alt="HUD de direção, captura do jogo"></a><br><sub>Captura do jogo, Build 51. As partes do HUD estão ampliadas e os outros nomes foram trocados. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore o HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
 1. Feche o jogo e extraia o ZIP.
 2. Abra o VHO. A configuração sugerida já está escolhida.
 3. Clique em **APLICAR** e abra o jogo.
+
+**Vai atualizar?** Baixe o ZIP novo e faça os mesmos 3 passos. Não apague a pasta antiga do VHO. Seus backups estão nela.
 
 <sub>No FH6, deixe a escala da interface do usuário em 66% e os dois controles de zona segura totalmente à esquerda.</sub>
 
@@ -27,9 +31,9 @@
 <details>
 <summary><b>Novidades do VHO 5.0 Beta</b></summary>
 
-![O menu de pausa é uma lista à esquerda.](../images/hud/pause-b48.jpg)
+![O menu de pausa é uma lista à esquerda.](../images/hud/pause-b51.jpg)
 
-<sub>Build 48, 1080p</sub>
+<sub>Build 51, 1080p</sub>
 
 - **Menu de pausa recolhível.** Enter ou Direita abre uma lista, Esquerda ou Esc a fecha. A linha escolhida fica violeta.
 - **O menu de pausa é uma lista à esquerda.** Ative em **JOGO → Pausa em lista**. A garagem voltou a ser uma lista à esquerda.
@@ -51,7 +55,6 @@
 - **Faltam medidores ou radar:** ative o velocímetro e o radar de drift no FH6.
 - **Um menu falha:** aba JOGO, escolha os menus originais e clique em **APLICAR**.
 - **Sem trânsito:** é a opção Sem trânsito na aba JOGO.
-- **Atualizar:** execute o EXE novo de qualquer lugar e mantenha a pasta antiga. Seus backups estão nela.
 
 </details>
 
@@ -68,6 +71,5 @@
 
 ---
 
-<p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center"><sub><a href="ROADMAP.pt-BR.md">Planos</a> &nbsp;·&nbsp; <a href="mailto:will@vibecheckcarclub.net">Relatar um erro</a> &nbsp;·&nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Projeto de fãs não oficial. Sem relação com Playground Games, Xbox Game Studios ou Microsoft.</sub></p>

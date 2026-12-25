@@ -1,6 +1,8 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">Ein neues HUD, handgezeichnete Karten und ein aufgeräumtes Pausenmenü für Forza Horizon 6 auf dem PC.</p>
+<p align="center"><b>Klein und leicht. Keine Injection. Baut auf den eigenen Assets des Spiels auf.</b><br>Ein Download mit 56 MB: neues HUD, handgezeichnete Karten und ein aufgeräumtes Pausenmenü für Forza Horizon 6 auf dem PC. Keine DLLs, und beim Spielen läuft nichts im Hintergrund.</p>
+
+<p align="center"><sub>Die App gibt es in 7 Sprachen, diese Seite in 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.0 Beta herunterladen"></a><br>
@@ -8,13 +10,15 @@
   <sub>Digital signiert von vibecheck, LLC. Zum Prüfen: Rechtsklick auf die EXE → Eigenschaften → Digitale Signaturen.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="Fahr-HUD, Screenshot aus dem Spiel"></a><br><sub>Screenshot aus dem Spiel, Build 48 in 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Durchs HUD klicken ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/features-b51.jpg" width="100%" alt="Fahr-HUD, Screenshot aus dem Spiel"></a><br><sub>Screenshot aus dem Spiel, Build 51. Die HUD-Teile sind vergrößert, die anderen Namen geändert. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Durchs HUD klicken ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
 1. Spiel schließen und die ZIP entpacken.
 2. VHO öffnen. Das empfohlene Setup ist schon ausgewählt.
 3. **ANWENDEN** drücken, dann das Spiel starten.
+
+**Aktualisieren?** Neue ZIP herunterladen und dieselben 3 Schritte machen. Den alten VHO-Ordner nicht löschen. Dort liegen deine Sicherungen.
 
 <sub>Stell in FH6 die Skalierung der Benutzeroberfläche auf 66 % und beide Regler für den sicheren Bereich ganz nach links.</sub>
 
@@ -27,9 +31,9 @@
 <details>
 <summary><b>Neu in VHO 5.0 Beta</b></summary>
 
-![Das Pausenmenü ist eine Liste links.](../images/hud/pause-b48.jpg)
+![Das Pausenmenü ist eine Liste links.](../images/hud/pause-b51.jpg)
 
-<sub>Build 48, 1080p</sub>
+<sub>Build 51, 1080p</sub>
 
 - **Pausenmenü zum Aufklappen.** Enter oder Rechts öffnet eine Liste, Links oder Esc klappt sie zu. Die gewählte Zeile ist violett.
 - **Das Pausenmenü ist eine Liste links.** Einschalten unter **SPIEL → Listenmenü**. Die Garage ist wieder eine Liste links.
@@ -51,7 +55,6 @@
 - **Anzeigen oder Radar fehlen:** Tacho und Drift-Radar in FH6 einschalten.
 - **Ein Menü spinnt:** Tab SPIEL, die Menüs des Spiels auswählen, dann **ANWENDEN**.
 - **Kein Verkehr:** Das ist der Schalter Ohne Verkehr im Tab SPIEL.
-- **Aktualisieren:** Die neue EXE von irgendwo starten und den alten Ordner behalten. Dort liegen deine Sicherungen.
 
 </details>
 
@@ -68,6 +71,5 @@
 
 ---
 
-<p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center"><sub><a href="ROADMAP.de.md">Fahrplan</a> &nbsp;·&nbsp; <a href="mailto:will@vibecheckcarclub.net">Fehler melden</a> &nbsp;·&nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Inoffizielles Fanprojekt. Keine Verbindung zu Playground Games, Xbox Game Studios oder Microsoft.</sub></p>

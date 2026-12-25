@@ -10,6 +10,8 @@ The car card and skill feed are one piece and 20% smaller, with white speed line
 
 ## Build 51
 
+![Driving with the car card, score, convoy list, minimap, drift radar and gauges](images/hud/hud-b51.jpg)
+
 The pause menu folds like a tree, one list at a time, and the row you're on is solid violet. The car card lost its headlight glow and got smoke at the back tire and air lines along the side. The matchmaking box sits on the left, above the GPS box.
 
 [Everything in Build 51](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)

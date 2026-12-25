@@ -1,6 +1,8 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">Un nouveau HUD, des cartes dessinées à la main et un menu pause plus net pour Forza Horizon 6 sur PC.</p>
+<p align="center"><b>Petit et léger. Sans injection. Basé sur les ressources du jeu.</b><br>Un téléchargement de 56 Mo avec un nouveau HUD, des cartes dessinées à la main et un menu pause plus net pour Forza Horizon 6 sur PC. Aucune DLL, et rien ne tourne pendant que vous jouez.</p>
+
+<p align="center"><sub>L'appli est en 7 langues. Cette page est en 9 :<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger VHO 5.0 Beta"></a><br>
@@ -8,13 +10,15 @@
   <sub>Signé numériquement par vibecheck, LLC. Pour vérifier : clic droit sur l’EXE → Propriétés → Signatures numériques.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="HUD de conduite, capture du jeu"></a><br><sub>Capture du jeu, Build 48 en 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Parcourir le HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/features-b51.jpg" width="100%" alt="HUD de conduite, capture du jeu"></a><br><sub>Capture en jeu, Build 51. Les éléments du HUD sont agrandis et les autres noms sont modifiés. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Parcourir le HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
 1. Fermez le jeu et extrayez le ZIP.
 2. Ouvrez VHO. La configuration conseillée est déjà choisie.
 3. Cliquez sur **APPLIQUER**, puis lancez le jeu.
+
+**Mettre à jour ?** Téléchargez le nouveau ZIP et refaites les 3 mêmes étapes. Ne supprimez pas l'ancien dossier VHO. Vos sauvegardes sont dedans.
 
 <sub>Dans FH6, réglez l'échelle de l'interface utilisateur sur 66 % et les deux curseurs de zone de sécurité tout à gauche.</sub>
 
@@ -27,9 +31,9 @@
 <details>
 <summary><b>Nouveautés de VHO 5.0 Beta</b></summary>
 
-![Le menu pause est une liste à gauche.](../images/hud/pause-b48.jpg)
+![Le menu pause est une liste à gauche.](../images/hud/pause-b51.jpg)
 
-<sub>Build 48, 1080p</sub>
+<sub>Build 51, 1080p</sub>
 
 - **Menu pause repliable.** Entrée ou Droite ouvre une liste, Gauche ou Échap la referme. La ligne choisie est violette.
 - **Le menu pause est une liste à gauche.** À activer dans **JEU → Pause en liste**. Le garage est de nouveau une liste à gauche.
@@ -51,7 +55,6 @@
 - **Pas de compteurs ou de radar :** activez le compteur de vitesse et le radar de drift dans FH6.
 - **Un menu pose problème :** onglet JEU, choisissez les menus d'origine, puis **APPLIQUER**.
 - **Plus de circulation :** c'est l'option Sans circulation de l'onglet JEU.
-- **Mettre à jour :** lancez le nouvel EXE d'où vous voulez et gardez l'ancien dossier. Vos sauvegardes sont dedans.
 
 </details>
 
@@ -68,6 +71,5 @@
 
 ---
 
-<p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center"><sub><a href="ROADMAP.fr.md">Feuille de route</a> &nbsp;·&nbsp; <a href="mailto:will@vibecheckcarclub.net">Signaler un bug</a> &nbsp;·&nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Projet de fan non officiel. Aucun lien avec Playground Games, Xbox Game Studios ou Microsoft.</sub></p>

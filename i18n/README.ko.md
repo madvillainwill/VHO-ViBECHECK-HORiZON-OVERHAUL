@@ -1,6 +1,8 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">PC용 Forza Horizon 6를 위한 새 HUD, 손으로 그린 지도, 더 깔끔한 일시정지 메뉴.</p>
+<p align="center"><b>작고 가볍습니다. 인젝션 없음. 게임 자체 에셋을 기반으로 만들었습니다.</b><br>56 MB 다운로드 하나로 PC용 Forza Horizon 6에 새 HUD, 손으로 그린 지도, 더 깔끔한 일시정지 메뉴를 추가합니다. DLL이 없고, 플레이 중에 실행되는 것도 없습니다.</p>
+
+<p align="center"><sub>앱은 7개 언어(한국어는 아직 없음), 이 페이지는 9개 언어:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.0 Beta 다운로드"></a><br>
@@ -8,13 +10,15 @@
   <sub>vibecheck, LLC의 디지털 서명이 있습니다. 확인 방법: EXE 우클릭 → 속성 → 디지털 서명.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 스크린샷, Build 48, 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/features-b51.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 내 스크린샷, Build 51. HUD 부분은 확대했고 다른 이름은 바꿨습니다. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
 1. 게임을 닫고 ZIP을 풉니다.
 2. VHO를 엽니다. 추천 설정이 이미 선택되어 있습니다.
 3. **APPLY**를 누른 뒤 게임을 시작합니다.
+
+**업데이트하려면:** 새 ZIP을 받아 같은 3단계를 하세요. 이전 VHO 폴더는 지우지 마세요. 백업이 들어 있습니다.
 
 <sub>FH6에서 사용자 인터페이스 크기를 66%로 맞추고, 안전 영역 슬라이더 두 개를 왼쪽 끝까지 옮기세요.</sub>
 
@@ -27,9 +31,9 @@
 <details>
 <summary><b>VHO 5.0 Beta의 새로운 점</b></summary>
 
-![일시정지 메뉴는 왼쪽 목록입니다.](../images/hud/pause-b48.jpg)
+![일시정지 메뉴는 왼쪽 목록입니다.](../images/hud/pause-b51.jpg)
 
-<sub>Build 48, 1080p</sub>
+<sub>Build 51, 1080p</sub>
 
 - **접히는 일시정지 메뉴.** Enter 또는 오른쪽 키로 목록을 열고, 왼쪽 키 또는 Esc로 접습니다. 선택한 줄은 보라색입니다.
 - **일시정지 메뉴는 왼쪽 목록입니다.** **GAME → Pause list**에서 켭니다. 차고도 다시 왼쪽 목록입니다.
@@ -51,7 +55,6 @@
 - **계기판이나 레이더가 없음:** FH6에서 속도계와 드리프트 레이더를 켜세요.
 - **메뉴가 이상함:** GAME 탭에서 **Stock menus**를 고르고 **APPLY**를 누르세요.
 - **교통 차량이 없음:** GAME 탭의 No Traffic 스위치입니다.
-- **업데이트:** 새 EXE는 어디서 실행해도 됩니다. 이전 폴더에 백업이 있으니 그대로 두세요.
 
 </details>
 
@@ -68,6 +71,5 @@
 
 ---
 
-<p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center"><sub><a href="ROADMAP.ko.md">계획</a> &nbsp;·&nbsp; <a href="mailto:will@vibecheckcarclub.net">버그 신고</a> &nbsp;·&nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>비공식 팬 프로젝트입니다. Playground Games, Xbox Game Studios, Microsoft와 관계가 없습니다.</sub></p>

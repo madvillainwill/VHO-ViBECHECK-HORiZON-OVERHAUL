@@ -1,6 +1,8 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center">Un nuovo HUD, mappe disegnate a mano e un menu di pausa più pulito per Forza Horizon 6 su PC.</p>
+<p align="center"><b>Piccolo e leggero. Nessuna injection. Basato sulle risorse del gioco.</b><br>Un download da 56 MB con un nuovo HUD, mappe disegnate a mano e un menu di pausa più pulito per Forza Horizon 6 su PC. Nessuna DLL, e niente resta attivo mentre giochi.</p>
+
+<p align="center"><sub>L'app è in 7 lingue (non ancora in italiano). Questa pagina è in 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica VHO 5.0 Beta"></a><br>
@@ -8,13 +10,15 @@
   <sub>Firmato digitalmente da vibecheck, LLC. Per verificare: clic destro sull’EXE → Proprietà → Firme digitali.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="HUD di guida, screenshot del gioco"></a><br><sub>Screenshot del gioco, Build 48 a 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Esplora l'HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/features-b51.jpg" width="100%" alt="HUD di guida, screenshot del gioco"></a><br><sub>Screenshot di gioco, Build 51. Le parti dell'HUD sono ingrandite e gli altri nomi sono cambiati. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Esplora l'HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
 1. Chiudi il gioco ed estrai lo ZIP.
 2. Apri VHO. La configurazione consigliata è già scelta.
 3. Premi **APPLY**, poi avvia il gioco.
+
+**Aggiornare?** Scarica il nuovo ZIP e ripeti gli stessi 3 passaggi. Non eliminare la vecchia cartella di VHO. Lì ci sono i tuoi backup.
 
 <sub>In FH6, imposta la scala dell'interfaccia utente al 66% e i due cursori della zona sicura tutti a sinistra.</sub>
 
@@ -27,9 +31,9 @@
 <details>
 <summary><b>Novità di VHO 5.0 Beta</b></summary>
 
-![Il menu di pausa è un elenco a sinistra.](../images/hud/pause-b48.jpg)
+![Il menu di pausa è un elenco a sinistra.](../images/hud/pause-b51.jpg)
 
-<sub>Build 48, 1080p</sub>
+<sub>Build 51, 1080p</sub>
 
 - **Menu di pausa a comparsa.** Invio o Destra apre un elenco, Sinistra o Esc lo chiude. La riga scelta è viola.
 - **Il menu di pausa è un elenco a sinistra.** Si attiva in **GAME → Pause list**. Il garage è di nuovo un elenco a sinistra.
@@ -51,7 +55,6 @@
 - **Mancano strumenti o radar:** attiva tachimetro e radar drift in FH6.
 - **Un menu non va:** scheda GAME, scegli **Stock menus**, poi **APPLY**.
 - **Niente traffico:** è l'opzione No Traffic nella scheda GAME.
-- **Aggiornare:** avvia il nuovo EXE da dove vuoi e tieni la vecchia cartella. Lì ci sono i tuoi backup.
 
 </details>
 
@@ -68,6 +71,5 @@
 
 ---
 
-<p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center"><sub><a href="ROADMAP.it.md">Piani</a> &nbsp;·&nbsp; <a href="mailto:will@vibecheckcarclub.net">Segnala un problema</a> &nbsp;·&nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Progetto amatoriale non ufficiale. Nessun legame con Playground Games, Xbox Game Studios o Microsoft.</sub></p>

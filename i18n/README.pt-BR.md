@@ -10,7 +10,7 @@
   <sub>Assinado digitalmente por vibecheck, LLC. Para conferir: clique direito no EXE → Propriedades → Assinaturas Digitais.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/features-b51.jpg" width="100%" alt="HUD de direção, captura do jogo"></a><br><sub>Captura do jogo, Build 51. As partes do HUD estão ampliadas e os outros nomes foram trocados. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore o HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="HUD de direção, captura do jogo"></a><br><sub>Captura do jogo, Build 51. O HUD aparece no tamanho real, e mais de perto embaixo. Os outros nomes foram trocados. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore o HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 

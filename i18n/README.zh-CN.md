@@ -10,7 +10,7 @@
   <sub>由 vibecheck, LLC 数字签名。查看方法：右键点击 EXE → 属性 → 数字签名。</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/features-b51.jpg" width="100%" alt="驾驶 HUD，游戏内截图"></a><br><sub>游戏内截图，Build 51。HUD 部分已放大，其他玩家的名字已更改。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">逐项查看 HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="驾驶 HUD，游戏内截图"></a><br><sub>游戏内截图，Build 51。HUD 为实际大小，下方是近看图。其他玩家的名字已更改。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">逐项查看 HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 

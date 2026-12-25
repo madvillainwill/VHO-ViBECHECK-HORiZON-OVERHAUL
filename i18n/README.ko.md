@@ -10,7 +10,7 @@
   <sub>vibecheck, LLC의 디지털 서명이 있습니다. 확인 방법: EXE 우클릭 → 속성 → 디지털 서명.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/features-b51.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 내 스크린샷, Build 51. HUD 부분은 확대했고 다른 이름은 바꿨습니다. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 내 스크린샷, Build 51. HUD는 실제 크기이며 아래에서 더 가까이 볼 수 있습니다. 다른 이름은 바꿨습니다. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
 
 <a id="quick-start"></a>
 

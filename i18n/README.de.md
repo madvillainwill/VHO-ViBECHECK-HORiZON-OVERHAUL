@@ -5,7 +5,7 @@
 <p align="center"><sub>Die App gibt es in 7 Sprachen, diese Seite in 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.0 Beta herunterladen"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.1-beta/VHO-v5.1-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.1%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.1 Beta herunterladen"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Digital signiert von vibecheck, LLC. Zum Prüfen: Rechtsklick auf die EXE → Eigenschaften → Digitale Signaturen.</sub>
 </p>
@@ -29,8 +29,9 @@
 ---
 
 <details>
-<summary><b>Neu in VHO 5.0 Beta</b></summary>
+<summary><b>Neu in VHO 5.1 Beta</b></summary>
 
+- **Neu in 5.1.** Lange Autonamen passen neben das Auto, sehr lange laufen durch. GPS-Zeilen, Konvoiliste und Meldungen sind 20 % kleiner, die Karte bleibt gleich groß. Die Skill-Anzeige ist enger, die Farben sind ruhiger.
 ![Das Pausenmenü ist eine Liste links.](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>
@@ -42,7 +43,7 @@
 - **Zwei Regler.** Das HUD lässt sich ganz ausblenden, die Menüs bis auf 30 %.
 - **Das ganze Setup speichern.** Zurück zum letzten, oder bis zu 10 mit Namen.
 
-[Alle Änderungen (Englisch) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.0-beta)
+[Alle Änderungen (Englisch) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.1-beta)
 
 </details>
 

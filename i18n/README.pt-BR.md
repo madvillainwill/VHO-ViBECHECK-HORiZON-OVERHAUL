@@ -5,7 +5,7 @@
 <p align="center"><sub>O app está em 7 idiomas. Esta página está em 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar VHO 5.0 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.1-beta/VHO-v5.1-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.1%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar VHO 5.1 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Assinado digitalmente por vibecheck, LLC. Para conferir: clique direito no EXE → Propriedades → Assinaturas Digitais.</sub>
 </p>
@@ -29,8 +29,9 @@
 ---
 
 <details>
-<summary><b>Novidades do VHO 5.0 Beta</b></summary>
+<summary><b>Novidades do VHO 5.1 Beta</b></summary>
 
+- **Novo na 5.1.** Nomes longos de carros cabem ao lado do carro, e os muito longos deslizam. As linhas do GPS, a lista do comboio e as mensagens estão 20% menores; o mapa continua do mesmo tamanho. As habilidades estão mais juntas e com cores mais suaves.
 ![O menu de pausa é uma lista à esquerda.](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>
@@ -42,7 +43,7 @@
 - **Dois controles.** Deixe o HUD mais transparente até sumir, ou os menus até 30%.
 - **Salve a configuração inteira.** Volte à última ou guarde até 10 com nome.
 
-[Todas as mudanças (inglês) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.0-beta)
+[Todas as mudanças (inglês) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.1-beta)
 
 </details>
 

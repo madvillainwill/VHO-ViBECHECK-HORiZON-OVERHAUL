@@ -5,7 +5,7 @@
 <p align="center"><sub>应用支持 7 种语言，本页面有 9 种语言：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 VHO 5.0 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.1-beta/VHO-v5.1-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.1%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 VHO 5.1 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>由 vibecheck, LLC 数字签名。查看方法：右键点击 EXE → 属性 → 数字签名。</sub>
 </p>
@@ -29,8 +29,9 @@
 ---
 
 <details>
-<summary><b>VHO 5.0 Beta 的新内容</b></summary>
+<summary><b>VHO 5.1 Beta 的新内容</b></summary>
 
+- **5.1 新内容。** 较长的车名可以完整放在车旁，特别长的会滚动显示。GPS 行、车队列表和消息缩小了 20%，地图大小不变。技能显示的行距更紧，颜色更柔和。
 ![暂停菜单是左侧的列表。](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>
@@ -42,7 +43,7 @@
 - **两个滑块。** HUD 可以淡到完全消失，菜单可以淡到 30%。
 - **保存整套配置。** 可以回到上一次的配置，也可以命名保存最多 10 套。
 
-[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.0-beta)
+[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.1-beta)
 
 </details>
 

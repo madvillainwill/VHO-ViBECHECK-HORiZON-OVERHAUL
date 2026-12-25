@@ -1,14 +1,14 @@
 'use strict';
 
-// Marker and detail rectangles in the 1942 × 809 guide.
+// Marker and detail rectangles in the 1600 × 900 picture.
 const parts = [
-  [971, 58, 697, 3, 548, 28],
-  [285, 335, 5, 276, 242, 118],
-  [285, 422, 5, 397, 242, 48],
-  [307, 640, 5, 447, 268, 358],
-  [1756, 500, 1790, 475, 148, 148],
-  [1725, 690, 1759, 627, 179, 179],
-  [1490, 60, 1530, 3, 408, 180]
+  [670, 82, 300, 6, 738, 40],
+  [324, 150, 10, 40, 278, 266],
+  [324, 358, 10, 318, 278, 79],
+  [394, 640, 10, 406, 348, 482],
+  [1302, 449, 1338, 318, 262, 262],
+  [1260, 750, 1297, 610, 303, 290],
+  [1022, 190, 1059, 0, 541, 288]
 ];
 const scene = document.querySelector('#scene');
 const art = document.querySelector('#art');
@@ -34,15 +34,15 @@ function positionDetail() {
   crop.style.width = Math.floor(w * scale) + 'px';
   const dx = x * scale;
   crop.style.height = height + 'px';
-  crop.style.backgroundSize = 1942 * scale + 'px auto';
+  crop.style.backgroundSize = 1600 * scale + 'px auto';
   crop.style.backgroundPosition = -dx + 'px ' + (-y * scale) + 'px';
   if (narrow.matches) return;
-  const k = art.clientWidth / 1942;
+  const k = art.clientWidth / 1600;
   let left = mx < 971 ? mx * k + 45 : mx * k - zoom.offsetWidth - 45;
   let top = my * k - zoom.offsetHeight / 2;
   if (dial) {
-    left = 1840 * k - zoom.offsetWidth;
-    top = 362 * k - zoom.offsetHeight;
+    left = 1240 * k - zoom.offsetWidth;
+    top = 640 * k - zoom.offsetHeight;
   } else if (current === 0) {
     left = (art.clientWidth - zoom.offsetWidth) / 2;
     top = 156 * k;
@@ -104,8 +104,8 @@ entries.forEach((entry, i) => {
   pin.className = 'pin';
   pin.textContent = i + 1;
   pin.setAttribute('aria-label', (i + 1) + '. ' + entry.querySelector('b').textContent);
-  pin.style.left = x / 1942 * 100 + '%';
-  pin.style.top = y / 809 * 100 + '%';
+  pin.style.left = x / 1600 * 100 + '%';
+  pin.style.top = y / 900 * 100 + '%';
   scene.append(pin);
   pins.push(pin);
   bind(pin, i);
@@ -115,8 +115,8 @@ entries.forEach((entry, i) => {
   for (const [a, b, w, h] of regions) {
     const target = document.createElement('div');
     target.setAttribute('aria-hidden', 'true');
-    target.style.cssText = 'position:absolute;cursor:pointer;left:' + a / 1942 * 100 +
-      '%;top:' + b / 809 * 100 + '%;width:' + w / 1942 * 100 + '%;height:' + h / 809 * 100 + '%';
+    target.style.cssText = 'position:absolute;cursor:pointer;left:' + a / 1600 * 100 +
+      '%;top:' + b / 900 * 100 + '%;width:' + w / 1600 * 100 + '%;height:' + h / 900 * 100 + '%';
     target.addEventListener('pointerenter', event => {
       if (event.pointerType === 'mouse' && !narrow.matches) show(i);
     });

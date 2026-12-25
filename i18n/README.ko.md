@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.0 Beta 다운로드"></a><br>
-  <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
+  <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
+  <sub>vibecheck, LLC의 디지털 서명이 있습니다. 확인 방법: EXE 우클릭 → 속성 → 디지털 서명.</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 스크린샷, Build 48, 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>

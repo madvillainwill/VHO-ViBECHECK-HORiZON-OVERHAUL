@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.0 Beta herunterladen"></a><br>
-  <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
+  <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
+  <sub>Digital signiert von vibecheck, LLC. Zum Prüfen: Rechtsklick auf die EXE → Eigenschaften → Digitale Signaturen.</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="Fahr-HUD, Screenshot aus dem Spiel"></a><br><sub>Screenshot aus dem Spiel, Build 48 in 1080p. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Durchs HUD klicken ↗</a></sub></p>

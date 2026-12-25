@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 VHO 5.0 Beta"></a><br>
-  <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
+  <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
+  <sub>由 vibecheck, LLC 数字签名。查看方法：右键点击 EXE → 属性 → 数字签名。</sub>
 </p>
 
 <p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-b48.jpg" width="100%" alt="驾驶 HUD，游戏内截图"></a><br><sub>游戏内截图，Build 48，1080p。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">逐项查看 HUD ↗</a></sub></p>

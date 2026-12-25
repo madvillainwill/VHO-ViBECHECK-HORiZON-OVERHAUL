@@ -3,7 +3,7 @@
 <p align="center">PC版 Forza Horizon 6 のための新しいHUD、手描きのマップ、すっきりしたポーズメニュー。</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build49/VHO-v1.0-beta-build49.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2049-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 49 をダウンロード"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build51/VHO-v1.0-beta-build51.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2051-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 51 をダウンロード"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,19 +24,20 @@
 ---
 
 <details>
-<summary><b>Build 49 の新機能</b></summary>
+<summary><b>Build 51 の新機能</b></summary>
 
 ![ポーズメニューは左側のリスト。](../images/hud/pause-b48.jpg)
 
 <sub>Build 48, 1080p</sub>
 
+- **折りたたみ式のポーズメニュー。** Enter か右キーで一覧が開き、左キーか Esc で閉じます。選択中の行は紫色です。
 - **ポーズメニューは左側のリスト。** **ゲーム → リスト型ポーズ** でオンにします。ガレージも左側のリストに戻りました。
 - **ロード画面。** ViBunnyの枠がなくなり、ファストトラベル中にも表示されます。
 - **自分だけの画面に。** 起動画面、ロードアイコン、画像、動画を自分のものにできます。
 - **2つのスライダー。** HUDは完全に消えるまで、メニューは30%まで薄くできます。
 - **設定をまるごと保存。** 前回の設定に戻すことも、名前を付けて10個まで残すこともできます。
 
-[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
+[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)
 
 </details>
 

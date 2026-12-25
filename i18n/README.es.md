@@ -3,7 +3,7 @@
 <p align="center">Un HUD nuevo, mapas dibujados a mano y un menú de pausa más limpio para Forza Horizon 6 en PC.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build49/VHO-v1.0-beta-build49.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2049-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar Build 49"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build51/VHO-v1.0-beta-build51.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2051-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar Build 51"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,19 +24,20 @@
 ---
 
 <details>
-<summary><b>Novedades de Build 49</b></summary>
+<summary><b>Novedades de Build 51</b></summary>
 
 ![El menú de pausa es una lista a la izquierda.](../images/hud/pause-b48.jpg)
 
 <sub>Build 48, 1080p</sub>
 
+- **Menú de pausa plegable.** Enter o Derecha abre una lista, Izquierda o Esc la cierra. La fila elegida es violeta.
 - **El menú de pausa es una lista a la izquierda.** Se activa en **JUEGO → Pausa en lista**. El garaje vuelve a ser una lista a la izquierda.
 - **Pantallas de carga.** ViBunny ya no tiene recuadro y aparece también en los viajes rápidos.
 - **Hazlo tuyo.** Tu pantalla de inicio, icono de carga, imágenes y vídeos.
 - **Dos controles.** Atenúa el HUD hasta hacerlo invisible, o los menús hasta el 30 %.
 - **Guarda toda la configuración.** Vuelve a la última o guarda hasta 10 con nombre.
 
-[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
+[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)
 
 </details>
 

@@ -3,7 +3,7 @@
 <p align="center">Ein neues HUD, handgezeichnete Karten und ein aufgeräumtes Pausenmenü für Forza Horizon 6 auf dem PC.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build49/VHO-v1.0-beta-build49.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2049-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 49 herunterladen"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build51/VHO-v1.0-beta-build51.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2051-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 51 herunterladen"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,19 +24,20 @@
 ---
 
 <details>
-<summary><b>Neu in Build 49</b></summary>
+<summary><b>Neu in Build 51</b></summary>
 
 ![Das Pausenmenü ist eine Liste links.](../images/hud/pause-b48.jpg)
 
 <sub>Build 48, 1080p</sub>
 
+- **Pausenmenü zum Aufklappen.** Enter oder Rechts öffnet eine Liste, Links oder Esc klappt sie zu. Die gewählte Zeile ist violett.
 - **Das Pausenmenü ist eine Liste links.** Einschalten unter **SPIEL → Listenmenü**. Die Garage ist wieder eine Liste links.
 - **Ladebildschirme.** ViBunny hat keinen Kasten mehr und erscheint auch bei Schnellreisen.
 - **Mach es zu deinem.** Eigener Startbildschirm, eigenes Ladesymbol, eigene Bilder und Videos.
 - **Zwei Regler.** Das HUD lässt sich ganz ausblenden, die Menüs bis auf 30 %.
 - **Das ganze Setup speichern.** Zurück zum letzten, oder bis zu 10 mit Namen.
 
-[Alle Änderungen (Englisch) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
+[Alle Änderungen (Englisch) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)
 
 </details>
 

@@ -3,7 +3,7 @@
 <p align="center">A new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build49/VHO-v1.0-beta-build49.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2049-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download Build 49"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build51/VHO-v1.0-beta-build51.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2051-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download Build 51"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,20 +24,20 @@
 ---
 
 <details>
-<summary><b>What's new in Build 49</b></summary>
+<summary><b>What's new in Build 51</b></summary>
 
-- **Pause list.** Up, down and Enter (or A) work on the main rows. It's bigger, and the arrow on its map is smaller. The map's terrain is still missing.
-- **Garage.** A list on the left again. The Upgrade Shop has its earlier VHO look back.
-- **Your car.** Same size and spot on the driving screen and the pause menu. Long cars fade out at the edge of the screen instead of being cut off.
-- **Skill feed.** Closer to the car, with violet and cyan streaks behind the score.
-- **Loading screens.** ViBunny has no box, stays in one spot, and shows up on fast travel too.
-- **Maps.** A "now entering" notice when you reach a new region.
+- **Pause menu.** It folds like a tree now, with one list open at a time. Enter or Right opens a list, Left or Esc folds it. The row you're on is solid violet.
+- **Car card.** Sharper, with no headlight glow. Smoke starts at the back tire, and violet and cyan air lines run along the side.
+- **Skill feed.** White scores and skill names again, and the feed follows the angle of the car.
+- **Convoy.** A smaller, narrower list that fades out to the right. The matchmaking box is on the left, above the GPS box.
+- **Loading screens.** ViBunny is smaller and faces the other way, with bigger hearts.
+- **Tires, wheels and backfire.** Wet Look tires, a wheel blur fix and more frequent backfire come with the HUD.
 
 ![My Cars with the maker's logo and stats on the left](images/hud/cars-b48.jpg)
 
 <sub>In-game screenshot, Build 48 at 1080p.</sub>
 
-[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
+[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)
 
 </details>
 

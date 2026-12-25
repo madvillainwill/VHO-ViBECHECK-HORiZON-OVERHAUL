@@ -10,7 +10,7 @@
   <sub>Firmato digitalmente da vibecheck, LLC. Per verificare: clic destro sull’EXE → Proprietà → Firme digitali.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="HUD di guida, screenshot del gioco"></a><br><sub>Screenshot di gioco, Build 51. L'HUD è a grandezza reale, e più da vicino qui sotto. Gli altri nomi sono cambiati e la minimappa è della zona industriale. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Esplora l'HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="HUD di guida, screenshot del gioco"></a><br><sub>Screenshot di gioco, Build 51. L'HUD è a grandezza reale, e più da vicino qui sotto. Gli altri nomi sono cambiati e la minimappa è della zona industriale. Nella 5.1 il lato sinistro è più piccolo e i punteggi sono nuovi. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Esplora l'HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -31,7 +31,7 @@
 <details>
 <summary><b>Novità di VHO 5.1 Beta</b></summary>
 
-- **Novità della 5.1.** I nomi lunghi delle auto stanno accanto all'auto e quelli molto lunghi scorrono. Le righe GPS, la lista del convoglio e i messaggi sono più piccoli del 20%; la mappa resta uguale. Le abilità sono più ravvicinate e con colori più tenui.
+- **Novità della 5.1.** I nomi delle auto stanno fermi: quelli lunghi occupano due righe, quelli corti stanno sul cofano. I punteggi non hanno più il riquadro e mantengono la stessa larghezza tra le ruote, bianchi con bordo nero. Il punteggio delle zone drift è nello stesso stile, con stelle bianche. Le righe GPS, la lista del convoglio e i messaggi sono più piccoli del 20%; la mappa resta uguale. ViBunny è in alto a sinistra nelle schermate di caricamento.
 ![Il menu di pausa è un elenco a sinistra.](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>

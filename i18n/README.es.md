@@ -10,7 +10,7 @@
   <sub>Firmado digitalmente por vibecheck, LLC. Para comprobarlo: clic derecho en el EXE → Propiedades → Firmas digitales.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="HUD de conducción, captura del juego"></a><br><sub>Captura del juego, Build 51. El HUD se ve en su tamaño real y más de cerca debajo. Los otros nombres están cambiados y el minimapa es de la zona industrial. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Recorre el HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="HUD de conducción, captura del juego"></a><br><sub>Captura del juego, Build 51. El HUD se ve en su tamaño real y más de cerca debajo. Los otros nombres están cambiados y el minimapa es de la zona industrial. En 5.1 el lado izquierdo es más pequeño y las puntuaciones son nuevas. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Recorre el HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -31,7 +31,7 @@
 <details>
 <summary><b>Novedades de VHO 5.1 Beta</b></summary>
 
-- **Nuevo en 5.1.** Los nombres largos de los coches caben junto al coche y los muy largos se deslizan. Las filas del GPS, la lista del convoy y los mensajes son un 20 % más pequeños; el mapa no cambia de tamaño. Las habilidades están más juntas y con colores más suaves.
+- **Nuevo en 5.1.** Los nombres de los coches no se mueven: los largos ocupan dos líneas y los cortos van sobre el capó. Las puntuaciones no tienen recuadro y mantienen el mismo ancho entre las ruedas, en blanco con borde negro. La puntuación de zona de derrape es igual, con estrellas blancas. Las filas del GPS, la lista del convoy y los mensajes son un 20 % más pequeños; el mapa no cambia de tamaño. ViBunny está arriba a la izquierda en las pantallas de carga.
 ![El menú de pausa es una lista a la izquierda.](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>

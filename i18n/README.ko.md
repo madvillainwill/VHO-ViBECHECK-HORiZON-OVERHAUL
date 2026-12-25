@@ -10,7 +10,7 @@
   <sub>vibecheck, LLC의 디지털 서명이 있습니다. 확인 방법: EXE 우클릭 → 속성 → 디지털 서명.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 내 스크린샷, Build 51. HUD는 실제 크기이며 아래에서 더 가까이 볼 수 있습니다. 다른 이름은 바꿨고, 미니맵은 산업 지역의 것입니다. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 내 스크린샷, Build 51. HUD는 실제 크기이며 아래에서 더 가까이 볼 수 있습니다. 다른 이름은 바꿨고, 미니맵은 산업 지역의 것입니다. 5.1에서는 왼쪽이 더 작아지고 점수 모양이 바뀌었습니다. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -31,7 +31,7 @@
 <details>
 <summary><b>VHO 5.1 Beta의 새로운 점</b></summary>
 
-- **5.1의 새로운 점.** 긴 차량 이름이 차 옆에 들어가고, 아주 긴 이름은 옆으로 움직입니다. GPS 줄, 콘보이 목록, 메시지는 20% 작아졌고 지도 크기는 그대로입니다. 스킬 표시는 줄 간격이 좁아졌고 색이 차분해졌습니다.
+- **5.1의 새로운 점.** 차량 이름이 움직이지 않습니다. 긴 이름은 두 줄, 짧은 이름은 보닛 위에 표시됩니다. 점수는 상자 없이 바퀴 사이에서 같은 너비를 유지하며, 흰색에 검은 테두리입니다. 드리프트 존 점수도 같은 모양이고 별은 흰색입니다. GPS 줄, 콘보이 목록, 메시지는 20% 작아졌고 지도 크기는 그대로입니다. 로딩 화면의 ViBunny는 왼쪽 위에 있습니다.
 ![일시정지 메뉴는 왼쪽 목록입니다.](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>

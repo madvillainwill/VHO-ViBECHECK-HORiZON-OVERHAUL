@@ -10,7 +10,7 @@
   <sub>Digital signiert von vibecheck, LLC. Zum Prüfen: Rechtsklick auf die EXE → Eigenschaften → Digitale Signaturen.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="Fahr-HUD, Screenshot aus dem Spiel"></a><br><sub>Screenshot aus dem Spiel, Build 51. Das HUD ist in echter Größe zu sehen, darunter näher dran. Die anderen Namen sind geändert, die Minikarte zeigt das Industriegebiet. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Durchs HUD klicken ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="Fahr-HUD, Screenshot aus dem Spiel"></a><br><sub>Screenshot aus dem Spiel, Build 51. Das HUD ist in echter Größe zu sehen, darunter näher dran. Die anderen Namen sind geändert, die Minikarte zeigt das Industriegebiet. In 5.1 ist die linke Seite kleiner und die Punkte sind neu. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Durchs HUD klicken ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -31,7 +31,7 @@
 <details>
 <summary><b>Neu in VHO 5.1 Beta</b></summary>
 
-- **Neu in 5.1.** Lange Autonamen passen neben das Auto, sehr lange laufen durch. GPS-Zeilen, Konvoiliste und Meldungen sind 20 % kleiner, die Karte bleibt gleich groß. Die Skill-Anzeige ist enger, die Farben sind ruhiger.
+- **Neu in 5.1.** Autonamen stehen still: Lange nehmen zwei Zeilen, kurze sitzen oben auf der Motorhaube. Punkte haben keinen Kasten mehr und bleiben gleich breit zwischen den Reifen, weiß mit schwarzem Rand. Die Driftzonen-Punkte passen dazu, mit weißen Sternen. GPS-Zeilen, Konvoiliste und Meldungen sind 20 % kleiner, die Karte bleibt gleich groß. ViBunny ist in Ladebildschirmen oben links.
 ![Das Pausenmenü ist eine Liste links.](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>

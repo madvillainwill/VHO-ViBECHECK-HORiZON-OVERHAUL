@@ -2,6 +2,16 @@
 
 The big changes, with pictures. Every change is in the [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases).
 
+## VHO 5.1 Beta
+
+![The 5.1 car card with long and short names](images/hud/card-names-51.jpg)
+
+<sub>A drawing made from the 5.1 files, not a screenshot.</sub>
+
+Car names stand still: long ones take two lines and short ones sit up on the hood. The skill feed has two lines, and scores have no box and stay between the tires. The drift zone score matches. The left side is 20% smaller, with the map the same size, and ViBunny is at the top left on loading screens.
+
+[Everything in VHO 5.1 Beta](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.1-beta)
+
 ## VHO 5.0 Beta
 
 The car card and skill feed are one piece and 20% smaller, with white speed lines, softer tire smoke and a small glint on the lamps. The distance sits inside the compass bar, and the Store picture no longer floats on screen while its list is closed.

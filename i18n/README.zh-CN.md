@@ -10,7 +10,7 @@
   <sub>由 vibecheck, LLC 数字签名。查看方法：右键点击 EXE → 属性 → 数字签名。</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="驾驶 HUD，游戏内截图"></a><br><sub>游戏内截图，Build 51。HUD 为实际大小，下方是近看图。其他玩家的名字已更改，小地图来自工业区。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">逐项查看 HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="驾驶 HUD，游戏内截图"></a><br><sub>游戏内截图，Build 51。HUD 为实际大小，下方是近看图。其他玩家的名字已更改，小地图来自工业区。5.1 的左侧更小，分数样式也是新的。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">逐项查看 HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -31,7 +31,7 @@
 <details>
 <summary><b>VHO 5.1 Beta 的新内容</b></summary>
 
-- **5.1 新内容。** 较长的车名可以完整放在车旁，特别长的会滚动显示。GPS 行、车队列表和消息缩小了 20%，地图大小不变。技能显示的行距更紧，颜色更柔和。
+- **5.1 新内容。** 车名不再移动：较长的分两行显示，较短的位于引擎盖上方。分数去掉了方框，在两个车轮之间保持相同宽度，白字黑边。漂移区分数采用相同样式，星星为白色。GPS 行、车队列表和消息缩小了 20%，地图大小不变。加载画面中的 ViBunny 移到了左上角。
 ![暂停菜单是左侧的列表。](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>

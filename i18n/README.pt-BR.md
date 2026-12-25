@@ -10,7 +10,7 @@
   <sub>Assinado digitalmente por vibecheck, LLC. Para conferir: clique direito no EXE → Propriedades → Assinaturas Digitais.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="HUD de direção, captura do jogo"></a><br><sub>Captura do jogo, Build 51. O HUD aparece no tamanho real, e mais de perto embaixo. Os outros nomes foram trocados e o minimapa é da área industrial. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore o HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="HUD de direção, captura do jogo"></a><br><sub>Captura do jogo, Build 51. O HUD aparece no tamanho real, e mais de perto embaixo. Os outros nomes foram trocados e o minimapa é da área industrial. Na 5.1, o lado esquerdo é menor e as pontuações são novas. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Explore o HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -31,7 +31,7 @@
 <details>
 <summary><b>Novidades do VHO 5.1 Beta</b></summary>
 
-- **Novo na 5.1.** Nomes longos de carros cabem ao lado do carro, e os muito longos deslizam. As linhas do GPS, a lista do comboio e as mensagens estão 20% menores; o mapa continua do mesmo tamanho. As habilidades estão mais juntas e com cores mais suaves.
+- **Novo na 5.1.** Os nomes dos carros ficam parados: os longos ocupam duas linhas e os curtos ficam sobre o capô. As pontuações não têm mais caixa e mantêm a mesma largura entre as rodas, em branco com borda preta. A pontuação da zona de drift segue o mesmo estilo, com estrelas brancas. As linhas do GPS, a lista do comboio e as mensagens estão 20% menores; o mapa continua do mesmo tamanho. A ViBunny fica no canto superior esquerdo nas telas de carregamento.
 ![O menu de pausa é uma lista à esquerda.](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>

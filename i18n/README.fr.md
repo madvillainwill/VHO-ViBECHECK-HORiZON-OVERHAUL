@@ -10,7 +10,7 @@
   <sub>Signé numériquement par vibecheck, LLC. Pour vérifier : clic droit sur l’EXE → Propriétés → Signatures numériques.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="HUD de conduite, capture du jeu"></a><br><sub>Capture en jeu, Build 51. Le HUD est à sa taille réelle, et vu de plus près en dessous. Les autres noms sont modifiés et la mini-carte vient de la zone industrielle. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Parcourir le HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="HUD de conduite, capture du jeu"></a><br><sub>Capture en jeu, Build 51. Le HUD est à sa taille réelle, et vu de plus près en dessous. Les autres noms sont modifiés et la mini-carte vient de la zone industrielle. Dans la 5.1, le côté gauche est plus petit et les scores sont nouveaux. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Parcourir le HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -31,7 +31,7 @@
 <details>
 <summary><b>Nouveautés de VHO 5.1 Beta</b></summary>
 
-- **Nouveau dans la 5.1.** Les longs noms de voitures tiennent à côté de la voiture, et les très longs défilent. Les lignes GPS, la liste du convoi et les messages sont 20 % plus petits ; la carte garde sa taille. Les compétences sont plus serrées, avec des couleurs plus douces.
+- **Nouveau dans la 5.1.** Les noms des voitures ne bougent plus : les longs prennent deux lignes, les courts sont sur le capot. Les scores n'ont plus de cadre et gardent la même largeur entre les roues, en blanc avec un bord noir. Le score des zones de drift suit le même style, avec des étoiles blanches. Les lignes GPS, la liste du convoi et les messages sont 20 % plus petits ; la carte garde sa taille. ViBunny est en haut à gauche sur les écrans de chargement.
 ![Le menu pause est une liste à gauche.](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>

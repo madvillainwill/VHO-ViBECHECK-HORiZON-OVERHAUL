@@ -10,7 +10,7 @@
   <sub>Digitally signed by vibecheck, LLC. To check, right-click the EXE → Properties → Digital Signatures.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-parts-b51.jpg" width="100%" alt="Driving with VHO: compass at the top, convoy list at the left, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, Build 51. The HUD is shown at its real size, with a closer look below. The other names are changed, and the minimap is from the industrial area. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-parts-b51.jpg" width="100%" alt="Driving with VHO: compass at the top, convoy list at the left, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, Build 51. The HUD is shown at its real size, with a closer look below. The other names are changed, and the minimap is from the industrial area. 5.1 has a smaller left side and new scores. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -31,17 +31,17 @@
 <details>
 <summary><b>What's new in VHO 5.1 Beta</b></summary>
 
-- **New in 5.1.** Long car names fit next to the car, and very long ones slide. The GPS rows, convoy list and messages are 20% smaller, with the map the same size. The skill feed is tighter, and its colors are calmer.
+- **New in 5.1.** Car names stand still: long ones take two lines, short ones sit up on the hood. Scores have no box and stay the same width between the tires, white with a black edge. The drift zone score matches, with white stars. The GPS rows, convoy list and messages are 20% smaller, with the map the same size. ViBunny is at the top left on loading screens.
 - **Pause menu.** It folds like a tree now, with one list open at a time. Enter or Right opens a list, Left or Esc folds it. The row you're on is solid violet.
 - **Car card and skill feed.** One piece now, and 20% smaller. White speed lines run along the side as you speed up, soft smoke comes from the back tire, and the lamps get a small glint when your lights are on.
 - **Compass.** The distance is smaller and sits inside the bar.
 - **Convoy.** A smaller, narrower list that fades out to the right. The matchmaking box is on the left, above the GPS box.
-- **Loading screens.** ViBunny is smaller and faces the other way, with bigger hearts.
+- **Loading screens.** ViBunny is smaller, at the top left, and faces the other way, with bigger hearts.
 - **Tires, wheels and backfire.** Wet Look tires, a wheel blur fix and more frequent backfire come with the HUD.
 
-![The car card with a burnout score under it](images/hud/card-b51.jpg)
+![The 5.1 car card with long and short names](images/hud/card-names-51.jpg)
 
-<sub>In-game, Build 51. The card is 20% smaller in 5.0.</sub>
+<sub>The 5.1 car card. This is a drawing made from its files, not a screenshot.</sub>
 
 [Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.1-beta)
 

@@ -69,9 +69,9 @@
 
 The docks, the airfield, the festival and the roads around 18 drift zones are redrawn by hand in all four seasons. Don't want it? Pick **VHO, no terrain**.
 
-![The full map zoomed in on Tokyo City, with a route in teal](images/hud/map-b48.jpg)
+![The minimap at the Horizon Festival, the industrial area and Ito Airfield, and the full map in Tokyo City](images/hud/maps-in-game.jpg)
 
-<sub>In-game, Build 48 at 1080p.</sub>
+<sub>In-game, a closer look. Three minimaps and the full map.</sub>
 
 ![Minimap with no terrain, with the first redraw and with the current one around the Tokyo City silos](images/changelog/map-industrial.jpg)
 
@@ -109,7 +109,7 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 
 ![The pause menu as a list on the left, with Store open](images/hud/pause-b51.jpg)
 
-<sub>In-game, Build 51 at 1080p.</sub>
+<sub>In-game, Build 51 at 1080p. The minimap is from the industrial area.</sub>
 
 </details>
 

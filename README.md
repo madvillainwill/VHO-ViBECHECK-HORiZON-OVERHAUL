@@ -10,7 +10,7 @@
   <sub>Digitally signed by vibecheck, LLC. To check, right-click the EXE → Properties → Digital Signatures.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-parts-b51.jpg" width="100%" alt="Driving with VHO: compass at the top, convoy list at the left, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, Build 51. The HUD is shown at its real size, with a closer look below. The other names are changed. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-parts-b51.jpg" width="100%" alt="Driving with VHO: compass at the top, convoy list at the left, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, Build 51. The HUD is shown at its real size, with a closer look below. The other names are changed, and the minimap is from the industrial area. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 

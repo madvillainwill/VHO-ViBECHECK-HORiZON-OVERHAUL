@@ -10,7 +10,7 @@
   <sub>vibecheck, LLC によるデジタル署名付き。確認方法：EXE を右クリック → プロパティ → デジタル署名。</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="走行HUD、ゲーム内スクリーンショット"></a><br><sub>ゲーム内スクリーンショット（Build 51）。HUDは実際の大きさで、下に拡大図があります。ほかの人の名前は変えています。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUDを見てみる ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="走行HUD、ゲーム内スクリーンショット"></a><br><sub>ゲーム内スクリーンショット（Build 51）。HUDは実際の大きさで、下に拡大図があります。ほかの人の名前は変えています。ミニマップは工業地帯のものです。 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUDを見てみる ↗</a></sub></p>
 
 <a id="quick-start"></a>
 

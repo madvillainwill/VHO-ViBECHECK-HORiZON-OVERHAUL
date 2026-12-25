@@ -3,7 +3,7 @@
 <p align="center">PC용 Forza Horizon 6를 위한 새 HUD, 손으로 그린 지도, 더 깔끔한 일시정지 메뉴.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build48/VHO-v1.0-beta-build48.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2048-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 48 다운로드"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build49/VHO-v1.0-beta-build49.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2049-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 49 다운로드"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,18 +24,19 @@
 ---
 
 <details>
-<summary><b>Build 48의 새로운 점</b></summary>
+<summary><b>Build 49의 새로운 점</b></summary>
 
 ![일시정지 메뉴는 왼쪽 목록입니다.](../images/hud/pause-b48.jpg)
 
-- **일시정지 메뉴는 왼쪽 목록입니다.** **GAME → Pause list**에서 켭니다. 차고, 업그레이드, 설정, 팝업은 다시 게임 원래 메뉴입니다.
-- **로딩 화면.** ViBunny와 하트가 더 커졌습니다.
+<sub>Build 48, 1080p</sub>
+
+- **일시정지 메뉴는 왼쪽 목록입니다.** **GAME → Pause list**에서 켭니다. 차고도 다시 왼쪽 목록입니다.
+- **로딩 화면.** ViBunny의 테두리 상자가 사라졌고 빠른 이동 중에도 나타납니다.
 - **내 마음대로.** 시작 화면, 로딩 아이콘, 사진, 영상을 내 것으로 바꿀 수 있습니다.
 - **슬라이더 두 개.** HUD는 완전히 사라질 때까지, 메뉴는 30%까지 흐리게 할 수 있습니다.
 - **전체 설정 저장.** 마지막 설정으로 돌아가거나 이름을 붙여 10개까지 보관하세요.
-- **더 빨리 열리고 다운로드도 작아졌습니다.**
 
-[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build48)
+[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
 
 </details>
 

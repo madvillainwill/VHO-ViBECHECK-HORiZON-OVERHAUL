@@ -3,7 +3,7 @@
 <p align="center">A new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build48/VHO-v1.0-beta-build48.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2048-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download Build 48"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build49/VHO-v1.0-beta-build49.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2049-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download Build 49"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,21 +24,20 @@
 ---
 
 <details>
-<summary><b>What's new in Build 48</b></summary>
+<summary><b>What's new in Build 49</b></summary>
 
-![The pause menu as a list on the left, over the game](images/hud/pause-b48.jpg)
-
-- **Pause menu.** A list on the left, with the map in the same spot as when you drive. The arrow on it is still too big in this build.
-- **The game's own menus are back.** Garage, upgrades, settings and pop-ups. The tree versions from Build 42 are gone, because the garage could crash.
-- **Your car.** Closer to the right edge, a bigger name, and the headlight glow stays inside the lamps. Air and dust move in waves behind it and get thicker with speed.
-- **Loading screens.** ViBunny and her hearts, bigger.
-- **Less clutter.** The Daily Wheelspin pop-up and rival scores are hidden while you drive. You still get the spin.
+- **Pause list.** Up, down and Enter (or A) work on the main rows. It's bigger, and the arrow on its map is smaller. The map's terrain is still missing.
+- **Garage.** A list on the left again. The Upgrade Shop has its earlier VHO look back.
+- **Your car.** Same size and spot on the driving screen and the pause menu. Long cars fade out at the edge of the screen instead of being cut off.
+- **Skill feed.** Closer to the car, with violet and cyan streaks behind the score.
+- **Loading screens.** ViBunny has no box, stays in one spot, and shows up on fast travel too.
+- **Maps.** A "now entering" notice when you reach a new region.
 
 ![My Cars with the maker's logo and stats on the left](images/hud/cars-b48.jpg)
 
-<sub>In-game screenshots, Build 48 at 1080p.</sub>
+<sub>In-game screenshot, Build 48 at 1080p.</sub>
 
-[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build48)
+[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
 
 </details>
 

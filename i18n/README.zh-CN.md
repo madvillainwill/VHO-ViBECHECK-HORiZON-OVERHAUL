@@ -3,7 +3,7 @@
 <p align="center">为 PC 版《极限竞速：地平线 6》打造的新 HUD、手绘地图和更清爽的暂停菜单。</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build48/VHO-v1.0-beta-build48.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2048-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Build 48"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build49/VHO-v1.0-beta-build49.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2049-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Build 49"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,18 +24,19 @@
 ---
 
 <details>
-<summary><b>Build 48 的新内容</b></summary>
+<summary><b>Build 49 的新内容</b></summary>
 
 ![暂停菜单是左侧的列表。](../images/hud/pause-b48.jpg)
 
-- **暂停菜单是左侧的列表。** 在 **游戏 → 列表暂停** 中打开。车库、升级、设置和弹窗恢复为游戏自带的菜单。
-- **加载画面。** ViBunny 和她的爱心，更大了。
+<sub>Build 48, 1080p</sub>
+
+- **暂停菜单是左侧的列表。** 在 **游戏 → 列表暂停** 中打开。车库也恢复为左侧的列表。
+- **加载画面。** ViBunny 不再有方框，快速旅行时也会出现。
 - **换成你自己的。** 启动画面、加载图标、图片和视频都可以自定义。
 - **两个滑块。** HUD 可以淡到完全消失，菜单可以淡到 30%。
 - **保存整套配置。** 可以回到上一次的配置，也可以命名保存最多 10 套。
-- **打开更快，下载更小。**
 
-[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build48)
+[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
 
 </details>
 

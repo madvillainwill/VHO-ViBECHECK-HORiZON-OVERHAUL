@@ -7,8 +7,8 @@
 ![The pause menu as a list on the left, with World Map picked](../images/hud/pause-b48.jpg)
 
 - The left column is the tabs, the right column is what's in the open one.
-- The map stays at the bottom left, where it is when you drive. In Build 48 its arrow is too big and the terrain is missing.
-- The garage, upgrades, settings and pop-ups are the game's own.
+- The map stays at the bottom left, where it is when you drive. Its terrain is still missing in Build 49.
+- The garage is a list on the left, and the Upgrade Shop has its own VHO look. Settings and pop-ups are the game's own.
 
 ![My Cars](../images/hud/cars-b48.jpg)
 

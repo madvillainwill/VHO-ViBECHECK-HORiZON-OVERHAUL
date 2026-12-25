@@ -3,7 +3,7 @@
 <p align="center">Un nuovo HUD, mappe disegnate a mano e un menu di pausa più pulito per Forza Horizon 6 su PC.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build48/VHO-v1.0-beta-build48.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2048-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica Build 48"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build49/VHO-v1.0-beta-build49.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2049-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica Build 49"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,18 +24,19 @@
 ---
 
 <details>
-<summary><b>Novità di Build 48</b></summary>
+<summary><b>Novità di Build 49</b></summary>
 
 ![Il menu di pausa è un elenco a sinistra.](../images/hud/pause-b48.jpg)
 
-- **Il menu di pausa è un elenco a sinistra.** Si attiva in **GAME → Pause list**. Garage, potenziamenti, impostazioni e finestre sono di nuovo quelli del gioco.
-- **Schermate di caricamento.** ViBunny e i suoi cuori, più grandi.
+<sub>Build 48, 1080p</sub>
+
+- **Il menu di pausa è un elenco a sinistra.** Si attiva in **GAME → Pause list**. Il garage è di nuovo un elenco a sinistra.
+- **Schermate di caricamento.** ViBunny non ha più il riquadro e appare anche nei viaggi rapidi.
 - **Fallo tuo.** La tua schermata di avvio, icona di caricamento, immagini e video.
 - **Due cursori.** L'HUD può sparire del tutto, i menu scendono fino al 30%.
 - **Salva tutta la configurazione.** Torna all'ultima, o tienine fino a 10 con un nome.
-- **Si apre più in fretta e il download è più leggero.**
 
-[Tutte le modifiche (in inglese) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build48)
+[Tutte le modifiche (in inglese) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
 
 </details>
 

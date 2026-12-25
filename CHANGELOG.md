@@ -2,6 +2,12 @@
 
 The big changes, with pictures. Every change is in the [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases).
 
+## Build 49
+
+The pause list works with keys and controller, and it's bigger. The garage is a list on the left again, and the Upgrade Shop has its earlier VHO look back. ViBunny lost her box and shows up on fast travel too. The skill feed sits closer to the car, with violet and cyan streaks behind the score. The compass is centered and wider, and a notice tells you when you enter a new region. The pause map's terrain is still missing.
+
+[Everything in Build 49](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
+
 ## Build 48
 
 ![Driving in the Hokubu Region with the compass, car card, minimap, drift radar and gauges](images/hud/hud-b48.jpg)

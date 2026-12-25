@@ -5,7 +5,7 @@
 <p align="center"><sub>La app está en 7 idiomas. Esta página está en 9:<br><a href="../README.md">English</a> · <b>Español</b> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.1-beta/VHO-v5.1-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.1%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar VHO 5.1 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar VHO 5.1 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Firmado digitalmente por vibecheck, LLC. Para comprobarlo: clic derecho en el EXE → Propiedades → Firmas digitales.</sub>
 </p>
@@ -29,9 +29,10 @@
 ---
 
 <details>
-<summary><b>Novedades de VHO 5.1 Beta</b></summary>
+<summary><b>Novedades de VHO 5.2 Beta</b></summary>
 
-- **Nuevo en 5.1.** Los nombres de los coches no se mueven: los largos ocupan dos líneas y los cortos van sobre el capó. Las puntuaciones no tienen recuadro y mantienen el mismo ancho entre las ruedas, en blanco con borde negro. La puntuación de zona de derrape es igual, con estrellas blancas. Las filas del GPS, la lista del convoy y los mensajes son un 20 % más pequeños; el mapa no cambia de tamaño. ViBunny está arriba a la izquierda en las pantallas de carga.
+- **Nuevo en 5.2.** Corrige el cierre de 5.1 al cargar el juego, así que actualiza. El cronómetro de carrera ya no tiene recuadros, ViBunny puede aparecer al terminar una cadena de habilidades y en las pantallas de carga está abajo a la izquierda.
+- **Nuevo en 5.1.** Los nombres de los coches no se mueven: los largos ocupan dos líneas y los cortos van sobre el capó. Las puntuaciones no tienen recuadro y mantienen el mismo ancho entre las ruedas, en blanco con borde negro. La puntuación de zona de derrape es igual, con estrellas blancas. Las filas del GPS, la lista del convoy y los mensajes son un 20 % más pequeños; el mapa no cambia de tamaño.
 ![El menú de pausa es una lista a la izquierda.](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>
@@ -43,7 +44,7 @@
 - **Dos controles.** Atenúa el HUD hasta hacerlo invisible, o los menús hasta el 30 %.
 - **Guarda toda la configuración.** Vuelve a la última o guarda hasta 10 con nombre.
 
-[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.1-beta)
+[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta)
 
 </details>
 

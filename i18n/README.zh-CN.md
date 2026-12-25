@@ -5,7 +5,7 @@
 <p align="center"><sub>应用支持 7 种语言，本页面有 9 种语言：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.1-beta/VHO-v5.1-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.1%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 VHO 5.1 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 VHO 5.1 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>由 vibecheck, LLC 数字签名。查看方法：右键点击 EXE → 属性 → 数字签名。</sub>
 </p>
@@ -29,9 +29,10 @@
 ---
 
 <details>
-<summary><b>VHO 5.1 Beta 的新内容</b></summary>
+<summary><b>VHO 5.2 Beta 的新内容</b></summary>
 
-- **5.1 新内容。** 车名不再移动：较长的分两行显示，较短的位于引擎盖上方。分数去掉了方框，在两个车轮之间保持相同宽度，白字黑边。漂移区分数采用相同样式，星星为白色。GPS 行、车队列表和消息缩小了 20%，地图大小不变。加载画面中的 ViBunny 移到了左上角。
+- **5.2 新内容。** 修复了 5.1 在游戏加载时崩溃的问题，请更新。比赛计时器去掉了方框，技巧连锁结束时 ViBunny 可能会出现，加载画面中她在左下角。
+- **5.1 新内容。** 车名不再移动：较长的分两行显示，较短的位于引擎盖上方。分数去掉了方框，在两个车轮之间保持相同宽度，白字黑边。漂移区分数采用相同样式，星星为白色。GPS 行、车队列表和消息缩小了 20%，地图大小不变。
 ![暂停菜单是左侧的列表。](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>
@@ -43,7 +44,7 @@
 - **两个滑块。** HUD 可以淡到完全消失，菜单可以淡到 30%。
 - **保存整套配置。** 可以回到上一次的配置，也可以命名保存最多 10 套。
 
-[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.1-beta)
+[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta)
 
 </details>
 

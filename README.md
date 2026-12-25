@@ -5,7 +5,7 @@
 <p align="center"><sub>The app is in 7 languages. This page is in 9:<br><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.1-beta/VHO-v5.1-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.1%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download VHO 5.1 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download VHO 5.1 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Digitally signed by vibecheck, LLC. To check, right-click the EXE → Properties → Digital Signatures.</sub>
 </p>
@@ -29,21 +29,22 @@
 ---
 
 <details>
-<summary><b>What's new in VHO 5.1 Beta</b></summary>
+<summary><b>What's new in VHO 5.2 Beta</b></summary>
 
-- **New in 5.1.** Car names stand still: long ones take two lines, short ones sit up on the hood. Scores have no box and stay the same width between the tires, white with a black edge. The drift zone score matches, with white stars. The GPS rows, convoy list and messages are 20% smaller, with the map the same size. ViBunny is at the top left on loading screens.
+- **New in 5.2.** Fixes the 5.1 crash while the game loads, so please update. The race timer has no boxes, ViBunny can pop in when a skill chain ends, and on loading screens she's at the bottom left.
+- **New in 5.1.** Car names stand still: long ones take two lines, short ones sit up on the hood. Scores have no box and stay the same width between the tires, white with a black edge. The drift zone score matches, with white stars. The GPS rows, convoy list and messages are 20% smaller, with the map the same size.
 - **Pause menu.** It folds like a tree now, with one list open at a time. Enter or Right opens a list, Left or Esc folds it. The row you're on is solid violet.
 - **Car card and skill feed.** One piece now, and 20% smaller. White speed lines run along the side as you speed up, soft smoke comes from the back tire, and the lamps get a small glint when your lights are on.
 - **Compass.** The distance is smaller and sits inside the bar.
 - **Convoy.** A smaller, narrower list that fades out to the right. The matchmaking box is on the left, above the GPS box.
-- **Loading screens.** ViBunny is smaller, at the top left, and faces the other way, with bigger hearts.
+- **Loading screens.** ViBunny is smaller, at the bottom left, and faces right, with bigger hearts.
 - **Tires, wheels and backfire.** Wet Look tires, a wheel blur fix and more frequent backfire come with the HUD.
 
 ![The 5.1 car card with long and short names](images/hud/card-names-51.jpg)
 
 <sub>The 5.1 car card. This is a drawing made from its files, not a screenshot.</sub>
 
-[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.1-beta)
+[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta)
 
 </details>
 

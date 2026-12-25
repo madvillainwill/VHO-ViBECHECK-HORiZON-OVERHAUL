@@ -31,7 +31,7 @@ The little animation while the game loads. It comes with ViBunny Kisses. Uncheck
 
 To use your own, make a [Bink 2 video](#make-a-bink-2-video). Mine is 624 × 624, 2 seconds at 30 frames a second, and it loops. Up to 24 MB.
 
-Want a different ViBunny? [Download three more](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.1-beta/VHO-loader-icons.zip).
+Want a different ViBunny? [Download three more](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-loader-icons.zip).
 
 ## Loading pictures
 

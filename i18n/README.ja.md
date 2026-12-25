@@ -5,7 +5,7 @@
 <p align="center"><sub>アプリは7言語、このページは9言語に対応：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.1-beta/VHO-v5.1-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.1%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.1 Beta をダウンロード"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.1 Beta をダウンロード"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>vibecheck, LLC によるデジタル署名付き。確認方法：EXE を右クリック → プロパティ → デジタル署名。</sub>
 </p>
@@ -29,9 +29,10 @@
 ---
 
 <details>
-<summary><b>VHO 5.1 Beta の新機能</b></summary>
+<summary><b>VHO 5.2 Beta の新機能</b></summary>
 
-- **5.1の新機能。** 車名は動きません。長い名前は2行、短い名前はボンネットの上に表示されます。スコアは枠がなくなり、タイヤの間で同じ幅に収まり、白文字に黒い縁です。ドリフトゾーンのスコアも同じ見た目で、星は白です。GPSの行、コンボイのリスト、メッセージは20%小さくなり、マップの大きさは同じです。ロード画面のViBunnyは左上に移りました。
+- **5.2の新機能。** 5.1でゲームの読み込み中に落ちる問題を修正しました。更新してください。レースタイマーの枠がなくなり、スキルチェーンの終わりにViBunnyが現れることがあります。ロード画面では左下に表示されます。
+- **5.1の新機能。** 車名は動きません。長い名前は2行、短い名前はボンネットの上に表示されます。スコアは枠がなくなり、タイヤの間で同じ幅に収まり、白文字に黒い縁です。ドリフトゾーンのスコアも同じ見た目で、星は白です。GPSの行、コンボイのリスト、メッセージは20%小さくなり、マップの大きさは同じです。
 ![ポーズメニューは左側のリスト。](../images/hud/pause-b51.jpg)
 
 <sub>Build 51, 1080p</sub>
@@ -43,7 +44,7 @@
 - **2つのスライダー。** HUDは完全に消えるまで、メニューは30%まで薄くできます。
 - **設定をまるごと保存。** 前回の設定に戻すことも、名前を付けて10個まで残すこともできます。
 
-[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.1-beta)
+[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta)
 
 </details>
 

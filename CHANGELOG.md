@@ -2,6 +2,12 @@
 
 The big changes, with pictures. Every change is in the [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases).
 
+## VHO 5.2 Beta
+
+Fixes the 5.1 crash while the game loads, and the "Unrecognized start screen" error when updating with a menu video. The race timer has no boxes, ViBunny can pop in when a skill chain ends, and she's at the bottom left on loading screens.
+
+[Everything in VHO 5.2 Beta](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta)
+
 ## VHO 5.1 Beta
 
 ![The 5.1 car card with long and short names](images/hud/card-names-51.jpg)

@@ -16,27 +16,19 @@ Car names stand still: long ones take two lines and short ones sit up on the hoo
 
 The car card and skill feed are one piece and 20% smaller, with white speed lines, softer tire smoke and a small glint on the lamps. The distance sits inside the compass bar, and the Store picture no longer floats on screen while its list is closed.
 
-[Everything in VHO 5.0 Beta](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.0-beta)
-
 ## Build 51
 
 ![Driving with the car card, score, convoy list, minimap, drift radar and gauges](images/hud/hud-b51.jpg)
 
 The pause menu folds like a tree, one list at a time, and the row you're on is solid violet. The car card lost its headlight glow and got smoke at the back tire and air lines along the side. The matchmaking box sits on the left, above the GPS box.
 
-[Everything in Build 51](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)
-
 ## Build 50
 
 A sharper car card, a skill feed that follows the angle of the car, a smaller convoy list, and a smaller ViBunny facing the other way. Wet Look tires, the wheel blur fix and more frequent backfire now come with the HUD.
 
-[Everything in Build 50](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build50)
-
 ## Build 49
 
 The pause list works with keys and controller, and it's bigger. The garage is a list on the left again, and the Upgrade Shop has its earlier VHO look back. ViBunny lost her box and shows up on fast travel too. The skill feed sits closer to the car, with violet and cyan streaks behind the score. The compass is centered and wider, and a notice tells you when you enter a new region. The pause map's terrain is still missing.
-
-[Everything in Build 49](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build49)
 
 ## Build 48
 

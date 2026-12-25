@@ -3,7 +3,7 @@
 <p align="center">A new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build51/VHO-v1.0-beta-build51.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2051-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download Build 51"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download VHO 5.0 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,11 +24,11 @@
 ---
 
 <details>
-<summary><b>What's new in Build 51</b></summary>
+<summary><b>What's new in VHO 5.0 Beta</b></summary>
 
 - **Pause menu.** It folds like a tree now, with one list open at a time. Enter or Right opens a list, Left or Esc folds it. The row you're on is solid violet.
-- **Car card.** Sharper, with no headlight glow. Smoke starts at the back tire, and violet and cyan air lines run along the side.
-- **Skill feed.** White scores and skill names again, and the feed follows the angle of the car.
+- **Car card and skill feed.** One piece now, and 20% smaller. White speed lines run along the side as you speed up, soft smoke comes from the back tire, and the lamps get a small glint when your lights are on.
+- **Compass.** The distance is smaller and sits inside the bar.
 - **Convoy.** A smaller, narrower list that fades out to the right. The matchmaking box is on the left, above the GPS box.
 - **Loading screens.** ViBunny is smaller and faces the other way, with bigger hearts.
 - **Tires, wheels and backfire.** Wet Look tires, a wheel blur fix and more frequent backfire come with the HUD.
@@ -37,7 +37,7 @@
 
 <sub>In-game screenshot, Build 48 at 1080p.</sub>
 
-[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)
+[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.0-beta)
 
 </details>
 

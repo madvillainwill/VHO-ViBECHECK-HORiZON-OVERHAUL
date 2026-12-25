@@ -3,7 +3,7 @@
 <p align="center">PC용 Forza Horizon 6를 위한 새 HUD, 손으로 그린 지도, 더 깔끔한 일시정지 메뉴.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build51/VHO-v1.0-beta-build51.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2051-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 51 다운로드"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.0 Beta 다운로드"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,7 +24,7 @@
 ---
 
 <details>
-<summary><b>Build 51의 새로운 점</b></summary>
+<summary><b>VHO 5.0 Beta의 새로운 점</b></summary>
 
 ![일시정지 메뉴는 왼쪽 목록입니다.](../images/hud/pause-b48.jpg)
 
@@ -37,7 +37,7 @@
 - **슬라이더 두 개.** HUD는 완전히 사라질 때까지, 메뉴는 30%까지 흐리게 할 수 있습니다.
 - **전체 설정 저장.** 마지막 설정으로 돌아가거나 이름을 붙여 10개까지 보관하세요.
 
-[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)
+[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.0-beta)
 
 </details>
 

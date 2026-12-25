@@ -3,7 +3,7 @@
 <p align="center">Ein neues HUD, handgezeichnete Karten und ein aufgeräumtes Pausenmenü für Forza Horizon 6 auf dem PC.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build51/VHO-v1.0-beta-build51.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2051-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 51 herunterladen"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.0 Beta herunterladen"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,7 +24,7 @@
 ---
 
 <details>
-<summary><b>Neu in Build 51</b></summary>
+<summary><b>Neu in VHO 5.0 Beta</b></summary>
 
 ![Das Pausenmenü ist eine Liste links.](../images/hud/pause-b48.jpg)
 
@@ -37,7 +37,7 @@
 - **Zwei Regler.** Das HUD lässt sich ganz ausblenden, die Menüs bis auf 30 %.
 - **Das ganze Setup speichern.** Zurück zum letzten, oder bis zu 10 mit Namen.
 
-[Alle Änderungen (Englisch) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)
+[Alle Änderungen (Englisch) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.0-beta)
 
 </details>
 

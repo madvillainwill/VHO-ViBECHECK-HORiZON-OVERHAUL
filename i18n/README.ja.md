@@ -3,7 +3,7 @@
 <p align="center">PC版 Forza Horizon 6 のための新しいHUD、手描きのマップ、すっきりしたポーズメニュー。</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta-build51/VHO-v1.0-beta-build51.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%201.0%20BETA%20%C2%B7%20BUILD%2051-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Build 51 をダウンロード"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.0-beta/VHO-v5.0-beta.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.0%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.0 Beta をダウンロード"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub>
 </p>
 
@@ -24,7 +24,7 @@
 ---
 
 <details>
-<summary><b>Build 51 の新機能</b></summary>
+<summary><b>VHO 5.0 Beta の新機能</b></summary>
 
 ![ポーズメニューは左側のリスト。](../images/hud/pause-b48.jpg)
 
@@ -37,7 +37,7 @@
 - **2つのスライダー。** HUDは完全に消えるまで、メニューは30%まで薄くできます。
 - **設定をまるごと保存。** 前回の設定に戻すことも、名前を付けて10個まで残すこともできます。
 
-[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta-build51)
+[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.0-beta)
 
 </details>
 

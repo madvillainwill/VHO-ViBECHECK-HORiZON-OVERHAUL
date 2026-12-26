@@ -5,12 +5,12 @@
 <p align="center"><sub>The app is in 7 languages. This page is in 9:<br><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download VHO 5.1 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download VHO 5.2 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Digitally signed by vibecheck, LLC. To check, right-click the EXE → Properties → Digital Signatures.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/shots/hud-soarer.jpg" width="100%" alt="A parked Toyota Soarer with the VHO HUD: compass at the top, convoy list at the left, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, VHO 5.2. The other names are changed. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/set/hud.jpg" width="100%" alt="A Toyota Soarer drifting with the VHO HUD: compass at the top, convoy list at the left, car card and score at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, VHO 5.2. The other names are changed. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -40,11 +40,11 @@
 - **Loading screens.** ViBunny is smaller, at the bottom left, and faces right, with bigger hearts.
 - **Tires, wheels and backfire.** Wet Look tires, a wheel blur fix and more frequent backfire come with the HUD.
 
-![The 5.1 car card with long and short names](images/hud/card-names-51.jpg)
+![The minimap, car card and score, convoy list, name tags and gauges up close](images/set/hud-close-up.jpg)
 
-<sub>The 5.1 car card. This is a drawing made from its files, not a screenshot.</sub>
+<sub>In-game, VHO 5.2. The other names are changed.</sub>
 
-[Every change ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta)
+[Every change in 5.2 ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta) · [Changelog](CHANGELOG.md)
 
 </details>
 
@@ -58,7 +58,7 @@
 
 **HUD → Customize HUD.** Drag a piece to move it, scroll to resize it. **Save layout**, then **APPLY**. [More](docs/hud-maker.md) · [Try it in your browser ↗](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize)
 
-![HUD Maker with the minimap selected](images/hud/maker-b42.png)
+![HUD Maker with the minimap selected](images/app/maker.png)
 
 </details>
 
@@ -71,21 +71,11 @@
 
 The docks, the airfield, the festival and the roads around 18 drift zones are redrawn by hand in all four seasons. Don't want it? Pick **VHO, no terrain**.
 
-![The industrial area on the world map, with tanks and warehouses](images/shots/map-docks.jpg)
+![The docks on the world map, with tanks, sheds and piers](images/set/map-docks.jpg)
 
-![The Ito Airfield on the world map](images/shots/map-airfield.jpg)
-
-![Countryside and a highway on the world map](images/shots/map-countryside.jpg)
+![The Ito Airfield and the countryside on the world map](images/set/map-more.jpg)
 
 <sub>The world map in game, VHO 5.2.</sub>
-
-![The minimap at the Horizon Festival, the industrial area and the Ito Airfield runway](images/hud/map-spots.jpg)
-
-<sub>The minimap in game, zoomed in.</sub>
-
-![Minimap with no terrain, with the first redraw and with the current one around the Tokyo City silos](images/changelog/map-industrial.jpg)
-
-<sub>No terrain → first redraw → now. The first shot is a different spot.</sub>
 
 </details>
 
@@ -96,9 +86,9 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 <details>
 <summary><b>What's on screen</b></summary>
 
-![The HUD with its seven parts numbered, and a closer look at each one](images/hud/hud-parts-b51.jpg)
+![The HUD with its seven parts numbered](images/set/hud-parts.jpg)
 
-<sub>In-game, Build 51. The left side is smaller and the scores look different since 5.1.</sub>
+<sub>In-game, VHO 5.2. The other names are changed.</sub>
 
 | On screen | What it does |
 | --- | --- |
@@ -119,11 +109,13 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 <details>
 <summary><b>Menus</b></summary>
 
-**GAME → Pause list** opens the pause menu as a list on the left. **Stock menus** keeps the game's own. Every other menu is the game's own. [More](docs/menus-and-boot.md)
+**GAME → Pause list** opens the pause menu and the garage as lists on the left. Settings and pop-ups are the game's own. **Stock menus** keeps all of the game's own. [More](docs/menus-and-boot.md)
 
-![The pause menu as a list on the left, with Store open](images/hud/pause-b51.jpg)
+![The pause menu as a list on the left](images/set/pause-menu.jpg)
 
-<sub>In-game, Build 51 at 1080p. The minimap is from the industrial area.</sub>
+![The pause menu closed, with Cars open and with Creative Hub open](images/set/pause-tree.jpg)
+
+<sub>In-game, then a drawing made from the menu's own files.</sub>
 
 </details>
 
@@ -132,7 +124,7 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 
 Everything here is under **CUSTOM**. [How to use your own files, with a video how-to](docs/custom.md)
 
-![The Custom tab with smoked tails, dark interiors, splash screen and loader icon](images/hud/custom-b42.png)
+![The Custom tab with smoked tails, dark interiors, splash screen and loader icon](images/app/custom.png)
 
 <blockquote>
 
@@ -141,7 +133,7 @@ Everything here is under **CUSTOM**. [How to use your own files, with a video ho
 
 Smoked tails for 8 cars, black interiors for 6, shinier tires, and a white center display for the '95 Corvette ZR-1\*.
 
-![Black interior in the 1997 Toyota Soarer](images/shots/hud-soarer-dark-interior.jpg)
+![Black interior in the 1997 Toyota Soarer](images/set/cabin.jpg)
 
 <sub>In-game screenshot, VHO 5.2. The other names are changed.</sub>
 
@@ -158,11 +150,13 @@ Smoked tails for 8 cars, black interiors for 6, shinier tires, and a white cente
 <details>
 <summary><b>More screenshots</b></summary>
 
-![A white RX-7, a black and red Supra and a red Silvia parked at the docks](images/shots/docks-cars-front.jpg)
+![A parked Toyota Soarer with the whole HUD on](images/set/hud-parked.jpg)
 
-![The same three cars from behind, with drift smoke in the background](images/shots/docks-cars-smoke.jpg)
+![A white RX-7, a black and red Supra and a red Silvia parked at the docks](images/set/docks-cars.jpg)
 
-<sub>In-game, with the HUD hidden.</sub>
+![The same three cars from behind, with drift smoke in the background](images/set/docks-smoke.jpg)
+
+<sub>In-game, VHO 5.2. The other names are changed.</sub>
 
 </details>
 
@@ -199,15 +193,6 @@ Lost the folder? VHO keeps a second copy in `%LOCALAPPDATA%\VML-Lite\records` an
 </details>
 
 </blockquote>
-
-</details>
-
-<details>
-<summary><b>Older builds</b></summary>
-
-What changed, with pictures: [Changelog](CHANGELOG.md)
-
-Downloads and notes for each build: [releases ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases)
 
 </details>
 

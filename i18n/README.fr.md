@@ -5,12 +5,12 @@
 <p align="center"><sub>L'appli est en 7 langues. Cette page est en 9 :<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger VHO 5.1 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger VHO 5.2 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Signé numériquement par vibecheck, LLC. Pour vérifier : clic droit sur l’EXE → Propriétés → Signatures numériques.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/shots/hud-soarer.jpg" width="100%" alt="HUD de conduite, capture du jeu"></a><br><sub>Capture en jeu, VHO 5.2. Les autres noms sont modifiés. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Parcourir le HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/set/hud.jpg" width="100%" alt="HUD de conduite, capture du jeu"></a><br><sub>Capture en jeu, VHO 5.2. Les autres noms sont modifiés. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Parcourir le HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -33,9 +33,9 @@
 
 - **Nouveau dans la 5.2.** Corrige le plantage de la 5.1 au chargement du jeu : pensez à mettre à jour. Le chrono de course n'a plus de cadres, ViBunny peut apparaître à la fin d'une série d'habiletés, et elle est en bas à gauche sur les écrans de chargement.
 - **Nouveau dans la 5.1.** Les noms des voitures ne bougent plus : les longs prennent deux lignes, les courts sont sur le capot. Les scores n'ont plus de cadre et gardent la même largeur entre les roues, en blanc avec un bord noir. Le score des zones de drift suit le même style, avec des étoiles blanches. Les lignes GPS, la liste du convoi et les messages sont 20 % plus petits ; la carte garde sa taille.
-![Le menu pause est une liste à gauche.](../images/hud/pause-b51.jpg)
+![Le menu pause est une liste à gauche.](../images/set/pause-menu.jpg)
 
-<sub>Build 51, 1080p</sub>
+<sub>VHO 5.2</sub>
 
 - **Menu pause repliable.** Entrée ou Droite ouvre une liste, Gauche ou Échap la referme. La ligne choisie est violette.
 - **Le menu pause est une liste à gauche.** À activer dans **JEU → Pause en liste**. Le garage est de nouveau une liste à gauche.

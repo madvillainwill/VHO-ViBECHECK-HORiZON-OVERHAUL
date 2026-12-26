@@ -319,7 +319,7 @@ These rows come on top of the sections above (which describe 2.0).
 
 | # | Change | 2.0 | 2.1 | What you see in game |
 |---|---|---|---|---|
-| 1 | Dial turn (5 dial frames) | rotated -20Â° | rotated +5Â° | The whole scale sits 25Â° further clockwise: 0 at the lower left, the empty gap centred at the bottom right. The 31 rev numbers counter-turn so they stay upright. |
+| 1 | Dial turn (5 dial frames) | rotated -20° | rotated +5° | The whole scale sits 25° further clockwise: 0 at the lower left, the empty gap centred at the bottom right. The 31 rev numbers counter-turn so they stay upright. |
 | 2 | Major ticks | radius 146-152, dot 2.6 | radius 143-152, dot 2.0 | Longer, thinner dashes. |
 | 3 | Minor ticks | 4 notches per gap | 1 half-step notch, radius 148-152, dot 1.5 | Cleaner scale. |
 | 4 | RPM x 1000 label (10 transforms) | `X="74.5" Y="57.45"` | `X="0" Y="21.4"` | Centred under the hub (same lettering, cap 8). |

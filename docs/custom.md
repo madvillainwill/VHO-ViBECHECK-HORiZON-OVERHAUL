@@ -4,7 +4,7 @@
 
 Everything here is under **CUSTOM**. Pick your file, press **APPLY** with the game closed, done. VHO keeps its own copy, so you can move or delete yours afterwards.
 
-![The Custom tab](../images/hud/custom-b42.png)
+![The Custom tab](../images/app/custom.png)
 
 ## Smoked tails
 

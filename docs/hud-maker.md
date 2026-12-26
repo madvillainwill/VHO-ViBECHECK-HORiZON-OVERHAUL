@@ -4,7 +4,7 @@
 
 Open **HUD → Customize HUD**.
 
-![HUD Maker with the minimap selected](../images/hud/maker-b42.png)
+![HUD Maker with the minimap selected](../images/app/maker.png)
 
 | Do this | To |
 | --- | --- |

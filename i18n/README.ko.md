@@ -5,12 +5,12 @@
 <p align="center"><sub>앱은 7개 언어(한국어는 아직 없음), 이 페이지는 9개 언어:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.1 Beta 다운로드"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.2 Beta 다운로드"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>vibecheck, LLC의 디지털 서명이 있습니다. 확인 방법: EXE 우클릭 → 속성 → 디지털 서명.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/shots/hud-soarer.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 내 스크린샷, VHO 5.2. 다른 이름은 바꿨습니다. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/set/hud.jpg" width="100%" alt="주행 HUD, 게임 스크린샷"></a><br><sub>게임 내 스크린샷, VHO 5.2. 다른 이름은 바꿨습니다. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">HUD 살펴보기 ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -33,9 +33,9 @@
 
 - **5.2의 새로운 점.** 5.1에서 게임을 불러오는 중 튕기던 문제를 고쳤으니 업데이트하세요. 레이스 타이머의 상자가 없어졌고, 스킬 체인이 끝날 때 ViBunny가 나타날 수 있으며, 로딩 화면에서는 왼쪽 아래에 있습니다.
 - **5.1의 새로운 점.** 차량 이름이 움직이지 않습니다. 긴 이름은 두 줄, 짧은 이름은 보닛 위에 표시됩니다. 점수는 상자 없이 바퀴 사이에서 같은 너비를 유지하며, 흰색에 검은 테두리입니다. 드리프트 존 점수도 같은 모양이고 별은 흰색입니다. GPS 줄, 콘보이 목록, 메시지는 20% 작아졌고 지도 크기는 그대로입니다.
-![일시정지 메뉴는 왼쪽 목록입니다.](../images/hud/pause-b51.jpg)
+![일시정지 메뉴는 왼쪽 목록입니다.](../images/set/pause-menu.jpg)
 
-<sub>Build 51, 1080p</sub>
+<sub>VHO 5.2</sub>
 
 - **접히는 일시정지 메뉴.** Enter 또는 오른쪽 키로 목록을 열고, 왼쪽 키 또는 Esc로 접습니다. 선택한 줄은 보라색입니다.
 - **일시정지 메뉴는 왼쪽 목록입니다.** **GAME → Pause list**에서 켭니다. 차고도 다시 왼쪽 목록입니다.

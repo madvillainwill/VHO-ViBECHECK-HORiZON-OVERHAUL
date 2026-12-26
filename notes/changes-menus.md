@@ -29,7 +29,7 @@ Fifteen files. The game's menus are white tiles with black text and a yellow-gre
 
 ### 1. Global_Colors.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Global_Colors.xaml`
+`media/UI.zip → Resources/Anthem/Global_Colors.xaml`
 Override: `mediapc/UI/Resources/Anthem/Global_Colors.xaml`
 
 The game's master colour table. Most screens pull their accents from here, so one swap here changes dozens of screens.
@@ -86,7 +86,7 @@ The game's master colour table. Most screens pull their accents from here, so on
 
 ### 2. Global_KitParts.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Global_KitParts.xaml`
+`media/UI.zip → Resources/Anthem/Global_KitParts.xaml`
 Override: `mediapc/UI/Resources/Anthem/Global_KitParts.xaml`
 
 The game's 5,000-line kit of shared text styles, tabs, tiles and badges.
@@ -106,7 +106,7 @@ The game's 5,000-line kit of shared text styles, tabs, tiles and badges.
 
 ### 3. Global_Material.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Global_Material.xaml`
+`media/UI.zip → Resources/Anthem/Global_Material.xaml`
 Override: `mediapc/UI/Resources/Anthem/Global_Material.xaml`
 
 Glass and panel materials. Rows 2 to 9 are the full-screen backdrop behind menus (`A_Style_FZMaterial_Glass_ScreenBackground`). The game tints it white or 25% black depending on the screen; I made it one 65% black everywhere.
@@ -125,7 +125,7 @@ Glass and panel materials. Rows 2 to 9 are the full-screen backdrop behind menus
 
 ### 4. Global_Sizes.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Global_Sizes.xaml`
+`media/UI.zip → Resources/Anthem/Global_Sizes.xaml`
 Override: `mediapc/UI/Resources/Anthem/Global_Sizes.xaml`
 
 Shared sizes. One block: the thickness of the focus outline.
@@ -139,7 +139,7 @@ Shared sizes. One block: the thickness of the focus outline.
 
 ### 5. Global_Theme_Default.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Global_Theme_Default.xaml`
+`media/UI.zip → Resources/Anthem/Global_Theme_Default.xaml`
 Override: `mediapc/UI/Resources/Anthem/Global_Theme_Default.xaml`
 
 The default theme: focus colours, menu text, radar and convoy list colours.
@@ -163,7 +163,7 @@ The default theme: focus colours, menu text, radar and convoy list colours.
 
 ### 6. Shared_CarSelect.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Shared_CarSelect.xaml`
+`media/UI.zip → Resources/Anthem/Shared_CarSelect.xaml`
 Override: `mediapc/UI/Resources/Anthem/Shared_CarSelect.xaml`
 
 The car tile and its styles. This is where each car card in My Cars and the dealership got rebuilt.
@@ -196,7 +196,7 @@ The car tile and its styles. This is where each car card in My Cars and the deal
 
 ### 7. Shared_GarageMenus.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Shared_GarageMenus.xaml`
+`media/UI.zip → Resources/Anthem/Shared_GarageMenus.xaml`
 Override: `mediapc/UI/Resources/Anthem/Shared_GarageMenus.xaml`
 
 | # | Change | Stock | Modded | What you see in game |
@@ -205,7 +205,7 @@ Override: `mediapc/UI/Resources/Anthem/Shared_GarageMenus.xaml`
 
 ### 8. Shared_GridMenus.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Shared_GridMenus.xaml`
+`media/UI.zip → Resources/Anthem/Shared_GridMenus.xaml`
 Override: `mediapc/UI/Resources/Anthem/Shared_GridMenus.xaml`
 
 | # | Change | Stock | Modded | What you see in game |
@@ -215,7 +215,7 @@ Override: `mediapc/UI/Resources/Anthem/Shared_GridMenus.xaml`
 
 ### 9. Shared_Leaderboard.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Shared_Leaderboard.xaml`
+`media/UI.zip → Resources/Anthem/Shared_Leaderboard.xaml`
 Override: `mediapc/UI/Resources/Anthem/Shared_Leaderboard.xaml`
 
 Leaderboards and player lists.
@@ -232,7 +232,7 @@ Leaderboards and player lists.
 
 ### 10. Shared_Map.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Shared_Map.xaml`
+`media/UI.zip → Resources/Anthem/Shared_Map.xaml`
 Override: `mediapc/UI/Resources/Anthem/Shared_Map.xaml`
 
 The card that pops up over another player's pin on the pause map (`A_Style_ContentControl_MapPin`). Each change also folds a 3-line tag into one line, which is why the file is 5 lines shorter.
@@ -245,7 +245,7 @@ The card that pops up over another player's pin on the pause map (`A_Style_Conte
 
 ### 11. Shared_OptionsScreens.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Shared_OptionsScreens.xaml`
+`media/UI.zip → Resources/Anthem/Shared_OptionsScreens.xaml`
 Override: `mediapc/UI/Resources/Anthem/Shared_OptionsScreens.xaml`
 
 Settings screens.
@@ -261,7 +261,7 @@ Settings screens.
 
 ### 12. Shared_TextMenus.xaml
 
-`media/UI.zip â†’ Resources/Anthem/Shared_TextMenus.xaml`
+`media/UI.zip → Resources/Anthem/Shared_TextMenus.xaml`
 Override: `mediapc/UI/Resources/Anthem/Shared_TextMenus.xaml`
 
 Every plain text list in the game is built on this file: pause lists, settings rows, the title screen's Continue / Options. This is where the gradient lives.
@@ -278,7 +278,7 @@ Rows 2 and 3 are written on one line in the file, in front of `A_ControlTemplate
 
 ### 13. A_CarSelect.xaml
 
-`media/UI.zip â†’ Scenes/Anthem/A_CarSelect.xaml`
+`media/UI.zip → Scenes/Anthem/A_CarSelect.xaml`
 Override: `mediapc/UI/Scenes/Anthem/A_CarSelect.xaml`
 
 The car select page itself: layout of the rows, the make tabs and the side panel. 347 lines in, 32 out. Most of the added lines are two templates I copied out of the game so I could change them for this one page only.
@@ -302,7 +302,7 @@ The car select page itself: layout of the rows, the make tabs and the side panel
 
 ### 14. A_MessageBox.xaml
 
-`media/UI.zip â†’ Scenes/Anthem/A_MessageBox.xaml`
+`media/UI.zip → Scenes/Anthem/A_MessageBox.xaml`
 Override: `mediapc/UI/Scenes/Anthem/A_MessageBox.xaml`
 
 | # | Change | Stock | Modded | What you see in game |
@@ -312,7 +312,7 @@ Override: `mediapc/UI/Scenes/Anthem/A_MessageBox.xaml`
 
 ### 15. A_QuickChatPhraseSelectPopup.xaml
 
-`media/UI.zip â†’ Scenes/Anthem/A_QuickChatPhraseSelectPopup.xaml`
+`media/UI.zip → Scenes/Anthem/A_QuickChatPhraseSelectPopup.xaml`
 Override: `mediapc/UI/Scenes/Anthem/A_QuickChatPhraseSelectPopup.xaml`
 
 The quick chat phrase picker.
@@ -370,7 +370,7 @@ The game plays PCM16 inside FSB5 without complaint and does not check the length
 
 ### 19. WEATHER FIX: the world rules file
 
-`media/Rules.zip â†’ HorizonLife.rulebot.xml`
+`media/Rules.zip → HorizonLife.rulebot.xml`
 Override: `mediapc/Rules/HorizonLife.rulebot.xml`
 
 The rules that switch world features on and off. `Rules.zip` packs its entries with the game's own compression (method 22), which normal zip tools cannot open, so I cannot print a stock copy here. I can still prove the change: put the one word back and the file's CRC32 is `0x058DE2D5` at 23,342 bytes, exactly the CRC and size the stock entry in `Rules.zip` declares. So the shipped file is the game's current rules file with one word changed and nothing else.
@@ -384,7 +384,7 @@ The rules that switch world features on and off. `Rules.zip` packs its entries w
 
 ### 20. MENU VIDEO: A_Splash.xaml and the start screen video
 
-`media/UI.zip â†’ Scenes/Anthem/A_Splash.xaml`
+`media/UI.zip → Scenes/Anthem/A_Splash.xaml`
 Override: `mediapc/UI/Scenes/Anthem/A_Splash.xaml`
 
 The title screen (the video behind "Welcome" and Continue / Options).
@@ -405,10 +405,10 @@ The video itself (`media/UI/videos/pgc3556_start_screen_01.bk2`, override `media
 
 ### 21. LOADING VIDEOS: Loading.xaml and the loading videos
 
-`media/UI.zip â†’ Scenes/Anthem/Loading.xaml`
+`media/UI.zip → Scenes/Anthem/Loading.xaml`
 Override: `mediapc/UI/Scenes/Anthem/Loading.xaml`
 
-_Older builds only. VHO now shows three still guide pictures here, with ViBunny Kisses as an option. The tips box is gone and the videos arenâ€™t part of the download._
+_Older builds only. VHO now shows three still guide pictures here, with ViBunny Kisses as an option. The tips box is gone and the videos aren’t part of the download._
 
 The loading screen. By default the game shows panning stills here; the older builds swapped them for a looping video and added a tips box.
 
@@ -434,7 +434,7 @@ The other five slots in the mod folder follow the same pattern: stock 30 s, 1080
 
 ### 22. LOADING LOGO: Shared_LoadingScreens.xaml and the spinner video
 
-`media/UI.zip â†’ Resources/Anthem/Shared_LoadingScreens.xaml`
+`media/UI.zip → Resources/Anthem/Shared_LoadingScreens.xaml`
 Override: `mediapc/UI/Resources/Anthem/Shared_LoadingScreens.xaml`
 
 | # | Change | Stock | Modded | What you see in game |

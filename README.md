@@ -10,7 +10,7 @@
   <sub>Digitally signed by vibecheck, LLC. To check, right-click the EXE → Properties → Digital Signatures.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/hud/hud-parts-b51.jpg" width="100%" alt="Driving with VHO: compass at the top, convoy list at the left, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, Build 51. The HUD is shown at its real size, with a closer look below. The other names are changed, and the minimap is from the industrial area. 5.1 has a smaller left side and new scores. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/shots/hud-soarer.jpg" width="100%" alt="A parked Toyota Soarer with the VHO HUD: compass at the top, convoy list at the left, car card at the top right, minimap at the bottom left, drift radar and gauges at the bottom right"></a><br><sub>In-game screenshot, VHO 5.2. The other names are changed. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Click through the HUD ↗</a></sub></p>
 
 <a id="quick-start"></a>
 
@@ -71,6 +71,14 @@
 
 The docks, the airfield, the festival and the roads around 18 drift zones are redrawn by hand in all four seasons. Don't want it? Pick **VHO, no terrain**.
 
+![The industrial area on the world map, with tanks and warehouses](images/shots/map-docks.jpg)
+
+![The Ito Airfield on the world map](images/shots/map-airfield.jpg)
+
+![Countryside and a highway on the world map](images/shots/map-countryside.jpg)
+
+<sub>The world map in game, VHO 5.2.</sub>
+
 ![The minimap at the Horizon Festival, the industrial area and the Ito Airfield runway](images/hud/map-spots.jpg)
 
 <sub>The minimap in game, zoomed in.</sub>
@@ -87,6 +95,10 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 
 <details>
 <summary><b>What's on screen</b></summary>
+
+![The HUD with its seven parts numbered, and a closer look at each one](images/hud/hud-parts-b51.jpg)
+
+<sub>In-game, Build 51. The left side is smaller and the scores look different since 5.1.</sub>
 
 | On screen | What it does |
 | --- | --- |
@@ -129,6 +141,10 @@ Everything here is under **CUSTOM**. [How to use your own files, with a video ho
 
 Smoked tails for 8 cars, black interiors for 6, shinier tires, and a white center display for the '95 Corvette ZR-1\*.
 
+![Black interior in the 1997 Toyota Soarer](images/shots/hud-soarer-dark-interior.jpg)
+
+<sub>In-game screenshot, VHO 5.2. The other names are changed.</sub>
+
 ![Smoked tail lights on the 1999 Toyota Altezza](images/changelog/smoked-tails.jpg)
 
 <sub>In-game screenshot. \* Not seen in the game yet.</sub>
@@ -136,6 +152,17 @@ Smoked tails for 8 cars, black interiors for 6, shinier tires, and a white cente
 </details>
 
 </blockquote>
+
+</details>
+
+<details>
+<summary><b>More screenshots</b></summary>
+
+![A white RX-7, a black and red Supra and a red Silvia parked at the docks](images/shots/docks-cars-front.jpg)
+
+![The same three cars from behind, with drift smoke in the background](images/shots/docks-cars-smoke.jpg)
+
+<sub>In-game, with the HUD hidden.</sub>
 
 </details>
 

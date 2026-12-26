@@ -10,7 +10,7 @@
   <sub>Digital signiert von vibecheck, LLC. Zum Prüfen: Rechtsklick auf die EXE → Eigenschaften → Digitale Signaturen.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/hud/hud-parts-b51.jpg" width="100%" alt="Fahr-HUD, Screenshot aus dem Spiel"></a><br><sub>Screenshot aus dem Spiel, Build 51. Das HUD ist in echter Größe zu sehen, darunter näher dran. Die anderen Namen sind geändert, die Minikarte zeigt das Industriegebiet. In 5.1 ist die linke Seite kleiner und die Punkte sind neu. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Durchs HUD klicken ↗</a></sub></p>
+<p align="center"><a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="../images/shots/hud-soarer.jpg" width="100%" alt="Fahr-HUD, Screenshot aus dem Spiel"></a><br><sub>Screenshot aus dem Spiel, VHO 5.2. Die anderen Namen sind geändert. <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/">Durchs HUD klicken ↗</a></sub></p>
 
 <a id="quick-start"></a>
 

@@ -1,14 +1,14 @@
 'use strict';
 
-// Marker and detail rectangles in the 1920 × 1080 screenshot.
+// Marker and detail rectangles in the 1920 × 800 screenshot.
 const parts = [
-  [1052, 72, 665, 0, 780, 40],
-  [262, 350, 5, 246, 214, 216],
-  [318, 634, 5, 602, 280, 66],
-  [330, 860, 5, 668, 290, 402],
-  [1676, 733, 1712, 630, 206, 206],
-  [1636, 950, 1672, 832, 246, 244],
-  [1474, 150, 1510, 0, 410, 218]
+  [960, 60, 614, 3, 692, 28],
+  [150, 276, 5, 196, 125, 163],
+  [210, 475, 4, 452, 170, 46],
+  [250, 645, 4, 440, 208, 358],
+  [1728, 543, 1766, 467, 154, 152],
+  [1696, 708, 1737, 617, 183, 182],
+  [1633, 60, 1670, 0, 250, 120]
 ];
 const scene = document.querySelector('#scene');
 const art = document.querySelector('#art');
@@ -42,10 +42,10 @@ function positionDetail() {
   let top = my * k - zoom.offsetHeight / 2;
   if (dial) {
     left = 1600 * k - zoom.offsetWidth;
-    top = 1040 * k - zoom.offsetHeight;
+    top = 780 * k - zoom.offsetHeight;
   } else if (current === 0) {
     left = (art.clientWidth - zoom.offsetWidth) / 2;
-    top = 156 * k;
+    top = 88 * k;
   }
   zoom.style.left = Math.max(6, Math.min(left, art.clientWidth - zoom.offsetWidth - 6)) + 'px';
   zoom.style.top = Math.max(6, Math.min(top, art.clientHeight - zoom.offsetHeight - 6)) + 'px';
@@ -105,7 +105,7 @@ entries.forEach((entry, i) => {
   pin.textContent = i + 1;
   pin.setAttribute('aria-label', (i + 1) + '. ' + entry.querySelector('b').textContent);
   pin.style.left = x / 1920 * 100 + '%';
-  pin.style.top = y / 1080 * 100 + '%';
+  pin.style.top = y / 800 * 100 + '%';
   scene.append(pin);
   pins.push(pin);
   bind(pin, i);
@@ -116,7 +116,7 @@ entries.forEach((entry, i) => {
     const target = document.createElement('div');
     target.setAttribute('aria-hidden', 'true');
     target.style.cssText = 'position:absolute;cursor:pointer;left:' + a / 1920 * 100 +
-      '%;top:' + b / 1080 * 100 + '%;width:' + w / 1920 * 100 + '%;height:' + h / 1080 * 100 + '%';
+      '%;top:' + b / 800 * 100 + '%;width:' + w / 1920 * 100 + '%;height:' + h / 800 * 100 + '%';
     target.addEventListener('pointerenter', event => {
       if (event.pointerType === 'mouse' && !narrow.matches) show(i);
     });

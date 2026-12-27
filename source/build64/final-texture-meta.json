@@ -1,0 +1,3926 @@
+{
+  "pack": {
+    "bytes": 571499242,
+    "sha256": "ADCD37771D44DC4B5A3C897ABC9CE3BDBB37EF1B48AFC3296C85C957536A06E9",
+    "entries": 95,
+    "rows": [
+      {
+        "id": "cover62",
+        "member": "037.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/groundcover/textures/swatches/gcr_gbl_atlas_b_xsummerx_bclr_4a319b4e-cb6b-40dd-89e1-4c40e199acd9_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "03D4B33AF56727B1379F66A4E48C86508364E79F060FD9D09A289451FD13468F"
+      },
+      {
+        "id": "cover62",
+        "member": "038.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/groundcover/textures/swatches/gcr_gbl_atlas_c_xsummerx_bclr_59baf70d-56ef-4878-aa6d-caa646115ca5_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "4CE2BC3B9A43B570D155A5CAFDF9864E254B37D17B8B236CDE6CEC7F99C7356A"
+      },
+      {
+        "id": "cover62",
+        "member": "039.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/groundcover/textures/swatches/gcr_gbl_atlas_i_xsummerx_bclr_dcf72f6b-1afc-4d83-b95b-f8fd4756fc01_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "A70EA7815E5E7901E440E482D4534C1831AAF11D2010FFB390728FB1CE6FA289"
+      },
+      {
+        "id": "cover62",
+        "member": "040.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/groundcover/textures/swatches/gcr_gbl_grass_a_xsummerx_bclr_62befe31-7889-4f94-a897-00cb7b3bad82_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "119F9A968CA5ED80C19BDB7D9ED8CD9811BF2DC7CE011870107D2A496FE70321"
+      },
+      {
+        "id": "trees62",
+        "member": "041.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cdg/cedar/textures/swatches/tre_cdg_cedar_bark_a_bclr_9a63de69-0dc0-45b2-ba54-dc6fa4966132_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "CF14BEE2486D8EFF833F4BB7DD63DAECC751DB40D5DAEC83514EDD044C393C6E"
+      },
+      {
+        "id": "trees62",
+        "member": "042.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cdg/cedar/textures/swatches/tre_cdg_cedar_bark_a_wnt_bclr_6b3324ec-eba4-4427-8b8c-ba5d483c4019_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "2DBF7BFC7C5C3F60C54AD37EBA402E898CFD7678853002E18002709FE410F2F9"
+      },
+      {
+        "id": "trees62",
+        "member": "043.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cdg/cedar/textures/swatches/tre_cdg_cedar_bark_b_bclr_e02bf88a-af59-4c87-a371-5e40da7bba00_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "39208F2325DC6FF81EF50C22C2F066F67CB6AF65FF0CEFFE1B22347A2B3F70FD"
+      },
+      {
+        "id": "trees62",
+        "member": "044.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cdg/cedar/textures/swatches/tre_cdg_cedar_bark_c_bclr_c2732348-ef03-4409-86d7-4bba61f46499_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "48D8243B34E6FFA0161DC6589E7CA8E3C3CAA58BA64A90B9375A9B2EA80F788B"
+      },
+      {
+        "id": "trees62",
+        "member": "045.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cdg/cedar/textures/swatches/tre_cdg_cedar_stump_bark_a_bclr_7c2b73c6-bd4a-4414-b89c-c3df4df903c1_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "EF34DF1C59468F50EE5CD1A09523B35F31A94E0464B8D827CF37ADFA6121560A"
+      },
+      {
+        "id": "trees62",
+        "member": "046.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/ash/textures/swatches/tre_cst_ash_atlas_a_bclr_91ecf33e-43ee-4e6a-8d7d-ad0bb8dde295_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "EE4DDF97B22A0B4705F2FE957220203403DB992333C523F6D4B48F891FB5676A"
+      },
+      {
+        "id": "trees62",
+        "member": "047.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/ash/textures/swatches/tre_cst_ash_atm_atlas_a_bclr_060fd54e-0d7b-4100-9f4b-b59016ef8900_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "68A8D7321A10BD8767838E969E0363F498ED7846C8B70E254FAFCE270AF8FA09"
+      },
+      {
+        "id": "trees62",
+        "member": "048.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/ash/textures/swatches/tre_cst_ash_bark_a_bclr_5e5265f8-d1a2-4cec-9307-f2e4ae6fe8d0_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "B1359A2E92732DA88758E18C37C4A31F971FB9FE9C86985CB39B321933B10554"
+      },
+      {
+        "id": "trees62",
+        "member": "049.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/ash/textures/swatches/tre_cst_ash_bark_wnt_a_bclr_eda5be56-418c-43a8-ab25-0653948749cf_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "AF451FA1E7F23C2C5F06566C6FB6DEB3AE28B68F7D04D96930850A7FD12F3BCB"
+      },
+      {
+        "id": "trees62",
+        "member": "050.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/ash/textures/swatches/tre_cst_ash_spg_atlas_a_bclr_7bd8b42e-a0dd-4737-83a6-b51006b7f0cb_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "2D02F57F75753C60C2C4B281B0141A60CE665C93695C6C849AA8699868AB9822"
+      },
+      {
+        "id": "trees62",
+        "member": "051.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/ash/textures/swatches/tre_cst_ash_wnt_atlas_a_bclr_98dd2ed8-d05e-4ae7-b76b-6befbad1f200_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "EFA586676B18B783399026128066C4E012F248151F786F484305F10C2CD1B42D"
+      },
+      {
+        "id": "trees62",
+        "member": "052.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/blackpine/textures/swatches/tre_cst_blackpine_atlas_a_bclr_233269a7-a1e3-445f-a1a6-5c032d9043e5_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "A279753C9D0FB26DAE9B41664BEE2120044FE6023A7284D3E9275629452A3221"
+      },
+      {
+        "id": "trees62",
+        "member": "053.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/blackpine/textures/swatches/tre_cst_blackpine_bark_a_bclr_fa8476ae-5036-4be0-be04-834ae7e69d61_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "139285BE0F529922A87AA9566DDE1854D1E2381A9C13B63F5B31CABF459889F2"
+      },
+      {
+        "id": "trees62",
+        "member": "054.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/blackpine/textures/swatches/tre_cst_blackpine_bark_wnt_a_bclr_fa59529f-3744-4e84-85de-ec1402cb1434_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "48EF2C077E0410E50746E8DCC2C85B1C0F5F9006785941835F2B63FBFCFC200C"
+      },
+      {
+        "id": "trees62",
+        "member": "055.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/cst/blackpine/textures/swatches/tre_cst_blackpine_wnt_atlas_bclr_6d64d612-6644-4050-9300-56b071ae6ab1_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "24DF2DB041899BA2CBB2FBA78EF51015D2D3127C8D942676E199157360BB95AE"
+      },
+      {
+        "id": "trees62",
+        "member": "056.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/birch/textures/swatches/tre_gbl_birch_atlas_a_bclr_282fa6fa-6204-489a-b392-17c8624aed08_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "21A226DCDE62C7C90E5299BABF716729186590362A713EDFD839208E1F003F10"
+      },
+      {
+        "id": "trees62",
+        "member": "057.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/birch/textures/swatches/tre_gbl_birch_atm_atlas_a_bclr_d29db305-9e6c-4af5-89d5-706a4a3a2ab0_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "3B241F038D472DF0786984EBD245A0E13B8D7C38E402E1D8823F3FBF14824FDE"
+      },
+      {
+        "id": "trees62",
+        "member": "058.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/birch/textures/swatches/tre_gbl_birch_bark_a_bclr_27e95ae1-036d-4069-b70a-6dd22d8ee891_quality5.pb",
+        "bytes": 8388748,
+        "sha256": "C88A8F4D7F2FBF3F7EDD8C158B8EFD3C2091159879E9057B4558837F9C123686"
+      },
+      {
+        "id": "trees62",
+        "member": "059.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/birch/textures/swatches/tre_gbl_birch_spg_atlas_a_bclr_a23eb54b-ba3c-4482-a99b-f3c3b0c0260e_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "5B0AC6253085BFE6C720EC277154D9DDF2195F5CC5955001C9EAD19B08986566"
+      },
+      {
+        "id": "trees62",
+        "member": "060.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/birch/textures/swatches/tre_gbl_birch_wnt_atlas_a_bclr_a1559cd2-484b-40b1-b61f-0af68e63fe0a_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "F1974DABABC5D96EB7187D352B856053C2369D9DAB21FDA2B7BF7052757F1DB4"
+      },
+      {
+        "id": "cherry62",
+        "member": "061.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/cherry/textures/swatches/tre_gbl_cherry_atlas_a_bclr_ecec6784-fb95-440a-a6ba-21e0e77cbc9a_quality5.pb",
+        "bytes": 16777356,
+        "sha256": "3AE1D542B5B092F6A7C638A6755192F85972B052B4E7F7E425A5A164A55FA3BA"
+      },
+      {
+        "id": "cherry62",
+        "member": "062.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/cherry/textures/swatches/tre_gbl_cherry_atm_atlas_bclr_d166b4d3-cfd4-4a98-bc10-5021cd61843d_quality5.pb",
+        "bytes": 16777356,
+        "sha256": "C5D0B964DD631AB517D23C02905239B0CB0AFFE3E0B5BDD50614DDFBAF9D676A"
+      },
+      {
+        "id": "bark62",
+        "member": "063.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/cherry/textures/swatches/tre_gbl_cherry_bark_a_bclr_f7a610ea-395b-4a58-bf6b-36605e0a9cf6_quality5.pb",
+        "bytes": 16777356,
+        "sha256": "06BE67C8A8778598E358B9E34110B2197AE31D6A2D3040C69ACB7BFC2BF879CF"
+      },
+      {
+        "id": "bark62",
+        "member": "064.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/cherry/textures/swatches/tre_gbl_cherry_bark_b_bclr_92fd6b4f-6e70-432a-a542-d036b8241798_quality5.pb",
+        "bytes": 16777356,
+        "sha256": "1A03BED59CF4F51FDF6CE769489384DE0668B2FEE74AD8E451760C4D1D322967"
+      },
+      {
+        "id": "bark62",
+        "member": "065.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/cherry/textures/swatches/tre_gbl_cherry_bark_wnt_bclr_fff967f0-bf60-4885-b0dc-9dfde0139f5e_quality5.pb",
+        "bytes": 16777356,
+        "sha256": "E10C6B46DEDAFC81A418F283AC28B9C8FCFE81A9E7F44286A6C335FAE0F996BE"
+      },
+      {
+        "id": "cherry62",
+        "member": "066.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/cherry/textures/swatches/tre_gbl_cherry_wnt_atlas_a_bclr_5beac1c1-3eae-4805-a855-56b13e5fe413_quality5.pb",
+        "bytes": 16777356,
+        "sha256": "9090F631DB47CCB6B46F1B57F93170E2314E5F2F88B4F0041C02FA59F032C015"
+      },
+      {
+        "id": "trees62",
+        "member": "067.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/deciduous/textures/swatches/tre_gbl_deciduous_atlas_b_bclr_b8d10500-ba77-4ded-8f83-01d2a41a7599_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "E65158F52C3D5F45986E444FD9E9B386437886EF29CCDBCBD15434A692542A02"
+      },
+      {
+        "id": "trees62",
+        "member": "068.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/deciduous/textures/swatches/tre_gbl_deciduous_atm_atlas_b_bclr_1260b390-800e-4a86-9983-bcf65e60f5cb_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "D8ACDD80C8191D09F6772F99787B50CDB8D2121653ED6812DBFD8F28FA33EC72"
+      },
+      {
+        "id": "trees62",
+        "member": "069.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/pine/textures/swatches/tre_gbl_pine_atlas_bclr_1b4073f0-a28b-49c1-b4e3-a81f6ed103e3_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "762A09423146EE192D2EC7C67C1EA74E834705C8590766B7A85E278D808DC448"
+      },
+      {
+        "id": "trees62",
+        "member": "070.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/gbl/pine/textures/swatches/tre_gbl_pine_bark_bclr_e37d2ba9-99d5-4c44-8923-7500a869fb51_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "2DC701F8FE9DF30A41C27B6598CC0DFE0989B6425AA03DE40DC09497D763027E"
+      },
+      {
+        "id": "trees62",
+        "member": "071.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/bamboo/textures/swatches/tre_lmt_bamboo_atlas_bclr_ff082626-d321-4ed0-acf2-40e6a0e24d54_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "3E070F99E155BF68074E1257B9EDC6BAC6F800C8C343DD48DCFCD6B60576CC5C"
+      },
+      {
+        "id": "trees62",
+        "member": "072.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/bamboo/textures/swatches/tre_lmt_bamboo_bark_a_bclr_3f1f8fa9-a4cd-4dc6-8b5e-ad89c23715c4_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "D444F4D188AA9F385C3E4E3D152D5EC8E405FE240BC2C216FF853FF64224970D"
+      },
+      {
+        "id": "trees62",
+        "member": "073.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/bamboo/textures/swatches/tre_lmt_bamboo_bark_b_bclr_abd469e4-033a-4b8b-a82d-f7ee545c9a16_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "E07C16A62181E73BB26D9F4BBD0C5B8689405CA805C2879906B2C2C46A16ED0E"
+      },
+      {
+        "id": "trees62",
+        "member": "074.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/bamboo/textures/swatches/tre_lmt_bamboo_bark_c_bclr_7841cd4a-d368-4871-8f35-d8d0292c9559_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "723EE6095D2AC48FD293781327275F96318B17AC680C720B3C6A93306D63CC68"
+      },
+      {
+        "id": "trees62",
+        "member": "075.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/bamboo/textures/swatches/tre_lmt_bamboo_bark_d_bclr_501c987a-92be-456c-ad87-a64b660aa316_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "25D20D29060F8CA297865821B36A70C9C27FF76A821DFAAC9F3E2EB307D2829E"
+      },
+      {
+        "id": "trees62",
+        "member": "076.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/bamboo/textures/swatches/tre_lmt_bamboo_bark_wnt_a_bclr_1466f3b1-8911-4498-9ead-6a99bb3dda37_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "874DD989C02718313B8576E599FE5859420ACFA4D70B351C108AA0A8ECB26703"
+      },
+      {
+        "id": "trees62",
+        "member": "077.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/bamboo/textures/swatches/tre_lmt_bamboo_bark_wnt_b_bclr_8062c8e1-bfc0-48e9-8f65-f401bf40f3b3_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "17A4E47F4F0A96DED128EAC45F1D977009CF8AC93520E49FAE55F6FB5A9F6F41"
+      },
+      {
+        "id": "trees62",
+        "member": "078.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/cedar/textures/swatches/tre_lmt_cedar_atlas_a_bclr_e9f59ee1-f66c-4968-899e-59b5fe97833c_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "02CF9AA78AB08E3D101A284E67352009F89820DC86F3D155C4D13084CC94CC6F"
+      },
+      {
+        "id": "trees62",
+        "member": "079.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/cedar/textures/swatches/tre_lmt_cedar_bark_a_bclr_be950930-4781-49a9-8c4a-224d96967ba5_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "533844474EB4996152FC05384632E94A2882F9B250F4C989262B5157D2B04E9C"
+      },
+      {
+        "id": "trees62",
+        "member": "080.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/cedar/textures/swatches/tre_lmt_cedar_bark_b_bclr_740bed53-2d9f-46d8-97ab-2b9a837ea379_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "3D09E1421C9B7643978571784AB9D0F55C5DB3CEEA66FBB665CA39742450B0C9"
+      },
+      {
+        "id": "trees62",
+        "member": "081.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/cedar/textures/swatches/tre_lmt_cedar_bark_wnt_a_bclr_106828f2-a2aa-4862-ac02-70e1a0ae6313_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "517B8C4C3A037675D35A38881240535D73840331895B2841210C14E7DD0D2A74"
+      },
+      {
+        "id": "trees62",
+        "member": "082.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/elm/textures/swatches/tre_lmt_elm_atlas_a_bclr_616118be-0eff-4a58-9fa5-49f48387a8c5_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "051AE6A2A2D48FC0C292697F7CC362AE646F054DC165DB13CE8FB0A88D950DC6"
+      },
+      {
+        "id": "trees62",
+        "member": "083.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/elm/textures/swatches/tre_lmt_elm_bark_bclr_b5c1619e-a992-41ad-bae9-99a5433ba216_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "B8243D8B53715E5CAB57ADF772EB88E344DC732710E030160AB3066A646B49EE"
+      },
+      {
+        "id": "trees62",
+        "member": "084.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/elm/textures/swatches/tre_lmt_elm_bark_wnt_a_bclr_b3335511-7f6b-445f-85bd-f84589c98b2c_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "5BE224C07CCB53024093416F5E304CF56666A3C39E21538B1B6D2EA5625AD5E3"
+      },
+      {
+        "id": "trees62",
+        "member": "085.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/maple/textures/swatches/tre_lmt_maple_atlas_bclr_9d0732ae-8f8f-4a33-9a3e-efbcd141120b_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "B9A6CF6C4874119A92C2E39AE988197D48DED472B4403A7E820CC14D18C97F03"
+      },
+      {
+        "id": "trees62",
+        "member": "086.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/maple/textures/swatches/tre_lmt_maple_atm_atlas_a_bclr_3fc2767e-1806-49e3-8606-727608b67bc8_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "56F8F95817A74472EBCC1A7291D59C860B22D24167F76FD0118E7E5B1596B055"
+      },
+      {
+        "id": "trees62",
+        "member": "087.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/lmt/maple/textures/swatches/tre_lmt_maple_bark_b_bclr_93912640-5f1f-411b-997b-43dbe8623e5c_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "C6C32E347F44EF3D55908601FEE635FA9E69463494174574A43E89B45D99309A"
+      },
+      {
+        "id": "trees62",
+        "member": "088.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/urb/bonzai/swatches/tre_urb_bonzai_bark_bclr_d45f883d-272e-4a0a-85dd-236b4542759a_quality5.pb",
+        "bytes": 16777356,
+        "sha256": "F16942926BBC99D3567F5BE0C2773ED97CC9D1A38FA15C35DB693E2AE2595C48"
+      },
+      {
+        "id": "trees62",
+        "member": "089.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/urb/bonzai/swatches/tre_urb_bonzai_bark_wnt_bclr_d25a21cc-4850-4725-a16b-1b3d2951cae1_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "FDB9B8DDE684C3D0FD3CBD0F49E86FC0E6A30619ECC9732234E55BA6AE621F82"
+      },
+      {
+        "id": "trees62",
+        "member": "090.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/urb/ginkgo/textures/swatches/tre_urb_ginkgo_atm_atlas_a_bclr_68622484-9d6b-4f86-bd5b-892fef3c1bb3_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "7CB2258FF40CF0F0B7B06B0CF21E535FDD30AE93E1CB0B9FE85FD596D216949D"
+      },
+      {
+        "id": "trees62",
+        "member": "091.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/urb/ginkgo/textures/swatches/tre_urb_ginkgo_bark_a_bclr_f03e2a7f-4584-427f-b57d-e3e0f9fc96ba_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "E911564C34C67E37E25B7B23342F7D0113269B02F081A86986B69D88679E95C8"
+      },
+      {
+        "id": "trees62",
+        "member": "092.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/urb/ginkgo/textures/swatches/tre_urb_ginkgo_bark_wnt_a_bclr_0b116a4d-1389-4399-9e13-8b90cb6ecdc0_quality5.pb",
+        "bytes": 2097292,
+        "sha256": "1BE24D7452AFFA81170C80882B8BFBBAC94931F55825D6F7EE88197346D2906D"
+      },
+      {
+        "id": "trees62",
+        "member": "093.pb",
+        "game_path": "mediapc/tracks/brio/scene/models/trees/urb/topiary/textures/swatches/tre_urb_topiary_bark_a_bclr_69c141aa-8e4e-4d81-ba38-d724b84db0cf_quality5.pb",
+        "bytes": 4194444,
+        "sha256": "9C016EA256AB02017E8BBD802379649E5D6DDCE3373826BFBA456B6A49C952E3"
+      },
+      {
+        "id": "grass62",
+        "member": "094.pb",
+        "game_path": "mediapc/tracks/brio/textures/assets/festival/ground_tiling/tex_fst_grnd_grass_a/swatches/tex_fst_grnd_grass_a_xsummerx_bclr_a77aeda2-4c12-4730-b065-6f471229034c_quality3.pb",
+        "bytes": 4194444,
+        "sha256": "69FEF1D09C80314075CAC3329CAAA5F69BEC8DB205BA00F1D0FBA2BA88A58047"
+      }
+    ]
+  },
+  "quality": [
+    {
+      "member": "000.swatchbin",
+      "id": "existing",
+      "original_sha256": "5A15A2D7F9FEA963B9B1DBFFAEC3339471DC61B49C245C1D825C96845E718CA8",
+      "original_bytes": 1398388,
+      "original_size": [
+        1024,
+        1024
+      ],
+      "sha256": "5A15A2D7F9FEA963B9B1DBFFAEC3339471DC61B49C245C1D825C96845E718CA8",
+      "bytes": 1398388,
+      "size": [
+        1024,
+        1024
+      ],
+      "profile": "original",
+      "base_hash": "5A15A2D7F9FEA963B9B1DBFFAEC3339471DC61B49C245C1D825C96845E718CA8",
+      "base_bytes": 1398388,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "001.swatchbin",
+      "id": "existing",
+      "original_sha256": "D5CCD298C2796321C0AE7CF036DEDBE0A508A3D1CF1BFA86F95FD1F341C9131D",
+      "original_bytes": 699348,
+      "original_size": [
+        1024,
+        512
+      ],
+      "sha256": "D5CCD298C2796321C0AE7CF036DEDBE0A508A3D1CF1BFA86F95FD1F341C9131D",
+      "bytes": 699348,
+      "size": [
+        1024,
+        512
+      ],
+      "profile": "original",
+      "base_hash": "D5CCD298C2796321C0AE7CF036DEDBE0A508A3D1CF1BFA86F95FD1F341C9131D",
+      "base_bytes": 699348,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "002.swatchbin",
+      "id": "existing",
+      "original_sha256": "85895EEAE82FF237744FDEBF58A17B4F892B0DA941EE525DD7BBF97E63E72CCA",
+      "original_bytes": 699348,
+      "original_size": [
+        1024,
+        512
+      ],
+      "sha256": "85895EEAE82FF237744FDEBF58A17B4F892B0DA941EE525DD7BBF97E63E72CCA",
+      "bytes": 699348,
+      "size": [
+        1024,
+        512
+      ],
+      "profile": "original",
+      "base_hash": "85895EEAE82FF237744FDEBF58A17B4F892B0DA941EE525DD7BBF97E63E72CCA",
+      "base_bytes": 699348,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "003.swatchbin",
+      "id": "existing",
+      "original_sha256": "9672D2CAC06B74271C45C84580C74DEF6FDFB67760AACF658D4A014C6298A3ED",
+      "original_bytes": 2796512,
+      "original_size": [
+        2048,
+        1024
+      ],
+      "sha256": "9672D2CAC06B74271C45C84580C74DEF6FDFB67760AACF658D4A014C6298A3ED",
+      "bytes": 2796512,
+      "size": [
+        2048,
+        1024
+      ],
+      "profile": "original",
+      "base_hash": "9672D2CAC06B74271C45C84580C74DEF6FDFB67760AACF658D4A014C6298A3ED",
+      "base_bytes": 2796512,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "004.swatchbin",
+      "id": "existing",
+      "original_sha256": "0B49498619D99FC55233C6A2F75C24BDC6E856FD2214EC27D14B62F550D3F016",
+      "original_bytes": 1398388,
+      "original_size": [
+        1024,
+        1024
+      ],
+      "sha256": "0B49498619D99FC55233C6A2F75C24BDC6E856FD2214EC27D14B62F550D3F016",
+      "bytes": 1398388,
+      "size": [
+        1024,
+        1024
+      ],
+      "profile": "original",
+      "base_hash": "0B49498619D99FC55233C6A2F75C24BDC6E856FD2214EC27D14B62F550D3F016",
+      "base_bytes": 1398388,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "005.swatchbin",
+      "id": "existing",
+      "original_sha256": "F05250AF19F1C8965E56ACAD99855CC527E76F773D68F751BA90EA025D441985",
+      "original_bytes": 699348,
+      "original_size": [
+        1024,
+        512
+      ],
+      "sha256": "F05250AF19F1C8965E56ACAD99855CC527E76F773D68F751BA90EA025D441985",
+      "bytes": 699348,
+      "size": [
+        1024,
+        512
+      ],
+      "profile": "original",
+      "base_hash": "F05250AF19F1C8965E56ACAD99855CC527E76F773D68F751BA90EA025D441985",
+      "base_bytes": 699348,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "006.swatchbin",
+      "id": "existing",
+      "original_sha256": "4F260330250CA5B1E25EC02F1344592849831508F6D407A2D0B49C9444B844AE",
+      "original_bytes": 349844,
+      "original_size": [
+        1024,
+        256
+      ],
+      "sha256": "4F260330250CA5B1E25EC02F1344592849831508F6D407A2D0B49C9444B844AE",
+      "bytes": 349844,
+      "size": [
+        1024,
+        256
+      ],
+      "profile": "original",
+      "base_hash": "4F260330250CA5B1E25EC02F1344592849831508F6D407A2D0B49C9444B844AE",
+      "base_bytes": 349844,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "007.swatchbin",
+      "id": "existing",
+      "original_sha256": "4700EF97CE297C3E1B179C88A07BBCF6F42C8952806AF43DA28E5A661889E329",
+      "original_bytes": 87688,
+      "original_size": [
+        512,
+        128
+      ],
+      "sha256": "4700EF97CE297C3E1B179C88A07BBCF6F42C8952806AF43DA28E5A661889E329",
+      "bytes": 87688,
+      "size": [
+        512,
+        128
+      ],
+      "profile": "original",
+      "base_hash": "4700EF97CE297C3E1B179C88A07BBCF6F42C8952806AF43DA28E5A661889E329",
+      "base_bytes": 87688,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "008.swatchbin",
+      "id": "existing",
+      "original_sha256": "6BB92AF75A0B48B8773FEB7EA9A6F1CE6300BAF14FB5DA315ED588FB19B4C3D9",
+      "original_bytes": 1398388,
+      "original_size": [
+        1024,
+        1024
+      ],
+      "sha256": "6BB92AF75A0B48B8773FEB7EA9A6F1CE6300BAF14FB5DA315ED588FB19B4C3D9",
+      "bytes": 1398388,
+      "size": [
+        1024,
+        1024
+      ],
+      "profile": "original",
+      "base_hash": "6BB92AF75A0B48B8773FEB7EA9A6F1CE6300BAF14FB5DA315ED588FB19B4C3D9",
+      "base_bytes": 1398388,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "009.swatchbin",
+      "id": "existing",
+      "original_sha256": "8EC72B48A4BA2A39DFD5E2B7E816835C27DAF160D93027E32E25371D8B606C57",
+      "original_bytes": 699348,
+      "original_size": [
+        1024,
+        512
+      ],
+      "sha256": "8EC72B48A4BA2A39DFD5E2B7E816835C27DAF160D93027E32E25371D8B606C57",
+      "bytes": 699348,
+      "size": [
+        1024,
+        512
+      ],
+      "profile": "original",
+      "base_hash": "8EC72B48A4BA2A39DFD5E2B7E816835C27DAF160D93027E32E25371D8B606C57",
+      "base_bytes": 699348,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "010.swatchbin",
+      "id": "existing",
+      "original_sha256": "D38692FBCE9E56F68AC5DBA8C8A4A987F528A83564076FACD41E6E12EA7D7256",
+      "original_bytes": 175020,
+      "original_size": [
+        512,
+        256
+      ],
+      "sha256": "D38692FBCE9E56F68AC5DBA8C8A4A987F528A83564076FACD41E6E12EA7D7256",
+      "bytes": 175020,
+      "size": [
+        512,
+        256
+      ],
+      "profile": "original",
+      "base_hash": "D38692FBCE9E56F68AC5DBA8C8A4A987F528A83564076FACD41E6E12EA7D7256",
+      "base_bytes": 175020,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "011.swatchbin",
+      "id": "existing",
+      "original_sha256": "A69085C33CB05B41EF457C55E9CF2864C39321808346C89DD65A3BB2B8A6814A",
+      "original_bytes": 349800,
+      "original_size": [
+        512,
+        512
+      ],
+      "sha256": "A69085C33CB05B41EF457C55E9CF2864C39321808346C89DD65A3BB2B8A6814A",
+      "bytes": 349800,
+      "size": [
+        512,
+        512
+      ],
+      "profile": "original",
+      "base_hash": "A69085C33CB05B41EF457C55E9CF2864C39321808346C89DD65A3BB2B8A6814A",
+      "base_bytes": 349800,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "012.swatchbin",
+      "id": "existing",
+      "original_sha256": "A62D3F0B70EDBC51D753AB0DF3DEA2344FF036EEC2265750EF6AAFB97A00BD77",
+      "original_bytes": 87644,
+      "original_size": [
+        256,
+        256
+      ],
+      "sha256": "A62D3F0B70EDBC51D753AB0DF3DEA2344FF036EEC2265750EF6AAFB97A00BD77",
+      "bytes": 87644,
+      "size": [
+        256,
+        256
+      ],
+      "profile": "original",
+      "base_hash": "A62D3F0B70EDBC51D753AB0DF3DEA2344FF036EEC2265750EF6AAFB97A00BD77",
+      "base_bytes": 87644,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "013.swatchbin",
+      "id": "existing",
+      "original_sha256": "D3470CAC976E2F2F3C56DEC74A05B920CDFE3C4F0C586E133453BF3D9ECFAC1B",
+      "original_bytes": 349800,
+      "original_size": [
+        512,
+        512
+      ],
+      "sha256": "D3470CAC976E2F2F3C56DEC74A05B920CDFE3C4F0C586E133453BF3D9ECFAC1B",
+      "bytes": 349800,
+      "size": [
+        512,
+        512
+      ],
+      "profile": "original",
+      "base_hash": "D3470CAC976E2F2F3C56DEC74A05B920CDFE3C4F0C586E133453BF3D9ECFAC1B",
+      "base_bytes": 349800,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "014.swatchbin",
+      "id": "existing",
+      "original_sha256": "124463B788B9841E9ADB614C5712D86651D58DABA26D6C3BA897A181B614593C",
+      "original_bytes": 5592704,
+      "original_size": [
+        2048,
+        2048
+      ],
+      "sha256": "124463B788B9841E9ADB614C5712D86651D58DABA26D6C3BA897A181B614593C",
+      "bytes": 5592704,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "original",
+      "base_hash": "124463B788B9841E9ADB614C5712D86651D58DABA26D6C3BA897A181B614593C",
+      "base_bytes": 5592704,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "015.swatchbin",
+      "id": "existing",
+      "original_sha256": "0136A56831FD00BD708E791DE57DBEC98E1B49C3538A09B74927080F48639468",
+      "original_bytes": 1398388,
+      "original_size": [
+        1024,
+        1024
+      ],
+      "sha256": "0136A56831FD00BD708E791DE57DBEC98E1B49C3538A09B74927080F48639468",
+      "bytes": 1398388,
+      "size": [
+        1024,
+        1024
+      ],
+      "profile": "original",
+      "base_hash": "0136A56831FD00BD708E791DE57DBEC98E1B49C3538A09B74927080F48639468",
+      "base_bytes": 1398388,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "016.swatchbin",
+      "id": "existing",
+      "original_sha256": "53DB94E3982294F23BACD581C3AA3593D314551B746F658B8A87DF606011878A",
+      "original_bytes": 699348,
+      "original_size": [
+        1024,
+        512
+      ],
+      "sha256": "53DB94E3982294F23BACD581C3AA3593D314551B746F658B8A87DF606011878A",
+      "bytes": 699348,
+      "size": [
+        1024,
+        512
+      ],
+      "profile": "original",
+      "base_hash": "53DB94E3982294F23BACD581C3AA3593D314551B746F658B8A87DF606011878A",
+      "base_bytes": 699348,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "017.swatchbin",
+      "id": "existing",
+      "original_sha256": "D2CEABDB6820202D9BC15C64F1A5F1786BD354040328AFD2CDE5A366BDADA50E",
+      "original_bytes": 1398388,
+      "original_size": [
+        1024,
+        1024
+      ],
+      "sha256": "D2CEABDB6820202D9BC15C64F1A5F1786BD354040328AFD2CDE5A366BDADA50E",
+      "bytes": 1398388,
+      "size": [
+        1024,
+        1024
+      ],
+      "profile": "original",
+      "base_hash": "D2CEABDB6820202D9BC15C64F1A5F1786BD354040328AFD2CDE5A366BDADA50E",
+      "base_bytes": 1398388,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "018.swatchbin",
+      "id": "existing",
+      "original_sha256": "DF421DB1A2842356CCDA86AADB43C7A61F4BEF7D3E9C0EE84BC6F284645C722D",
+      "original_bytes": 699348,
+      "original_size": [
+        1024,
+        512
+      ],
+      "sha256": "DF421DB1A2842356CCDA86AADB43C7A61F4BEF7D3E9C0EE84BC6F284645C722D",
+      "bytes": 699348,
+      "size": [
+        1024,
+        512
+      ],
+      "profile": "original",
+      "base_hash": "DF421DB1A2842356CCDA86AADB43C7A61F4BEF7D3E9C0EE84BC6F284645C722D",
+      "base_bytes": 699348,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "019.swatchbin",
+      "id": "existing",
+      "original_sha256": "BCBA713B5F395CDCC4AD73C7ADA7F148031D2501C756BDB35CB6C4242D471381",
+      "original_bytes": 349844,
+      "original_size": [
+        1024,
+        256
+      ],
+      "sha256": "BCBA713B5F395CDCC4AD73C7ADA7F148031D2501C756BDB35CB6C4242D471381",
+      "bytes": 349844,
+      "size": [
+        1024,
+        256
+      ],
+      "profile": "original",
+      "base_hash": "BCBA713B5F395CDCC4AD73C7ADA7F148031D2501C756BDB35CB6C4242D471381",
+      "base_bytes": 349844,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "020.swatchbin",
+      "id": "existing",
+      "original_sha256": "A45540015F10D1CE80F7BA4A6E07FA50626A9DCF537050A13A165C15AC0310C2",
+      "original_bytes": 1398388,
+      "original_size": [
+        1024,
+        1024
+      ],
+      "sha256": "A45540015F10D1CE80F7BA4A6E07FA50626A9DCF537050A13A165C15AC0310C2",
+      "bytes": 1398388,
+      "size": [
+        1024,
+        1024
+      ],
+      "profile": "original",
+      "base_hash": "A45540015F10D1CE80F7BA4A6E07FA50626A9DCF537050A13A165C15AC0310C2",
+      "base_bytes": 1398388,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "021.swatchbin",
+      "id": "existing",
+      "original_sha256": "FAE1BF1B82C122DCC54A0ED9589FB39A20630418FDFA0399A606000169372134",
+      "original_bytes": 1398388,
+      "original_size": [
+        1024,
+        1024
+      ],
+      "sha256": "FAE1BF1B82C122DCC54A0ED9589FB39A20630418FDFA0399A606000169372134",
+      "bytes": 1398388,
+      "size": [
+        1024,
+        1024
+      ],
+      "profile": "original",
+      "base_hash": "FAE1BF1B82C122DCC54A0ED9589FB39A20630418FDFA0399A606000169372134",
+      "base_bytes": 1398388,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "022.pb",
+      "id": "existing",
+      "original_sha256": "A549421B16DE1790FA524114E64D4D52B8D56B7BF08013DBF658A61DDDF0DA0B",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "7C4B091FCC0815852F360F0543F851FA3520984FB8138DBDB4F1B1B6AA94C29D",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "A549421B16DE1790FA524114E64D4D52B8D56B7BF08013DBF658A61DDDF0DA0B",
+      "base_bytes": 16777356,
+      "side_profile": "bounded BC7 recompression, full-size road",
+      "rdo": {
+        "changed": 916750,
+        "rgb_sse": 439432649,
+        "pixels": 16777216,
+        "max_rgb": 10,
+        "mode_counts": {
+          "4": 86,
+          "5": 13341,
+          "6": 903418
+        },
+        "rgb_rmse": 2.9547829557264107
+      },
+      "lzma_before": 12270244,
+      "lzma_after": 7059160,
+      "lzma_saving": 5211084,
+      "native": {
+        "ssim": 0.9956810474395752,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "close": {
+        "ssim": 0.993457019329071,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9949960708618164,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "road_trials": [
+        {
+          "cap": 10,
+          "rdo": {
+            "changed": 916750,
+            "rgb_sse": 439432649,
+            "pixels": 16777216,
+            "max_rgb": 10,
+            "mode_counts": {
+              "4": 86,
+              "5": 13341,
+              "6": 903418
+            },
+            "rgb_rmse": 2.9547829557264107
+          },
+          "before": 12270244,
+          "after": 7059160,
+          "saving": 5211084,
+          "native": {
+            "ssim": 0.9956810474395752,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.993457019329071,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9949960708618164,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "member": "023.pb",
+      "id": "existing",
+      "original_sha256": "F0333BF9E0CAE29DF7C0F11267FFBADE6954D40824FECDD75C75B35952F31FC7",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "CDCBF34093432F5F66BC7EE9480B17A997A4961E10BA826250F7A665B0ED3E55",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "F0333BF9E0CAE29DF7C0F11267FFBADE6954D40824FECDD75C75B35952F31FC7",
+      "base_bytes": 16777356,
+      "side_profile": "bounded BC7 recompression, full-size road",
+      "rdo": {
+        "changed": 1030891,
+        "rgb_sse": 1058992469,
+        "pixels": 16777216,
+        "max_rgb": 10,
+        "mode_counts": {
+          "4": 651288,
+          "5": 60361,
+          "6": 321231
+        },
+        "rgb_rmse": 4.586969585487383
+      },
+      "lzma_before": 13918044,
+      "lzma_after": 12347920,
+      "lzma_saving": 1570124,
+      "native": {
+        "ssim": 0.9829936027526855,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "close": {
+        "ssim": 0.9893210530281067,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9915854334831238,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "road_trials": [
+        {
+          "cap": 10,
+          "rdo": {
+            "changed": 1030891,
+            "rgb_sse": 1058992469,
+            "pixels": 16777216,
+            "max_rgb": 10,
+            "mode_counts": {
+              "4": 651288,
+              "5": 60361,
+              "6": 321231
+            },
+            "rgb_rmse": 4.586969585487383
+          },
+          "before": 13918044,
+          "after": 12347920,
+          "saving": 1570124,
+          "native": {
+            "ssim": 0.9829936027526855,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9893210530281067,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9915854334831238,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "member": "024.pb",
+      "id": "existing",
+      "original_sha256": "040971B664BA5F3EC3AE7EF7F0D838D911727AADAD4DC58F3595EEB3F5423352",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "1877FB35F9E6BC4BF0B17DE480C883B6632F1E50DFE5949EBA94823DD0CEB690",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "040971B664BA5F3EC3AE7EF7F0D838D911727AADAD4DC58F3595EEB3F5423352",
+      "base_bytes": 16777356,
+      "side_profile": "bounded BC7 recompression, full-size road",
+      "rdo": {
+        "changed": 998396,
+        "rgb_sse": 636650433,
+        "pixels": 16777216,
+        "max_rgb": 10,
+        "mode_counts": {
+          "4": 13,
+          "5": 1,
+          "6": 998394
+        },
+        "rgb_rmse": 3.556558397527195
+      },
+      "lzma_before": 12799304,
+      "lzma_after": 8727092,
+      "lzma_saving": 4072212,
+      "native": {
+        "ssim": 0.9999987483024597,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "close": {
+        "ssim": 0.9999950528144836,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9999985098838806,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "road_trials": [
+        {
+          "cap": 10,
+          "rdo": {
+            "changed": 998396,
+            "rgb_sse": 636650433,
+            "pixels": 16777216,
+            "max_rgb": 10,
+            "mode_counts": {
+              "4": 13,
+              "5": 1,
+              "6": 998394
+            },
+            "rgb_rmse": 3.556558397527195
+          },
+          "before": 12799304,
+          "after": 8727092,
+          "saving": 4072212,
+          "native": {
+            "ssim": 0.9999987483024597,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9999950528144836,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9999985098838806,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "member": "025.pb",
+      "id": "existing",
+      "original_sha256": "45B56A5B498B005CDA24360E35F8D37301CEE938B3FC4B7D586EF0621AC2ACA8",
+      "original_bytes": 4194444,
+      "original_size": [
+        2048,
+        2048
+      ],
+      "sha256": "B4952636FDE19633E22B81F3B804567FC9A406F224478CDE267779E80F919233",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "original",
+      "base_hash": "45B56A5B498B005CDA24360E35F8D37301CEE938B3FC4B7D586EF0621AC2ACA8",
+      "base_bytes": 4194444,
+      "side_profile": "bounded BC7 recompression, full-size road",
+      "rdo": {
+        "changed": 262119,
+        "rgb_sse": 118370451,
+        "pixels": 4194304,
+        "max_rgb": 10,
+        "mode_counts": {
+          "4": 6,
+          "5": 6313,
+          "6": 255810
+        },
+        "rgb_rmse": 3.0671221438035974
+      },
+      "lzma_before": 2620244,
+      "lzma_after": 1618616,
+      "lzma_saving": 1001628,
+      "native": {
+        "ssim": 0.9928789138793945,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "close": {
+        "ssim": 0.9928789138793945,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9901111721992493,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "road_trials": [
+        {
+          "cap": 10,
+          "rdo": {
+            "changed": 262119,
+            "rgb_sse": 118370451,
+            "pixels": 4194304,
+            "max_rgb": 10,
+            "mode_counts": {
+              "4": 6,
+              "5": 6313,
+              "6": 255810
+            },
+            "rgb_rmse": 3.0671221438035974
+          },
+          "before": 2620244,
+          "after": 1618616,
+          "saving": 1001628,
+          "native": {
+            "ssim": 0.9928789138793945,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9928789138793945,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9901111721992493,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "member": "026.pb",
+      "id": "existing",
+      "original_sha256": "EAD7E92D7E99383DE3FA03AFD4DFAC9C81EA231C49BDF5F35AFE013912C01035",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "4FB6BBD4FFE5DA06C821037A60754C0ED66602EBACBF6A1062F1019FAE5C5FDE",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "EAD7E92D7E99383DE3FA03AFD4DFAC9C81EA231C49BDF5F35AFE013912C01035",
+      "base_bytes": 16777356,
+      "side_profile": "bounded BC7 recompression, full-size road",
+      "rdo": {
+        "changed": 731550,
+        "rgb_sse": 169273739,
+        "pixels": 16777216,
+        "max_rgb": 5,
+        "mode_counts": {
+          "4": 309863,
+          "5": 211348,
+          "6": 357454
+        },
+        "rgb_rmse": 1.8338939521227489
+      },
+      "lzma_before": 13140556,
+      "lzma_after": 11913296,
+      "lzma_saving": 1227260,
+      "native": {
+        "ssim": 0.9798377156257629,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "close": {
+        "ssim": 0.9830620884895325,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9864417910575867,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "road_trials": [
+        {
+          "cap": 10,
+          "rdo": {
+            "changed": 877508,
+            "rgb_sse": 650336679,
+            "pixels": 16777216,
+            "max_rgb": 10,
+            "mode_counts": {
+              "4": 309863,
+              "5": 211348,
+              "6": 357454
+            },
+            "rgb_rmse": 3.5945832737700503
+          },
+          "before": 13140556,
+          "after": 11543252,
+          "saving": 1597304,
+          "native": {
+            "ssim": 0.9415194988250732,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9477699398994446,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.956773042678833,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        },
+        {
+          "cap": 8,
+          "rdo": {
+            "changed": 855103,
+            "rgb_sse": 296443507,
+            "pixels": 16777216,
+            "max_rgb": 8,
+            "mode_counts": {
+              "4": 309863,
+              "5": 211348,
+              "6": 357454
+            },
+            "rgb_rmse": 2.4268916972611985
+          },
+          "before": 13140556,
+          "after": 11604484,
+          "saving": 1536072,
+          "native": {
+            "ssim": 0.967189610004425,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.974490225315094,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9801188111305237,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        },
+        {
+          "cap": 5,
+          "rdo": {
+            "changed": 731550,
+            "rgb_sse": 169273739,
+            "pixels": 16777216,
+            "max_rgb": 5,
+            "mode_counts": {
+              "4": 309863,
+              "5": 211348,
+              "6": 357454
+            },
+            "rgb_rmse": 1.8338939521227489
+          },
+          "before": 13140556,
+          "after": 11913296,
+          "saving": 1227260,
+          "native": {
+            "ssim": 0.9798377156257629,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9830620884895325,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9864417910575867,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "member": "027.pb",
+      "id": "existing",
+      "original_sha256": "5B2ED34710723AC150A8D3A72689D85DA271B15CE2A8075DCF2656484E92B811",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "5B2ED34710723AC150A8D3A72689D85DA271B15CE2A8075DCF2656484E92B811",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "5B2ED34710723AC150A8D3A72689D85DA271B15CE2A8075DCF2656484E92B811",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "028.pb",
+      "id": "existing",
+      "original_sha256": "8985635DFD21DF38658480A2E0D8402393D9F89111C02457C71895857279CAF4",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "8985635DFD21DF38658480A2E0D8402393D9F89111C02457C71895857279CAF4",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "8985635DFD21DF38658480A2E0D8402393D9F89111C02457C71895857279CAF4",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "029.pb",
+      "id": "existing",
+      "original_sha256": "32E3B51BC841C562167239BF1BBD13986548665CB2DE1F4B78083536129060B5",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "5A64D9C2ED7051A2048AB8ED662B433B9C556BA2BAD79FFA656C46A7D761C6C6",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "32E3B51BC841C562167239BF1BBD13986548665CB2DE1F4B78083536129060B5",
+      "base_bytes": 16777356,
+      "side_profile": "bounded BC7 recompression, full-size road",
+      "rdo": {
+        "changed": 812435,
+        "rgb_sse": 500922418,
+        "pixels": 16777216,
+        "max_rgb": 8,
+        "mode_counts": {
+          "4": 707085,
+          "5": 70874,
+          "6": 247392
+        },
+        "rgb_rmse": 3.154747891930497
+      },
+      "lzma_before": 13355888,
+      "lzma_after": 12080972,
+      "lzma_saving": 1274916,
+      "native": {
+        "ssim": 0.9846141934394836,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "close": {
+        "ssim": 0.9906232357025146,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9917709827423096,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "road_trials": [
+        {
+          "cap": 10,
+          "rdo": {
+            "changed": 1022133,
+            "rgb_sse": 1129059078,
+            "pixels": 16777216,
+            "max_rgb": 10,
+            "mode_counts": {
+              "4": 707085,
+              "5": 70874,
+              "6": 247392
+            },
+            "rgb_rmse": 4.736284242407053
+          },
+          "before": 13355888,
+          "after": 11941328,
+          "saving": 1414560,
+          "native": {
+            "ssim": 0.9751806855201721,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9818274974822998,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9841179847717285,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        },
+        {
+          "cap": 8,
+          "rdo": {
+            "changed": 812435,
+            "rgb_sse": 500922418,
+            "pixels": 16777216,
+            "max_rgb": 8,
+            "mode_counts": {
+              "4": 707085,
+              "5": 70874,
+              "6": 247392
+            },
+            "rgb_rmse": 3.154747891930497
+          },
+          "before": 13355888,
+          "after": 12080972,
+          "saving": 1274916,
+          "native": {
+            "ssim": 0.9846141934394836,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9906232357025146,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9917709827423096,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "member": "030.pb",
+      "id": "existing",
+      "original_sha256": "2163CF2E1D99018B01DE99B8994FACBEEF650802122D6B06B2B84C5AA2CDE1EC",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "2163CF2E1D99018B01DE99B8994FACBEEF650802122D6B06B2B84C5AA2CDE1EC",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "2163CF2E1D99018B01DE99B8994FACBEEF650802122D6B06B2B84C5AA2CDE1EC",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "031.pb",
+      "id": "existing",
+      "original_sha256": "51897B962009DB7E1CCB850DF1B83B8F948AB1F24FB659D502DF9776341A93CB",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "51897B962009DB7E1CCB850DF1B83B8F948AB1F24FB659D502DF9776341A93CB",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "51897B962009DB7E1CCB850DF1B83B8F948AB1F24FB659D502DF9776341A93CB",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "032.pb",
+      "id": "existing",
+      "original_sha256": "AB7BD2760EE8EEF2D1F07B6DDF3D3B0858080ECCB8B1698C750425F3F6A1209C",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "AB7BD2760EE8EEF2D1F07B6DDF3D3B0858080ECCB8B1698C750425F3F6A1209C",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "AB7BD2760EE8EEF2D1F07B6DDF3D3B0858080ECCB8B1698C750425F3F6A1209C",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "033.pb",
+      "id": "existing",
+      "original_sha256": "0740780572011C17D8C22AE0B0509B502024B819E7723395ED10F2C49EDBEC97",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "1BBFE6FF0AE5D20649BB7B38FD331AC0EAA05FF9731842BCE969A6E231F7BCBD",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "0740780572011C17D8C22AE0B0509B502024B819E7723395ED10F2C49EDBEC97",
+      "base_bytes": 16777356,
+      "side_profile": "bounded BC7 recompression, full-size road",
+      "rdo": {
+        "changed": 862830,
+        "rgb_sse": 623455303,
+        "pixels": 16777216,
+        "max_rgb": 8,
+        "mode_counts": {
+          "4": 882961,
+          "5": 72020,
+          "6": 79179
+        },
+        "rgb_rmse": 3.519509050452375
+      },
+      "lzma_before": 12619352,
+      "lzma_after": 11504000,
+      "lzma_saving": 1115352,
+      "native": {
+        "ssim": 0.9696369171142578,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "close": {
+        "ssim": 0.9831600785255432,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9864504933357239,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "road_trials": [
+        {
+          "cap": 10,
+          "rdo": {
+            "changed": 1019016,
+            "rgb_sse": 1332237638,
+            "pixels": 16777216,
+            "max_rgb": 10,
+            "mode_counts": {
+              "4": 882961,
+              "5": 72020,
+              "6": 79179
+            },
+            "rgb_rmse": 5.144821058417078
+          },
+          "before": 12619352,
+          "after": 11262164,
+          "saving": 1357188,
+          "native": {
+            "ssim": 0.9526349902153015,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9694264531135559,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9750478863716125,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        },
+        {
+          "cap": 8,
+          "rdo": {
+            "changed": 862830,
+            "rgb_sse": 623455303,
+            "pixels": 16777216,
+            "max_rgb": 8,
+            "mode_counts": {
+              "4": 882961,
+              "5": 72020,
+              "6": 79179
+            },
+            "rgb_rmse": 3.519509050452375
+          },
+          "before": 12619352,
+          "after": 11504000,
+          "saving": 1115352,
+          "native": {
+            "ssim": 0.9696369171142578,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9831600785255432,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9864504933357239,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "member": "034.pb",
+      "id": "existing",
+      "original_sha256": "C4F90DA5138B9F3A18AE755F8444A58B5668192343F9DC3D1A92BF03CC206D96",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "07ABA5F91E772F0D9C92D72C68952744ED93E746132FD4A3ACC53C28D94A2D8E",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "C4F90DA5138B9F3A18AE755F8444A58B5668192343F9DC3D1A92BF03CC206D96",
+      "base_bytes": 16777356,
+      "side_profile": "bounded BC7 recompression, full-size road",
+      "rdo": {
+        "changed": 970383,
+        "rgb_sse": 456995496,
+        "pixels": 16777216,
+        "max_rgb": 8,
+        "mode_counts": {
+          "4": 489540,
+          "5": 161514,
+          "6": 386843
+        },
+        "rgb_rmse": 3.013251521918554
+      },
+      "lzma_before": 13510652,
+      "lzma_after": 11817600,
+      "lzma_saving": 1693052,
+      "native": {
+        "ssim": 0.9769075512886047,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "close": {
+        "ssim": 0.9849798083305359,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9874022603034973,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "road_trials": [
+        {
+          "cap": 10,
+          "rdo": {
+            "changed": 1035961,
+            "rgb_sse": 887278341,
+            "pixels": 16777216,
+            "max_rgb": 10,
+            "mode_counts": {
+              "4": 489540,
+              "5": 161514,
+              "6": 386843
+            },
+            "rgb_rmse": 4.198647017480866
+          },
+          "before": 13510652,
+          "after": 11693964,
+          "saving": 1816688,
+          "native": {
+            "ssim": 0.9649267196655273,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9737145304679871,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9776105880737305,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        },
+        {
+          "cap": 8,
+          "rdo": {
+            "changed": 970383,
+            "rgb_sse": 456995496,
+            "pixels": 16777216,
+            "max_rgb": 8,
+            "mode_counts": {
+              "4": 489540,
+              "5": 161514,
+              "6": 386843
+            },
+            "rgb_rmse": 3.013251521918554
+          },
+          "before": 13510652,
+          "after": 11817600,
+          "saving": 1693052,
+          "native": {
+            "ssim": 0.9769075512886047,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9849798083305359,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9874022603034973,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "member": "035.pb",
+      "id": "existing",
+      "original_sha256": "1112DF7A4402C73770DAC89D2FFA1A811CCA29BE8BD8145B610365814EC4C94D",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "331B121B7233754651140D9CF6E829E2843C501836FBF22300B8B35146F99640",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "1112DF7A4402C73770DAC89D2FFA1A811CCA29BE8BD8145B610365814EC4C94D",
+      "base_bytes": 16777356,
+      "side_profile": "bounded BC7 recompression, full-size road",
+      "rdo": {
+        "changed": 1029211,
+        "rgb_sse": 515511129,
+        "pixels": 16777216,
+        "max_rgb": 10,
+        "mode_counts": {
+          "4": 204985,
+          "5": 20185,
+          "6": 818954
+        },
+        "rgb_rmse": 3.200357153079719
+      },
+      "lzma_before": 13055248,
+      "lzma_after": 11269764,
+      "lzma_saving": 1785484,
+      "native": {
+        "ssim": 0.9877994656562805,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "close": {
+        "ssim": 0.9933919310569763,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9940635561943054,
+        "alpha_ssim": 1.0,
+        "coverage_delta": 0.0
+      },
+      "road_trials": [
+        {
+          "cap": 10,
+          "rdo": {
+            "changed": 1029211,
+            "rgb_sse": 515511129,
+            "pixels": 16777216,
+            "max_rgb": 10,
+            "mode_counts": {
+              "4": 204985,
+              "5": 20185,
+              "6": 818954
+            },
+            "rgb_rmse": 3.200357153079719
+          },
+          "before": 13055248,
+          "after": 11269764,
+          "saving": 1785484,
+          "native": {
+            "ssim": 0.9877994656562805,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "close": {
+            "ssim": 0.9933919310569763,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          },
+          "normal": {
+            "ssim": 0.9940635561943054,
+            "alpha_ssim": 1.0,
+            "coverage_delta": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "member": "036.pb",
+      "id": "existing",
+      "original_sha256": "926987D46F0B0DA9B0D73E5C5EF02DE290CE2E2F06059540E83E282610B9B317",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "926987D46F0B0DA9B0D73E5C5EF02DE290CE2E2F06059540E83E282610B9B317",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "926987D46F0B0DA9B0D73E5C5EF02DE290CE2E2F06059540E83E282610B9B317",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "037.pb",
+      "id": "cover62",
+      "original_sha256": "E64AF8B4E4C3E33A691D6BE6E8E646896160EFBBE19B6572FA6063401E5AE0DD",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "03D4B33AF56727B1379F66A4E48C86508364E79F060FD9D09A289451FD13468F",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9904040694236755,
+        "alpha_ssim": 0.9829596281051636,
+        "coverage_delta": 0.0001068115234375
+      },
+      "normal": {
+        "ssim": 0.9971058368682861,
+        "alpha_ssim": 0.994009792804718,
+        "coverage_delta": 7.2479248046875e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "03D4B33AF56727B1379F66A4E48C86508364E79F060FD9D09A289451FD13468F",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "038.pb",
+      "id": "cover62",
+      "original_sha256": "822E07CEEDC9B987DF872C55F4158B5FA2E9F44F6779200A36A235A9C43AD7A5",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "4CE2BC3B9A43B570D155A5CAFDF9864E254B37D17B8B236CDE6CEC7F99C7356A",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9954264163970947,
+        "alpha_ssim": 0.9931387901306152,
+        "coverage_delta": 4.172325134277344e-05
+      },
+      "normal": {
+        "ssim": 0.9983070492744446,
+        "alpha_ssim": 0.9974716305732727,
+        "coverage_delta": 8.58306884765625e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "4CE2BC3B9A43B570D155A5CAFDF9864E254B37D17B8B236CDE6CEC7F99C7356A",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "039.pb",
+      "id": "cover62",
+      "original_sha256": "68A736BA23AA1EAE30EAE3E11CFACB2CDACD16270B2994E1B4920D3968FA1889",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "A70EA7815E5E7901E440E482D4534C1831AAF11D2010FFB390728FB1CE6FA289",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9972637295722961,
+        "alpha_ssim": 0.9927957057952881,
+        "coverage_delta": 3.0040740966796875e-05
+      },
+      "normal": {
+        "ssim": 0.9987790584564209,
+        "alpha_ssim": 0.9961905479431152,
+        "coverage_delta": 5.435943603515625e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "A70EA7815E5E7901E440E482D4534C1831AAF11D2010FFB390728FB1CE6FA289",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "040.pb",
+      "id": "cover62",
+      "original_sha256": "48750ADCB694F6A36CE00CF5B42EA98B841307508D5EC50E26D06BB05A373312",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "119F9A968CA5ED80C19BDB7D9ED8CD9811BF2DC7CE011870107D2A496FE70321",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9934346079826355,
+        "alpha_ssim": 0.9903339147567749,
+        "coverage_delta": 8.797645568847656e-05
+      },
+      "normal": {
+        "ssim": 0.9975401759147644,
+        "alpha_ssim": 0.9973376989364624,
+        "coverage_delta": 0.00019931793212890625
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "119F9A968CA5ED80C19BDB7D9ED8CD9811BF2DC7CE011870107D2A496FE70321",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "041.pb",
+      "id": "trees62",
+      "original_sha256": "41CE5D65337E31B57ABC9750616489A2D5349D3F107A912212D1B9266CBBBDC1",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "CF14BEE2486D8EFF833F4BB7DD63DAECC751DB40D5DAEC83514EDD044C393C6E",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9771706461906433,
+        "alpha_ssim": 0.9550119638442993,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9930673241615295,
+        "alpha_ssim": 0.9862308502197266,
+        "coverage_delta": 0.0
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "CF14BEE2486D8EFF833F4BB7DD63DAECC751DB40D5DAEC83514EDD044C393C6E",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "042.pb",
+      "id": "trees62",
+      "original_sha256": "CC609D1A0ADD8CB0A6A03474EDE365272675ADEFDA28804E3EFA5011B2A067FB",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "2DBF7BFC7C5C3F60C54AD37EBA402E898CFD7678853002E18002709FE410F2F9",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9804812073707581,
+        "alpha_ssim": 0.9237076640129089,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9953694343566895,
+        "alpha_ssim": 0.970552921295166,
+        "coverage_delta": 0.0
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "2DBF7BFC7C5C3F60C54AD37EBA402E898CFD7678853002E18002709FE410F2F9",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "043.pb",
+      "id": "trees62",
+      "original_sha256": "683985E4C8EC18EB0FD6D239CA1D1C9A63FACBB91394078AF95A4ABFDD6630C4",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "39208F2325DC6FF81EF50C22C2F066F67CB6AF65FF0CEFFE1B22347A2B3F70FD",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9819907546043396,
+        "alpha_ssim": 0.9765579700469971,
+        "coverage_delta": 0.0012059211730957031
+      },
+      "normal": {
+        "ssim": 0.9917764663696289,
+        "alpha_ssim": 0.9933663606643677,
+        "coverage_delta": 0.0009832382202148438
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "39208F2325DC6FF81EF50C22C2F066F67CB6AF65FF0CEFFE1B22347A2B3F70FD",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "044.pb",
+      "id": "trees62",
+      "original_sha256": "3B3B1F2737818093A2D11CC0771BD7B4386E3E741585E0162878A8F303C361E5",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "48D8243B34E6FFA0161DC6589E7CA8E3C3CAA58BA64A90B9375A9B2EA80F788B",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.9782748818397522,
+        "alpha_ssim": 0.983777642250061,
+        "coverage_delta": 0.002793550491333008
+      },
+      "normal": {
+        "ssim": 0.9919486045837402,
+        "alpha_ssim": 0.9957816004753113,
+        "coverage_delta": 0.0003757476806640625
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "3B3B1F2737818093A2D11CC0771BD7B4386E3E741585E0162878A8F303C361E5",
+      "base_bytes": 16777356,
+      "side_profile": "alpha-coverage-corrected adaptive BC7",
+      "tree_trials": [
+        {
+          "filter": "LANCZOS",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.8995373249053955,
+          "close": {
+            "ssim": 0.9778714776039124,
+            "alpha_ssim": 0.9844191074371338,
+            "coverage_delta": 0.00188446044921875
+          },
+          "normal": {
+            "ssim": 0.9909367561340332,
+            "alpha_ssim": 0.9955199956893921,
+            "coverage_delta": 0.001129150390625
+          },
+          "lzma_bytes": 3689640
+        },
+        {
+          "filter": "BICUBIC",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.8995373249053955,
+          "close": {
+            "ssim": 0.9782748818397522,
+            "alpha_ssim": 0.983777642250061,
+            "coverage_delta": 0.002793550491333008
+          },
+          "normal": {
+            "ssim": 0.9919486045837402,
+            "alpha_ssim": 0.9957816004753113,
+            "coverage_delta": 0.0003757476806640625
+          },
+          "lzma_bytes": 3664264
+        }
+      ],
+      "lzma_before": 15067880,
+      "lzma_after": 3664264,
+      "lzma_saving": 11403616
+    },
+    {
+      "member": "045.pb",
+      "id": "trees62",
+      "original_sha256": "47970EF69E462846460FFA0787472305CA3AC50A3DFF3E81EC5218B7F4B559C1",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "EF34DF1C59468F50EE5CD1A09523B35F31A94E0464B8D827CF37ADFA6121560A",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.9743062853813171,
+        "alpha_ssim": 0.9793975949287415,
+        "coverage_delta": 0.0003044605255126953
+      },
+      "normal": {
+        "ssim": 0.9890837669372559,
+        "alpha_ssim": 0.9936015605926514,
+        "coverage_delta": 6.103515625e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "47970EF69E462846460FFA0787472305CA3AC50A3DFF3E81EC5218B7F4B559C1",
+      "base_bytes": 16777356,
+      "side_profile": "alpha-coverage-corrected adaptive BC7",
+      "tree_trials": [
+        {
+          "filter": "LANCZOS",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.9002315998077393,
+          "close": {
+            "ssim": 0.9749420285224915,
+            "alpha_ssim": 0.9791920781135559,
+            "coverage_delta": 0.00131988525390625
+          },
+          "normal": {
+            "ssim": 0.9881258606910706,
+            "alpha_ssim": 0.9930216073989868,
+            "coverage_delta": 0.00060272216796875
+          },
+          "lzma_bytes": 3463156
+        },
+        {
+          "filter": "BICUBIC",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.9002315998077393,
+          "close": {
+            "ssim": 0.9743062853813171,
+            "alpha_ssim": 0.9793975949287415,
+            "coverage_delta": 0.0003044605255126953
+          },
+          "normal": {
+            "ssim": 0.9890837669372559,
+            "alpha_ssim": 0.9936015605926514,
+            "coverage_delta": 6.103515625e-05
+          },
+          "lzma_bytes": 3422444
+        }
+      ],
+      "lzma_before": 14364360,
+      "lzma_after": 3422444,
+      "lzma_saving": 10941916
+    },
+    {
+      "member": "046.pb",
+      "id": "trees62",
+      "original_sha256": "BDFC1B717B946FF7C12E78B1A120C9FE544243E209EDB2EC7AC1407C78BC44DD",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "EE4DDF97B22A0B4705F2FE957220203403DB992333C523F6D4B48F891FB5676A",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9965278506278992,
+        "alpha_ssim": 0.9927006959915161,
+        "coverage_delta": 6.222724914550781e-05
+      },
+      "normal": {
+        "ssim": 0.9986645579338074,
+        "alpha_ssim": 0.9970738887786865,
+        "coverage_delta": 5.245208740234375e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "EE4DDF97B22A0B4705F2FE957220203403DB992333C523F6D4B48F891FB5676A",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "047.pb",
+      "id": "trees62",
+      "original_sha256": "0F9CCC56A41E5A1CAB7628CCD5D3761011210FFCE3D173011BBFBF6A85ABE5A3",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "68A8D7321A10BD8767838E969E0363F498ED7846C8B70E254FAFCE270AF8FA09",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9956574440002441,
+        "alpha_ssim": 0.9911332130432129,
+        "coverage_delta": 8.153915405273438e-05
+      },
+      "normal": {
+        "ssim": 0.9983022809028625,
+        "alpha_ssim": 0.9966059923171997,
+        "coverage_delta": 2.002716064453125e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "68A8D7321A10BD8767838E969E0363F498ED7846C8B70E254FAFCE270AF8FA09",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "048.pb",
+      "id": "trees62",
+      "original_sha256": "61D9F907F559A2C96C89A57C6C9BA8E74CB82B9AE0C1B28A27201B754BD12E16",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "B1359A2E92732DA88758E18C37C4A31F971FB9FE9C86985CB39B321933B10554",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9798796772956848,
+        "alpha_ssim": 0.987450897693634,
+        "coverage_delta": 0.007737159729003906
+      },
+      "normal": {
+        "ssim": 0.990017831325531,
+        "alpha_ssim": 0.9953087568283081,
+        "coverage_delta": 0.006572723388671875
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "B1359A2E92732DA88758E18C37C4A31F971FB9FE9C86985CB39B321933B10554",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "049.pb",
+      "id": "trees62",
+      "original_sha256": "B0C2DD5DD27C8D33B85A363281BD05984C9AFE4EA1153550440DBEEA18047AF8",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "AF451FA1E7F23C2C5F06566C6FB6DEB3AE28B68F7D04D96930850A7FD12F3BCB",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9898203015327454,
+        "alpha_ssim": 0.9850541353225708,
+        "coverage_delta": 0.007858753204345703
+      },
+      "normal": {
+        "ssim": 0.9952768683433533,
+        "alpha_ssim": 0.9947690963745117,
+        "coverage_delta": 0.0072040557861328125
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "AF451FA1E7F23C2C5F06566C6FB6DEB3AE28B68F7D04D96930850A7FD12F3BCB",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "050.pb",
+      "id": "trees62",
+      "original_sha256": "9182DE625ABBF7E3825864967F42350D0E760E40E0DCBBF11185022104BBCC51",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "2D02F57F75753C60C2C4B281B0141A60CE665C93695C6C849AA8699868AB9822",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9964403510093689,
+        "alpha_ssim": 0.9927718639373779,
+        "coverage_delta": 6.890296936035156e-05
+      },
+      "normal": {
+        "ssim": 0.9986772537231445,
+        "alpha_ssim": 0.9971001148223877,
+        "coverage_delta": 4.9591064453125e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "2D02F57F75753C60C2C4B281B0141A60CE665C93695C6C849AA8699868AB9822",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "051.pb",
+      "id": "trees62",
+      "original_sha256": "29B186B788C8F7D0A32FBC3069B4B28A076C94B40CB174E15B9E4F8F14098C61",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "EFA586676B18B783399026128066C4E012F248151F786F484305F10C2CD1B42D",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9980480074882507,
+        "alpha_ssim": 0.9945813417434692,
+        "coverage_delta": 1.811981201171875e-05
+      },
+      "normal": {
+        "ssim": 0.9990582466125488,
+        "alpha_ssim": 0.9972783327102661,
+        "coverage_delta": 4.76837158203125e-06
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "EFA586676B18B783399026128066C4E012F248151F786F484305F10C2CD1B42D",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "052.pb",
+      "id": "trees62",
+      "original_sha256": "B9837E2F4CF3F47CA5A65EC71B571A76E4E9EC380E3E4D1D01DFB80567DDB354",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "A279753C9D0FB26DAE9B41664BEE2120044FE6023A7284D3E9275629452A3221",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.994922399520874,
+        "alpha_ssim": 0.9906490445137024,
+        "coverage_delta": 0.00023436546325683594
+      },
+      "normal": {
+        "ssim": 0.9983593821525574,
+        "alpha_ssim": 0.9969629049301147,
+        "coverage_delta": 0.0001621246337890625
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "A279753C9D0FB26DAE9B41664BEE2120044FE6023A7284D3E9275629452A3221",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "053.pb",
+      "id": "trees62",
+      "original_sha256": "9AC8BE38DCEA7D14B914CAEF0294C7DB5DD3EE7799FEA7B11A53221F7698DE60",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "139285BE0F529922A87AA9566DDE1854D1E2381A9C13B63F5B31CABF459889F2",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9657306671142578,
+        "alpha_ssim": 0.9338206052780151,
+        "coverage_delta": 0.0005223751068115234
+      },
+      "normal": {
+        "ssim": 0.9859728217124939,
+        "alpha_ssim": 0.9801695346832275,
+        "coverage_delta": 7.724761962890625e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "139285BE0F529922A87AA9566DDE1854D1E2381A9C13B63F5B31CABF459889F2",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "054.pb",
+      "id": "trees62",
+      "original_sha256": "972093B0E3130B08414F140705C9A42049DD17366885D3B19278C74B8B63359A",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "48EF2C077E0410E50746E8DCC2C85B1C0F5F9006785941835F2B63FBFCFC200C",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9741601943969727,
+        "alpha_ssim": 0.9405447244644165,
+        "coverage_delta": 0.00054168701171875
+      },
+      "normal": {
+        "ssim": 0.9931276440620422,
+        "alpha_ssim": 0.9817812442779541,
+        "coverage_delta": 0.00010204315185546875
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "48EF2C077E0410E50746E8DCC2C85B1C0F5F9006785941835F2B63FBFCFC200C",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "055.pb",
+      "id": "trees62",
+      "original_sha256": "8FC2A537726C47780B79155F19DDD0361217FF6296A3660ED54311AF603A4A86",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "24DF2DB041899BA2CBB2FBA78EF51015D2D3127C8D942676E199157360BB95AE",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9946247935295105,
+        "alpha_ssim": 0.9910246729850769,
+        "coverage_delta": 0.00033402442932128906
+      },
+      "normal": {
+        "ssim": 0.9982096552848816,
+        "alpha_ssim": 0.9970315098762512,
+        "coverage_delta": 0.00016498565673828125
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "24DF2DB041899BA2CBB2FBA78EF51015D2D3127C8D942676E199157360BB95AE",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "056.pb",
+      "id": "trees62",
+      "original_sha256": "E4275583CA3C88CB859E52672043C36BB32854BF2E96D98C5CCE56D468E496DE",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "21A226DCDE62C7C90E5299BABF716729186590362A713EDFD839208E1F003F10",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9972069263458252,
+        "alpha_ssim": 0.9917007684707642,
+        "coverage_delta": 2.47955322265625e-05
+      },
+      "normal": {
+        "ssim": 0.9986469149589539,
+        "alpha_ssim": 0.9959276914596558,
+        "coverage_delta": 6.67572021484375e-06
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "21A226DCDE62C7C90E5299BABF716729186590362A713EDFD839208E1F003F10",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "057.pb",
+      "id": "trees62",
+      "original_sha256": "7E18CF000018AB7F58CAF0E57DDD8432AF23AD97718AE26C27F49359FC997E18",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "3B241F038D472DF0786984EBD245A0E13B8D7C38E402E1D8823F3FBF14824FDE",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9963127970695496,
+        "alpha_ssim": 0.9960198402404785,
+        "coverage_delta": 1.8596649169921875e-05
+      },
+      "normal": {
+        "ssim": 0.9988052248954773,
+        "alpha_ssim": 0.9986474514007568,
+        "coverage_delta": 7.62939453125e-06
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "3B241F038D472DF0786984EBD245A0E13B8D7C38E402E1D8823F3FBF14824FDE",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "058.pb",
+      "id": "trees62",
+      "original_sha256": "C88A8F4D7F2FBF3F7EDD8C158B8EFD3C2091159879E9057B4558837F9C123686",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "C88A8F4D7F2FBF3F7EDD8C158B8EFD3C2091159879E9057B4558837F9C123686",
+      "bytes": 8388748,
+      "size": [
+        2048,
+        4096
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.8680291175842285,
+        "alpha_ssim": 0.9664263129234314,
+        "coverage_delta": 0.008356571197509766
+      },
+      "normal": {
+        "ssim": 0.9617181420326233,
+        "alpha_ssim": 0.9937076568603516,
+        "coverage_delta": 0.005443572998046875
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "C88A8F4D7F2FBF3F7EDD8C158B8EFD3C2091159879E9057B4558837F9C123686",
+      "base_bytes": 8388748,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "059.pb",
+      "id": "trees62",
+      "original_sha256": "26137DCD4EE6B2C025EB24535452CDAEA19E197EDF37FC64A6342293D1444724",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "5B0AC6253085BFE6C720EC277154D9DDF2195F5CC5955001C9EAD19B08986566",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9976785778999329,
+        "alpha_ssim": 0.9915508031845093,
+        "coverage_delta": 2.002716064453125e-05
+      },
+      "normal": {
+        "ssim": 0.9986283779144287,
+        "alpha_ssim": 0.9955679178237915,
+        "coverage_delta": 1.33514404296875e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "5B0AC6253085BFE6C720EC277154D9DDF2195F5CC5955001C9EAD19B08986566",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "060.pb",
+      "id": "trees62",
+      "original_sha256": "44B9A56AC9CB993C40C1AA9BC67FDEFAA7FBEBBD675FBABFAC115F89347DB5E0",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "F1974DABABC5D96EB7187D352B856053C2369D9DAB21FDA2B7BF7052757F1DB4",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9980146288871765,
+        "alpha_ssim": 0.9949483871459961,
+        "coverage_delta": 3.528594970703125e-05
+      },
+      "normal": {
+        "ssim": 0.9990034103393555,
+        "alpha_ssim": 0.9977186918258667,
+        "coverage_delta": 2.86102294921875e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "F1974DABABC5D96EB7187D352B856053C2369D9DAB21FDA2B7BF7052757F1DB4",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "061.pb",
+      "id": "cherry62",
+      "original_sha256": "3AE1D542B5B092F6A7C638A6755192F85972B052B4E7F7E425A5A164A55FA3BA",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "3AE1D542B5B092F6A7C638A6755192F85972B052B4E7F7E425A5A164A55FA3BA",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "3AE1D542B5B092F6A7C638A6755192F85972B052B4E7F7E425A5A164A55FA3BA",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "062.pb",
+      "id": "cherry62",
+      "original_sha256": "C5D0B964DD631AB517D23C02905239B0CB0AFFE3E0B5BDD50614DDFBAF9D676A",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "C5D0B964DD631AB517D23C02905239B0CB0AFFE3E0B5BDD50614DDFBAF9D676A",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "C5D0B964DD631AB517D23C02905239B0CB0AFFE3E0B5BDD50614DDFBAF9D676A",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "063.pb",
+      "id": "bark62",
+      "original_sha256": "06BE67C8A8778598E358B9E34110B2197AE31D6A2D3040C69ACB7BFC2BF879CF",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "06BE67C8A8778598E358B9E34110B2197AE31D6A2D3040C69ACB7BFC2BF879CF",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "06BE67C8A8778598E358B9E34110B2197AE31D6A2D3040C69ACB7BFC2BF879CF",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "064.pb",
+      "id": "bark62",
+      "original_sha256": "1A03BED59CF4F51FDF6CE769489384DE0668B2FEE74AD8E451760C4D1D322967",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "1A03BED59CF4F51FDF6CE769489384DE0668B2FEE74AD8E451760C4D1D322967",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "1A03BED59CF4F51FDF6CE769489384DE0668B2FEE74AD8E451760C4D1D322967",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "065.pb",
+      "id": "bark62",
+      "original_sha256": "E10C6B46DEDAFC81A418F283AC28B9C8FCFE81A9E7F44286A6C335FAE0F996BE",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "E10C6B46DEDAFC81A418F283AC28B9C8FCFE81A9E7F44286A6C335FAE0F996BE",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "E10C6B46DEDAFC81A418F283AC28B9C8FCFE81A9E7F44286A6C335FAE0F996BE",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "066.pb",
+      "id": "cherry62",
+      "original_sha256": "9090F631DB47CCB6B46F1B57F93170E2314E5F2F88B4F0041C02FA59F032C015",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "9090F631DB47CCB6B46F1B57F93170E2314E5F2F88B4F0041C02FA59F032C015",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "base_hash": "9090F631DB47CCB6B46F1B57F93170E2314E5F2F88B4F0041C02FA59F032C015",
+      "base_bytes": 16777356,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "067.pb",
+      "id": "trees62",
+      "original_sha256": "035486B330BD50A1A1A84006BBD0A0EA73FA286E6B5503CEB0195D2829A8EA6A",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "E65158F52C3D5F45986E444FD9E9B386437886EF29CCDBCBD15434A692542A02",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.997153103351593,
+        "alpha_ssim": 0.9935488700866699,
+        "coverage_delta": 1.8596649169921875e-05
+      },
+      "normal": {
+        "ssim": 0.998567521572113,
+        "alpha_ssim": 0.9967794418334961,
+        "coverage_delta": 1.239776611328125e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "E65158F52C3D5F45986E444FD9E9B386437886EF29CCDBCBD15434A692542A02",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "068.pb",
+      "id": "trees62",
+      "original_sha256": "43D3EBC6BB304C79BB84905867888E44638E27CE308AAA41165D87750B7D9DED",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "D8ACDD80C8191D09F6772F99787B50CDB8D2121653ED6812DBFD8F28FA33EC72",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9970757961273193,
+        "alpha_ssim": 0.994411826133728,
+        "coverage_delta": 2.1696090698242188e-05
+      },
+      "normal": {
+        "ssim": 0.9987528920173645,
+        "alpha_ssim": 0.9974828362464905,
+        "coverage_delta": 4.291534423828125e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "D8ACDD80C8191D09F6772F99787B50CDB8D2121653ED6812DBFD8F28FA33EC72",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "069.pb",
+      "id": "trees62",
+      "original_sha256": "4F157DE9231480AE3541E8D6CE5112124041587C38581EC9C68F6EE6518192CB",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "762A09423146EE192D2EC7C67C1EA74E834705C8590766B7A85E278D808DC448",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9951675534248352,
+        "alpha_ssim": 0.9915487766265869,
+        "coverage_delta": 0.00017309188842773438
+      },
+      "normal": {
+        "ssim": 0.998530924320221,
+        "alpha_ssim": 0.9971223473548889,
+        "coverage_delta": 0.00014209747314453125
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "762A09423146EE192D2EC7C67C1EA74E834705C8590766B7A85E278D808DC448",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "070.pb",
+      "id": "trees62",
+      "original_sha256": "13A7C1A26A783B85457F56B2AFED1EB5CE5D868496FC0BACDCF83FF09C04E150",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "2DC701F8FE9DF30A41C27B6598CC0DFE0989B6425AA03DE40DC09497D763027E",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9839908480644226,
+        "alpha_ssim": 0.9842085838317871,
+        "coverage_delta": 0.000274658203125
+      },
+      "normal": {
+        "ssim": 0.9945669770240784,
+        "alpha_ssim": 0.9945122003555298,
+        "coverage_delta": 7.82012939453125e-05
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "2DC701F8FE9DF30A41C27B6598CC0DFE0989B6425AA03DE40DC09497D763027E",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "071.pb",
+      "id": "trees62",
+      "original_sha256": "347C15803495167C04476211FFD16D2796A49D907730FC2F6A68700C0E4C61AD",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "3E070F99E155BF68074E1257B9EDC6BAC6F800C8C343DD48DCFCD6B60576CC5C",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9986966252326965,
+        "alpha_ssim": 0.9955639839172363,
+        "coverage_delta": 2.1457672119140625e-05
+      },
+      "normal": {
+        "ssim": 0.9991557002067566,
+        "alpha_ssim": 0.9976913332939148,
+        "coverage_delta": 5.340576171875e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "3E070F99E155BF68074E1257B9EDC6BAC6F800C8C343DD48DCFCD6B60576CC5C",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "072.pb",
+      "id": "trees62",
+      "original_sha256": "C7DF6A510FAAE8CD1787BD4A76C5F9D93A57B002776C7948FFE4BAAA33F22A41",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "D444F4D188AA9F385C3E4E3D152D5EC8E405FE240BC2C216FF853FF64224970D",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9845797419548035,
+        "alpha_ssim": 0.969388484954834,
+        "coverage_delta": 0.009525775909423828
+      },
+      "normal": {
+        "ssim": 0.9917638301849365,
+        "alpha_ssim": 0.9943088293075562,
+        "coverage_delta": 0.009706497192382812
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "D444F4D188AA9F385C3E4E3D152D5EC8E405FE240BC2C216FF853FF64224970D",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "073.pb",
+      "id": "trees62",
+      "original_sha256": "F6A53C0F44D46C316E9DC6FE64FDAAEBB20FC340405DF6C9EAEFC36D5630AC86",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "E07C16A62181E73BB26D9F4BBD0C5B8689405CA805C2879906B2C2C46A16ED0E",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.9886250495910645,
+        "alpha_ssim": 0.9891331195831299,
+        "coverage_delta": 4.482269287109375e-05
+      },
+      "normal": {
+        "ssim": 0.9918100833892822,
+        "alpha_ssim": 0.9957709312438965,
+        "coverage_delta": 6.103515625e-05
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "F6A53C0F44D46C316E9DC6FE64FDAAEBB20FC340405DF6C9EAEFC36D5630AC86",
+      "base_bytes": 8388748,
+      "side_profile": "alpha-coverage-corrected adaptive BC7",
+      "tree_trials": [
+        {
+          "filter": "LANCZOS",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.6164693832397461,
+          "close": {
+            "ssim": 0.9889034628868103,
+            "alpha_ssim": 0.990410566329956,
+            "coverage_delta": 0.000125885009765625
+          },
+          "normal": {
+            "ssim": 0.991472065448761,
+            "alpha_ssim": 0.9956074953079224,
+            "coverage_delta": 0.000225067138671875
+          },
+          "lzma_bytes": 1619940
+        },
+        {
+          "filter": "BICUBIC",
+          "coverage_bias": 0.5,
+          "coverage_target": 0.6164693832397461,
+          "close": {
+            "ssim": 0.9886250495910645,
+            "alpha_ssim": 0.9891331195831299,
+            "coverage_delta": 4.482269287109375e-05
+          },
+          "normal": {
+            "ssim": 0.9918100833892822,
+            "alpha_ssim": 0.9957709312438965,
+            "coverage_delta": 6.103515625e-05
+          },
+          "lzma_bytes": 1593492
+        }
+      ],
+      "lzma_before": 6504112,
+      "lzma_after": 1593492,
+      "lzma_saving": 4910620
+    },
+    {
+      "member": "074.pb",
+      "id": "trees62",
+      "original_sha256": "5F91B29242A4D504CAABB1986C679559C49259014165D291913A3439EA496B63",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "723EE6095D2AC48FD293781327275F96318B17AC680C720B3C6A93306D63CC68",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9865608215332031,
+        "alpha_ssim": 0.9849554896354675,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.992819607257843,
+        "alpha_ssim": 0.9950202107429504,
+        "coverage_delta": 0.0
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "723EE6095D2AC48FD293781327275F96318B17AC680C720B3C6A93306D63CC68",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "075.pb",
+      "id": "trees62",
+      "original_sha256": "A462BE8898DF5E5B304D04782B5491E1739B37F2146D3A8C956065760B2BE242",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "25D20D29060F8CA297865821B36A70C9C27FF76A821DFAAC9F3E2EB307D2829E",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9840075969696045,
+        "alpha_ssim": 0.9833348989486694,
+        "coverage_delta": 0.00021266937255859375
+      },
+      "normal": {
+        "ssim": 0.9915514588356018,
+        "alpha_ssim": 0.9944307804107666,
+        "coverage_delta": 0.0001354217529296875
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "25D20D29060F8CA297865821B36A70C9C27FF76A821DFAAC9F3E2EB307D2829E",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "076.pb",
+      "id": "trees62",
+      "original_sha256": "2DCB7BE04CDD5C23585B336F6990C262306E15905A6BD8686931D8D7AA0B28AA",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "874DD989C02718313B8576E599FE5859420ACFA4D70B351C108AA0A8ECB26703",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.981196403503418,
+        "alpha_ssim": 0.9693063497543335,
+        "coverage_delta": 0.009502887725830078
+      },
+      "normal": {
+        "ssim": 0.9926295280456543,
+        "alpha_ssim": 0.9917339086532593,
+        "coverage_delta": 0.009923934936523438
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "874DD989C02718313B8576E599FE5859420ACFA4D70B351C108AA0A8ECB26703",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "077.pb",
+      "id": "trees62",
+      "original_sha256": "25C9F9675E3C17037E1190B378F63B25F97327E6688D8B7A000B18FF49F90626",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "17A4E47F4F0A96DED128EAC45F1D977009CF8AC93520E49FAE55F6FB5A9F6F41",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.9922929406166077,
+        "alpha_ssim": 0.9887124300003052,
+        "coverage_delta": 0.0003533363342285156
+      },
+      "normal": {
+        "ssim": 0.9946036338806152,
+        "alpha_ssim": 0.9946212768554688,
+        "coverage_delta": 0.0004444122314453125
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "25C9F9675E3C17037E1190B378F63B25F97327E6688D8B7A000B18FF49F90626",
+      "base_bytes": 8388748,
+      "side_profile": "alpha-coverage-corrected adaptive BC7",
+      "tree_trials": [
+        {
+          "filter": "LANCZOS",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.6177268028259277,
+          "close": {
+            "ssim": 0.9931675791740417,
+            "alpha_ssim": 0.9892762899398804,
+            "coverage_delta": 0.0005059242248535156
+          },
+          "normal": {
+            "ssim": 0.9945052266120911,
+            "alpha_ssim": 0.9944750070571899,
+            "coverage_delta": 0.0004863739013671875
+          },
+          "lzma_bytes": 1763732
+        },
+        {
+          "filter": "BICUBIC",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.6177268028259277,
+          "close": {
+            "ssim": 0.9922929406166077,
+            "alpha_ssim": 0.9887124300003052,
+            "coverage_delta": 0.0003533363342285156
+          },
+          "normal": {
+            "ssim": 0.9946036338806152,
+            "alpha_ssim": 0.9946212768554688,
+            "coverage_delta": 0.0004444122314453125
+          },
+          "lzma_bytes": 1745448
+        }
+      ],
+      "lzma_before": 6496188,
+      "lzma_after": 1745448,
+      "lzma_saving": 4750740
+    },
+    {
+      "member": "078.pb",
+      "id": "trees62",
+      "original_sha256": "42F4A2A78071A66B98842B3EC673BDA7859BC7F170DBB22AE51C4E558B2736B5",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "02CF9AA78AB08E3D101A284E67352009F89820DC86F3D155C4D13084CC94CC6F",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.994122326374054,
+        "alpha_ssim": 0.9925298094749451,
+        "coverage_delta": 0.00028967857360839844
+      },
+      "normal": {
+        "ssim": 0.9978725910186768,
+        "alpha_ssim": 0.9972659349441528,
+        "coverage_delta": 0.00021076202392578125
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "02CF9AA78AB08E3D101A284E67352009F89820DC86F3D155C4D13084CC94CC6F",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "079.pb",
+      "id": "trees62",
+      "original_sha256": "16DEFF3163EFC7A1C798CA5951055C47561853E08CFD4C41730D01E46002649F",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "533844474EB4996152FC05384632E94A2882F9B250F4C989262B5157D2B04E9C",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.9635746479034424,
+        "alpha_ssim": 0.9844486117362976,
+        "coverage_delta": 0.002807140350341797
+      },
+      "normal": {
+        "ssim": 0.9844854474067688,
+        "alpha_ssim": 0.996288537979126,
+        "coverage_delta": 2.765655517578125e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "16DEFF3163EFC7A1C798CA5951055C47561853E08CFD4C41730D01E46002649F",
+      "base_bytes": 16777356,
+      "side_profile": "quality-gated adaptive BC7",
+      "tree_trials": [
+        {
+          "filter": "LANCZOS",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.8989293575286865,
+          "close": {
+            "ssim": 0.9630084037780762,
+            "alpha_ssim": 0.9851686954498291,
+            "coverage_delta": 0.0016956329345703125
+          },
+          "normal": {
+            "ssim": 0.983233630657196,
+            "alpha_ssim": 0.9958698749542236,
+            "coverage_delta": 0.0013027191162109375
+          }
+        },
+        {
+          "filter": "BICUBIC",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.8989293575286865,
+          "close": {
+            "ssim": 0.9635746479034424,
+            "alpha_ssim": 0.9844486117362976,
+            "coverage_delta": 0.002807140350341797
+          },
+          "normal": {
+            "ssim": 0.9844854474067688,
+            "alpha_ssim": 0.996288537979126,
+            "coverage_delta": 2.765655517578125e-05
+          }
+        }
+      ],
+      "lzma_before": 14766108,
+      "lzma_after": 3298900,
+      "lzma_saving": 11467208
+    },
+    {
+      "member": "080.pb",
+      "id": "trees62",
+      "original_sha256": "4DAFE7AFA9ABF06BCE46D242951D852B3D0916273B729018196D379D6B8D5F24",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "3D09E1421C9B7643978571784AB9D0F55C5DB3CEEA66FBB665CA39742450B0C9",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.969455897808075,
+        "alpha_ssim": 0.9352541565895081,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9907203316688538,
+        "alpha_ssim": 0.9770538210868835,
+        "coverage_delta": 0.0
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "3D09E1421C9B7643978571784AB9D0F55C5DB3CEEA66FBB665CA39742450B0C9",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "081.pb",
+      "id": "trees62",
+      "original_sha256": "08368949057E25F62CD11DB0A3AC9E052B72DAE5F8ACE41D5F7F8AEB833D1B05",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "517B8C4C3A037675D35A38881240535D73840331895B2841210C14E7DD0D2A74",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9759876132011414,
+        "alpha_ssim": 0.8953986167907715,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9942452311515808,
+        "alpha_ssim": 0.9516148567199707,
+        "coverage_delta": 0.0
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "517B8C4C3A037675D35A38881240535D73840331895B2841210C14E7DD0D2A74",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "082.pb",
+      "id": "trees62",
+      "original_sha256": "5CED6350240F02EBCECD4FB0A89BB11C36C7EA7EBB27F9C0863E967601406F12",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "051AE6A2A2D48FC0C292697F7CC362AE646F054DC165DB13CE8FB0A88D950DC6",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9970740675926208,
+        "alpha_ssim": 0.9911759495735168,
+        "coverage_delta": 4.935264587402344e-05
+      },
+      "normal": {
+        "ssim": 0.998430073261261,
+        "alpha_ssim": 0.9960429668426514,
+        "coverage_delta": 8.96453857421875e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "051AE6A2A2D48FC0C292697F7CC362AE646F054DC165DB13CE8FB0A88D950DC6",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "083.pb",
+      "id": "trees62",
+      "original_sha256": "E732AA03027851EF849C498C17D4054205CA43C7747C88974B6C0CDFA1F2D031",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "B8243D8B53715E5CAB57ADF772EB88E344DC732710E030160AB3066A646B49EE",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9657818675041199,
+        "alpha_ssim": 0.9818509817123413,
+        "coverage_delta": 4.76837158203125e-07
+      },
+      "normal": {
+        "ssim": 0.9868175983428955,
+        "alpha_ssim": 0.995479941368103,
+        "coverage_delta": 0.0
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "B8243D8B53715E5CAB57ADF772EB88E344DC732710E030160AB3066A646B49EE",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "084.pb",
+      "id": "trees62",
+      "original_sha256": "A16CA90C9A82BC2A92CD0D2D7ED79A309B810FD5B4B54DB5CCD250B338291327",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "5BE224C07CCB53024093416F5E304CF56666A3C39E21538B1B6D2EA5625AD5E3",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9804389476776123,
+        "alpha_ssim": 0.9660965204238892,
+        "coverage_delta": 9.5367431640625e-07
+      },
+      "normal": {
+        "ssim": 0.9940974116325378,
+        "alpha_ssim": 0.9904152750968933,
+        "coverage_delta": 0.0
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "5BE224C07CCB53024093416F5E304CF56666A3C39E21538B1B6D2EA5625AD5E3",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "085.pb",
+      "id": "trees62",
+      "original_sha256": "6ED344737AC62F2952B1EB7322F16903FE5507AFC77AED304815A787B83C07F9",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "B9A6CF6C4874119A92C2E39AE988197D48DED472B4403A7E820CC14D18C97F03",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9967844486236572,
+        "alpha_ssim": 0.9934876561164856,
+        "coverage_delta": 4.267692565917969e-05
+      },
+      "normal": {
+        "ssim": 0.9988113045692444,
+        "alpha_ssim": 0.9975903630256653,
+        "coverage_delta": 0.00014019012451171875
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "B9A6CF6C4874119A92C2E39AE988197D48DED472B4403A7E820CC14D18C97F03",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "086.pb",
+      "id": "trees62",
+      "original_sha256": "33A2148351F07084CBC0AB1DB49D236AAE01E5579AC14B34D15E77382087353E",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "56F8F95817A74472EBCC1A7291D59C860B22D24167F76FD0118E7E5B1596B055",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9920449256896973,
+        "alpha_ssim": 0.9917166829109192,
+        "coverage_delta": 6.103515625e-05
+      },
+      "normal": {
+        "ssim": 0.9964949488639832,
+        "alpha_ssim": 0.9971004724502563,
+        "coverage_delta": 0.0001678466796875
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "56F8F95817A74472EBCC1A7291D59C860B22D24167F76FD0118E7E5B1596B055",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "087.pb",
+      "id": "trees62",
+      "original_sha256": "06C9BC0BA8EC5B8C19E0E1780B8F4B64B2763D3638F481EF11DECEB2243545F4",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "C6C32E347F44EF3D55908601FEE635FA9E69463494174574A43E89B45D99309A",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.9854052662849426,
+        "alpha_ssim": 0.9810645580291748,
+        "coverage_delta": 0.0015439987182617188
+      },
+      "normal": {
+        "ssim": 0.9913775324821472,
+        "alpha_ssim": 0.9934052228927612,
+        "coverage_delta": 4.57763671875e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "06C9BC0BA8EC5B8C19E0E1780B8F4B64B2763D3638F481EF11DECEB2243545F4",
+      "base_bytes": 16777356,
+      "side_profile": "alpha-coverage-corrected adaptive BC7",
+      "tree_trials": [
+        {
+          "filter": "LANCZOS",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.5434985160827637,
+          "close": {
+            "ssim": 0.9863930344581604,
+            "alpha_ssim": 0.9820882678031921,
+            "coverage_delta": 0.0008172988891601562
+          },
+          "normal": {
+            "ssim": 0.99068284034729,
+            "alpha_ssim": 0.9929428696632385,
+            "coverage_delta": 0.0007791519165039062
+          },
+          "lzma_bytes": 3333012
+        },
+        {
+          "filter": "BICUBIC",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.5434985160827637,
+          "close": {
+            "ssim": 0.9854052662849426,
+            "alpha_ssim": 0.9810645580291748,
+            "coverage_delta": 0.0015439987182617188
+          },
+          "normal": {
+            "ssim": 0.9913775324821472,
+            "alpha_ssim": 0.9934052228927612,
+            "coverage_delta": 4.57763671875e-05
+          },
+          "lzma_bytes": 3286920
+        }
+      ],
+      "lzma_before": 13673480,
+      "lzma_after": 3286920,
+      "lzma_saving": 10386560
+    },
+    {
+      "member": "088.pb",
+      "id": "trees62",
+      "original_sha256": "151DA2F337FB878FDE74773F67FD86703964E788B7F3C14D26C213E4F09AC725",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "F16942926BBC99D3567F5BE0C2773ED97CC9D1A38FA15C35DB693E2AE2595C48",
+      "bytes": 16777356,
+      "size": [
+        4096,
+        4096
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.9277421832084656,
+        "alpha_ssim": 0.9549760818481445,
+        "coverage_delta": 0.014800548553466797
+      },
+      "normal": {
+        "ssim": 0.9691495895385742,
+        "alpha_ssim": 0.9877526164054871,
+        "coverage_delta": 0.007602691650390625
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "151DA2F337FB878FDE74773F67FD86703964E788B7F3C14D26C213E4F09AC725",
+      "base_bytes": 16777356,
+      "side_profile": "bounded BC7 recompression",
+      "rdo": {
+        "changed": 715036,
+        "rgb_sse": 299260701,
+        "pixels": 16777216,
+        "max_rgb": 8,
+        "mode_counts": {
+          "4": 461083,
+          "5": 53008,
+          "6": 413795
+        },
+        "rgb_rmse": 2.4383961790720408
+      },
+      "lzma_before": 15554536,
+      "lzma_after": 14189004,
+      "lzma_saving": 1365532
+    },
+    {
+      "member": "089.pb",
+      "id": "trees62",
+      "original_sha256": "41F09738E6DC035F37450C0F414FCE9F85A5A11C9F3DD5C40D1EB0B90CE409BB",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "FDB9B8DDE684C3D0FD3CBD0F49E86FC0E6A30619ECC9732234E55BA6AE621F82",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.9570179581642151,
+        "alpha_ssim": 0.9769923090934753,
+        "coverage_delta": 0.0012636184692382812
+      },
+      "normal": {
+        "ssim": 0.98371821641922,
+        "alpha_ssim": 0.9933522939682007,
+        "coverage_delta": 0.0038547515869140625
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "41F09738E6DC035F37450C0F414FCE9F85A5A11C9F3DD5C40D1EB0B90CE409BB",
+      "base_bytes": 16777356,
+      "side_profile": "quality-gated adaptive BC7",
+      "tree_trials": [
+        {
+          "filter": "LANCZOS",
+          "coverage_bias": -0.5,
+          "coverage_target": 0.8547210693359375,
+          "close": {
+            "ssim": 0.9567909240722656,
+            "alpha_ssim": 0.9760946035385132,
+            "coverage_delta": 0.0032477378845214844
+          },
+          "normal": {
+            "ssim": 0.9819793701171875,
+            "alpha_ssim": 0.9924025535583496,
+            "coverage_delta": 0.0020961761474609375
+          }
+        },
+        {
+          "filter": "BICUBIC",
+          "coverage_bias": -1.5,
+          "coverage_target": 0.8547210693359375,
+          "close": {
+            "ssim": 0.9570179581642151,
+            "alpha_ssim": 0.9769923090934753,
+            "coverage_delta": 0.0012636184692382812
+          },
+          "normal": {
+            "ssim": 0.98371821641922,
+            "alpha_ssim": 0.9933522939682007,
+            "coverage_delta": 0.0038547515869140625
+          }
+        }
+      ],
+      "lzma_before": 15346748,
+      "lzma_after": 3739456,
+      "lzma_saving": 11607292
+    },
+    {
+      "member": "090.pb",
+      "id": "trees62",
+      "original_sha256": "380C0777AECBD55DA8C53325E140B3A996EFB2D355A8100E434BBF50C8305144",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "7CB2258FF40CF0F0B7B06B0CF21E535FDD30AE93E1CB0B9FE85FD596D216949D",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9931697845458984,
+        "alpha_ssim": 0.990646481513977,
+        "coverage_delta": 7.605552673339844e-05
+      },
+      "normal": {
+        "ssim": 0.9978964924812317,
+        "alpha_ssim": 0.9967788457870483,
+        "coverage_delta": 7.534027099609375e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "7CB2258FF40CF0F0B7B06B0CF21E535FDD30AE93E1CB0B9FE85FD596D216949D",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "091.pb",
+      "id": "trees62",
+      "original_sha256": "A7C7A7AF0CE8C7047541BA3976AD155EF9A3D5D4402CC634CCB31305303F04EB",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "E911564C34C67E37E25B7B23342F7D0113269B02F081A86986B69D88679E95C8",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9699507355690002,
+        "alpha_ssim": 0.9849560856819153,
+        "coverage_delta": 0.005942344665527344
+      },
+      "normal": {
+        "ssim": 0.9879751205444336,
+        "alpha_ssim": 0.9964568614959717,
+        "coverage_delta": 0.0033893585205078125
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "E911564C34C67E37E25B7B23342F7D0113269B02F081A86986B69D88679E95C8",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "092.pb",
+      "id": "trees62",
+      "original_sha256": "31F232ABC261ED51FA9FA46275D4FBF99F5B474A67CDD21C1BA29BC8F248D00C",
+      "original_bytes": 8388748,
+      "original_size": [
+        2048,
+        4096
+      ],
+      "sha256": "1BE24D7452AFFA81170C80882B8BFBBAC94931F55825D6F7EE88197346D2906D",
+      "bytes": 2097292,
+      "size": [
+        1024,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9700338840484619,
+        "alpha_ssim": 0.9804381132125854,
+        "coverage_delta": 0.006505012512207031
+      },
+      "normal": {
+        "ssim": 0.9903567433357239,
+        "alpha_ssim": 0.9952065944671631,
+        "coverage_delta": 0.0043277740478515625
+      },
+      "candidate_bytes": 2097292,
+      "base_hash": "1BE24D7452AFFA81170C80882B8BFBBAC94931F55825D6F7EE88197346D2906D",
+      "base_bytes": 2097292,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "093.pb",
+      "id": "trees62",
+      "original_sha256": "6F6116AD1B92D7D3453E3D45E51C1DAF53E03BC440BF6F1825564E28B64F82B4",
+      "original_bytes": 16777356,
+      "original_size": [
+        4096,
+        4096
+      ],
+      "sha256": "9C016EA256AB02017E8BBD802379649E5D6DDCE3373826BFBA456B6A49C952E3",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "adaptive BC7",
+      "close": {
+        "ssim": 0.9758017659187317,
+        "alpha_ssim": 0.9751647114753723,
+        "coverage_delta": 9.369850158691406e-05
+      },
+      "normal": {
+        "ssim": 0.99042147397995,
+        "alpha_ssim": 0.9937337040901184,
+        "coverage_delta": 6.580352783203125e-05
+      },
+      "candidate_bytes": 4194444,
+      "base_hash": "9C016EA256AB02017E8BBD802379649E5D6DDCE3373826BFBA456B6A49C952E3",
+      "base_bytes": 4194444,
+      "side_profile": "unchanged"
+    },
+    {
+      "member": "094.pb",
+      "id": "grass62",
+      "original_sha256": "7FF4C2FE496E3FFA1F74793710DD39F987763D889F8C2CB1A8961399F00E9461",
+      "original_bytes": 4194444,
+      "original_size": [
+        2048,
+        2048
+      ],
+      "sha256": "69FEF1D09C80314075CAC3329CAAA5F69BEC8DB205BA00F1D0FBA2BA88A58047",
+      "bytes": 4194444,
+      "size": [
+        2048,
+        2048
+      ],
+      "profile": "original",
+      "close": {
+        "ssim": 0.8872847557067871,
+        "alpha_ssim": 0.9988675117492676,
+        "coverage_delta": 0.0
+      },
+      "normal": {
+        "ssim": 0.9757909178733826,
+        "alpha_ssim": 0.9980382919311523,
+        "coverage_delta": 0.0
+      },
+      "candidate_bytes": 1048716,
+      "base_hash": "7FF4C2FE496E3FFA1F74793710DD39F987763D889F8C2CB1A8961399F00E9461",
+      "base_bytes": 4194444,
+      "side_profile": "bounded BC7 recompression",
+      "rdo": {
+        "changed": 122196,
+        "rgb_sse": 55067654,
+        "pixels": 4194304,
+        "max_rgb": 8,
+        "mode_counts": {
+          "4": 13,
+          "5": 4,
+          "6": 122179
+        },
+        "rgb_rmse": 2.0919808652037966
+      },
+      "lzma_before": 3378080,
+      "lzma_after": 2799708,
+      "lzma_saving": 578372
+    }
+  ],
+  "new_changes": 18,
+  "estimated_texture_saving_bytes": 86362968
+}

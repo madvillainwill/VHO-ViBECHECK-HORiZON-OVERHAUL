@@ -11,7 +11,7 @@ A custom HUD, terrain minimap, cleaner menus and car details for Forza Horizon 6
 | [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.8-beta/VHO-5.4.8-Light.7z) | 117 MB | All features, updated Gen2 terrain minimap and every custom car mod. |
 | [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.8-beta/VHO-5.4.8-Full.7z) | 692 MB | Everything in Light, plus the Gen4 HD map and upgraded cherry blossoms, foliage, grass and surfaces. |
 
-Both installers are digitally signed by vibecheck, LLC. Windows 10/11 · Xbox app / PC Game Pass.
+Both installers are digitally signed by vibecheck, LLC. Windows 10/11 · Xbox app / PC Game Pass. [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318) — manual file review pending.
 
 <a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/set/hud.jpg" width="100%" alt="Driving HUD with terrain minimap, drift radar, car card and gauges"></a>
 <sub>Earlier in-game screenshot (5.2). [Explore the HUD](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/).</sub>
@@ -38,4 +38,4 @@ Modding carries account risk. Use at your own risk.
 
 - [Visual FX & Dev Notes (PDF)](notes/visual-fx-and-dev-notes.pdf) — particle illustrations and hidden developer features.
 - [HUD and minimap](hud-maker.md) · [Menus and Drive Lab](menus-and-boot.md) · [Cars and media](custom.md)
-- [Research archive](notes/README.md) · [Latest changes](CHANGELOG.md)
+- [Research archive](notes/README.md) · [Latest changes](CHANGELOG.md) · [Source and build review](../source/README.md)

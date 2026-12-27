@@ -1,0 +1,20 @@
+{
+  "map_records": 340,
+  "hot_native_tiles_exact": 96,
+  "remote_tiles_changed": 145,
+  "remote_max_rgb_difference": 12,
+  "all_16px_border_bands_exact": true,
+  "seam_checks_inherited": 448,
+  "texture_records": 95,
+  "protected_cherry_texture_members": [
+    "036.pb",
+    "061.pb",
+    "062.pb",
+    "063.pb",
+    "064.pb",
+    "065.pb",
+    "066.pb"
+  ],
+  "texture_changes": 18,
+  "status": "PASS"
+}

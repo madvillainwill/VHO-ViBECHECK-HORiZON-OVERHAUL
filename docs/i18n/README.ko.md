@@ -1,11 +1,11 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>작고 가볍습니다. 인젝션 없음. 게임 자체 에셋을 기반으로 만들었습니다.</b><br>56 MB 다운로드 하나로 PC용 Forza Horizon 6에 새 HUD, 손으로 그린 지도, 더 깔끔한 일시정지 메뉴를 추가합니다. DLL이 없고, 플레이 중에 실행되는 것도 없습니다.</p>
+<p align="center"><b>PC용 Forza Horizon 6에 새 HUD, 손으로 그린 지도, 깔끔한 일시 정지 메뉴를 추가합니다.</b><br>차량 외관과 로딩 화면도 고를 수 있습니다. 인젝션이나 DLL을 사용하지 않으며 플레이 중에는 VHO를 꺼도 됩니다.</p>
 
 <p align="center"><sub>앱은 7개 언어(한국어는 아직 없음), 이 페이지는 9개 언어:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.2 Beta 다운로드"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/VHO-5.4.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.4%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.4 Beta 다운로드"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>vibecheck, LLC의 디지털 서명이 있습니다. 확인 방법: EXE 우클릭 → 속성 → 디지털 서명.</sub>
 </p>
@@ -14,9 +14,10 @@
 
 <a id="quick-start"></a>
 
-1. 게임을 닫고 ZIP을 풉니다.
-2. VHO를 엽니다. 추천 설정이 이미 선택되어 있습니다.
-3. **APPLY**를 누른 뒤 게임을 시작합니다.
+1. FH6를 종료하세요. 구버전 HD 지도를 따로 설치했다면 함께 제공된 복원 도구로 먼저 제거하세요.
+2. **VHO-5.4.zip**을 한 번만 압축 해제하세요. `VHO.exe`와 `Custom/World.zip`은 함께 보관하고 내부 ZIP은 그대로 두세요.
+   **HD 지도는 선택 사항입니다.** [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip)을 `VHO.exe`가 있는 폴더에 한 번만 압축 해제하세요. `Custom/HD Map.zip`은 압축된 상태로 두세요.
+3. `VHO.exe`를 열고 설정을 확인한 뒤 **APPLY**를 누르고 게임을 시작하세요.
 
 **업데이트하려면:** 새 ZIP을 받아 같은 3단계를 하세요. 이전 VHO 폴더는 지우지 마세요. 백업이 들어 있습니다.
 
@@ -29,22 +30,23 @@
 ---
 
 <details>
-<summary><b>VHO 5.2 Beta의 새로운 점</b></summary>
+<summary><b>VHO 5.4 Beta의 새로운 점</b></summary>
 
-- **5.2의 새로운 점.** 5.1에서 게임을 불러오는 중 튕기던 문제를 고쳤으니 업데이트하세요. 레이스 타이머의 상자가 없어졌고, 스킬 체인이 끝날 때 ViBunny가 나타날 수 있으며, 로딩 화면에서는 왼쪽 아래에 있습니다.
-- **5.1의 새로운 점.** 차량 이름이 움직이지 않습니다. 긴 이름은 두 줄, 짧은 이름은 보닛 위에 표시됩니다. 점수는 상자 없이 바퀴 사이에서 같은 너비를 유지하며, 흰색에 검은 테두리입니다. 드리프트 존 점수도 같은 모양이고 별은 흰색입니다. GPS 줄, 콘보이 목록, 메시지는 20% 작아졌고 지도 크기는 그대로입니다.
+- **HUD**에서 지형이 표시되는 레이아웃을 고르고 **HD map**을 선택하면 별도로 받은 사계절 지도 팩을 자동으로 인식합니다. 차량 카드에만 적용되는 야간 조명 테스트는 기본적으로 꺼져 있습니다.
+- **CUSTOM → Enhanced cars**에서 체크박스 하나로 차량 26종의 스모크 테일램프, 6종의 어두운 실내, 1995년형 Corvette ZR-1의 흰색 LCD를 한꺼번에 설정합니다.
+  같은 체크박스로 타이어 광택(Wet Look), 휠 모션 블러 제거, 백파이어(50–200)도 함께 적용합니다.
+  5.2에서 일부만 선택했다면 체크 상태를 바꾸기 전까지 기존 선택이 유지됩니다.
+  썸네일을 선택하면 확대됩니다. **Custom dashboards**에서 포함된 계기판 목록을 볼 수 있습니다.
+- **MEDIA**에서 두 가지 크기의 시작 이미지, Bulma 로딩 아이콘, 로딩 사진 최대 3장과 직접 준비한 메뉴 및 로딩 동영상을 설정하세요.
+- **GAME → Overhauled signage**에서 파일 145개를 한 번에 설치하거나 제거할 수 있습니다. HD 지도는 별도로 설정합니다. 배경 텍스처는 실험 단계라 FH6에서 원래 이미지가 표시될 수도 있습니다.
+- **TOOLS**에서 설정과 작업 기록을 확인하고 모드를 제거할 수 있습니다.
+- **주의.** **Weather fix**를 켠 상태에서 사진 모드의 날씨를 기본값으로 되돌리면 FH6가 종료될 수 있습니다.
+
 ![일시정지 메뉴는 왼쪽 목록입니다.](../images/set/pause-menu.jpg)
 
 <sub>VHO 5.2</sub>
 
-- **접히는 일시정지 메뉴.** Enter 또는 오른쪽 키로 목록을 열고, 왼쪽 키 또는 Esc로 접습니다. 선택한 줄은 보라색입니다.
-- **일시정지 메뉴는 왼쪽 목록입니다.** **GAME → Pause list**에서 켭니다. 차고도 다시 왼쪽 목록입니다.
-- **로딩 화면.** ViBunny의 테두리 상자가 사라졌고 빠른 이동 중에도 나타납니다.
-- **내 마음대로.** 시작 화면, 로딩 아이콘, 사진, 영상을 내 것으로 바꿀 수 있습니다.
-- **슬라이더 두 개.** HUD는 완전히 사라질 때까지, 메뉴는 30%까지 흐리게 할 수 있습니다.
-- **전체 설정 저장.** 마지막 설정으로 돌아가거나 이름을 붙여 10개까지 보관하세요.
-
-[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta)
+[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta)
 
 </details>
 

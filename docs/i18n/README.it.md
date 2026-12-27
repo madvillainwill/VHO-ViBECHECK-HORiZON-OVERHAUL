@@ -1,11 +1,11 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>Piccolo e leggero. Nessuna injection. Basato sulle risorse del gioco.</b><br>Un download da 56 MB con un nuovo HUD, mappe disegnate a mano e un menu di pausa più pulito per Forza Horizon 6 su PC. Nessuna DLL, e niente resta attivo mentre giochi.</p>
+<p align="center"><b>Un nuovo HUD, mappe disegnate a mano e un menu di pausa più pulito per Forza Horizon 6 su PC.</b><br>Scegli i dettagli delle auto e le schermate di caricamento. Nessuna iniezione, nessuna DLL. VHO rimane chiuso mentre giochi.</p>
 
 <p align="center"><sub>L'app è in 7 lingue (non ancora in italiano). Questa pagina è in 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica VHO 5.2 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/VHO-5.4.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.4%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica VHO 5.4 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Firmato digitalmente da vibecheck, LLC. Per verificare: clic destro sull’EXE → Proprietà → Firme digitali.</sub>
 </p>
@@ -14,9 +14,10 @@
 
 <a id="quick-start"></a>
 
-1. Chiudi il gioco ed estrai lo ZIP.
-2. Apri VHO. La configurazione consigliata è già scelta.
-3. Premi **APPLY**, poi avvia il gioco.
+1. Chiudi FH6. Se hai installato la vecchia mappa HD separatamente, rimuovila prima con il suo strumento di ripristino.
+2. Estrai **VHO-5.4.zip** una sola volta. Tieni insieme `VHO.exe` e `Custom/World.zip` e lascia compresso lo ZIP interno.
+   **Mappa HD facoltativa.** Estrai [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) una sola volta nella cartella di `VHO.exe`. Lascia compresso `Custom/HD Map.zip`.
+3. Apri `VHO.exe`, controlla le scelte e premi **APPLY**. Poi avvia il gioco.
 
 **Aggiornare?** Scarica il nuovo ZIP e ripeti gli stessi 3 passaggi. Non eliminare la vecchia cartella di VHO. Lì ci sono i tuoi backup.
 
@@ -29,22 +30,23 @@
 ---
 
 <details>
-<summary><b>Novità di VHO 5.2 Beta</b></summary>
+<summary><b>Novità di VHO 5.4 Beta</b></summary>
 
-- **Novità della 5.2.** Corregge il crash della 5.1 durante il caricamento del gioco, quindi aggiorna. Il timer di gara non ha più riquadri, ViBunny può apparire alla fine di una serie di abilità e nelle schermate di caricamento è in basso a sinistra.
-- **Novità della 5.1.** I nomi delle auto stanno fermi: quelli lunghi occupano due righe, quelli corti stanno sul cofano. I punteggi non hanno più il riquadro e mantengono la stessa larghezza tra le ruote, bianchi con bordo nero. Il punteggio delle zone drift è nello stesso stile, con stelle bianche. Le righe GPS, la lista del convoglio e i messaggi sono più piccoli del 20%; la mappa resta uguale.
+- In **HUD**, scegli un profilo con terreno e seleziona **HD map**. VHO rileva il pacchetto facoltativo per le quattro stagioni. Il test delle luci sulla scheda dell’auto è disattivato di default.
+- **CUSTOM → Enhanced cars** riunisce in una sola casella i fanali posteriori fumé per 26 auto, gli interni scuri per sei e il display LCD bianco della Corvette ZR-1 del 1995.
+  La stessa casella aggiunge la finitura lucida degli pneumatici (Wet Look), elimina la sfocatura delle ruote e attiva le fiammate allo scarico (50–200).
+  Se nella 5.2 avevi scelto solo alcune modifiche, restano attive finché non cambi la spunta.
+  Seleziona una miniatura per ingrandirla. **Custom dashboards** elenca i display inclusi.
+- **MEDIA** raccoglie le due immagini di avvio, l’icona di Bulma, fino a tre immagini di caricamento e i tuoi video per il menu e il caricamento.
+- **GAME → Overhauled signage** installa o rimuove tutti i 145 file insieme. La mappa HD resta separata. Le texture dell’ambiente sono sperimentali e FH6 potrebbe mostrare ancora quelle originali.
+- **TOOLS** raccoglie le impostazioni, il registro delle attività e i comandi per rimuovere le mod.
+- **Attenzione.** Con **Weather fix** attivo, ripristinare il meteo predefinito in modalità Foto può far chiudere FH6.
+
 ![Il menu di pausa è un elenco a sinistra.](../images/set/pause-menu.jpg)
 
 <sub>VHO 5.2</sub>
 
-- **Menu di pausa a comparsa.** Invio o Destra apre un elenco, Sinistra o Esc lo chiude. La riga scelta è viola.
-- **Il menu di pausa è un elenco a sinistra.** Si attiva in **GAME → Pause list**. Il garage è di nuovo un elenco a sinistra.
-- **Schermate di caricamento.** ViBunny non ha più il riquadro e appare anche nei viaggi rapidi.
-- **Fallo tuo.** La tua schermata di avvio, icona di caricamento, immagini e video.
-- **Due cursori.** L'HUD può sparire del tutto, i menu scendono fino al 30%.
-- **Salva tutta la configurazione.** Torna all'ultima, o tienine fino a 10 con un nome.
-
-[Tutte le modifiche (in inglese) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta)
+[Tutte le modifiche (in inglese) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta)
 
 </details>
 

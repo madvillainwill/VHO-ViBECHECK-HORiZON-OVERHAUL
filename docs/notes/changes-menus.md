@@ -408,7 +408,7 @@ The video itself (`media/UI/videos/pgc3556_start_screen_01.bk2`, override `media
 `media/UI.zip → Scenes/Anthem/Loading.xaml`
 Override: `mediapc/UI/Scenes/Anthem/Loading.xaml`
 
-_Older builds only. VHO now shows three still guide pictures here, with ViBunny Kisses as an option. The tips box is gone and the videos aren’t part of the download._
+_Older builds only. VHO now supports up to three loading pictures and an optional Bulma icon under MEDIA. The tips box is gone and the videos aren’t part of the download._
 
 The loading screen. By default the game shows panning stills here; the older builds swapped them for a looping video and added a tips box.
 

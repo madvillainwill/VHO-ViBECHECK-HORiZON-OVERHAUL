@@ -1,11 +1,11 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>小巧轻量。无注入。基于游戏自带素材制作。</b><br>一个 56 MB 的下载，为 PC 版《极限竞速：地平线 6》带来新 HUD、手绘地图和更清爽的暂停菜单。没有 DLL，游戏时也没有任何程序在后台运行。</p>
+<p align="center"><b>为 PC 版《极限竞速：地平线 6》带来全新 HUD、手绘地图和更清爽的暂停菜单。</b><br>还可以自定义车辆外观和加载画面。无需注入或 DLL，游玩时可以关闭 VHO。</p>
 
 <p align="center"><sub>应用支持 7 种语言，本页面有 9 种语言：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 VHO 5.2 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/VHO-5.4.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.4%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载 VHO 5.4 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>由 vibecheck, LLC 数字签名。查看方法：右键点击 EXE → 属性 → 数字签名。</sub>
 </p>
@@ -14,9 +14,10 @@
 
 <a id="quick-start"></a>
 
-1. 关闭游戏，解压 ZIP。
-2. 打开 VHO。推荐配置已经选好。
-3. 点击 **应用**，然后启动游戏。
+1. 关闭 FH6。如果之前单独安装过旧版高清地图，请先用随附的还原工具将其移除。
+2. 将 **VHO-5.4.zip** 解压一次，保持 `VHO.exe` 和 `Custom/World.zip` 的目录结构，保留内层 ZIP 的压缩状态。
+   **高清地图可选。** 将 [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) 解压一次到 `VHO.exe` 所在文件夹。无需解压内层的 `Custom/HD Map.zip`。
+3. 打开 `VHO.exe`，确认选项，点击 **应用**，然后启动游戏。
 
 **要更新？** 下载新的 ZIP，重复同样的 3 个步骤。不要删除旧的 VHO 文件夹，里面有你的备份。
 
@@ -29,22 +30,23 @@
 ---
 
 <details>
-<summary><b>VHO 5.2 Beta 的新内容</b></summary>
+<summary><b>VHO 5.4 Beta 的新内容</b></summary>
 
-- **5.2 新内容。** 修复了 5.1 在游戏加载时崩溃的问题，请更新。比赛计时器去掉了方框，技巧连锁结束时 ViBunny 可能会出现，加载画面中她在左下角。
-- **5.1 新内容。** 车名不再移动：较长的分两行显示，较短的位于引擎盖上方。分数去掉了方框，在两个车轮之间保持相同宽度，白字黑边。漂移区分数采用相同样式，星星为白色。GPS 行、车队列表和消息缩小了 20%，地图大小不变。
+- 在 **HUD** 中选择显示地形的布局并勾选 **高清地图**，VHO 会自动识别单独下载的四季地图包。夜间灯光测试仅影响车辆卡片，默认关闭。
+- **自定义 → 车辆外观增强** 用一个复选框统一控制 26 辆车的熏黑尾灯、6 辆车的深色内饰和 1995 款 Corvette ZR-1 的白色液晶屏。
+  同一个选项还会增添轮胎光泽（Wet Look）、移除车轮动态模糊，并启用排气回火（50–200）。
+  如果你在 5.2 中只选了其中几项，原来的选择会保留到你勾选或取消勾选该选项为止。
+  点击缩略图可放大查看。**自定义仪表盘** 列出了包含的仪表盘。
+- 在 **媒体** 中，可以设置大、中两种启动画面、Bulma 加载图标、最多三张加载图片，以及本地菜单视频和加载视频。
+- **游戏 → 标识焕新** 可以一次安装或移除全部 145 个文件。高清地图单独设置。场景纹理仍在测试中，FH6 可能继续显示原图。
+- 在 **工具** 中，可以查看配置和操作记录，也可以移除模组。
+- **注意。** 启用“固定天气”后，在照片模式下将天气切回默认值可能导致 FH6 崩溃。
+
 ![暂停菜单是左侧的列表。](../images/set/pause-menu.jpg)
 
 <sub>VHO 5.2</sub>
 
-- **可折叠的暂停菜单。** 按 Enter 或右键展开列表，按左键或 Esc 收起。选中的行为紫色。
-- **暂停菜单是左侧的列表。** 在 **游戏 → 列表暂停** 中打开。车库也恢复为左侧的列表。
-- **加载画面。** ViBunny 不再有方框，快速旅行时也会出现。
-- **换成你自己的。** 启动画面、加载图标、图片和视频都可以自定义。
-- **两个滑块。** HUD 可以淡到完全消失，菜单可以淡到 30%。
-- **保存整套配置。** 可以回到上一次的配置，也可以命名保存最多 10 套。
-
-[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta)
+[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta)
 
 </details>
 

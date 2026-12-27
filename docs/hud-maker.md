@@ -17,6 +17,25 @@ Open **HUD → Customize HUD**.
 
 Then **Save layout** and **APPLY** with the game closed. The preview is close, not exact, so have a look in the car.
 
+## HD map
+
+The [optional HD map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) adds 340 tiles across four seasons to the minimap and pause map. Standard terrain works with the main VHO download alone.
+
+1. Close FH6. Remove any old standalone HD map with its original rollback tool.
+2. Extract **VHO-5.4.zip** once. Keep `VHO.exe` and `Custom/World.zip` together.
+3. Extract **HD-Map.zip** once into the folder containing `VHO.exe`. This adds only `Custom/HD Map.zip`. Leave both inner ZIP files closed.
+4. Open `VHO.exe`. In **HUD**, pick **VHO (suggested)** or a saved layout with terrain. Select **HD map · All four seasons** so VHO detects the pack, then press **APPLY**.
+
+To go back to standard terrain, clear the HD map checkbox and apply again. **VHO, no terrain** uses the original minimap style and disables the HD option.
+
+## Night effects
+
+**Car card – Night FX test** is off by default. Turn it on to try headlight glow and a red rear edge on supported car cards when the lights are on. The effect is confined to the card.
+
+The HUD's night color tables have 15% higher RGB values. How bright a scene looks depends on the game.
+
+For Wet Look tire shine, wheel blur removal and 50–200 backfire, use [CUSTOM → Enhanced cars](custom.md#custom).
+
 ## Good to know
 
 - **Map colors:** you're violet, friends are teal, the rest of your convoy is mint, everyone else is off-white.

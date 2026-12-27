@@ -1,11 +1,11 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>Small and light. No injection. Built on the game's own assets.</b><br>One 56 MB download with a new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC. No DLLs, and nothing runs while you play.</p>
+<p align="center"><b>A new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC.</b><br>Pick car details, loading screens and club art in one place. No injection or DLLs. Nothing runs while you play.</p>
 
 <p align="center"><sub>The app is in 7 languages. This page is in 9:<br><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-v5.2-beta-fix2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.2%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download VHO 5.2 Beta"></a><br>
+  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/VHO-5.4.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.4%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download VHO 5.4 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Digitally signed by vibecheck, LLC. To check, right-click the EXE → Properties → Digital Signatures.</sub>
 </p>
@@ -14,37 +14,34 @@
 
 <a id="quick-start"></a>
 
-1. Close the game and extract the ZIP.
-2. Open VHO. The suggested setup is already picked.
-3. Press **APPLY**, then start the game.
+1. Close FH6. If you use the old standalone HD map, remove it first with its original rollback tool.
+2. Extract **VHO-5.4.zip** once. Keep `VHO.exe` and `Custom/World.zip` together. Leave the inner ZIP closed.
+   **Optional HD map.** Extract [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) once into the folder containing `VHO.exe`. Leave `Custom/HD Map.zip` zipped.
+3. Open `VHO.exe`, check your picks and press **APPLY**. Then start FH6.
 
-**Updating?** Download the new ZIP and do the same 3 steps. Don't delete your old VHO folder. Your backups are in it.
+**Updating?** Follow the same steps. Keep the old VHO folder for your backups.
 
 <sub>In FH6, set User Interface Scale to 66% and both safe zone sliders all the way left.</sub>
 
 **Heads-up:** modding can get an account or PC banned. It happened to me during testing, so use this at your own risk.
 
-**Want it gone?** **Tools → Remove installed mods** puts your original files back.
+**Want it gone?** **TOOLS → Remove installed mods** restores available backups. Files changed since installation stay in place.
 
 ---
 
 <details>
-<summary><b>What's new in VHO 5.2 Beta</b></summary>
+<summary><b>What's new in VHO 5.4 Beta</b></summary>
 
-- **New in 5.2.** Fixes the 5.1 crash while the game loads, so please update. The race timer has no boxes, ViBunny can pop in when a skill chain ends, and on loading screens she's at the bottom left.
-- **New in 5.1.** Car names stand still: long ones take two lines, short ones sit up on the hood. Scores have no box and stay the same width between the tires, white with a black edge. The drift zone score matches, with white stars. The GPS rows, convoy list and messages are 20% smaller, with the map the same size.
-- **Pause menu.** It folds like a tree now, with one list open at a time. Enter or Right opens a list, Left or Esc folds it. The row you're on is solid violet.
-- **Car card and skill feed.** One piece now, and 20% smaller. White speed lines run along the side as you speed up, soft smoke comes from the back tire, and the lamps get a small glint when your lights are on.
-- **Compass.** The distance is smaller and sits inside the bar.
-- **Convoy.** A smaller, narrower list that fades out to the right. The matchmaking box is on the left, above the GPS box.
-- **Loading screens.** ViBunny is smaller, at the bottom left, and faces right, with bigger hearts.
-- **Tires, wheels and backfire.** Wet Look tires, a wheel blur fix and more frequent backfire come with the HUD.
+- **HUD** detects the optional four-season map when you select **HD map** on a terrain layout. Try **Car card – Night FX test** for headlight glow and a red edge at the rear of the HUD car. It's off by default.
+- **CUSTOM → Enhanced cars** covers six changes with one checkbox. You get smoked tails for 26 cars, dark interiors for six and the 1995 Corvette ZR-1 White LCD.
+  The same switch adds Wet Look tire shine, removes wheel blur and enables 50–200 backfire.
+- **MEDIA** puts both splash images, Bulma, up to three loading pictures and your own menu and loading videos together.
+- **GAME → Overhauled signage** installs or removes 145 files together, from signs and festival art to scenery and club icons. The HD map stays separate. FH6 may still show the original scenery.
+- **TOOLS** keeps setup, saved configurations, the activity log and removal together.
 
-![The minimap, car card and score, convoy list, name tags and gauges up close](images/set/hud-close-up.jpg)
+![VHO 5.4 Beta installer](images/set/installer.png)
 
-<sub>In-game, VHO 5.2. The other names are changed.</sub>
-
-[Every change in 5.2 ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta) · [Changelog](CHANGELOG.md)
+[5.4 release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta) · [Changelog](CHANGELOG.md)
 
 </details>
 
@@ -69,7 +66,9 @@
 <details>
 <summary><b>Map</b></summary>
 
-The docks, the airfield, the festival and the roads around 18 drift zones are redrawn by hand in all four seasons. Don't want it? Pick **VHO, no terrain**.
+The docks, the airfield, the festival and the roads around 18 drift zones are redrawn by hand in all four seasons. For the original minimap style, pick **VHO, no terrain**.
+
+Want sharper terrain? The optional [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) contains 340 tiles. Choose **VHO (suggested)** and check **HD map · All four seasons**. [Map setup](hud-maker.md#hd-map)
 
 ![The docks on the world map, with tanks, sheds and piers](images/set/map-docks.jpg)
 
@@ -109,7 +108,7 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 <details>
 <summary><b>Menus</b></summary>
 
-**GAME → Pause list** opens the pause menu and the garage as lists on the left. Settings and pop-ups are the game's own. **Stock menus** keeps all of the game's own. [More](menus-and-boot.md)
+**GAME → Pause list** opens the pause menu and the garage as lists on the left. Settings and pop-ups are the game's own. **Stock menus** keeps the original layout. The VHO HUD still gives it a dark look. [More](menus-and-boot.md)
 
 ![The pause menu as a list on the left](images/set/pause-menu.jpg)
 
@@ -122,16 +121,18 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 <details>
 <summary><b>Custom cars, loading screens and videos</b></summary>
 
-Everything here is under **CUSTOM**. [How to use your own files, with a video how-to](custom.md)
+Open **CUSTOM** for cars and **MEDIA** for pictures and videos. Select a thumbnail for a larger view. [Car list and media guide](custom.md)
 
-![The Custom tab with smoked tails, dark interiors, splash screen and loader icon](images/app/custom.png)
+![VHO 5.4 Beta Media tab](images/set/media.png)
 
 <blockquote>
 
 <details>
 <summary><b>Cars</b></summary>
 
-Smoked tails for 8 cars, black interiors for 6, shinier tires, and a white center display for the '95 Corvette ZR-1\*.
+The 18 new smoked tail variants include the 240SX, RX-7, Silvia and Supra. Select a thumbnail to enlarge it. **Custom dashboards** lists the display included in **Enhanced cars**.
+
+If you picked only some car changes in 5.2, VHO keeps those picks until you toggle **Enhanced cars**. Check it to add the whole set or clear it to remove the set, then press **APPLY**.
 
 ![Black interior in the 1997 Toyota Soarer](images/set/cabin.jpg)
 
@@ -139,7 +140,7 @@ Smoked tails for 8 cars, black interiors for 6, shinier tires, and a white cente
 
 ![Smoked tail lights on the 1999 Toyota Altezza](images/changelog/smoked-tails.jpg)
 
-<sub>In-game screenshot. \* Not seen in the game yet.</sub>
+<sub>Earlier Altezza tint in FH6. The 5.4 tint is darker.</sub>
 
 </details>
 
@@ -171,18 +172,20 @@ Smoked tails for 8 cars, black interiors for 6, shinier tires, and a white cente
 - **Gauges or radar missing:** turn on Speedometer and Drift Radar in FH6.
 - **A menu acts up:** GAME → Stock menus, then **APPLY**.
 - **No traffic in free roam:** that's the No Traffic switch under GAME.
-- **The game crashed in photo mode:** with Weather Fix on, don't switch the weather back to Default.
-- **Other mods in the same files:** VHO lists them first and keeps a copy of each one.
+- **Photo Mode warning.** Switching the weather back to **Default** with **Weather fix** on can crash FH6.
+- **A file conflict?** Back up the named file and use the mod that installed it to restore it. Leave the rest of `mediapc` alone.
+- **Missing files?** Extract **VHO-5.4.zip** again for `Custom/World.zip`. For the optional `Custom/HD Map.zip`, extract **HD-Map.zip** into the same folder as `VHO.exe`.
 
 <blockquote>
 
 <details>
 <summary><b>Files to keep</b></summary>
 
-Extract the ZIP to a normal folder on this PC. When you update, you can run the new EXE from any folder. Don't delete the old folder. Your backups are in it.
+Keep the extracted folder together when you move VHO. Leave the old folder in place when you update.
 
 | Next to the app | Why |
 | --- | --- |
+| `Custom/` | World.zip for Overhauled signage and the optional HD Map.zip. |
 | `VML-Lite.state.txt` | Remembers what's installed. |
 | `VML-Lite backups/` | Your original files. |
 | `HUD Backups/` | Your earlier HUD layouts. |

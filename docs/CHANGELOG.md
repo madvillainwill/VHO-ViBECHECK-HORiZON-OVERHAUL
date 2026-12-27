@@ -1,16 +1,25 @@
 # Changelog
 
-The big changes. Everything in the current version is in its [release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.2-beta).
+[5.4 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta) · [Install or update](README.md#quick-start)
+
+## VHO 5.4 Beta
+
+- **VHO-5.4.zip** contains `VHO.exe` and `Custom/World.zip` with all 145 signage files. The optional [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) adds 340 terrain tiles across four seasons. [Map setup](hud-maker.md#hd-map)
+- **CUSTOM → Enhanced cars** combines smoked tails for 26 cars, dark interiors for six, the 1995 Corvette ZR-1 White LCD, Wet Look tire shine, wheel blur removal and 50–200 backfire. Partial 5.2 selections stay in place until you toggle the checkbox.
+- MEDIA has larger previews, two splash sizes, Bulma and your own pictures and videos.
+- **GAME → Overhauled signage** puts all 145 files on one switch. FH6 may still show original world textures.
+- Night color tables use 15% higher RGB values. The optional Night FX test adds glow to the HUD car card only.
+- VHO checks backups, handles interrupted changes and keeps your menu choice separate from the HUD.
 
 ## VHO 5.2 Beta
 
 ![The minimap, car card and score, convoy list, name tags and gauges up close](images/set/hud-close-up.jpg)
 
-Fixes the 5.1 crash while the game loads, and the "Unrecognized start screen" error when updating with a menu video. The race timer has no boxes, ViBunny can pop in when a skill chain ends, and she's at the bottom left on loading screens.
+Fixes the 5.1 crash while the game loads, and the "Unrecognized start screen" error when updating with a menu video. The race timer has no boxes, Bulma can pop in when a skill chain ends, and she's at the bottom left on loading screens.
 
 ## VHO 5.1 Beta
 
-Car names stand still: long ones take two lines and short ones sit up on the hood. The skill feed has two lines, and scores have no box and stay between the tires. The drift zone score matches. The left side is 20% smaller, with the map the same size, and ViBunny is at the top left on loading screens.
+Car names stand still: long ones take two lines and short ones sit up on the hood. The skill feed has two lines, and scores have no box and stay between the tires. The drift zone score matches. The left side is 20% smaller, with the map the same size, and Bulma is at the top left on loading screens.
 
 ## VHO 5.0 Beta
 
@@ -28,14 +37,14 @@ The pause menu folds like a tree, one list at a time, and the row you're on is s
 <details>
 <summary><b>Build 50</b></summary>
 
-A sharper car card, a skill feed that follows the angle of the car, a smaller convoy list, and a smaller ViBunny facing the other way. Wet Look tires, the wheel blur fix and more frequent backfire now come with the HUD.
+A sharper car card, a skill feed that follows the angle of the car, a smaller convoy list, and a smaller Bulma facing the other way. Build 50 also introduced Wet Look tires, the wheel blur fix and more frequent backfire.
 
 </details>
 
 <details>
 <summary><b>Build 49</b></summary>
 
-The pause list works with keys and controller, and it's bigger. The garage is a list on the left again, and the Upgrade Shop has its earlier VHO look back. ViBunny lost her box and shows up on fast travel too. The skill feed sits closer to the car, with violet and cyan streaks behind the score. The compass is centered and wider, and a notice tells you when you enter a new region. The pause map's terrain is still missing.
+The pause list works with keys and controller, and it's bigger. The garage is a list on the left again, and the Upgrade Shop has its earlier VHO look back. Bulma lost her box and shows up on fast travel too. The skill feed sits closer to the car, with violet and cyan streaks behind the score. The compass is centered and wider, and a notice tells you when you enter a new region. The pause map's terrain is still missing.
 
 </details>
 
@@ -50,7 +59,7 @@ Only the pause menu is still a list on the left, now called **Pause list** in th
 
 **Loading screens**
 
-ViBunny and her hearts, bigger. She still has a box around her in this build. The release notes said it was gone, and that was my mistake.
+Bulma and her hearts, bigger. She still has a box around her in this build. The release notes said it was gone, and that was my mistake.
 
 </details>
 
@@ -142,7 +151,7 @@ Dark interiors for six cars, including the 1997 Soarer. Factory wood trim stays.
 <details>
 <summary><b>Start and loading screens · Build 37</b></summary>
 
-The start menu is a small tree under your welcome line. Loading screens show ViBunny in the corner and calmer guide pictures, with no tips.
+The start menu is a small tree under your welcome line. Loading screens show Bulma in the corner and calmer guide pictures, with no tips.
 
 </details>
 

@@ -1,58 +1,94 @@
-# Custom cars, loading screens and videos
+# Cars, loading screens and videos
 
-[← Back to VHO](README.md)
+[← Back to VHO](README.md) · [Jump to MEDIA](#media)
 
-Everything here is under **CUSTOM**. Pick your file, press **APPLY** with the game closed, done. VHO keeps its own copy, so you can move or delete yours afterwards.
+Close FH6, make your picks and press **APPLY**.
 
-![The Custom tab](images/app/custom.png)
+## CUSTOM
 
-## Smoked tails
+Check **CUSTOM → Enhanced cars** to install all six changes together. Select a thumbnail to enlarge it.
 
-Dark tail lights for the Altezza '99, S2000 '03, Evo VIII MR '04, Evo IX MR '06, WRX STI '04, '05 and '08, and the RX-8 R3 '11. They still light up. Check your brake, turn and reverse lights while parked.
+- Smoked tails for 26 cars
+- Dark interiors for six cars
+- 1995 Corvette ZR-1 White LCD
+- Wet Look tire shine
+- Wheel blur removal
+- 50–200 backfire
 
-## Dark interiors
+**Updating from 5.2?** If you picked only some of those changes, VHO keeps them until you toggle **Enhanced cars**. Check it for the full set or clear it to remove the set, then press **APPLY**. Your HUD, HD map and Overhauled signage choices stay separate.
+
+![VHO 5.4 Beta installer](images/set/installer.png)
+
+### Smoked tails
+
+The rear lenses are darker on 26 cars. Check the brake, turn and reverse lights while parked.
+
+| Model | Versions |
+| --- | --- |
+| Nissan 240SX | 1994 and 1997 #777 |
+| Mazda RX-7 | 1985, 1990, 1992 and the 1986 and 1993 drift cars |
+| Nissan Silvia | 1989, 1994, 1998, 2000 #36 and 2002 Spec-R |
+| Toyota Supra | 1992, 1995 #00 and #34, 1998 RZ, 2020 GR and 2020 #151 |
+| Toyota Altezza and Honda S2000 | 1999 Altezza and 2003 S2000 |
+| Mitsubishi Lancer Evolution | 2004 VIII MR and 2006 IX MR |
+| Subaru WRX STI | 2004, 2005 and 2008 |
+| Mazda RX-8 R3 | 2011 |
+
+### Dark interiors
 
 Black cabins for the Starion '88, Chaser GT '91, Gloria '95, Soarer 2.5 GT-T '97, Impreza 22B '98 and LFA '10. Factory wood trim stays.
 
+### Custom dashboards
+
+This list shows the dashboards included in **Enhanced cars**. The checkbox above controls the whole list.
+
+- **1995 Corvette ZR-1 White LCD** changes the center display.
+
+## MEDIA
+
+![Media tab with splash images, loader icon, pictures and videos](images/set/media.png)
+
 ## Splash screen
 
-The picture Windows shows while the game starts. PNG, JPG or BMP up to 24 MB.
+Choose club artwork or browse for your own PNG, JPG or BMP up to 24 MB. Select a thumbnail to check the crop.
 
 | Picture | Best size |
 | --- | --- |
-| Launch image | 1920 × 1080 |
-| Window image | 620 × 300 |
+| Large Splash | 1920 × 1080 |
+| Medium Splash | 620 × 300 |
 
-Other sizes work too. VHO crops them to fit.
+**Use club image** resets that picture.
 
 ## Loader icon
 
-The little animation while the game loads. It comes with ViBunny Kisses. Uncheck it to get the game's own back.
+Turn the icon on for Bulma. Uncheck it for the original FH6 animation.
 
-To use your own, make a [Bink 2 video](#make-a-bink-2-video). Mine is 624 × 624, 2 seconds at 30 frames a second, and it loops. Up to 24 MB.
-
-Want a different ViBunny? [Download three more](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.2-beta/VHO-loader-icons.zip).
+For your own icon, use a transparent [Bink 2 loop](#make-a-bink-2-video) up to 24 MB. Mine is 624 × 624, two seconds at 30 frames a second.
 
 ## Loading pictures
 
-Up to three pictures that take turns while the game loads, 12 seconds each. PNG, JPG or BMP up to 24 MB. 3840 × 2160 looks best. No pictures means plain black with the loader icon.
+Pick a VHO HUD and choose up to three pictures. They rotate every 12 seconds. PNG, JPG or BMP up to 24 MB each. 3840 × 2160 works well.
+
+A loading video takes priority. Turn it off to see the pictures again.
 
 ## Menu video
 
-Plays behind the start menu. It needs to be a [Bink 2 video](#make-a-bink-2-video), 16:9. It loops, so make the last frame match the first.
+Choose a local 16:9 [Bink 2 video](#make-a-bink-2-video) for the start menu. It loops, so try to match the first and last frames.
 
 ## Loading video
 
-Plays instead of the loading pictures. Same file type as the menu video. Keep it light: a huge file has to load too.
+Choose a separate `.bk2` for loading screens. Large files can slow down loading.
+
+VHO can also offer recognized HD and 4K video pairs if both files are already on your PC. The download includes no music or video pack.
 
 ## Make a Bink 2 video
 
 The game only plays Bink 2 files (`.bk2`).
 
-1. Get RAD Video Tools from [radgametools.com](https://www.radgametools.com/bnkdown.htm). It's free.
+1. Get RAD Video Tools from [radgametools.com](https://www.radgametools.com/bnkdown.htm).
 2. Open it, select your video and choose **Bink it!**
 3. For a loader icon with a see-through background, include the alpha plane.
 4. Press **Bink**. You get a `.bk2` file next to your video.
-5. In VHO, choose **Browse...** and pick it.
+5. In VHO, choose **Browse…** and pick it.
 
 If VHO says the file isn't a finished Bink 2 video, it was still being written or it's the older `.bik` type.

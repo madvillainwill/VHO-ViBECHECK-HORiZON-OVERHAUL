@@ -32,7 +32,7 @@ Having trouble with a menu? Close FH6, choose **Stock menus** and press **APPLY*
 
 ## Drive Lab
 
-![GAME tab with Drive Lab below Overhauled signage](images/set/game.png)
+![GAME tab with Gen4 scenery tests and Drive Lab](images/546/game.png)
 
 Both editions include **GAME → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
 
@@ -57,9 +57,15 @@ Leave `Custom/World.zip` zipped. Streamed world textures are experimental, so FH
 
 ## Gen4 foliage and surfaces
 
-Full includes both sets. On Light, choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/HD-Map.zip) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using either set.
+Full includes the expanded texture pack. On Light, choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using the texture options. The older HD pack still works for the original foliage and surface choices. Use the latest pack for the additional trials.
 
 - **Gen4 foliage** adds a 4K spring cherry texture and 22 leaf and petal textures.
 - **Gen4 surfaces** changes 14 road and ground textures, including concrete, mud and moss.
 
-Choose either or both under **GAME** and press **APPLY**. If Overhauled signage is on, Gen4 foliage takes priority for the shared blossom texture. Clearing foliage brings back the signage version. Visibility can vary as the game streams scenery.
+- **Gen4 cherry seasons** adds three other seasonal cherry canopies.
+- **Gen4 cherry bark** adds three cherry trunk and bark textures.
+- **Gen4 tree detail** adds 47 other tree atlas and bark textures.
+- **Gen4 groundcover** adds four groundcover textures.
+- **Gen4 festival grass** adds a higher-detail festival grass surface.
+
+The five new switches start off. Turn on one or more under **GAME** and press **APPLY**. Start with cherry seasons, then compare the other options in the same location. The full set may use up to roughly 604 MiB more compressed texture memory if all levels are resident. Actual performance depends on the game’s streaming. If Overhauled signage is on, Gen4 foliage takes priority for the shared blossom texture. Clearing foliage brings back the signage version. Visibility can vary as the game streams scenery. Clear individual choices and apply to restore them independently.

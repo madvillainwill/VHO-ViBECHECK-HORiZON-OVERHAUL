@@ -8,7 +8,7 @@ Close FH6, make your picks and press **APPLY**.
 
 **Enhanced cars** and **Blacked-out badges** have separate checkboxes. Pick either or both. Select a thumbnail for a closer look.
 
-![VHO 5.4.5 Beta CUSTOM tab with the two vehicle choices](images/545/custom.png)
+![VHO 5.4.6 Beta CUSTOM tab with the two vehicle choices](images/546/custom.png)
 
 ### Blacked-out badges
 

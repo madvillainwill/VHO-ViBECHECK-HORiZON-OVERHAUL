@@ -6,11 +6,13 @@
 
 Elige **Light** o **Full**. Ambas ediciones incluyen **Señalización renovada** y **Coches mejorados**.
 
-| Descarga · VHO 5.4.5 Beta | Tamaño | Qué incluye |
+**Para mí, VHO está terminado en un 95 % aproximadamente. Sigo puliendo los menús y aparecerán errores durante la beta. Todos los comentarios son bienvenidos.** ([Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues))
+
+| Descarga · VHO 5.4.6 Beta | Tamaño | Qué incluye |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Light.zip) | 136 MB | Mapa Gen2 con opción de cargar Gen4 desde un ZIP o RAR. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Full.zip) | 690 MB | Incluye el mapa Gen4 y las texturas. VHO los detecta automáticamente. |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/HD-Map.zip) | 554 MB | Añade a Light el mapa Gen4, el follaje y las superficies. Deja el ZIP sin extraer. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) | 136 MB | Mapa Gen2 con opción de cargar Gen4 desde un ZIP o RAR. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip) | 1452 MB | Incluye el mapa Gen4 y las texturas. VHO los detecta automáticamente. |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) | 1316 MB | Añade a Light el mapa Gen4, el follaje y las superficies. Deja el ZIP sin extraer. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -22,7 +24,7 @@ Elige **Light** o **Full**. Ambas ediciones incluyen **Señalización renovada**
 <a id="quick-start"></a>
 
 1. Cierra FH6. Si usas el antiguo mapa HD independiente, quítalo primero con su herramienta de restauración.
-2. Extrae el ZIP del instalador una vez. Abre la carpeta `VHO 5.4.5 Light` o `VHO 5.4.5 Full`. Conserva todas las carpetas junto a `VHO.exe` y deja los ZIP internos sin extraer.
+2. Extrae el ZIP del instalador una vez. Abre la carpeta `VHO 5.4.6 Light` o `VHO 5.4.6 Full`. Conserva todas las carpetas junto a `VHO.exe` y deja los ZIP internos sin extraer.
 3. Abre `VHO.exe` y elige un HUD con terreno. En **Light**, si falta Gen4, selecciona `HD-Map.zip` o un RAR compatible en **HUD → Examinar…**. Activa **HD Maps (Gen4)** para el terreno Gen4 y pulsa **APLICAR**. El porcentaje indica el progreso total. El contador de archivos corresponde al paso actual.
 
 VHO revisa los archivos, guarda una copia de los originales cuando hace falta, instala los cambios y comprueba el resultado. Puede tardar un minuto.
@@ -38,7 +40,11 @@ VHO revisa los archivos, guarda una copia de los originales cuando hace falta, i
 ---
 
 <details>
-<summary><b>Novedades de VHO 5.4.5 Beta</b></summary>
+<summary><b>Novedades de VHO 5.4.6 Beta</b></summary>
+
+Se han mejorado los marcadores de amigos y convoyes del minimapa, los bordes y la brújula. Cinco pruebas Gen4 independientes añaden 58 texturas para cerezos estacionales, cortezas, otros árboles, vegetación baja y césped del festival. Se conservan las flores y señales anteriores. Las nuevas opciones requieren el HD-Map.zip actual.
+
+![VHO 5.4.6 GAME](../images/546/game.png)
 
 - **Coches mejorados** oscurece los pilotos traseros de [107 variantes](../custom.md#smoked-tails), incluidas 48 de Nissan y 47 de Toyota. Las cifras incluyen modelos del tráfico, además de coches como el Soarer GT-T del 97, el Chaser Tourer V del 97 y el Chaser GT Twin Turbo del 91.
 - La misma opción oscurece las dos versiones del paragolpes trasero, los separadores y los marcos de los pilotos del Fairlady Z 432 del 69.
@@ -83,7 +89,7 @@ VHO revisa los archivos, guarda una copia de los originales cuando hace falta, i
 
 <sub>VHO 5.2</sub>
 
-[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.5-beta)
+[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.6-beta)
 
 </details>
 

@@ -1,10 +1,20 @@
 # Changelog
 
-[5.4.5 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.5-beta) · [Install or update](README.md#quick-start)
+[5.4.6 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.6-beta) · [Install or update](README.md#quick-start)
+
+## VHO 5.4.6 Beta
+
+I feel VHO is about 95% there. I'm still ironing out the menus, and bugs will pop up during beta testing. All feedback is welcome. [Report a bug or suggestion](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues).
+
+- Download [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) or [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip). [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) adds the Gen4 map and expanded texture pack to Light.
+- The common minimap vehicle profile now covers the additional nearby friend and convoy states across the HUD variants. The edge indicators and compass follow the same related-driver rules. Road tests are still needed.
+- **GAME** has five extra, independently selectable Gen4 texture trials covering 58 new textures: seasonal cherry canopies (3), cherry bark (3), other trees (47), groundcover (4), and festival grass (1). The existing spring blossom, leaf/petal and signage choices are preserved.
+- Both Gen2 and Gen4 terrain passed the 340-tile structure checks. Gen4 also passed all 448 tile-border comparisons; in-game seams and arrow visibility remain part of testing.
+- The earlier HD pack remains compatible with the existing foliage, surfaces and terrain. The expanded pack is required for the five new options.
+- The independent installer checks covered the upgrade, repeat Apply, individual group removal, and complete rollback on copied game folders.
 
 ## VHO 5.4.5 Beta
 
-- Download [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Light.zip) or [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Full.zip). The [Gen4 download](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/HD-Map.zip) is optional for Light.
 - **CUSTOM → Enhanced cars** deepens the tint on [107 rear-light variants](custom.md#smoked-tails), including 48 Nissan and 47 Toyota variants with traffic models. Highlights include the ’97 Soarer GT-T, ’97 Chaser Tourer V and ’91 Chaser GT Twin Turbo.
 - **Enhanced cars** also darkens both rear bumper variants, lamp dividers and surrounds on the ’69 Fairlady Z 432. The ’71 Skyline 2000GT-R gets darker rear bumper chrome, side marker trim and center rear lamp trim. The light emitters stay unchanged.
 - **CUSTOM → Blacked-out badges** has its own checkbox for 577 supported variants. It starts off.

@@ -6,11 +6,13 @@
 
 选择 **Light** 或 **Full**。两者都包含 **标识焕新** 和 **车辆外观增强**。
 
-| 下载 · VHO 5.4.5 Beta | 大小 | 内容 |
+**我觉得 VHO 已经完成了大约 95%。菜单仍在打磨中，测试版也会出现问题。欢迎所有反馈。** ([Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues))
+
+| 下载 · VHO 5.4.6 Beta | 大小 | 内容 |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Light.zip) | 136 MB | 默认使用 Gen2，也可选择 Gen4 的 ZIP 或 RAR 文件。 |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Full.zip) | 690 MB | 内含 Gen4 地图和纹理，VHO 会自动识别。 |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/HD-Map.zip) | 554 MB | 为 Light 添加 Gen4 地图、植被和地表纹理。保留 ZIP 的压缩状态。 |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) | 136 MB | 默认使用 Gen2，也可选择 Gen4 的 ZIP 或 RAR 文件。 |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip) | 1452 MB | 内含 Gen4 地图和纹理，VHO 会自动识别。 |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) | 1316 MB | 为 Light 添加 Gen4 地图、植被和地表纹理。保留 ZIP 的压缩状态。 |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -22,7 +24,7 @@
 <a id="quick-start"></a>
 
 1. 关闭 FH6。如果之前单独安装过旧版高清地图，请先用随附的还原工具将其移除。
-2. 将安装包解压一次。打开 `VHO 5.4.5 Light` 或 `VHO 5.4.5 Full` 文件夹。保留 `VHO.exe` 旁的所有文件夹，内层 ZIP 无需解压。
+2. 将安装包解压一次。打开 `VHO 5.4.6 Light` 或 `VHO 5.4.6 Full` 文件夹。保留 `VHO.exe` 旁的所有文件夹，内层 ZIP 无需解压。
 3. 打开 `VHO.exe`，选择显示地形的 HUD。如果 **Light** 未找到 Gen4，请通过 **HUD → 浏览…** 选择 `HD-Map.zip` 或兼容的 RAR 文件。要使用 Gen4 地形，请勾选 **HD Maps (Gen4)** 并点击 **应用**。 百分比表示总体进度，文件数对应当前步骤。
 
 VHO 会检查文件，按需备份原始文件，然后安装并验证更改。整个过程可能需要一分钟。
@@ -38,7 +40,11 @@ VHO 会检查文件，按需备份原始文件，然后安装并验证更改。�
 ---
 
 <details>
-<summary><b>VHO 5.4.5 Beta 的新内容</b></summary>
+<summary><b>VHO 5.4.6 Beta 的新内容</b></summary>
+
+改进了小地图、边缘指示和指南针中的好友与车队标记。5 个可单独启用的 Gen4 试验新增 58 种季节樱树、树皮、其他树木、地被植物和庆典草地纹理。保留现有的樱花和招牌。新选项需要最新版 HD-Map.zip。
+
+![VHO 5.4.6 GAME](../images/546/game.png)
 
 - **车辆外观增强** 加深了 [107 种车型](../custom.md#smoked-tails)的尾灯熏黑效果，其中包括 48 种日产和 47 种丰田。统计包含交通车辆。1997 款 Soarer GT-T、1997 款 Chaser Tourer V 和 1991 款 Chaser GT Twin Turbo 也在其中。
 - 同一选项还会将 1969 款 Fairlady Z 432 的两种后保险杠、尾灯分隔条和饰框改为深色。
@@ -83,7 +89,7 @@ VHO 会检查文件，按需备份原始文件，然后安装并验证更改。�
 
 <sub>VHO 5.2</sub>
 
-[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.5-beta)
+[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.6-beta)
 
 </details>
 

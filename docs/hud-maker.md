@@ -19,12 +19,20 @@ Then **Save layout** and **APPLY** with the game closed. The preview is close, n
 
 ## HD map
 
-The [optional Gen4 HD map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) adds 340 tiles across four seasons to the minimap and pause map. Standard terrain works with the main VHO download alone.
+Gen2 terrain comes with both installers. Gen4 adds 340 HD terrain tiles across all four seasons to the minimap and pause map.
 
 1. Close FH6. Remove any old standalone HD map with its original rollback tool.
-2. Extract **VHO-5.4.zip** once. Keep `VHO.exe` and `Custom/World.zip` together.
-3. Extract **HD-Map.zip** once into the folder containing `VHO.exe`. This adds only `Custom/HD Map.zip`. Leave both inner ZIP files closed.
-4. Open `VHO.exe`. In **HUD**, pick **VHO (suggested)** or a saved layout with terrain. Select **HD map · All four seasons** so VHO detects the pack, then press **APPLY**.
+2. Extract [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) (85 MB) or [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) (557 MB) once. Keep `VHO.exe` with the `Custom` folder. Leave the ZIP files inside it zipped.
+3. Open `VHO.exe`. In **HUD**, pick **VHO (suggested)** or a saved layout with terrain.
+4. For **Full**, check **HD map · All four seasons**. VHO finds the bundled Gen4 archive automatically.
+   For **Light**, download [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) (471 MB) and choose it with **Browse…**. Leave it zipped.
+5. Confirm **HD map** is on, then press **APPLY**.
+
+![The HD map control and Browse button on the VHO 5.4.1 Beta HUD tab](images/set/hud-setup.png)
+
+Already have `Custom/HD Map.zip` from 5.4? Leave it in place and turn on **HD map**. You can reuse that ZIP. If you previously selected a different file, VHO remembers it. Use **Browse…** to change it or to point to `Custom/HD Map.zip` inside Full.
+
+**Using a RAR?** If Windows `tar` supports RAR on your PC, **Browse…** also accepts a single, unencrypted `.rar` with the verified map ZIP or all 340 verified tiles. For a password-protected or split archive, use the official ZIP instead.
 
 To go back to standard terrain, clear the HD map checkbox and apply again. **VHO, no terrain** uses the original minimap style and disables the HD option.
 

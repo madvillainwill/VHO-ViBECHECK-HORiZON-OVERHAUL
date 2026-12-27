@@ -4,8 +4,15 @@
 
 <p align="center"><sub>O app está em 7 idiomas. Esta página está em 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
+Escolha **Light** ou **Full**. As duas versões incluem os 145 arquivos de sinalização.
+
+| Download · VHO 5.4.1 Beta | Tamanho | Conteúdo |
+| --- | ---: | --- |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) | 85 MB | Instalador com o mapa padrão Gen2. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) | 557 MB | Instalador com Gen4. Ative **HUD → Mapa HD** sem procurar arquivos. |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) | 471 MB | Só o mapa Gen4 para a versão Light. Deixe o ZIP compactado. |
+
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/VHO-5.4.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.4%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar VHO 5.4 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Assinado digitalmente por vibecheck, LLC. Para conferir: clique direito no EXE → Propriedades → Assinaturas Digitais.</sub>
 </p>
@@ -15,9 +22,8 @@
 <a id="quick-start"></a>
 
 1. Feche o FH6. Se estiver usando o antigo mapa HD avulso, remova-o primeiro com a ferramenta de restauração que veio com ele.
-2. Extraia **VHO-5.4.zip** uma vez. Mantenha `VHO.exe` e `Custom/World.zip` juntos, sem descompactar o ZIP interno.
-   **Mapa HD Gen4 opcional.** Extraia [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) uma vez na pasta de `VHO.exe`. Deixe `Custom/HD Map.zip` compactado.
-3. Abra o `VHO.exe`, confira suas escolhas e clique em **APLICAR**. Depois abra o jogo.
+2. Extraia o ZIP da versão **Light** ou **Full** uma vez. Mantenha `VHO.exe` e `Custom/World.zip` juntos. Deixe os ZIPs internos compactados.
+3. Abra o `VHO.exe`. Para usar o Gen4, escolha **HUD → VHO (sugerido)**. Na versão **Full**, marque **Mapa HD**. Na **Light**, use **Mapa HD → Procurar…** para selecionar `HD-Map.zip`. Clique em **APLICAR** e abra o FH6.
 
 **Vai atualizar?** Baixe o ZIP novo e faça os mesmos 3 passos. Não apague a pasta antiga do VHO. Seus backups estão nela.
 
@@ -30,9 +36,11 @@
 ---
 
 <details>
-<summary><b>Novidades do VHO 5.4 Beta</b></summary>
+<summary><b>Novidades do VHO 5.4.1 Beta</b></summary>
 
-- Em **HUD**, marque **Mapa HD** em um layout com terreno. O VHO detecta o pacote opcional das quatro estações. O teste de luzes afeta apenas o cartão do carro e vem desativado.
+- **HUD → Procurar…** abre o ZIP diretamente. Se você já tem `Custom/HD Map.zip`, ele continua funcionando.
+  Se o `tar` do Windows aceitar RAR, você também pode usar um RAR sem criptografia, em volume único, com o ZIP verificado ou os 340 blocos verificados do mapa.
+- O teste de luzes afeta apenas o cartão do carro e vem desativado.
 - **PERSONALIZAR → Carros aprimorados** reúne em uma só caixa as lanternas fumê de 26 carros, os interiores escuros de seis e o visor LCD branco do Corvette ZR-1 de 1995.
   A mesma opção dá brilho aos pneus (Wet Look), remove o desfoque das rodas e ativa as chamas no escapamento (50–200).
   Se você escolheu só parte dessas mudanças na 5.2, a seleção continua valendo até marcar ou desmarcar a caixa.
@@ -48,7 +56,7 @@
 
 <sub>VHO 5.2</sub>
 
-[Todas as mudanças (inglês) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta)
+[Todas as mudanças (inglês) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.1-beta)
 
 </details>
 

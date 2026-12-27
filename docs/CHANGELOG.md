@@ -1,10 +1,16 @@
 # Changelog
 
-[5.4 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta) · [Install or update](README.md#quick-start)
+[5.4.1 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.1-beta) · [Install or update](README.md#quick-start)
+
+## VHO 5.4.1 Beta
+
+- [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) (85 MB) includes Gen2 terrain. [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) (557 MB) also includes Gen4. In Full, turn on **HUD → HD map** and press **APPLY**.
+- With Light, select the [Gen4 map pack](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) (471 MB) with the new **Browse…** button. No map extraction needed.
+- VHO still recognizes `Custom/HD Map.zip`. Where Windows `tar` supports RAR, you can also select a single, unencrypted RAR containing the verified ZIP or all 340 verified tiles. [Map setup](hud-maker.md#hd-map)
 
 ## VHO 5.4 Beta
 
-- **VHO-5.4.zip** contains `VHO.exe` and `Custom/World.zip` with all 145 signage files. The optional Gen4 HD map [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) adds 340 terrain tiles across four seasons. [Map setup](hud-maker.md#hd-map)
+- **VHO-5.4.zip** contained `VHO.exe` and `Custom/World.zip` with all 145 signage files. The optional Gen4 HD map added 340 terrain tiles across four seasons.
 - **CUSTOM → Enhanced cars** combines smoked tails for 26 cars, dark interiors for six, the 1995 Corvette ZR-1 White LCD, Wet Look tire shine, wheel blur removal and 50–200 backfire. Partial 5.2 selections stay in place until you toggle the checkbox.
 - MEDIA has larger previews, two splash sizes, Bulma and your own pictures and videos.
 - **GAME → Overhauled signage** puts all 145 files on one switch. FH6 may still show original world textures.

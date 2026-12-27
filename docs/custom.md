@@ -17,7 +17,7 @@ Check **CUSTOM → Enhanced cars** to install all six changes together. Select a
 
 **Updating from 5.2?** If you picked only some of those changes, VHO keeps them until you toggle **Enhanced cars**. Check it for the full set or clear it to remove the set, then press **APPLY**. Your HUD, HD map and Overhauled signage choices stay separate.
 
-![VHO 5.4 Beta installer](images/set/installer.png)
+![VHO 5.4.1 Beta installer](images/set/installer.png)
 
 ### Smoked tails
 

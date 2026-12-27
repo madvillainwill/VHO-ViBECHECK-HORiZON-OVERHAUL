@@ -4,8 +4,15 @@
 
 <p align="center"><sub>앱은 7개 언어(한국어는 아직 없음), 이 페이지는 9개 언어:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
+**Light**와 **Full** 중 하나를 선택하세요. 두 버전 모두 표지판 관련 파일 145개를 포함합니다.
+
+| 다운로드 · VHO 5.4.1 Beta | 크기 | 내용 |
+| --- | ---: | --- |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) | 85 MB | 기본 Gen2 지도가 포함된 설치 프로그램입니다. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) | 557 MB | Gen4 지도 포함. 파일을 찾을 필요 없이 **HUD → HD map**을 체크하세요. |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) | 471 MB | Light용 Gen4 지도만 제공합니다. ZIP은 압축을 풀지 마세요. |
+
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/VHO-5.4.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.4%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="VHO 5.4 Beta 다운로드"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>vibecheck, LLC의 디지털 서명이 있습니다. 확인 방법: EXE 우클릭 → 속성 → 디지털 서명.</sub>
 </p>
@@ -15,9 +22,8 @@
 <a id="quick-start"></a>
 
 1. FH6를 종료하세요. 구버전 HD 지도를 따로 설치했다면 함께 제공된 복원 도구로 먼저 제거하세요.
-2. **VHO-5.4.zip**을 한 번만 압축 해제하세요. `VHO.exe`와 `Custom/World.zip`은 함께 보관하고 내부 ZIP은 그대로 두세요.
-   **Gen4 HD 지도는 선택 사항입니다.** [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip)을 `VHO.exe`가 있는 폴더에 한 번만 압축 해제하세요. `Custom/HD Map.zip`은 압축된 상태로 두세요.
-3. `VHO.exe`를 열고 설정을 확인한 뒤 **APPLY**를 누르고 게임을 시작하세요.
+2. **Light** 또는 **Full** ZIP의 압축을 한 번만 푸세요. `VHO.exe`와 `Custom/World.zip`은 함께 보관하고 내부 ZIP은 그대로 두세요.
+3. `VHO.exe`를 여세요. Gen4를 사용하려면 **HUD → VHO (suggested)**를 고르세요. **Full**은 **HD map**을 체크하고, **Light**는 **HD map → Browse…**에서 `HD-Map.zip`을 선택하세요. **APPLY**를 누르고 FH6를 시작하세요.
 
 **업데이트하려면:** 새 ZIP을 받아 같은 3단계를 하세요. 이전 VHO 폴더는 지우지 마세요. 백업이 들어 있습니다.
 
@@ -30,9 +36,11 @@
 ---
 
 <details>
-<summary><b>VHO 5.4 Beta의 새로운 점</b></summary>
+<summary><b>VHO 5.4.1 Beta의 새로운 점</b></summary>
 
-- **HUD**에서 지형이 표시되는 레이아웃을 고르고 **HD map**을 선택하면 별도로 받은 사계절 지도 팩을 자동으로 인식합니다. 차량 카드에만 적용되는 야간 조명 테스트는 기본적으로 꺼져 있습니다.
+- **HUD → Browse…**에서 ZIP을 바로 선택할 수 있습니다. 기존 `Custom/HD Map.zip`도 그대로 사용할 수 있습니다.
+  Windows `tar`가 RAR을 지원하면 검증된 ZIP이나 검증된 지도 타일 340개가 모두 들어 있는 단일 RAR 파일도 사용할 수 있습니다. 암호화된 파일과 분할 압축 파일은 지원하지 않습니다.
+- 차량 카드에만 적용되는 야간 조명 테스트는 기본적으로 꺼져 있습니다.
 - **CUSTOM → Enhanced cars**에서 체크박스 하나로 차량 26종의 스모크 테일램프, 6종의 어두운 실내, 1995년형 Corvette ZR-1의 흰색 LCD를 한꺼번에 설정합니다.
   같은 체크박스로 타이어 광택(Wet Look), 휠 모션 블러 제거, 백파이어(50–200)도 함께 적용합니다.
   5.2에서 일부만 선택했다면 체크 상태를 바꾸기 전까지 기존 선택이 유지됩니다.
@@ -48,7 +56,7 @@
 
 <sub>VHO 5.2</sub>
 
-[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta)
+[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.1-beta)
 
 </details>
 

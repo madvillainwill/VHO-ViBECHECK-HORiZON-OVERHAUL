@@ -4,8 +4,15 @@
 
 <p align="center"><sub>L'appli est en 7 langues. Cette page est en 9 :<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
+Choisissez **Light** ou **Full**. Les deux versions incluent les 145 fichiers de signalisation.
+
+| Téléchargement · VHO 5.4.1 Beta | Taille | Contenu |
+| --- | ---: | --- |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) | 85 Mo | Installateur avec la carte standard Gen2. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) | 557 Mo | Installateur avec la carte Gen4. Cochez **HUD → Carte HD** sans chercher de fichier. |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) | 471 Mo | Carte Gen4 seule pour la version Light. Laissez le ZIP compressé. |
+
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/VHO-5.4.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.4%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger VHO 5.4 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Signé numériquement par vibecheck, LLC. Pour vérifier : clic droit sur l’EXE → Propriétés → Signatures numériques.</sub>
 </p>
@@ -15,9 +22,8 @@
 <a id="quick-start"></a>
 
 1. Fermez FH6. Si vous utilisez l’ancienne carte HD installée séparément, retirez-la d’abord avec son outil de restauration.
-2. Extrayez **VHO-5.4.zip** une seule fois. Gardez `VHO.exe` et `Custom/World.zip` ensemble. Laissez le ZIP interne compressé.
-   **Carte HD Gen4 facultative.** Extrayez [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) une seule fois dans le dossier de `VHO.exe`. Laissez `Custom/HD Map.zip` compressé.
-3. Ouvrez `VHO.exe`, vérifiez vos choix et cliquez sur **APPLIQUER**. Lancez ensuite le jeu.
+2. Extrayez le ZIP **Light** ou **Full** une seule fois. Gardez `VHO.exe` et `Custom/World.zip` ensemble. Laissez les ZIP internes compressés.
+3. Ouvrez `VHO.exe`. Pour la carte Gen4, choisissez **HUD → VHO (conseillé)**. Avec **Full**, cochez **Carte HD**. Avec **Light**, sélectionnez `HD-Map.zip` via **Carte HD → Parcourir…**. Cliquez sur **APPLIQUER** et lancez FH6.
 
 **Mettre à jour ?** Téléchargez le nouveau ZIP et refaites les 3 mêmes étapes. Ne supprimez pas l'ancien dossier VHO. Vos sauvegardes sont dedans.
 
@@ -30,9 +36,11 @@
 ---
 
 <details>
-<summary><b>Nouveautés de VHO 5.4 Beta</b></summary>
+<summary><b>Nouveautés de VHO 5.4.1 Beta</b></summary>
 
-- Dans **HUD**, cochez **Carte HD** avec un profil qui affiche le relief. VHO détecte le pack facultatif des quatre saisons. Le test d’éclairage de la fiche voiture est désactivé par défaut.
+- **HUD → Parcourir…** ouvre directement le ZIP. Si vous avez déjà `Custom/HD Map.zip`, il reste utilisable.
+  Si `tar` sous Windows gère les RAR, vous pouvez aussi choisir un RAR non chiffré en un seul volume contenant le ZIP vérifié ou les 340 tuiles vérifiées.
+- Le test d’éclairage de la fiche voiture est désactivé par défaut.
 - **PERSO → Voitures améliorées** regroupe dans une seule case les feux fumés de 26 voitures, les intérieurs sombres de six et l’écran LCD blanc de la Corvette ZR-1 de 1995.
   La même case ajoute le brillant des pneus (Wet Look), supprime le flou des roues et active les retours de flamme (50–200).
   Si vous n’aviez choisi qu’une partie de ces options en 5.2, ce choix reste valable jusqu’à ce que vous cochiez ou décochiez la case.
@@ -48,7 +56,7 @@
 
 <sub>VHO 5.2</sub>
 
-[Tous les changements (anglais) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta)
+[Tous les changements (anglais) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.1-beta)
 
 </details>
 

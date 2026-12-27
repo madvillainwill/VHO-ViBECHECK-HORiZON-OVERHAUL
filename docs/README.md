@@ -4,8 +4,15 @@
 
 <p align="center"><sub>The app is in 7 languages. This page is in 9:<br><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
 
+Choose **Light** or **Full**. Both include the same signed installer, all car options and 145 signage and scenery files.
+
+| Download · VHO 5.4.1 Beta | Size | What's included |
+| --- | ---: | --- |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) | 85 MB | Gen2 terrain minimap. Add Gen4 whenever you like. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) | 557 MB | Gen4 HD terrain for all four seasons. Check **HUD → HD map** to use it. |
+| [**Gen4 map only**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) | 471 MB | Already have Light? Leave this ZIP closed and select it with **Browse…**. |
+
 <p align="center">
-  <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/VHO-5.4.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VHO%205.4%20BETA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download VHO 5.4 Beta"></a><br>
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
   <sub>Digitally signed by vibecheck, LLC. To check, right-click the EXE → Properties → Digital Signatures.</sub>
 </p>
@@ -15,9 +22,9 @@
 <a id="quick-start"></a>
 
 1. Close FH6. If you use the old standalone HD map, remove it first with its original rollback tool.
-2. Extract **VHO-5.4.zip** once. Keep `VHO.exe` and `Custom/World.zip` together. Leave the inner ZIP closed.
-   **Optional Gen4 HD map.** Extract [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) once into the folder containing `VHO.exe`. Leave `Custom/HD Map.zip` zipped.
-3. Open `VHO.exe`, check your picks and press **APPLY**. Then start FH6.
+2. Extract **Light** or **Full** once. Keep `VHO.exe` and the `Custom` folder together. Leave the ZIP files inside `Custom` zipped.
+3. Open `VHO.exe` and choose **HUD → VHO (suggested)**. Leave **HD map** off for Gen2. For Gen4 with Full, check **HD map**. With Light, use **Browse…** to select the separate `HD-Map.zip`.
+4. Check your other choices, press **APPLY** and start FH6.
 
 **Updating?** Follow the same steps. Keep the old VHO folder for your backups.
 
@@ -30,18 +37,20 @@
 ---
 
 <details>
-<summary><b>What's new in VHO 5.4 Beta</b></summary>
+<summary><b>What's new in VHO 5.4.1 Beta</b></summary>
 
-- **HUD** detects the optional four-season map when you select **HD map** on a terrain layout. Try **Car card – Night FX test** for headlight glow and a red edge at the rear of the HUD car. It's off by default.
+- **HUD → Browse…** opens the map ZIP directly. An existing `Custom/HD Map.zip` still works.
+  VHO also accepts a single, unencrypted RAR containing the verified ZIP or all 340 verified tiles when Windows `tar` supports RAR.
+- Try **Car card – Night FX test** for headlight glow and a red edge at the rear of the HUD car. It's off by default.
 - **CUSTOM → Enhanced cars** covers six changes with one checkbox. You get smoked tails for 26 cars, dark interiors for six and the 1995 Corvette ZR-1 White LCD.
   The same switch adds Wet Look tire shine, removes wheel blur and enables 50–200 backfire.
 - **MEDIA** puts both splash images, Bulma, up to three loading pictures and your own menu and loading videos together.
 - **GAME → Overhauled signage** installs or removes 145 files together, from signs and festival art to scenery and club icons. The HD map stays separate. FH6 may still show the original scenery.
 - **TOOLS** keeps setup, saved configurations, the activity log and removal together.
 
-![VHO 5.4 Beta installer](images/set/installer.png)
+![VHO 5.4.1 Beta HUD tab with the HD map Browse button](images/set/hud-setup.png)
 
-[5.4 release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4-beta) · [Changelog](CHANGELOG.md)
+[5.4.1 release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.1-beta) · [Changelog](CHANGELOG.md)
 
 </details>
 
@@ -68,7 +77,7 @@
 
 <a name="gen4"></a>
 
-**VHO (suggested)** includes the Gen2 terrain minimap. For sharper detail on the minimap and pause map, add [Gen4 HD terrain](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) and check **HUD → HD map · All four seasons**. [Map setup](hud-maker.md#hd-map)
+**VHO (suggested)** includes the Gen2 terrain minimap. For sharper detail on the minimap and pause map, turn on **HD map · All four seasons** in Full. If you have Light, download the [Gen4 HD map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) and select it using **Browse…**. [Map setup](hud-maker.md#hd-map)
 
 ![Gen4 map render of the same Tokyo junction in spring, summer, autumn and winter](images/set/gen4-seasons.jpg)
 
@@ -125,7 +134,7 @@ We redrew the docks, Ito Airfield, the festival grounds and the roads around 18 
 
 Open **CUSTOM** for cars and **MEDIA** for pictures and videos. Select a thumbnail for a larger view. [Car list and media guide](custom.md)
 
-![VHO 5.4 Beta Media tab](images/set/media.png)
+![VHO 5.4.1 Beta Media tab](images/set/media.png)
 
 <blockquote>
 
@@ -142,7 +151,7 @@ If you picked only some car changes in 5.2, VHO keeps those picks until you togg
 
 ![Smoked tail lights on the 1999 Toyota Altezza](images/changelog/smoked-tails.jpg)
 
-<sub>Earlier Altezza tint in FH6. The 5.4 tint is darker.</sub>
+<sub>Earlier Altezza tint in FH6. The current tint is darker.</sub>
 
 </details>
 
@@ -176,7 +185,7 @@ If you picked only some car changes in 5.2, VHO keeps those picks until you togg
 - **No traffic in free roam:** that's the No Traffic switch under GAME.
 - **Photo Mode warning.** Switching the weather back to **Default** with **Weather fix** on can crash FH6.
 - **A file conflict?** Back up the named file and use the mod that installed it to restore it. Leave the rest of `mediapc` alone.
-- **Missing files?** Extract **VHO-5.4.zip** again for `Custom/World.zip`. For the optional `Custom/HD Map.zip`, extract **HD-Map.zip** into the same folder as `VHO.exe`.
+- **Missing files?** Extract **Light** or **Full** again for `Custom/World.zip`. For the optional map, select the downloaded **HD-Map.zip** under **HUD → HD map → Browse…**.
 
 <blockquote>
 
@@ -187,7 +196,7 @@ Keep the extracted folder together when you move VHO. Leave the old folder in pl
 
 | Next to the app | Why |
 | --- | --- |
-| `Custom/` | World.zip for Overhauled signage and the optional HD Map.zip. |
+| `Custom/` | Both installers include `World.zip` for Overhauled signage. Full also includes `HD Map.zip` for Gen4. |
 | `VML-Lite.state.txt` | Remembers what's installed. |
 | `VML-Lite backups/` | Your original files. |
 | `HUD Backups/` | Your earlier HUD layouts. |

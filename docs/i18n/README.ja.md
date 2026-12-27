@@ -4,15 +4,14 @@
 
 <p align="center"><sub>アプリは7言語、このページは9言語に対応：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-**Light** と **Full** のどちらかを選んでください。両方に **看板の刷新** と **車の外観を強化** が含まれます。
+Gen2 ミニマップを含む **Light** をダウンロードしてください。別の HD パックに Gen4 の描き直したマップ、草木、路面が含まれます。
 
 **VHO は完成まで約95%というところです。メニューはまだ調整中で、ベータ版では不具合も出てきます。どんなフィードバックも歓迎します。** ([Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues))
 
-| ダウンロード · VHO 5.4.6 Beta | 容量 | 内容 |
+| ダウンロード · VHO 5.4.7 Beta | 容量 | 内容 |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) | 136 MB | 標準はGen2。Gen4のZIPまたはRARも選べます。 |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip) | 1452 MB | Gen4マップとテクスチャを同梱。VHOが自動検出します。 |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) | 1316 MB | LightにGen4のマップ、草木、路面と地面を追加します。ZIPは展開しないでください。 |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/VHO-5.4.7-Light.7z) | 117 MB | 標準はGen2。Gen4の7Z/ZIPまたはRARも選べます。 |
+| [**Gen4 · HD-Map.7z**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) | 668 MB | Gen4 のマップ、草木、路面を追加します。7Z は展開しないでください。 |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -24,12 +23,12 @@
 <a id="quick-start"></a>
 
 1. FH6を終了します。旧HDマップを単体で導入している場合は、先に付属の復元ツールで削除してください。
-2. インストーラーのZIPを一度だけ展開します。`VHO 5.4.6 Light` または `VHO 5.4.6 Full` フォルダーを開きます。すべてのフォルダーを `VHO.exe` と同じ場所に置き、内側のZIPは展開しないでください。
-3. `VHO.exe` を開き、地形表示付きのHUDを選びます。**Light** でGen4が見つからない場合は **HUD → 参照…** で `HD-Map.zip` または対応するRARを指定します。Gen4の地形を使うには **HD Maps (Gen4)** にチェックを入れ、**適用** を押します。 パーセントは全体の進捗を、ファイル数は現在の処理の進捗を示します。
+2. インストーラーの 7Z を展開し、`VHO 5.4.7 Light` を開きます。すべてのフォルダーを `VHO.exe` の隣に置き、HD パックは展開しないでください。
+3. `VHO.exe` を開き、地形表示付きのHUDを選びます。**Light** でGen4が見つからない場合は **HUD → 参照…** で `HD-Map.7z` または対応するRARを指定します。Gen4の地形を使うには **HD Maps (Gen4)** にチェックを入れ、**適用** を押します。 パーセントは全体の進捗を、ファイル数は現在の処理の進捗を示します。
 
-VHOはファイルを確認し、必要に応じて元のファイルをバックアップします。変更を適用し、結果を確認するまでに1分ほどかかる場合があります。
+VHOはファイルを確認し、必要に応じて元のファイルをバックアップします。変更を適用し、結果を確認するまでに数分かかる場合があります。
 
-**更新するとき：** 新しいZIPをダウンロードして、同じ3つの手順を行ってください。古いVHOフォルダーは消さないでください。バックアップが入っています。
+**更新するとき：** 新しい7Zをダウンロードして、同じ3つの手順を行ってください。古いVHOフォルダーは消さないでください。バックアップが入っています。
 
 <sub>FH6で、ユーザーインターフェイスの大きさを66%にし、セーフゾーンのスライダーを2つとも左端まで動かしてください。</sub>
 
@@ -40,11 +39,13 @@ VHOはファイルを確認し、必要に応じて元のファイルをバッ�
 ---
 
 <details>
-<summary><b>VHO 5.4.6 Beta の新機能</b></summary>
+<summary><b>VHO 5.4.7 Beta の新機能</b></summary>
 
-ミニマップ、画面端、コンパスのフレンドとコンボイのマーカーを改善しました。Gen4 の個別に選べるテスト5種で、季節の桜、樹皮、ほかの樹木、地表植生、フェスティバルの芝生の追加テクスチャ58種を試せます。既存の桜と看板は維持しています。新しい項目には最新版の HD-Map.zip が必要です。
+各季節で24の高精細マップタイルを維持し、静かな40タイルは1024ピクセルにしました。画質を確認して42のテクスチャを縮小しました。桜の品質はそのままです。
 
-![VHO 5.4.6 GAME](../images/546/game.png)
+ミニマップ、画面端、コンパスのフレンドとコンボイのマーカーを改善しました。Gen4 の個別に選べるテスト5種で、季節の桜、樹皮、ほかの樹木、地表植生、フェスティバルの芝生の追加テクスチャ58種を試せます。既存の桜と看板は維持しています。新しい項目には最新版の HD-Map.7z が必要です。
+
+![VHO 5.4.7 GAME](../images/547/game.png)
 
 - **車の外観を強化** では、日産48種とトヨタ47種を含む[全107種](../custom.md#smoked-tails)のテールレンズのスモークが濃くなります。交通車両も数に含みます。1997年式ソアラ GT-T、1997年式チェイサー ツアラーV、1991年式チェイサー GT ツインターボも対象です。
 - 同じ設定で1969年式フェアレディ Z 432 のリアバンパー2種類とテールランプの仕切りや外枠も暗くなります。
@@ -67,8 +68,7 @@ VHOはファイルを確認し、必要に応じて元のファイルをバッ�
 - どちらの版でも **ゲーム → Drive Lab** を使えます。初期設定ではすべてオフです。遠景の木の解像度やフェード、草の表示距離や密度を選び、**選択を保持**、**適用** の順に押します。
 - 木の高精細化には、対応するFH6の元のアーカイブが必要です。ビデオメモリが少ない場合は、高精細化と草の高密度設定を避けてください。メモリ使用量や景色が急に表示される現象への影響は実走行で未確認です。
 - ウェルカム画面の項目をフラットにし、選択枠に細いグラデーションを使いました。
-- 画面に **Light** または **Full** と表示されます。
-- **Full** は `maps/Gen4.zip` と `Custom/Textures.zip` を自動検出します。ファイルの選択は不要です。新規インストールではGen4が有効になり、更新時は以前の選択が残ります。
+- 現在のインストーラーは **Light** です。HUD で `HD-Map.7z` を選ぶと Gen4 を使用できます。
   RARはWindowsの `tar` が対応している場合のみ使用できます。分割や暗号化のないファイルを選んでください。
 - **HUD** の **フォルダーを開く** でフォルダーを開き、**Rescan** でパックを再検索できます。VHOが地図タイル全340枚を検証します。
 - **ゲーム** では **Gen4 の草木** と **Gen4 の路面と地面** を個別に設定できます。Light用の追加パックを使えば、手作業でのコピーは不要です。
@@ -89,7 +89,7 @@ VHOはファイルを確認し、必要に応じて元のファイルをバッ�
 
 <sub>VHO 5.2</sub>
 
-[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.6-beta)
+[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.7-beta)
 
 </details>
 

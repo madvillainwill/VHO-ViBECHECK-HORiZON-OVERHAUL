@@ -1,12 +1,17 @@
 # Changelog
 
-[5.4.6 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.6-beta) · [Install or update](README.md#quick-start)
+[5.4.7 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.7-beta) · [Install or update](README.md#quick-start)
+
+## VHO 5.4.7 Beta
+
+- Separate [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/VHO-5.4.7-Light.7z) and [HD pack](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) downloads. The HD pack is now 668 MB.
+- The HD redraws keep 24 high-detail tiles (2048) per season, including all 21 mapped drift-zone locations. The 40 quieter level-3 tiles use the existing 1024 detail. All 448 tile joins passed the seam screen. The pack retains all 95 texture records. 42 tree and ground textures use a selectively reduced BC7 resolution, with composited structural similarity at least 0.965 at a 2048-pixel view. The spring and seasonal cherry textures, cherry bark and previously shipped foliage and surfaces are byte-identical.
+- Compatible older ZIP and RAR packs remain supported.
 
 ## VHO 5.4.6 Beta
 
 I feel VHO is about 95% there. I'm still ironing out the menus, and bugs will pop up during beta testing. All feedback is welcome. [Report a bug or suggestion](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues).
 
-- Download [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) or [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip). [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) adds the Gen4 map and expanded texture pack to Light.
 - The common minimap vehicle profile now covers the additional nearby friend and convoy states across the HUD variants. The edge indicators and compass follow the same related-driver rules. Road tests are still needed.
 - **GAME** has five extra, independently selectable Gen4 texture trials covering 58 new textures: seasonal cherry canopies (3), cherry bark (3), other trees (47), groundcover (4), and festival grass (1). The existing spring blossom, leaf/petal and signage choices are preserved.
 - Both Gen2 and Gen4 terrain passed the 340-tile structure checks. Gen4 also passed all 448 tile-border comparisons; in-game seams and arrow visibility remain part of testing.

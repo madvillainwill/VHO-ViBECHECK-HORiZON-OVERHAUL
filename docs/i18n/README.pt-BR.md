@@ -4,15 +4,14 @@
 
 <p align="center"><sub>O app está em 7 idiomas. Esta página está em 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-Escolha **Light** ou **Full**. Ambas incluem **Sinalização renovada** e **Carros aprimorados**.
+Baixe **Light** com o minimapa Gen2. O pacote HD separado contém os mapas Gen4 redesenhados, a vegetação e as superfícies.
 
 **Considero o VHO cerca de 95% pronto. Ainda estou refinando os menus e erros vão aparecer durante a beta. Todo feedback é bem-vindo.** ([Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues))
 
-| Download · VHO 5.4.6 Beta | Tamanho | Conteúdo |
+| Download · VHO 5.4.7 Beta | Tamanho | Conteúdo |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) | 136 MB | Mapa Gen2 com opção de carregar o Gen4 de um ZIP ou RAR. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip) | 1452 MB | Inclui o mapa Gen4 e as texturas. O VHO detecta os dois automaticamente. |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) | 1316 MB | Adiciona o mapa Gen4, a folhagem e as superfícies à versão Light. Deixe o ZIP compactado. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/VHO-5.4.7-Light.7z) | 117 MB | Mapa Gen2 com opção de carregar o Gen4 de um 7Z/ZIP ou RAR. |
+| [**Gen4 · HD-Map.7z**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) | 668 MB | Adiciona o mapa Gen4, a folhagem e as superfícies ao Light. Deixe o arquivo 7Z compactado. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -24,12 +23,12 @@ Escolha **Light** ou **Full**. Ambas incluem **Sinalização renovada** e **Carr
 <a id="quick-start"></a>
 
 1. Feche o FH6. Se estiver usando o antigo mapa HD avulso, remova-o primeiro com a ferramenta de restauração que veio com ele.
-2. Extraia o ZIP do instalador uma vez. Abra a pasta `VHO 5.4.6 Light` ou `VHO 5.4.6 Full`. Mantenha todas as pastas ao lado do `VHO.exe` e deixe os ZIPs internos compactados.
-3. Abra o `VHO.exe` e escolha um HUD com terreno. Na versão **Light**, se faltar o Gen4, selecione `HD-Map.zip` ou um RAR compatível em **HUD → Procurar…**. Ative **HD Maps (Gen4)** para o terreno Gen4 e clique em **APLICAR**. A porcentagem mostra o progresso total. O contador de arquivos acompanha a etapa atual.
+2. Extraia o arquivo 7Z do instalador. Abra `VHO 5.4.7 Light` e mantenha todas as pastas ao lado do `VHO.exe`. Deixe o pacote HD compactado.
+3. Abra o `VHO.exe` e escolha um HUD com terreno. Na versão **Light**, se faltar o Gen4, selecione `HD-Map.7z` ou um RAR compatível em **HUD → Procurar…**. Ative **HD Maps (Gen4)** para o terreno Gen4 e clique em **APLICAR**. A porcentagem mostra o progresso total. O contador de arquivos acompanha a etapa atual.
 
-O VHO confere os arquivos, faz backup dos originais quando necessário, instala as alterações e verifica o resultado. Isso pode levar um minuto.
+O VHO confere os arquivos, faz backup dos originais quando necessário, instala as alterações e verifica o resultado. Isso pode levar alguns minutos.
 
-**Vai atualizar?** Baixe o ZIP novo e faça os mesmos 3 passos. Não apague a pasta antiga do VHO. Seus backups estão nela.
+**Vai atualizar?** Baixe o arquivo 7Z novo e faça os mesmos 3 passos. Não apague a pasta antiga do VHO. Seus backups estão nela.
 
 <sub>No FH6, deixe a escala da interface do usuário em 66% e os dois controles de zona segura totalmente à esquerda.</sub>
 
@@ -40,11 +39,13 @@ O VHO confere os arquivos, faz backup dos originais quando necessário, instala 
 ---
 
 <details>
-<summary><b>Novidades do VHO 5.4.6 Beta</b></summary>
+<summary><b>Novidades do VHO 5.4.7 Beta</b></summary>
 
-Melhorei os marcadores de amigos e comboios no minimapa, nas bordas e na bússola. Cinco testes Gen4 independentes acrescentam 58 texturas de cerejeiras sazonais, cascas, outras árvores, vegetação rasteira e grama do festival. As flores e placas anteriores foram preservadas. As novas opções exigem o HD-Map.zip atualizado.
+Cada estação mantém 24 áreas detalhadas do mapa; 40 áreas tranquilas usam 1024 pixels. 42 texturas foram reduzidas após verificação da qualidade visual. As flores de cerejeira mantêm a qualidade original.
 
-![VHO 5.4.6 GAME](../images/546/game.png)
+Melhorei os marcadores de amigos e comboios no minimapa, nas bordas e na bússola. Cinco testes Gen4 independentes acrescentam 58 texturas de cerejeiras sazonais, cascas, outras árvores, vegetação rasteira e grama do festival. As flores e placas anteriores foram preservadas. As novas opções exigem o HD-Map.7z atualizado.
+
+![VHO 5.4.7 GAME](../images/547/game.png)
 
 - **Carros aprimorados** escurece as lanternas traseiras de [107 variantes](../custom.md#smoked-tails), incluindo 48 da Nissan e 47 da Toyota. A contagem inclui versões de tráfego. Entre os carros estão o Soarer GT-T 97, o Chaser Tourer V 97 e o Chaser GT Twin Turbo 91.
 - A mesma opção escurece as duas versões do para-choque traseiro, as divisórias e as molduras das lanternas do Fairlady Z 432 de 1969.
@@ -67,8 +68,7 @@ Melhorei os marcadores de amigos e comboios no minimapa, nas bordas e na bússol
 - **JOGO → Drive Lab** está nas duas edições. Os testes vêm desativados. Escolha o detalhe das árvores distantes, a transição ou a distância e densidade da grama. Clique em **Manter seleção** e depois em **APLICAR**.
 - O detalhe das árvores exige o arquivo original exato do FH6. Se a memória de vídeo for limitada, evite o detalhe extra e a grama densa. Ainda falta testar o uso de memória e o aparecimento repentino de objetos.
 - A tela de boas-vindas tem linhas planas e uma borda fina em degradê.
-- A janela mostra se você está usando **Light** ou **Full**.
-- **Full** detecta `maps/Gen4.zip` e `Custom/Textures.zip` sem precisar procurar os arquivos. O Gen4 vem ativado na primeira instalação. Ao atualizar, suas escolhas são mantidas.
+- **Light** é o instalador atual. Selecione `HD-Map.7z` no HUD para usar Gen4.
   Para usar RAR, escolha um arquivo sem criptografia e de volume único, compatível com o `tar` do Windows.
 - Em **HUD**, **Abrir pasta** abre a pasta e **Rescan** procura os pacotes novamente. O VHO verifica os 340 blocos do mapa.
 - Em **JOGO**, ative **Folhagem Gen4** e **Superfícies Gen4** separadamente. A expansão para Light dispensa a cópia manual.
@@ -89,7 +89,7 @@ Melhorei os marcadores de amigos e comboios no minimapa, nas bordas e na bússol
 
 <sub>VHO 5.2</sub>
 
-[Todas as mudanças (inglês) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.6-beta)
+[Todas as mudanças (inglês) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.7-beta)
 
 </details>
 

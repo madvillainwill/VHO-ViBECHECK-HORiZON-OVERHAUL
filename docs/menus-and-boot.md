@@ -32,9 +32,9 @@ Having trouble with a menu? Close FH6, choose **Stock menus** and press **APPLY*
 
 ## Drive Lab
 
-![GAME tab with Gen4 scenery tests and Drive Lab](images/546/game.png)
+![GAME tab with Gen4 scenery tests and Drive Lab](images/547/game.png)
 
-Both editions include **GAME → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
+VHO includes **GAME → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
 
 - **Distant trees → Detail only**. VHO builds the extra tree detail from the matching original FH6 archive. The patch is included in both downloads. If your game files differ, leave tree detail off. Keep your original VHO folder for its backup.
 - **Fades only** lets tree animation and shading fade farther out. **Detail + fades** combines both changes. Neither setting moves the tree models.
@@ -57,7 +57,7 @@ Leave `Custom/World.zip` zipped. Streamed world textures are experimental, so FH
 
 ## Gen4 foliage and surfaces
 
-Full includes the expanded texture pack. On Light, choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using the texture options. The older HD pack still works for the original foliage and surface choices. Use the latest pack for the additional trials.
+The expanded texture pack is separate. Choose [HD-Map.7z](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using the texture options. The older HD pack still works for the original foliage and surface choices. Use the latest pack for the additional trials.
 
 - **Gen4 foliage** adds a 4K spring cherry texture and 22 leaf and petal textures.
 - **Gen4 surfaces** changes 14 road and ground textures, including concrete, mud and moss.
@@ -68,4 +68,4 @@ Full includes the expanded texture pack. On Light, choose [HD-Map.zip](https://g
 - **Gen4 groundcover** adds four groundcover textures.
 - **Gen4 festival grass** adds a higher-detail festival grass surface.
 
-The five new switches start off. Turn on one or more under **GAME** and press **APPLY**. Start with cherry seasons, then compare the other options in the same location. The full set may use up to roughly 604 MiB more compressed texture memory if all levels are resident. Actual performance depends on the game’s streaming. If Overhauled signage is on, Gen4 foliage takes priority for the shared blossom texture. Clearing foliage brings back the signage version. Visibility can vary as the game streams scenery. Clear individual choices and apply to restore them independently.
+The five new switches start off. Turn on one or more under **GAME** and press **APPLY**. Start with cherry seasons, then compare the other options in the same location. The selective lower-resolution texture tier reduces the additional allocation compared with the earlier all-4K expansion. Actual performance depends on the game’s streaming. If Overhauled signage is on, Gen4 foliage takes priority for the shared blossom texture. Clearing foliage brings back the signage version. Visibility can vary as the game streams scenery. Clear individual choices and apply to restore them independently.

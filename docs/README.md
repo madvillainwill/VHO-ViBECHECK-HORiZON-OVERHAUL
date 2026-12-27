@@ -6,13 +6,12 @@
 
 **I feel VHO is about 95% there. I'm still ironing out the menus, and bugs will pop up during beta testing. All feedback is welcome.** [Report a bug or suggestion](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues).
 
-**Download Full** to get the Gen4 map, foliage and road textures in one go. Pick **Light** for the smaller Gen2 install. Both include Enhanced cars, optional blacked-out badges, Overhauled signage and the optional [Drive Lab](menus-and-boot.md#drive-lab).
+**Download Light** for the compact Gen2 terrain minimap with higher detail in popular areas. Add the separate HD pack for Gen4 map redraws, enhanced foliage and road surfaces. VHO includes Enhanced cars, optional blacked-out badges, Overhauled signage and [Drive Lab](menus-and-boot.md#drive-lab).
 
-| Download · VHO 5.4.6 Beta | Size | What's included |
+| Download · VHO 5.4.7 Beta | Size | What's included |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) | 136 MB | Signed installer with the Gen2 terrain minimap |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip) | 1452 MB | Signed installer with Gen2 and the complete Gen4 pack |
-| [**HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) | 1316 MB | Add Gen4 to Light later. Keep the ZIP intact. Full already has these files. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/VHO-5.4.7-Light.7z) | 117 MB | Signed installer with the Gen2 terrain minimap |
+| [**HD-Map.7z**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) | 668 MB | Optional Gen4 map redraws, foliage and surfaces. Select this archive directly. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -24,8 +23,8 @@
 <a id="quick-start"></a>
 
 1. Close FH6. If you use the old standalone HD map, remove it first with its original rollback tool.
-2. Extract one installer ZIP. Open the new `VHO 5.4.6 Light` or `VHO 5.4.6 Full` folder. Keep `VHO.exe`, `Custom`, `maps` and `audio` together. Leave the inner ZIPs intact.
-3. Open `VHO.exe` and choose **HUD → VHO (suggested)**. Fresh installs start with Gen2 on Light and Gen4 on Full. If you're adding Gen4 to Light, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip), then check **HD Maps (Gen4)**.
+2. Extract the Light 7Z archive. Open `VHO 5.4.7 Light`. Keep `VHO.exe`, `Custom`, `maps` and `audio` together. Leave the optional HD pack compressed.
+3. Open `VHO.exe` and choose **HUD → VHO (suggested)**. Fresh installs start with Gen2. For Gen4, select [HD-Map.7z](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) with **Browse…**, then check **HD Maps (Gen4)**.
 4. Review the checked options and press **APPLY**. Wait for completion before starting FH6. **Installed · 340/340** confirms the HD tiles are in place.
 
 **While VHO works**, the Apply window shows overall progress as a percentage, along with the current task and its file count. VHO checks your selections, backs up originals as needed and verifies the result. To undo one change, uncheck it and apply again.
@@ -41,7 +40,7 @@ The percentage estimates progress across the whole job. The bar follows the same
 
 </details>
 
-**Updating?** Keep your old folder for backups. Existing terrain selections carry over. To switch from Gen2 to Gen4 on Full, check **HD Maps (Gen4)** and apply.
+**Updating?** Keep your original folder for backups. Existing terrain choices carry over. If you want the focused Gen4 map, select the new HD pack and apply.
 
 <sub>In FH6, set User Interface Scale to 66% and both safe zone sliders all the way left.</sub>
 
@@ -52,7 +51,10 @@ The percentage estimates progress across the whole job. The bar follows the same
 ---
 
 <details>
-<summary><b>What's new in VHO 5.4.6 Beta</b></summary>
+<summary><b>What's new in VHO 5.4.7 Beta</b></summary>
+
+- Smaller separate HD pack. The HD redraws keep 24 high-detail tiles (2048) per season, including all 21 mapped drift-zone locations. The 40 quieter level-3 tiles use the existing 1024 detail. All 448 tile joins passed the seam screen. The pack retains all 95 texture records. 42 tree and ground textures use a selectively reduced BC7 resolution, with composited structural similarity at least 0.965 at a 2048-pixel view. The spring and seasonal cherry textures, cherry bark and previously shipped foliage and surfaces are byte-identical.
+- The 7Z archive can be selected directly in VHO. Existing compatible ZIP and RAR packs remain supported.
 
 - The common minimap vehicle profile now covers the additional nearby friend and convoy states across the HUD variants. The edge indicators and compass follow the same related-driver rules. Road tests are still needed.
 - **GAME** has five extra, independently selectable Gen4 texture trials covering 58 new textures: seasonal cherry canopies (3), cherry bark (3), other trees (47), groundcover (4), and festival grass (1). The existing spring blossom, leaf/petal and signage choices are preserved.
@@ -65,7 +67,7 @@ The percentage estimates progress across the whole job. The bar follows the same
 - The same switch darkens the ’69 Fairlady Z 432’s two rear bumper variants, lamp dividers and surrounds. On the ’71 Skyline 2000GT-R it darkens the rear bumper chrome, side marker trim and center rear lamp trim. Light sources stay unchanged.
 - **CUSTOM → Blacked-out badges** darkens exterior logos on 577 supported variants. This separate checkbox starts off.
 
-![CUSTOM with separate Enhanced cars and Blacked-out badges checkboxes](images/546/custom.png)
+![CUSTOM with separate Enhanced cars and Blacked-out badges checkboxes](images/547/custom.png)
 
 With the VHO HUD on, leave [loading pictures and video](custom.md#loading-pictures) off to see the ViBunny ’71 Skyline setup guide. The loading icon stays in the bottom left.
 
@@ -93,9 +95,9 @@ The **Garage** and **Convoy** cards use cleaner lettering, and the shadow fades 
 
 [**GAME → Drive Lab**](menus-and-boot.md#drive-lab) lets you try more detail on distant trees, later fades and two grass settings. These scenery tests are off by default. Pick one change, select **Keep choices** and press **APPLY**. Compare the same road in the same season. Extra tree detail requires a matching original FH6 archive.
 
-![GAME with five independent Gen4 landscape tests and Drive Lab](images/546/game.png)
+![GAME with five independent Gen4 landscape tests and Drive Lab](images/547/game.png)
 
-<sub>GAME tab in VHO 5.4.6.</sub>
+<sub>GAME tab in VHO 5.4.7.</sub>
 
 <details>
 <summary>Night drive and pause menu</summary>
@@ -108,7 +110,7 @@ The **Garage** and **Convoy** cards use cleaner lettering, and the shadow fades 
 
 </details>
 
-[Skyline gallery](#skyline-gallery) · [5.4.6 release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.6-beta) · [Changelog](CHANGELOG.md)
+[Skyline gallery](#skyline-gallery) · [5.4.7 release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.7-beta) · [Changelog](CHANGELOG.md)
 
 </details>
 
@@ -125,7 +127,7 @@ The **Garage** and **Convoy** cards use cleaner lettering, and the shadow fades 
 - **GAME** has separate switches for Gen4 foliage, surfaces, and the five new scenery trials. **Overhauled signage** still controls all 145 signage and scenery files. [See the options](menus-and-boot.md#gen4-foliage-and-surfaces)
 - **TOOLS** keeps setup, saved configurations, the activity log and removal together.
 
-![Full detects its bundled Gen4 pack and shows when Apply is still needed](images/546/hud-full.png)
+![Light installer and optional HD map selection](images/547/hud-light.png)
 
 </details>
 
@@ -152,7 +154,9 @@ The **Garage** and **Convoy** cards use cleaner lettering, and the shadow fades 
 
 <a name="gen4"></a>
 
-Full comes with **HD Maps (Gen4)** ready to use. Light owners can choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) with **Browse…** or put it in `maps` and press **Rescan**. Keep the ZIP intact. [Map setup and older packs](hud-maker.md#hd-map)
+Light owners can select [HD-Map.7z](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) with **Browse…** or put it in `maps` and press **Rescan**. The focused Gen4 map retains higher detail across populated and activity areas. [Map setup and older packs](hud-maker.md#hd-map)
+
+![Map priority tiles over the summer terrain](images/547/map-priority.png)
 
 ![Gen4 map render of the same Tokyo junction in spring, summer, autumn and winter](images/set/gen4-seasons.jpg)
 
@@ -275,7 +279,7 @@ If you picked only some car changes in 5.2, VHO keeps those picks until you togg
 - **No traffic in free roam:** that's the No Traffic switch under GAME.
 - **Photo Mode warning.** Switching the weather back to **Default** with **Weather fix** on can crash FH6.
 - **A file conflict?** Back up the named file and use the mod that installed it to restore it. Leave the rest of `mediapc` alone.
-- **Missing files?** Extract the installer ZIP again. To add Gen4 to Light, use **HUD → Browse…** or put `HD-Map.zip` in `maps` and press **Rescan**.
+- **Missing files?** Extract the installer 7Z archive again. To add Gen4 to Light, use **HUD → Browse…** or put `HD-Map.7z` in `maps` and press **Rescan**.
 
 <blockquote>
 
@@ -286,8 +290,8 @@ Keep the extracted folder together when you move VHO. Leave the old folder in pl
 
 | Next to the app | Why |
 | --- | --- |
-| `Custom/` | Both editions include `World.zip` for Overhauled signage. Full adds `Textures.zip` for Gen4 foliage, surfaces and the five scenery trials. |
-| `maps/` | Full includes `Gen4.zip`. Light can find an optional `HD-Map.zip` here. |
+| `Custom/` | Includes `World.zip` for Overhauled signage. |
+| `maps/` | Optional `HD-Map.7z` is detected here. |
 | `audio/` | Optional compatible 2.0.1 ZIP or folder supplied by you. |
 | `VML-Lite.state.txt` | Remembers what's installed. |
 | `VML-Lite backups/` | Your original files. |

@@ -4,15 +4,14 @@
 
 <p align="center"><sub>앱은 7개 언어(한국어는 아직 없음), 이 페이지는 9개 언어:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-**Light**와 **Full** 중 하나를 선택하세요. 두 버전 모두 **Overhauled signage**와 **Enhanced cars**를 포함합니다.
+Gen2 미니맵이 포함된 **Light**를 다운로드하세요. 별도의 HD 팩에는 개선된 Gen4 지도, 식생과 지면이 들어 있습니다.
 
 **VHO는 약 95% 완성됐다고 생각합니다. 메뉴는 아직 다듬는 중이며 베타 기간에는 버그가 발생할 수 있습니다. 모든 피드백을 환영합니다.** ([Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues))
 
-| 다운로드 · VHO 5.4.6 Beta | 크기 | 내용 |
+| 다운로드 · VHO 5.4.7 Beta | 크기 | 내용 |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) | 136 MB | 기본 지도는 Gen2입니다. Gen4 ZIP 또는 RAR을 선택할 수도 있습니다. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip) | 1452 MB | Gen4 지도와 텍스처가 포함되어 자동으로 인식됩니다. |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) | 1316 MB | Light에 Gen4 지도, 식생, 지면 텍스처를 추가합니다. ZIP은 압축을 풀지 마세요. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/VHO-5.4.7-Light.7z) | 117 MB | 기본 지도는 Gen2입니다. Gen4 7Z/ZIP 또는 RAR을 선택할 수도 있습니다. |
+| [**Gen4 · HD-Map.7z**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) | 668 MB | Light에 Gen4 지도, 식생 및 지면을 추가합니다. 7Z는 압축을 풀지 마세요. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -24,12 +23,12 @@
 <a id="quick-start"></a>
 
 1. FH6를 종료하세요. 구버전 HD 지도를 따로 설치했다면 함께 제공된 복원 도구로 먼저 제거하세요.
-2. 설치 프로그램 ZIP의 압축을 한 번만 푸세요. `VHO 5.4.6 Light` 또는 `VHO 5.4.6 Full` 폴더를 여세요. 모든 폴더를 `VHO.exe`와 같은 위치에 두고 내부 ZIP은 압축된 상태로 두세요.
-3. `VHO.exe`를 열고 지형이 표시되는 HUD를 선택하세요. **Light**에서 Gen4를 찾지 못하면 **HUD → Browse…**에서 `HD-Map.zip` 또는 호환되는 RAR을 고르세요. Gen4 지형을 쓰려면 **HD Maps (Gen4)**를 체크하고 **APPLY**를 누르세요. 백분율은 전체 진행률을, 파일 수는 현재 단계의 진행 상황을 표시합니다.
+2. 설치 프로그램 7Z 파일의 압축을 풀고 `VHO 5.4.7 Light` 폴더를 여세요. 모든 폴더를 `VHO.exe` 옆에 두고 HD 팩은 압축 상태로 유지하세요.
+3. `VHO.exe`를 열고 지형이 표시되는 HUD를 선택하세요. **Light**에서 Gen4를 찾지 못하면 **HUD → Browse…**에서 `HD-Map.7z` 또는 호환되는 RAR을 고르세요. Gen4 지형을 쓰려면 **HD Maps (Gen4)**를 체크하고 **APPLY**를 누르세요. 백분율은 전체 진행률을, 파일 수는 현재 단계의 진행 상황을 표시합니다.
 
-VHO가 파일을 확인하고 필요에 따라 원본을 백업한 뒤 변경 사항을 설치하고 결과를 검증합니다. 1분 정도 걸릴 수 있습니다.
+VHO가 파일을 확인하고 필요에 따라 원본을 백업한 뒤 변경 사항을 설치하고 결과를 검증합니다. 몇 분 걸릴 수 있습니다.
 
-**업데이트하려면:** 새 ZIP을 받아 같은 3단계를 하세요. 이전 VHO 폴더는 지우지 마세요. 백업이 들어 있습니다.
+**업데이트하려면:** 새 7Z을 받아 같은 3단계를 하세요. 이전 VHO 폴더는 지우지 마세요. 백업이 들어 있습니다.
 
 <sub>FH6에서 사용자 인터페이스 크기를 66%로 맞추고, 안전 영역 슬라이더 두 개를 왼쪽 끝까지 옮기세요.</sub>
 
@@ -40,11 +39,13 @@ VHO가 파일을 확인하고 필요에 따라 원본을 백업한 뒤 변경 �
 ---
 
 <details>
-<summary><b>VHO 5.4.6 Beta의 새로운 점</b></summary>
+<summary><b>VHO 5.4.7 Beta의 새로운 점</b></summary>
 
-미니맵, 가장자리 표시 및 나침반의 친구·컨보이 마커를 개선했습니다. 개별 선택 가능한 Gen4 테스트 5개는 계절별 벚나무, 나무껍질, 다른 나무, 지표 식생 및 축제 잔디의 텍스처 58개를 추가합니다. 기존 벚꽃과 간판은 유지됩니다. 새 옵션에는 최신 HD-Map.zip이 필요합니다.
+계절마다 고해상도 지도 타일 24개를 유지하고 한적한 40개는 1024픽셀로 조정했습니다. 시각 품질 검사를 거쳐 텍스처 42개를 줄였습니다. 벚꽃 품질은 그대로 유지했습니다.
 
-![VHO 5.4.6 GAME](../images/546/game.png)
+미니맵, 가장자리 표시 및 나침반의 친구·컨보이 마커를 개선했습니다. 개별 선택 가능한 Gen4 테스트 5개는 계절별 벚나무, 나무껍질, 다른 나무, 지표 식생 및 축제 잔디의 텍스처 58개를 추가합니다. 기존 벚꽃과 간판은 유지됩니다. 새 옵션에는 최신 HD-Map.7z이 필요합니다.
+
+![VHO 5.4.7 GAME](../images/547/game.png)
 
 - **Enhanced cars**를 켜면 닛산 48종과 토요타 47종을 포함한 [107종](../custom.md#smoked-tails)의 후미등 렌즈가 더 어두워집니다. 일반 교통 차량도 집계에 포함됩니다. 1997년형 소아라 GT-T, 1997년형 체이서 투어러 V, 1991년형 체이서 GT 트윈 터보도 지원합니다.
 - 같은 옵션을 켜면 1969년형 페어레이디 Z 432의 두 가지 뒤 범퍼와 후미등 칸막이, 테두리도 어두워집니다.
@@ -67,8 +68,7 @@ VHO가 파일을 확인하고 필요에 따라 원본을 백업한 뒤 변경 �
 - 두 버전 모두 **GAME → Drive Lab**을 제공합니다. 모든 테스트는 기본적으로 꺼져 있습니다. 멀리 있는 나무의 디테일이나 전환 효과, 풀의 표시 거리나 밀도를 선택하고 **Keep choices**와 **APPLY**를 차례로 누르세요.
 - 나무 디테일을 높이려면 지원되는 버전의 FH6 원본 파일이 필요합니다. 비디오 메모리가 적다면 나무 디테일과 고밀도 풀 옵션은 꺼 두세요. 메모리 사용량과 지형지물이 갑자기 나타나는 현상에 미치는 영향은 아직 게임에서 확인되지 않았습니다.
 - 시작 화면은 평면 메뉴와 얇은 그라데이션 테두리를 사용합니다.
-- 창에 **Light** 또는 **Full** 에디션이 표시됩니다.
-- **Full**은 `maps/Gen4.zip`과 `Custom/Textures.zip`을 자동으로 인식합니다. 파일을 따로 고를 필요가 없습니다. 새로 설치하면 Gen4가 켜지고 업데이트하면 기존 선택이 유지됩니다.
+- 현재 설치 프로그램은 **Light**입니다. HUD에서 `HD-Map.7z`를 선택하여 Gen4를 사용하세요.
   RAR은 Windows `tar`가 지원하는 단일 파일만 사용할 수 있습니다. 분할 또는 암호화된 파일은 제외됩니다.
 - **HUD**의 **Open folder**로 폴더를 열고 **Rescan**으로 팩을 다시 찾을 수 있습니다. VHO는 지도 타일 340개를 모두 확인합니다.
 - **GAME**에서 **Gen4 foliage**와 **Gen4 surfaces**를 각각 설정할 수 있습니다. Light용 확장 팩을 쓰면 직접 파일을 복사할 필요가 없습니다.
@@ -89,7 +89,7 @@ VHO가 파일을 확인하고 필요에 따라 원본을 백업한 뒤 변경 �
 
 <sub>VHO 5.2</sub>
 
-[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.6-beta)
+[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.7-beta)
 
 </details>
 

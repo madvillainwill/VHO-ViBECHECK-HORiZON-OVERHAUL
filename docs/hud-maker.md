@@ -27,23 +27,23 @@ Check counter placement, colors and warning timing in FH6 with your usual HUD sc
 
 ## HD map
 
-Gen2 terrain comes with both editions. Gen4 sharpens the minimap and pause map with 340 terrain tiles across four seasons. The overhead minimap rotates with your car. In free roam the shared vehicle profile now covers additional friend and convoy states across the HUD variants, with corresponding edge and compass handling. Arrow pop-in still needs a live driving check. Both editions keep the free-roam map closer at speed and make the map 15% less transparent.
+Gen2 terrain comes with the Light installer. Gen4 sharpens the minimap and pause map with 340 terrain tiles across four seasons. The overhead minimap rotates with your car. In free roam the shared vehicle profile now covers additional friend and convoy states across the HUD variants, with corresponding edge and compass handling. Arrow pop-in still needs a live driving check. VHO keeps the free-roam map closer at speed and make the map 15% less transparent.
 
 **Checking a missing arrow?** Compare the same convoy partner on the minimap and the pause map. Stop, then drive slowly in free roam. Repeat at the Estate and after leaving it.
 
 1. Close FH6. Remove the old standalone HD map with its original rollback tool if you used that tool to install it.
-2. Extract [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip) or [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) once. Open `VHO 5.4.6 Full` or `VHO 5.4.6 Light`. Keep `VHO.exe`, `Custom`, `maps` and `audio` together.
+2. Extract [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/VHO-5.4.7-Light.7z) once. Open `VHO 5.4.7 Light`. Keep `VHO.exe`, `Custom`, `maps` and `audio` together.
 3. Open **HUD** and select **VHO (suggested)** or your saved HUD with terrain.
-4. **Full** finds `maps/Gen4.zip` automatically. A fresh install starts with Gen4 selected. If you already use Gen2, check **HD Maps (Gen4)** to switch.
-5. **Light** starts with Gen2. For Gen4, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip), or put it in `maps` and press **Rescan**. Leave the ZIP intact and check **HD Maps (Gen4)**.
-6. Press **APPLY**. **Full · Included** means the pack is present. **Selected · Apply to install** means the change is pending. **Installed · 340/340** means VHO verified all the installed tiles.
+4. The installer includes Gen2 terrain with higher detail in popular areas.
+5. **Light** starts with Gen2. For Gen4, use **Browse…** to select [HD-Map.7z](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z), or put it in `maps` and press **Rescan**. Leave the 7Z archive intact and check **HD Maps (Gen4)**.
+6. Press **APPLY**. **Selected · Apply to install** means the change is pending. **Installed · 340/340** means VHO verified all the installed tiles.
 
-![Full with its bundled Gen4 map selected](images/546/hud-full.png)
-![Light with the optional pack browser](images/546/hud-light.png)
+![Detail priority across the Gen4 map](images/547/map-priority.png)
+![Light with the optional pack browser](images/547/hud-light.png)
 
-**Browse…** appears when VHO needs a usable pack. The earlier `Custom/HD Map.zip` and the previous HD-Map.zip still work for terrain. A single unencrypted RAR with a recognized map ZIP or all 340 verified tiles also works when Windows `tar` can read it. Keep your selected archive available.
+**Browse…** appears when VHO needs a usable pack. The earlier `Custom/HD Map.zip` and the previous HD-Map.zip still work for terrain. A single unencrypted RAR or 7Z with a recognized map ZIP or all 340 verified tiles also works when Windows `tar` can read it. Keep your selected archive available.
 
-The current pack also supplies [Gen4 foliage and surfaces](menus-and-boot.md#gen4-foliage-and-surfaces). Five new independently selectable scenery trials are available too; use the latest HD-Map.zip to try them on Light. Clear **HD Maps (Gen4)** and apply for Gen2, or choose **VHO, no terrain** for the original minimap style.
+The current pack also supplies [Gen4 foliage and surfaces](menus-and-boot.md#gen4-foliage-and-surfaces). Five new independently selectable scenery trials are available too; use the latest HD-Map.7z to try them on Light. Clear **HD Maps (Gen4)** and apply for Gen2, or choose **VHO, no terrain** for the original minimap style.
 
 ### Gen4 terrain detail
 

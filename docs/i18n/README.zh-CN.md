@@ -4,15 +4,14 @@
 
 <p align="center"><sub>应用支持 7 种语言，本页面有 9 种语言：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></sub></p>
 
-选择 **Light** 或 **Full**。两者都包含 **标识焕新** 和 **车辆外观增强**。
+下载包含 Gen2 小地图的 **Light**。独立 HD 包含重绘的 Gen4 地图、植被和地表纹理。
 
 **我觉得 VHO 已经完成了大约 95%。菜单仍在打磨中，测试版也会出现问题。欢迎所有反馈。** ([Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues))
 
-| 下载 · VHO 5.4.6 Beta | 大小 | 内容 |
+| 下载 · VHO 5.4.7 Beta | 大小 | 内容 |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Light.zip) | 136 MB | 默认使用 Gen2，也可选择 Gen4 的 ZIP 或 RAR 文件。 |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/VHO-5.4.6-Full.zip) | 1452 MB | 内含 Gen4 地图和纹理，VHO 会自动识别。 |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.6-beta/HD-Map.zip) | 1316 MB | 为 Light 添加 Gen4 地图、植被和地表纹理。保留 ZIP 的压缩状态。 |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/VHO-5.4.7-Light.7z) | 117 MB | 默认使用 Gen2，也可选择 Gen4 的 7Z/ZIP 或 RAR 文件。 |
+| [**Gen4 · HD-Map.7z**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) | 668 MB | 为 Light 添加 Gen4 地图、植被和地表纹理。保留 7Z 的压缩状态。 |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -24,12 +23,12 @@
 <a id="quick-start"></a>
 
 1. 关闭 FH6。如果之前单独安装过旧版高清地图，请先用随附的还原工具将其移除。
-2. 将安装包解压一次。打开 `VHO 5.4.6 Light` 或 `VHO 5.4.6 Full` 文件夹。保留 `VHO.exe` 旁的所有文件夹，内层 ZIP 无需解压。
-3. 打开 `VHO.exe`，选择显示地形的 HUD。如果 **Light** 未找到 Gen4，请通过 **HUD → 浏览…** 选择 `HD-Map.zip` 或兼容的 RAR 文件。要使用 Gen4 地形，请勾选 **HD Maps (Gen4)** 并点击 **应用**。 百分比表示总体进度，文件数对应当前步骤。
+2. 解压安装器的 7Z 文件，打开 `VHO 5.4.7 Light`，保留 `VHO.exe` 旁的全部文件夹。HD 包无需解压。
+3. 打开 `VHO.exe`，选择显示地形的 HUD。如果 **Light** 未找到 Gen4，请通过 **HUD → 浏览…** 选择 `HD-Map.7z` 或兼容的 RAR 文件。要使用 Gen4 地形，请勾选 **HD Maps (Gen4)** 并点击 **应用**。 百分比表示总体进度，文件数对应当前步骤。
 
-VHO 会检查文件，按需备份原始文件，然后安装并验证更改。整个过程可能需要一分钟。
+VHO 会检查文件，按需备份原始文件，然后安装并验证更改。整个过程可能需要几分钟。
 
-**要更新？** 下载新的 ZIP，重复同样的 3 个步骤。不要删除旧的 VHO 文件夹，里面有你的备份。
+**要更新？** 下载新的 7Z，重复同样的 3 个步骤。不要删除旧的 VHO 文件夹，里面有你的备份。
 
 <sub>在 FH6 中把用户界面缩放设为 66%，并把两个安全区滑块都拉到最左边。</sub>
 
@@ -40,11 +39,13 @@ VHO 会检查文件，按需备份原始文件，然后安装并验证更改。�
 ---
 
 <details>
-<summary><b>VHO 5.4.6 Beta 的新内容</b></summary>
+<summary><b>VHO 5.4.7 Beta 的新内容</b></summary>
 
-改进了小地图、边缘指示和指南针中的好友与车队标记。5 个可单独启用的 Gen4 试验新增 58 种季节樱树、树皮、其他树木、地被植物和庆典草地纹理。保留现有的樱花和招牌。新选项需要最新版 HD-Map.zip。
+每个季节保留 24 个高清地图图块，另外 40 个较少活动的图块使用 1024 像素。42 张纹理经过画质检查后降尺寸，樱花保留原有画质。
 
-![VHO 5.4.6 GAME](../images/546/game.png)
+改进了小地图、边缘指示和指南针中的好友与车队标记。5 个可单独启用的 Gen4 试验新增 58 种季节樱树、树皮、其他树木、地被植物和庆典草地纹理。保留现有的樱花和招牌。新选项需要最新版 HD-Map.7z。
+
+![VHO 5.4.7 GAME](../images/547/game.png)
 
 - **车辆外观增强** 加深了 [107 种车型](../custom.md#smoked-tails)的尾灯熏黑效果，其中包括 48 种日产和 47 种丰田。统计包含交通车辆。1997 款 Soarer GT-T、1997 款 Chaser Tourer V 和 1991 款 Chaser GT Twin Turbo 也在其中。
 - 同一选项还会将 1969 款 Fairlady Z 432 的两种后保险杠、尾灯分隔条和饰框改为深色。
@@ -67,8 +68,7 @@ VHO 会检查文件，按需备份原始文件，然后安装并验证更改。�
 - 两个版本都有 **游戏 → Drive Lab**，所有测试默认关闭。选择远景树木的细节和渐变效果，或草地的显示距离和密度，再依次点击 **保留选择** 和 **应用**。
 - 增强树木细节需要完全匹配的 FH6 原版资源包。显存较小时，请关闭树木细节增强和高密度草地。显存占用和景物突然出现的情况仍需实测。
 - 欢迎界面改用扁平菜单和细渐变边框。
-- 窗口会显示当前使用的是 **Light** 还是 **Full**。
-- **Full** 会自动识别 `maps/Gen4.zip` 和 `Custom/Textures.zip`，无需浏览文件。首次安装默认启用 Gen4，更新时保留原有选择。
+- **Light** 是当前安装器。请在 HUD 中选择 `HD-Map.7z` 使用 Gen4。
   RAR 必须是 Windows `tar` 支持的未加密单卷文件。
 - 在 **HUD** 中，点击 **打开文件夹** 可打开文件夹，点击 **Rescan** 可重新扫描资源包。VHO 会验证全部 340 张地图瓦片。
 - 在 **游戏** 中可分别启用 **Gen4 植被** 和 **Gen4 地表**。使用 Light 扩展包无需手动复制文件。
@@ -89,7 +89,7 @@ VHO 会检查文件，按需备份原始文件，然后安装并验证更改。�
 
 <sub>VHO 5.2</sub>
 
-[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.6-beta)
+[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.7-beta)
 
 </details>
 

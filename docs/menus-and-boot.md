@@ -4,11 +4,14 @@
 
 **GAME → Pause list** opens the pause menu and the garage as lists on the left. **Stock menus** keeps the original layout. The VHO HUD still gives it a dark look.
 
+Welcome uses flat rows with a thin gradient around the current choice. Arrows mark rows that open another list.
+
 ![The pause menu closed, with Cars open and with Creative Hub open](images/set/pause-tree.jpg)
 
 - Only the main rows show at first. Enter or Right opens a row's list beside it, Left or Esc folds it.
 - The map stays at the bottom left, where it is when you drive.
-- Upgrade categories and parts run down the left. Stats and the performance graph sit below in an L-shaped layout. Select a swap to see its part name.
+- Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**.
+- The upgrade list fits six taller rows. A larger part preview sits on the right, with the stats below. The selected row gets a thin violet-to-teal outline. The list stays on the left when you switch to the performance graph. Look for **Engine Swaps and Bodykits** in English.
 - The player strip uses a fitted panel and a CREDITS label. The car card stays at the top right on supported menus. Convoy car and star icons are violet.
 
 ![The garage with Cars open and with Buy & Sell open](images/set/garage-tree.jpg)
@@ -19,14 +22,24 @@
 
 Having trouble with a menu? Close FH6, choose **Stock menus** and press **APPLY**. If the supercharger screen crashes, please [report the car, input device and last action](mailto:will@vibecheckcarclub.net). The cause is still open.
 
+## Drive Lab
+
+![GAME tab with Drive Lab below Overhauled signage](images/set/game.png)
+
+Both editions include **GAME → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
+
+- **Distant trees → Detail only**. VHO builds the extra tree detail from the matching original FH6 archive. The patch is included in both downloads. If your game files differ, leave tree detail off. Keep your original VHO folder for its backup.
+- **Fades only** lets tree animation and shading fade farther out. **Detail + fades** combines both changes. Neither setting moves the tree models.
+- **Grass → Longer fade** extends visibility. **Dense · higher cost** keeps the longer range and adds layers. Pick one.
+
+Start with one scenery option on a familiar road. If you have little free video memory, skip distant tree detail and dense grass. We still need in-game comparisons of memory use and how abruptly scenery appears.
+
 ## Weather fix and No Traffic
 
 - **Weather fix** tries to keep Photo Mode weather in free roam. Some sessions reset it. **Switching back to Default can crash FH6.**
 - **No Traffic** removes traffic and Drivatars in free roam. Street races may lose traffic too.
 
 ## Overhauled signage
-
-![GAME tab with the Overhauled signage checkbox](images/set/game.png)
 
 Check **GAME → Overhauled signage** and press **APPLY** to install all 145 files. Clear the checkbox and apply again to remove them together. The HD map has its own switch under **HUD**.
 
@@ -36,7 +49,7 @@ Leave `Custom/World.zip` zipped. Streamed world textures are experimental, so FH
 
 ## Gen4 foliage and surfaces
 
-Full includes both sets. On Light, choose the 5.4.2 [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using either set.
+Full includes both sets. On Light, choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using either set.
 
 - **Gen4 foliage** adds a 4K spring cherry texture and 22 leaf and petal textures.
 - **Gen4 surfaces** changes 14 road and ground textures, including concrete, mud and moss.

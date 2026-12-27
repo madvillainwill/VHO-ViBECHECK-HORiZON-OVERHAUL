@@ -22,10 +22,10 @@ Then **Save layout** and **APPLY** with the game closed. The preview is close, n
 Gen2 terrain comes with both editions. Gen4 sharpens the minimap and pause map with 340 terrain tiles across four seasons. Both editions now keep the free-roam map closer at speed and make the map 15% less transparent.
 
 1. Close FH6. Remove the old standalone HD map with its original rollback tool if you used that tool to install it.
-2. Extract [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) or [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) once. Keep `VHO.exe`, `Custom`, `maps` and `audio` together.
+2. Extract [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) or [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) once. Keep `VHO.exe`, `Custom`, `maps` and `audio` together.
 3. Open **HUD** and select **VHO (suggested)** or your saved HUD with terrain.
 4. **Full** finds `maps/Gen4.zip` automatically. A fresh install starts with Gen4 selected. If you already use Gen2, check **HD Maps (Gen4)** to switch.
-5. **Light** starts with Gen2. For Gen4, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip), or put it in `maps` and press **Rescan**. Leave the ZIP intact and check **HD Maps (Gen4)**.
+5. **Light** starts with Gen2. For Gen4, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip), or put it in `maps` and press **Rescan**. Leave the ZIP intact and check **HD Maps (Gen4)**.
 6. Press **APPLY**. **Full · Included** means the pack is present. **Selected · Apply to install** means the change is pending. **Installed · 340/340** means VHO verified all the installed tiles.
 
 ![Full with its bundled Gen4 map selected](images/set/hud-full.png)
@@ -33,7 +33,7 @@ Gen2 terrain comes with both editions. Gen4 sharpens the minimap and pause map w
 
 **Browse…** appears when VHO needs a usable pack. The earlier `Custom/HD Map.zip` and the previous HD-Map.zip still work for terrain. A single unencrypted RAR with a recognized map ZIP or all 340 verified tiles also works when Windows `tar` can read it. Keep your selected archive available.
 
-The 5.4.2 pack also supplies [Gen4 foliage and surfaces](menus-and-boot.md#gen4-foliage-and-surfaces). Each has a separate switch. Clear **HD Maps (Gen4)** and apply for Gen2, or choose **VHO, no terrain** for the original minimap style.
+The current pack also supplies [Gen4 foliage and surfaces](menus-and-boot.md#gen4-foliage-and-surfaces). Each has a separate switch. Clear **HD Maps (Gen4)** and apply for Gen2, or choose **VHO, no terrain** for the original minimap style.
 
 ### Gen4 terrain detail
 

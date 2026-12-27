@@ -1,16 +1,16 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>Un HUD nuevo, mapas dibujados a mano y un menú de pausa más limpio para Forza Horizon 6 en PC.</b><br>Personaliza los coches y las pantallas de carga. VHO no se ejecuta mientras juegas.</p>
+<p align="center"><b>Un HUD nuevo, mapas dibujados a mano y un menú de pausa más limpio para Forza Horizon 6 en PC.</b><br>Personaliza los coches y las pantallas de carga.</p>
 
 <p align="center"><sub>La app está en 7 idiomas. Esta página está en 9:<br><a href="../README.md">English</a> · <b>Español</b> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 Elige **Light** o **Full**. Ambas ediciones incluyen **Señalización renovada** y **Coches mejorados**.
 
-| Descarga · VHO 5.4.2 Beta | Tamaño | Qué incluye |
+| Descarga · VHO 5.4.3 Beta | Tamaño | Qué incluye |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) | 87 MB | Mapa Gen2 con opción de cargar Gen4 desde un ZIP o RAR. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) | 640 MB | Incluye el mapa Gen4 y las texturas. VHO los detecta automáticamente. |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) | 554 MB | Añade a Light el mapa Gen4, el follaje y las superficies. Deja el ZIP sin extraer. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 127 MB | Mapa Gen2 con opción de cargar Gen4 desde un ZIP o RAR. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 681 MB | Incluye el mapa Gen4 y las texturas. VHO los detecta automáticamente. |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) | 554 MB | Añade a Light el mapa Gen4, el follaje y las superficies. Deja el ZIP sin extraer. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -38,7 +38,13 @@ VHO revisa los archivos, guarda una copia de los originales cuando hace falta, i
 ---
 
 <details>
-<summary><b>Novedades de VHO 5.4.2 Beta</b></summary>
+<summary><b>Novedades de VHO 5.4.3 Beta</b></summary>
+
+- **JUEGO → Drive Lab** está en ambas ediciones. Las pruebas vienen desactivadas. Elige el detalle de los árboles lejanos, sus transiciones o la distancia y densidad de la hierba. Pulsa **Guardar selección** y luego **APLICAR**.
+- El detalle de los árboles requiere el archivo original exacto de FH6. Con poca memoria de vídeo, evita el detalle extra y la hierba densa. Aún falta comprobar el consumo y la aparición repentina de objetos.
+- La pantalla de bienvenida tiene filas planas y un borde fino degradado. Si no eliges fotos ni vídeo de carga, verás la guía rápida con el Soarer.
+
+**En ambas ediciones**
 
 - La ventana indica si usas **Light** o **Full**.
 - **Full** detecta `maps/Gen4.zip` y `Custom/Textures.zip` sin buscar archivos. Gen4 viene activo en una instalación nueva. Al actualizar se conserva tu selección.
@@ -62,7 +68,7 @@ VHO revisa los archivos, guarda una copia de los originales cuando hace falta, i
 
 <sub>VHO 5.2</sub>
 
-[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.2-beta)
+[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.3-beta)
 
 </details>
 

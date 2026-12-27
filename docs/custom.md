@@ -17,7 +17,7 @@ Check **CUSTOM → Enhanced cars** to install all six changes together. Select a
 
 **Updating from 5.2?** If you picked only some of those changes, VHO keeps them until you toggle **Enhanced cars**. Check it for the full set or clear it to remove the set, then press **APPLY**. Your HUD, HD map and Overhauled signage choices stay separate.
 
-![VHO 5.4.2 Beta installer](images/set/installer.png)
+![VHO 5.4.3 Beta installer](images/set/installer.png)
 
 ### Smoked tails
 
@@ -80,6 +80,8 @@ For your own icon, use a transparent [Bink 2 loop](#make-a-bink-2-video) up to 2
 Pick a VHO HUD and choose up to three pictures. They rotate every 12 seconds. PNG, JPG or BMP up to 24 MB each. 3840 × 2160 works well.
 
 A loading video takes priority. Turn it off to see the pictures again.
+
+With the VHO HUD on and no pictures or loading video selected, the Soarer quick start screen shows the recommended interface scale and safe zone settings. The Loading label and optimization message have more room.
 
 ## Menu video
 

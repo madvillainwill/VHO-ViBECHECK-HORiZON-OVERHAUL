@@ -1,10 +1,20 @@
 # Changelog
 
-[5.4.2 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.2-beta) · [Install or update](README.md#quick-start)
+[5.4.3 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.3-beta) · [Install or update](README.md#quick-start)
+
+## VHO 5.4.3 Beta
+
+- Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**.
+- The upgrade list fits six taller rows. A larger part preview sits on the right, with the stats below. The selected row gets a thin violet-to-teal outline.
+- Adjusted the Garage and Convoy car card to fit the thumbnail, model and class badge. Increased the size of the driving card’s leaves and grit.
+
+- Both [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) and [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) add **GAME → Drive Lab**. The [Gen4 download](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) for Light is unchanged.
+- Try extra tree detail, later tree fades or one of two grass settings. All start off. [Scenery setup](menus-and-boot.md#drive-lab)
+- Welcome uses flat rows with a thin gradient outline. Loading screens show a Soarer setup guide when you haven't picked pictures or video. The Loading label and optimization text are larger.
 
 ## VHO 5.4.2 Beta
 
-- [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) includes the Gen2 minimap. [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) adds the four-season Gen4 terrain pack and separate controls for 4K foliage and road surfaces. The [optional pack](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) adds the same files to Light.
+- Light included the Gen2 minimap. Full added four-season Gen4 terrain, foliage and surface packs. The optional pack added the same files to Light.
 - Full finds its map automatically. The HUD tab distinguishes a pending selection from all 340 installed and verified tiles. Both map and audio folders can be rescanned.
 - Improved audio accepts your own compatible 2.0.1 ZIP or folder. VHO checks the audio files and required loader components before applying.
 - A live progress panel shows the current task, elapsed time and file counts. The version wave is back in the footer. Open **TOOLS → Credits** to see the creators who inspired VHO.

@@ -1,16 +1,16 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>PC용 Forza Horizon 6에 새 HUD, 손으로 그린 지도, 깔끔한 일시 정지 메뉴를 추가합니다.</b><br>차량 외관과 로딩 화면도 고를 수 있습니다. 플레이 중에는 VHO를 꺼도 됩니다.</p>
+<p align="center"><b>PC용 Forza Horizon 6에 새 HUD, 손으로 그린 지도, 깔끔한 일시 정지 메뉴를 추가합니다.</b><br>차량 외관과 로딩 화면도 고를 수 있습니다.</p>
 
 <p align="center"><sub>앱은 7개 언어(한국어는 아직 없음), 이 페이지는 9개 언어:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
 **Light**와 **Full** 중 하나를 선택하세요. 두 버전 모두 **Overhauled signage**와 **Enhanced cars**를 포함합니다.
 
-| 다운로드 · VHO 5.4.2 Beta | 크기 | 내용 |
+| 다운로드 · VHO 5.4.3 Beta | 크기 | 내용 |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) | 87 MB | 기본 지도는 Gen2입니다. Gen4 ZIP 또는 RAR을 선택할 수도 있습니다. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) | 640 MB | Gen4 지도와 텍스처가 포함되어 자동으로 인식됩니다. |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) | 554 MB | Light에 Gen4 지도, 식생, 지면 텍스처를 추가합니다. ZIP은 압축을 풀지 마세요. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 127 MB | 기본 지도는 Gen2입니다. Gen4 ZIP 또는 RAR을 선택할 수도 있습니다. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 681 MB | Gen4 지도와 텍스처가 포함되어 자동으로 인식됩니다. |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) | 554 MB | Light에 Gen4 지도, 식생, 지면 텍스처를 추가합니다. ZIP은 압축을 풀지 마세요. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -38,7 +38,13 @@ VHO가 파일을 확인하고 필요에 따라 원본을 백업한 뒤 변경 �
 ---
 
 <details>
-<summary><b>VHO 5.4.2 Beta의 새로운 점</b></summary>
+<summary><b>VHO 5.4.3 Beta의 새로운 점</b></summary>
+
+- 두 버전 모두 **GAME → Drive Lab**을 제공합니다. 모든 테스트는 기본적으로 꺼져 있습니다. 멀리 있는 나무의 디테일이나 전환 효과, 풀의 표시 거리나 밀도를 선택하고 **Keep choices**와 **APPLY**를 차례로 누르세요.
+- 나무 디테일을 높이려면 지원되는 버전의 FH6 원본 파일이 필요합니다. 비디오 메모리가 적다면 나무 디테일과 고밀도 풀 옵션은 꺼 두세요. 메모리 사용량과 지형지물이 갑자기 나타나는 현상에 미치는 영향은 아직 게임에서 확인되지 않았습니다.
+- 시작 화면은 평면 메뉴와 얇은 그라데이션 테두리를 사용합니다. 로딩 사진이나 영상을 선택하지 않으면 소아라와 함께 빠른 설정 안내가 표시됩니다.
+
+**두 버전의 공통 기능**
 
 - 창에 **Light** 또는 **Full** 에디션이 표시됩니다.
 - **Full**은 `maps/Gen4.zip`과 `Custom/Textures.zip`을 자동으로 인식합니다. 파일을 따로 고를 필요가 없습니다. 새로 설치하면 Gen4가 켜지고 업데이트하면 기존 선택이 유지됩니다.
@@ -62,7 +68,7 @@ VHO가 파일을 확인하고 필요에 따라 원본을 백업한 뒤 변경 �
 
 <sub>VHO 5.2</sub>
 
-[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.2-beta)
+[모든 변경 사항(영어) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.3-beta)
 
 </details>
 

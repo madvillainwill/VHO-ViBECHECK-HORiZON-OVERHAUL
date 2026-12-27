@@ -4,13 +4,13 @@
 
 <p align="center"><sub>The app is in 7 languages. Read this page in 9 languages.<br><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
 
-**Download Full** to get the Gen4 map, foliage and road textures in one go. Pick **Light** for the smaller Gen2 install. Both include Enhanced cars and Overhauled signage.
+**Download Full** to get the Gen4 map, foliage and road textures in one go. Pick **Light** for the smaller Gen2 install. Both include Enhanced cars, Overhauled signage and the optional [Drive Lab](menus-and-boot.md#drive-lab).
 
-| Download · VHO 5.4.2 Beta | Size | What's included |
+| Download · VHO 5.4.3 Beta | Size | What's included |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) | 87 MB | Signed installer with the Gen2 terrain minimap |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) | 640 MB | Signed installer with Gen2 and the complete Gen4 pack |
-| [**HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) | 554 MB | Add Gen4 to Light later. Keep the ZIP intact. Full already has these files. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 127 MB | Signed installer with the Gen2 terrain minimap |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 681 MB | Signed installer with Gen2 and the complete Gen4 pack |
+| [**HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) | 554 MB | Add Gen4 to Light later. Keep the ZIP intact. Full already has these files. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -23,7 +23,7 @@
 
 1. Close FH6. If you use the old standalone HD map, remove it first with its original rollback tool.
 2. Extract **Light** or **Full** once. Keep `VHO.exe`, `Custom`, `maps` and `audio` together. Leave the inner ZIPs intact.
-3. Open `VHO.exe` and choose **HUD → VHO (suggested)**. Fresh installs start with Gen2 on Light and Gen4 on Full. If you're adding Gen4 to Light, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip), then check **HD Maps (Gen4)**.
+3. Open `VHO.exe` and choose **HUD → VHO (suggested)**. Fresh installs start with Gen2 on Light and Gen4 on Full. If you're adding Gen4 to Light, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip), then check **HD Maps (Gen4)**.
 4. Review the checked options and press **APPLY**. Wait for completion before starting FH6. **Installed · 340/340** confirms the HD tiles are in place.
 
 **While VHO works**, the Apply window shows the current task, elapsed time and file counts. VHO checks your selections, backs up originals as needed and verifies the result. To undo one change, uncheck it and apply again.
@@ -39,7 +39,39 @@
 ---
 
 <details>
-<summary><b>What's new in VHO 5.4.2 Beta</b></summary>
+<summary><b>What's new</b></summary>
+
+Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. The upgrade list shows six taller rows with a larger part preview on the right and stats underneath.
+
+The **Garage** and **Convoy** car cards now fit the thumbnail, model and class badge together. Leaves and grit are easier to see on the driving card.
+
+**Welcome** has flat, dark rows with a thin violet-to-teal outline around the current choice. Arrows mark rows that open another list.
+
+![Toyota Soarer beside the recommended HUD settings](images/543/soarer.png)
+
+*Loading screen preview.* With the VHO HUD and no [loading pictures or video](custom.md#loading-pictures) selected, the Soarer guide shows how to set up your HUD. The Loading label and optimization text are larger.
+
+[**GAME → Drive Lab**](menus-and-boot.md#drive-lab) lets you try more detail on distant trees, later fades and two grass settings. These scenery tests are off by default. Pick one change, select **Keep choices** and press **APPLY**. Compare the same road in the same season. Extra tree detail requires a matching original FH6 archive.
+
+![Drive Lab below Overhauled signage on the GAME tab](images/543/game.png)
+
+<details>
+<summary>Night drive and pause menu</summary>
+
+*Both gameplay shots are from VHO 5.4.2.*
+
+![Abarth 124 Spider on the road to Yashiki House](images/543/night-hud.jpg)
+
+![Online selected in the pause list with Convoy beside it](images/543/pause.jpg)
+
+</details>
+
+[5.4.3 release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.3-beta) · [Changelog](CHANGELOG.md)
+
+</details>
+
+<details>
+<summary><b>What's in both editions</b></summary>
 
 - **HUD** distinguishes an included map, a selection waiting for Apply and 340 verified installed tiles. The minimap is easier to see and stays closer at speed.
 - **GAME → Pause list** stacks upgrade choices on the left with details below. Menu cards share a thin border, the profile fits its text and convoy icons are violet.
@@ -51,10 +83,6 @@
 - **TOOLS** keeps setup, saved configurations, the activity log and removal together.
 
 ![Full detects its bundled Gen4 pack and shows when Apply is still needed](images/set/hud-full.png)
-
-![Apply showing the elapsed time and progress through 340 verified map tiles](images/set/applying.png)
-
-[5.4.2 release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.2-beta) · [Changelog](CHANGELOG.md)
 
 </details>
 
@@ -81,7 +109,7 @@
 
 <a name="gen4"></a>
 
-Full comes with **HD Maps (Gen4)** ready to use. Light owners can choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) with **Browse…** or put it in `maps` and press **Rescan**. Keep the ZIP intact. [Map setup and older packs](hud-maker.md#hd-map)
+Full comes with **HD Maps (Gen4)** ready to use. Light owners can choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) with **Browse…** or put it in `maps` and press **Rescan**. Keep the ZIP intact. [Map setup and older packs](hud-maker.md#hd-map)
 
 ![Gen4 map render of the same Tokyo junction in spring, summer, autumn and winter](images/set/gen4-seasons.jpg)
 
@@ -138,7 +166,7 @@ We redrew the docks, Ito Airfield, the festival grounds and the roads around 18 
 
 Open **CUSTOM** for cars and **MEDIA** for pictures, videos and optional audio. Select a thumbnail for a larger view. [Car list and media guide](custom.md)
 
-![VHO 5.4.2 Beta Media tab](images/set/media.png)
+![VHO 5.4.3 Beta Media tab](images/set/media.png)
 
 <blockquote>
 

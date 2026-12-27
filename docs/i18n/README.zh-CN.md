@@ -1,16 +1,16 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>为 PC 版《极限竞速：地平线 6》带来全新 HUD、手绘地图和更清爽的暂停菜单。</b><br>还可以自定义车辆外观和加载画面。游玩时可以关闭 VHO。</p>
+<p align="center"><b>为 PC 版《极限竞速：地平线 6》带来全新 HUD、手绘地图和更清爽的暂停菜单。</b><br>还可以自定义车辆外观和加载画面。</p>
 
 <p align="center"><sub>应用支持 7 种语言，本页面有 9 种语言：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></sub></p>
 
 选择 **Light** 或 **Full**。两者都包含 **标识焕新** 和 **车辆外观增强**。
 
-| 下载 · VHO 5.4.2 Beta | 大小 | 内容 |
+| 下载 · VHO 5.4.3 Beta | 大小 | 内容 |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) | 87 MB | 默认使用 Gen2，也可选择 Gen4 的 ZIP 或 RAR 文件。 |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) | 640 MB | 内含 Gen4 地图和纹理，VHO 会自动识别。 |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) | 554 MB | 为 Light 添加 Gen4 地图、植被和地表纹理。保留 ZIP 的压缩状态。 |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 127 MB | 默认使用 Gen2，也可选择 Gen4 的 ZIP 或 RAR 文件。 |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 681 MB | 内含 Gen4 地图和纹理，VHO 会自动识别。 |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) | 554 MB | 为 Light 添加 Gen4 地图、植被和地表纹理。保留 ZIP 的压缩状态。 |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -38,7 +38,13 @@ VHO 会检查文件，按需备份原始文件，然后安装并验证更改。�
 ---
 
 <details>
-<summary><b>VHO 5.4.2 Beta 的新内容</b></summary>
+<summary><b>VHO 5.4.3 Beta 的新内容</b></summary>
+
+- 两个版本都有 **游戏 → Drive Lab**，所有测试默认关闭。选择远景树木的细节和渐变效果，或草地的显示距离和密度，再依次点击 **保留选择** 和 **应用**。
+- 增强树木细节需要完全匹配的 FH6 原版资源包。显存较小时，请关闭树木细节增强和高密度草地。显存占用和景物突然出现的情况仍需实测。
+- 欢迎界面改用扁平菜单和细渐变边框。未选择加载图片或视频时，会显示带有 Soarer 的快速设置指南。
+
+**两个版本的共同功能**
 
 - 窗口会显示当前使用的是 **Light** 还是 **Full**。
 - **Full** 会自动识别 `maps/Gen4.zip` 和 `Custom/Textures.zip`，无需浏览文件。首次安装默认启用 Gen4，更新时保留原有选择。
@@ -62,7 +68,7 @@ VHO 会检查文件，按需备份原始文件，然后安装并验证更改。�
 
 <sub>VHO 5.2</sub>
 
-[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.2-beta)
+[全部改动（英文）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.3-beta)
 
 </details>
 

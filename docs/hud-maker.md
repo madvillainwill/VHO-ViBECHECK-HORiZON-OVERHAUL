@@ -19,7 +19,7 @@ Then **Save layout** and **APPLY** with the game closed. The preview is close, n
 
 ## HD map
 
-The [optional HD map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) adds 340 tiles across four seasons to the minimap and pause map. Standard terrain works with the main VHO download alone.
+The [optional Gen4 HD map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) adds 340 tiles across four seasons to the minimap and pause map. Standard terrain works with the main VHO download alone.
 
 1. Close FH6. Remove any old standalone HD map with its original rollback tool.
 2. Extract **VHO-5.4.zip** once. Keep `VHO.exe` and `Custom/World.zip` together.
@@ -27,6 +27,14 @@ The [optional HD map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OV
 4. Open `VHO.exe`. In **HUD**, pick **VHO (suggested)** or a saved layout with terrain. Select **HD map · All four seasons** so VHO detects the pack, then press **APPLY**.
 
 To go back to standard terrain, clear the HD map checkbox and apply again. **VHO, no terrain** uses the original minimap style and disables the HD option.
+
+### Gen4 terrain detail
+
+Each season has 85 tiles. At the closest zoom, 57 tiles per season use 2048 × 2048 artwork. The bridges on the coastal route are easiest to see on the right.
+
+![Coastal road map render showing the island bridges in VHO 5.2 on the left and Gen4 on the right](images/set/gen4-coast.jpg)
+
+[See the four seasons and docks](README.md#gen4)
 
 ## Night effects
 

@@ -16,7 +16,7 @@
 
 1. Feche o FH6. Se estiver usando o antigo mapa HD avulso, remova-o primeiro com a ferramenta de restauração que veio com ele.
 2. Extraia **VHO-5.4.zip** uma vez. Mantenha `VHO.exe` e `Custom/World.zip` juntos, sem descompactar o ZIP interno.
-   **Mapa HD opcional.** Extraia [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) uma vez na pasta de `VHO.exe`. Deixe `Custom/HD Map.zip` compactado.
+   **Mapa HD Gen4 opcional.** Extraia [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) uma vez na pasta de `VHO.exe`. Deixe `Custom/HD Map.zip` compactado.
 3. Abra o `VHO.exe`, confira suas escolhas e clique em **APLICAR**. Depois abra o jogo.
 
 **Vai atualizar?** Baixe o ZIP novo e faça os mesmos 3 passos. Não apague a pasta antiga do VHO. Seus backups estão nela.
@@ -41,6 +41,8 @@
 - **JOGO → Sinalização renovada** instala ou remove os 145 arquivos de uma vez. O mapa HD é independente. As texturas do cenário estão em teste e o FH6 ainda pode mostrar as originais.
 - **FERRAMENTAS** reúne configurações, histórico de atividades e remoção de mods.
 - **Atenção.** Com **Fixar clima** ativado, voltar ao clima padrão no modo Foto pode fazer o FH6 fechar.
+
+![Prévia do mapa Gen4 de Tóquio nas quatro estações](../images/set/gen4-seasons.jpg)
 
 ![O menu de pausa é uma lista à esquerda.](../images/set/pause-menu.jpg)
 

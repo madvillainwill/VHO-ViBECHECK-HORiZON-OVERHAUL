@@ -16,7 +16,7 @@
 
 1. Close FH6. If you use the old standalone HD map, remove it first with its original rollback tool.
 2. Extract **VHO-5.4.zip** once. Keep `VHO.exe` and `Custom/World.zip` together. Leave the inner ZIP closed.
-   **Optional HD map.** Extract [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) once into the folder containing `VHO.exe`. Leave `Custom/HD Map.zip` zipped.
+   **Optional Gen4 HD map.** Extract [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) once into the folder containing `VHO.exe`. Leave `Custom/HD Map.zip` zipped.
 3. Open `VHO.exe`, check your picks and press **APPLY**. Then start FH6.
 
 **Updating?** Follow the same steps. Keep the old VHO folder for your backups.
@@ -64,17 +64,19 @@
 <blockquote>
 
 <details>
-<summary><b>Map</b></summary>
+<summary><b>Terrain minimap and Gen4 HD map</b></summary>
 
-The docks, the airfield, the festival and the roads around 18 drift zones are redrawn by hand in all four seasons. For the original minimap style, pick **VHO, no terrain**.
+<a name="gen4"></a>
 
-Want sharper terrain? The optional [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) contains 340 tiles. Choose **VHO (suggested)** and check **HD map · All four seasons**. [Map setup](hud-maker.md#hd-map)
+**VHO (suggested)** includes the Gen2 terrain minimap. For sharper detail on the minimap and pause map, add [Gen4 HD terrain](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) and check **HUD → HD map · All four seasons**. [Map setup](hud-maker.md#hd-map)
 
-![The docks on the world map, with tanks, sheds and piers](images/set/map-docks.jpg)
+![Gen4 map render of the same Tokyo junction in spring, summer, autumn and winter](images/set/gen4-seasons.jpg)
 
-![The Ito Airfield and the countryside on the world map](images/set/map-more.jpg)
+We redrew the docks, Ito Airfield, the festival grounds and the roads around 18 drift zones. Look for the bridge and the access roads around the storage tanks.
 
-<sub>The world map in game, VHO 5.2.</sub>
+![Docks map render comparing VHO 5.2 on the left with Gen4 on the right](images/set/gen4-docks.jpg)
+
+<sub>Renders from the map artwork. In-game brightness varies.</sub>
 
 </details>
 

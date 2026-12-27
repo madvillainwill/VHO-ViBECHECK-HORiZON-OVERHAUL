@@ -4,7 +4,7 @@
 
 ## VHO 5.4 Beta
 
-- **VHO-5.4.zip** contains `VHO.exe` and `Custom/World.zip` with all 145 signage files. The optional [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) adds 340 terrain tiles across four seasons. [Map setup](hud-maker.md#hd-map)
+- **VHO-5.4.zip** contains `VHO.exe` and `Custom/World.zip` with all 145 signage files. The optional Gen4 HD map [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) adds 340 terrain tiles across four seasons. [Map setup](hud-maker.md#hd-map)
 - **CUSTOM → Enhanced cars** combines smoked tails for 26 cars, dark interiors for six, the 1995 Corvette ZR-1 White LCD, Wet Look tire shine, wheel blur removal and 50–200 backfire. Partial 5.2 selections stay in place until you toggle the checkbox.
 - MEDIA has larger previews, two splash sizes, Bulma and your own pictures and videos.
 - **GAME → Overhauled signage** puts all 145 files on one switch. FH6 may still show original world textures.

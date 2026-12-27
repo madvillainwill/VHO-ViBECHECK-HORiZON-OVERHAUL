@@ -16,7 +16,7 @@
 
 1. FH6를 종료하세요. 구버전 HD 지도를 따로 설치했다면 함께 제공된 복원 도구로 먼저 제거하세요.
 2. **VHO-5.4.zip**을 한 번만 압축 해제하세요. `VHO.exe`와 `Custom/World.zip`은 함께 보관하고 내부 ZIP은 그대로 두세요.
-   **HD 지도는 선택 사항입니다.** [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip)을 `VHO.exe`가 있는 폴더에 한 번만 압축 해제하세요. `Custom/HD Map.zip`은 압축된 상태로 두세요.
+   **Gen4 HD 지도는 선택 사항입니다.** [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip)을 `VHO.exe`가 있는 폴더에 한 번만 압축 해제하세요. `Custom/HD Map.zip`은 압축된 상태로 두세요.
 3. `VHO.exe`를 열고 설정을 확인한 뒤 **APPLY**를 누르고 게임을 시작하세요.
 
 **업데이트하려면:** 새 ZIP을 받아 같은 3단계를 하세요. 이전 VHO 폴더는 지우지 마세요. 백업이 들어 있습니다.
@@ -41,6 +41,8 @@
 - **GAME → Overhauled signage**에서 파일 145개를 한 번에 설치하거나 제거할 수 있습니다. HD 지도는 별도로 설정합니다. 배경 텍스처는 실험 단계라 FH6에서 원래 이미지가 표시될 수도 있습니다.
 - **TOOLS**에서 설정과 작업 기록을 확인하고 모드를 제거할 수 있습니다.
 - **주의.** **Weather fix**를 켠 상태에서 사진 모드의 날씨를 기본값으로 되돌리면 FH6가 종료될 수 있습니다.
+
+![Gen4 지도 미리보기 · 도쿄의 사계절](../images/set/gen4-seasons.jpg)
 
 ![일시정지 메뉴는 왼쪽 목록입니다.](../images/set/pause-menu.jpg)
 

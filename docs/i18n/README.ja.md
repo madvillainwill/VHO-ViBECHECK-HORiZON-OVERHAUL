@@ -16,7 +16,7 @@
 
 1. FH6を終了します。旧HDマップを単体で導入している場合は、先に付属の復元ツールで削除してください。
 2. **VHO-5.4.zip** を一度だけ展開します。`VHO.exe` と `Custom/World.zip` はそのまま一緒に保存し、内側のZIPは展開しないでください。
-   **HDマップは任意です。** [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) を `VHO.exe` と同じフォルダーに一度だけ展開します。`Custom/HD Map.zip` は圧縮したままにします。
+   **Gen4 HDマップは任意です。** [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) を `VHO.exe` と同じフォルダーに一度だけ展開します。`Custom/HD Map.zip` は圧縮したままにします。
 3. `VHO.exe` を開き、設定を確認して **適用** を押してからゲームを起動します。
 
 **更新するとき：** 新しいZIPをダウンロードして、同じ3つの手順を行ってください。古いVHOフォルダーは消さないでください。バックアップが入っています。
@@ -41,6 +41,8 @@
 - **ゲーム → 看板の刷新** で145個のファイルをまとめて導入・削除できます。HDマップは別に設定できます。背景のテクスチャはテスト中のため、元の画像が表示される場合があります。
 - **ツール** では設定や操作履歴の確認、MODの削除ができます。
 - **注意。**「天候を固定」がオンのとき、フォトモードで天候をデフォルトに戻すとFH6がクラッシュすることがあります。
+
+![Gen4 マップのプレビュー。東京の四季](../images/set/gen4-seasons.jpg)
 
 ![ポーズメニューは左側のリスト。](../images/set/pause-menu.jpg)
 

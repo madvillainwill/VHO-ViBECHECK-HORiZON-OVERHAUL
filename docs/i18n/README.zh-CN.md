@@ -16,7 +16,7 @@
 
 1. 关闭 FH6。如果之前单独安装过旧版高清地图，请先用随附的还原工具将其移除。
 2. 将 **VHO-5.4.zip** 解压一次，保持 `VHO.exe` 和 `Custom/World.zip` 的目录结构，保留内层 ZIP 的压缩状态。
-   **高清地图可选。** 将 [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) 解压一次到 `VHO.exe` 所在文件夹。无需解压内层的 `Custom/HD Map.zip`。
+   **Gen4 高清地图可选。** 将 [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) 解压一次到 `VHO.exe` 所在文件夹。无需解压内层的 `Custom/HD Map.zip`。
 3. 打开 `VHO.exe`，确认选项，点击 **应用**，然后启动游戏。
 
 **要更新？** 下载新的 ZIP，重复同样的 3 个步骤。不要删除旧的 VHO 文件夹，里面有你的备份。
@@ -41,6 +41,8 @@
 - **游戏 → 标识焕新** 可以一次安装或移除全部 145 个文件。高清地图单独设置。场景纹理仍在测试中，FH6 可能继续显示原图。
 - 在 **工具** 中，可以查看配置和操作记录，也可以移除模组。
 - **注意。** 启用“固定天气”后，在照片模式下将天气切回默认值可能导致 FH6 崩溃。
+
+![Gen4 地图预览：东京四季](../images/set/gen4-seasons.jpg)
 
 ![暂停菜单是左侧的列表。](../images/set/pause-menu.jpg)
 

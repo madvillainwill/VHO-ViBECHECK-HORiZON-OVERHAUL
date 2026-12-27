@@ -16,7 +16,7 @@
 
 1. Fermez FH6. Si vous utilisez l’ancienne carte HD installée séparément, retirez-la d’abord avec son outil de restauration.
 2. Extrayez **VHO-5.4.zip** une seule fois. Gardez `VHO.exe` et `Custom/World.zip` ensemble. Laissez le ZIP interne compressé.
-   **Carte HD facultative.** Extrayez [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) une seule fois dans le dossier de `VHO.exe`. Laissez `Custom/HD Map.zip` compressé.
+   **Carte HD Gen4 facultative.** Extrayez [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4-beta/HD-Map.zip) une seule fois dans le dossier de `VHO.exe`. Laissez `Custom/HD Map.zip` compressé.
 3. Ouvrez `VHO.exe`, vérifiez vos choix et cliquez sur **APPLIQUER**. Lancez ensuite le jeu.
 
 **Mettre à jour ?** Téléchargez le nouveau ZIP et refaites les 3 mêmes étapes. Ne supprimez pas l'ancien dossier VHO. Vos sauvegardes sont dedans.
@@ -41,6 +41,8 @@
 - **JEU → Signalisation revisitée** installe ou retire les 145 fichiers en une fois. La carte HD reste indépendante. Les textures du décor sont expérimentales. FH6 peut encore afficher celles d’origine.
 - **OUTILS** regroupe la configuration, le journal d’activité et la désinstallation.
 - **Attention.** Avec **Météo fixe**, rétablir la météo par défaut en mode Photo peut faire planter FH6.
+
+![Aperçu de la carte Gen4 de Tokyo au fil des quatre saisons](../images/set/gen4-seasons.jpg)
 
 ![Le menu pause est une liste à gauche.](../images/set/pause-menu.jpg)
 

@@ -9,9 +9,9 @@ Welcome uses flat rows with a thin gradient around the current choice. Arrows ma
 ![The pause menu closed, with Cars open and with Creative Hub open](images/set/pause-tree.jpg)
 
 - Only the main rows show at first. Enter or Right opens a row's list beside it, Left or Esc folds it.
-- The map stays at the bottom left, where it is when you drive.
-- Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**.
-- The upgrade list fits six taller rows. A larger part preview sits on the right, with the stats below. The selected row gets a thin violet-to-teal outline. The list stays on the left when you switch to the performance graph. Look for **Engine Swaps and Bodykits** in English.
+- The map stays at the bottom left. The driving minimap uses the same overhead angle as the pause map and rotates with your car.
+- Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. Right targets the first available item. Left targets its parent category.
+- The upgrade list fits up to six rows. A larger part preview sits on the right, with the stats below. The selected row gets a thin violet-to-teal outline. The list stays on the left when you switch to the performance graph. Look for **Engine Swaps and Bodykits** in English.
 - The player strip uses a fitted panel and a CREDITS label. The car card stays at the top right on supported menus. Convoy car and star icons are violet.
 
 ![The garage with Cars open and with Buy & Sell open](images/set/garage-tree.jpg)

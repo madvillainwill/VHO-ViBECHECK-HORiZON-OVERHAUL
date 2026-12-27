@@ -4,13 +4,15 @@
 
 ## VHO 5.4.3 Beta
 
-- Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**.
-- The upgrade list fits six taller rows. A larger part preview sits on the right, with the stats below. The selected row gets a thin violet-to-teal outline.
-- Adjusted the Garage and Convoy car card to fit the thumbnail, model and class badge. Increased the size of the driving card’s leaves and grit.
+- Each installer unpacks into its own versioned folder. Apply and removal show an overall progress percentage and the file count for the current step.
 
+- The driving minimap uses the same overhead angle as the pause map and rotates with your car. Nearby player arrows can still blink out while driving.
+- Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. Left now targets the parent category. Check the return path with your controller.
+- Upgrade rows now have consistent spacing and type size. The list fits up to six rows with a larger part preview on the right and stats below. The selected row gets a thin violet-to-teal outline.
+- Adjusted the Garage and Convoy car card to fit the thumbnail, model and class badge. Increased the size of the driving card’s leaves and grit.
 - Both [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) and [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) add **GAME → Drive Lab**. The [Gen4 download](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) for Light is unchanged.
 - Try extra tree detail, later tree fades or one of two grass settings. All start off. [Scenery setup](menus-and-boot.md#drive-lab)
-- Welcome uses flat rows with a thin gradient outline. Loading screens show a Soarer setup guide when you haven't picked pictures or video. The Loading label and optimization text are larger.
+- Welcome uses flat rows with a thin gradient outline. Loading screens show a Soarer setup guide when you haven't picked pictures or video. The loading icon stays in the bottom left. The title screen shows the game and VHO versions beneath it.
 
 ## VHO 5.4.2 Beta
 

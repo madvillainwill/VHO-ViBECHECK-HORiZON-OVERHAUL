@@ -8,8 +8,8 @@ Wähle **Light** oder **Full**. Beide enthalten **Neue Beschilderung** und **Ver
 
 | Download · VHO 5.4.3 Beta | Größe | Inhalt |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 127 MB | Gen2 als Standard. Gen4 lässt sich aus einer ZIP- oder RAR-Datei laden. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 681 MB | Gen4-Karte und Texturen enthalten. VHO erkennt beide automatisch. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 135 MB | Gen2 als Standard. Gen4 lässt sich aus einer ZIP- oder RAR-Datei laden. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 688 MB | Gen4-Karte und Texturen enthalten. VHO erkennt beide automatisch. |
 | [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) | 554 MB | Ergänzt Light um Gen4-Karte, Laub und Oberflächen. Lass die ZIP gepackt. |
 
 <p align="center">
@@ -22,8 +22,8 @@ Wähle **Light** oder **Full**. Beide enthalten **Neue Beschilderung** und **Ver
 <a id="quick-start"></a>
 
 1. Schließe FH6. Falls du die alte HD-Karte separat installiert hast, entferne sie zuerst mit dem zugehörigen Wiederherstellungstool.
-2. Entpacke die ZIP des Installers einmal. Lass alle Ordner neben `VHO.exe` und die inneren ZIPs gepackt.
-3. Öffne `VHO.exe` und wähle ein HUD mit Gelände. Falls bei **Light** Gen4 fehlt, wähle unter **HUD → Durchsuchen…** die Datei `HD-Map.zip` oder eine kompatible RAR-Datei. Aktiviere **HD Maps (Gen4)** für das Gen4-Gelände und drücke **ANWENDEN**.
+2. Entpacke die ZIP des Installers einmal. Öffne den Ordner `VHO 5.4.3 Light` oder `VHO 5.4.3 Full`. Lass alle Ordner neben `VHO.exe` und die inneren ZIPs gepackt.
+3. Öffne `VHO.exe` und wähle ein HUD mit Gelände. Falls bei **Light** Gen4 fehlt, wähle unter **HUD → Durchsuchen…** die Datei `HD-Map.zip` oder eine kompatible RAR-Datei. Aktiviere **HD Maps (Gen4)** für das Gen4-Gelände und drücke **ANWENDEN**. Die Prozentanzeige zeigt den Gesamtfortschritt. Der Dateizähler gilt für den aktuellen Schritt.
 
 VHO prüft die Dateien, sichert bei Bedarf die Originale, installiert die Änderungen und prüft das Ergebnis. Das kann eine Minute dauern.
 
@@ -43,6 +43,7 @@ VHO prüft die Dateien, sichert bei Bedarf die Originale, installiert die Änder
 - **SPIEL → Drive Lab** ist in beiden Editionen enthalten. Alle Tests sind anfangs aus. Wähle für entfernte Bäume Details oder längere Übergänge und für Gras mehr Sichtweite oder Dichte. Klicke auf **Übernehmen** und dann auf **ANWENDEN**.
 - Die Baumdetails setzen die passende Originaldatei von FH6 voraus. Verzichte bei wenig Grafikspeicher auf zusätzliche Details und dichtes Gras. Speicherbedarf und plötzlich auftauchende Objekte müssen noch im Spiel geprüft werden.
 - Der Startbildschirm hat flache Zeilen mit einem dünnen Farbverlauf am Rand. Ohne eigene Ladebilder oder Ladevideo erscheint die Kurzanleitung mit dem Soarer.
+- Die Minikarte zeigt die Straße wie in der Pause von oben und dreht sich mit dem Auto. Andere Fahrzeuge können beim Fahren weiterhin kurz verschwinden.
 
 **In beiden Editionen enthalten**
 

@@ -19,7 +19,7 @@ Then **Save layout** and **APPLY** with the game closed. The preview is close, n
 
 ## HD map
 
-Gen2 terrain comes with both editions. Gen4 sharpens the minimap and pause map with 340 terrain tiles across four seasons. Both editions now keep the free-roam map closer at speed and make the map 15% less transparent.
+Gen2 terrain comes with both editions. Gen4 sharpens the minimap and pause map with 340 terrain tiles across four seasons. The driving minimap uses the same overhead angle as the pause map and rotates with your car. Nearby player arrows can still blink out while driving. Both editions keep the free-roam map closer at speed and make the map 15% less transparent.
 
 1. Close FH6. Remove the old standalone HD map with its original rollback tool if you used that tool to install it.
 2. Extract [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) or [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) once. Keep `VHO.exe`, `Custom`, `maps` and `audio` together.

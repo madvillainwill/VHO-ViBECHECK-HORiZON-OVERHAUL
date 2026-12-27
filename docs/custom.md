@@ -81,7 +81,7 @@ Pick a VHO HUD and choose up to three pictures. They rotate every 12 seconds. PN
 
 A loading video takes priority. Turn it off to see the pictures again.
 
-With the VHO HUD on and no pictures or loading video selected, the Soarer quick start screen shows the recommended interface scale and safe zone settings. The Loading label and optimization message have more room.
+With the VHO HUD on, leave loading pictures and video off to see the Soarer guide. It shows the full driving HUD, the recommended 66% interface scale and the GitHub address for release notes. The loading icon stays in the bottom left. The title screen shows the game and VHO versions beneath it.
 
 ## Menu video
 

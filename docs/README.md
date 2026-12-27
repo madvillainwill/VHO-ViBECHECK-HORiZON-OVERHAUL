@@ -8,8 +8,8 @@
 
 | Download · VHO 5.4.3 Beta | Size | What's included |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 127 MB | Signed installer with the Gen2 terrain minimap |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 681 MB | Signed installer with Gen2 and the complete Gen4 pack |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 135 MB | Signed installer with the Gen2 terrain minimap |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 688 MB | Signed installer with Gen2 and the complete Gen4 pack |
 | [**HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) | 554 MB | Add Gen4 to Light later. Keep the ZIP intact. Full already has these files. |
 
 <p align="center">
@@ -22,11 +22,20 @@
 <a id="quick-start"></a>
 
 1. Close FH6. If you use the old standalone HD map, remove it first with its original rollback tool.
-2. Extract **Light** or **Full** once. Keep `VHO.exe`, `Custom`, `maps` and `audio` together. Leave the inner ZIPs intact.
+2. Extract one installer ZIP. Open the new `VHO 5.4.3 Light` or `VHO 5.4.3 Full` folder. Keep `VHO.exe`, `Custom`, `maps` and `audio` together. Leave the inner ZIPs intact.
 3. Open `VHO.exe` and choose **HUD → VHO (suggested)**. Fresh installs start with Gen2 on Light and Gen4 on Full. If you're adding Gen4 to Light, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip), then check **HD Maps (Gen4)**.
 4. Review the checked options and press **APPLY**. Wait for completion before starting FH6. **Installed · 340/340** confirms the HD tiles are in place.
 
-**While VHO works**, the Apply window shows the current task, elapsed time and file counts. VHO checks your selections, backs up originals as needed and verifies the result. To undo one change, uncheck it and apply again.
+**While VHO works**, the Apply window shows overall progress as a percentage, along with the current task and its file count. VHO checks your selections, backs up originals as needed and verifies the result. To undo one change, uncheck it and apply again.
+
+<details>
+<summary>How to read Apply progress</summary>
+
+The percentage estimates progress across the whole job. The bar follows the same value. File counts restart when VHO switches tasks.
+
+![VHO showing 66% overall while applying HD map tile 214 of 340](images/543/apply.png)
+
+</details>
 
 **Updating?** Keep your old folder for backups. Existing terrain selections carry over. To switch from Gen2 to Gen4 on Full, check **HD Maps (Gen4)** and apply.
 
@@ -41,15 +50,17 @@
 <details>
 <summary><b>What's new</b></summary>
 
-Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. The upgrade list shows six taller rows with a larger part preview on the right and stats underneath.
+The driving minimap uses the same overhead angle as the pause map and rotates with your car. Nearby player arrows can still blink out while driving.
 
-The **Garage** and **Convoy** car cards now fit the thumbnail, model and class badge together. Leaves and grit are easier to see on the driving card.
+Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. The upgrade list shows up to six rows with a larger part preview on the right and stats underneath.
+
+The **Garage** and **Convoy** cards have more room for the car, model and class badge. The make and model use cleaner lettering, and the shadow fades out below the bumper. Leaves and grit are easier to see on the driving card.
 
 **Welcome** has flat, dark rows with a thin violet-to-teal outline around the current choice. Arrows mark rows that open another list.
 
-![Toyota Soarer beside the recommended HUD settings](images/543/soarer.png)
+![Full Soarer HUD with setup instructions and the changelog address below](images/543/soarer.png)
 
-*Loading screen preview.* With the VHO HUD and no [loading pictures or video](custom.md#loading-pictures) selected, the Soarer guide shows how to set up your HUD. The Loading label and optimization text are larger.
+*Loading screen preview.* With the VHO HUD and no [loading pictures or video](custom.md#loading-pictures) selected, the Soarer guide shows the full driving HUD, the 66% scale setting and where to find the changelog. The loading icon stays in the bottom left. The title screen shows the game and VHO versions beneath it.
 
 [**GAME → Drive Lab**](menus-and-boot.md#drive-lab) lets you try more detail on distant trees, later fades and two grass settings. These scenery tests are off by default. Pick one change, select **Keep choices** and press **APPLY**. Compare the same road in the same season. Extra tree detail requires a matching original FH6 archive.
 

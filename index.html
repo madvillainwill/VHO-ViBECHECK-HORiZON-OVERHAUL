@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="A new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC. Click through the HUD, try the HUD Maker and download VHO.">
+  <meta name="description" content="A new HUD, hand-drawn maps and car details and a cleaner pause menu for Forza Horizon 6 on PC. Click through the HUD, try the HUD Maker and download VHO.">
   <title>ViBECHECK HORiZON OVERHAUL · Forza Horizon 6</title>
   <link rel="stylesheet" href="tour.css?v=52b">
   <script src="tour.js?v=52b" defer></script>
@@ -15,7 +15,7 @@
 <main>
   <header>
     <h1><span>ViBE<em>CHECK</em></span> HORiZON OVERHAUL</h1>
-    <p>For Forza Horizon 6 on PC. A cleaner HUD, hand-drawn maps and car details you can switch on together.</p>
+    <p>For Forza Horizon 6 on PC. A cleaner HUD, hand-drawn maps and your choice of car details.</p>
   </header>
   <div class="tree">
     <nav aria-label="Pages">
@@ -26,9 +26,9 @@
         <li><a href="#customize">HUD Maker</a></li>
         <li><a href="#menus">Menus</a></li>
         <li><a href="#drive-lab">Drive Lab</a></li>
-        <li><a href="#own">Your own screens</a></li>
+        <li><a href="#own">Cars and media</a></li>
         <li><a href="#install">Install</a></li>
-        <li class="get"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.4-beta">Get VHO 5.4.4 Beta</a></li>
+        <li class="get"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.5-beta">Get VHO 5.4.5 Beta</a></li>
       </ul>
     </nav>
     <div class="panels">
@@ -51,8 +51,15 @@
         <p class="hint">In-game, VHO 5.2. The HUD is shown at its real size. The other names are changed.</p>
         <img src="assets/map-spots.jpg" alt="The minimap at the Horizon Festival, the industrial area and the Ito Airfield runway" width="1660" height="780" loading="lazy">
         <p class="hint">The minimap in game, zoomed in.</p>
-        <p>The overhead minimap rotates with your car. In free roam it tries two more marker states from the pause map for friends and convoy members. We still need to check in game whether their arrows blink out while driving.</p>
-        <p>The name on the driving card tilts with the car. The drift score sits closer to the skill feed. VHO hides the English “Festival Playlist Drift Zone Complete” pop-up.</p>
+        <p>The GPS and Live Stats panels share the same edge fade. Turn on the FH6 frame counter to see it at the lower left inside the minimap. It stays white through 30 FPS, then gradually turns violet. It stays violet from 120 FPS up.</p>
+        <p>The white rear warning sits closer to your car. It can appear earlier when FH6 provides a position. We still need to check warning timing and counter colors in the game.</p>
+        <p>The overhead minimap rotates with your car. To check arrow pop-in on this build, compare friend and convoy markers with the pause map in free roam and at the Estate.</p>
+        <p>The drift score sits closer to the skill feed. VHO hides the English “Festival Playlist Drift Zone Complete” pop-up.</p>
+        <h2>1971 Skyline <small>Gallery · earlier build</small></h2>
+        <p>Here’s the ViBunny Skyline on the road and on the HUD card. These shots and the clip predate the new tint, trim and badge options.</p>
+        <img src="assets/skyline-545.jpg" alt="Teal and black Skyline 2000GT-R in the ViBECHECK club livery" width="3840" height="1600" loading="lazy">
+        <img src="assets/car-card-545.png" alt="The same Skyline and its livery on the driving HUD card" width="566" height="304" style="max-width:566px" loading="lazy">
+        <p class="hint"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/images/545/skyline.mp4">Skyline on the road · 8 seconds · silent MP4 ↗</a></p>
       </section>
       <section id="customize" aria-labelledby="custom-title">
         <h2 id="custom-title">HUD Maker <small>Try it here</small></h2>
@@ -74,7 +81,9 @@
       <section id="menus" aria-labelledby="t-menus">
         <h2 id="t-menus">Menus</h2>
         <p>The pause menu is a list on the left. The garage stacks each submenu beside its parent, with My Cars level with Cars. Upgrades show up to six rows on the left and a larger part preview on the right. Choose <b>GAME → Pause list</b>.</p>
-        <p>Title screen prompts now sit at the top left. The game and VHO versions stay at the bottom left.</p>
+        <p>Title controls sit at the top left. The game and VHO versions stay at the bottom left. In Pause and its submenus, button prompts sit beside your profile at the top left. Each thin outline fades from violet at the top to teal at the bottom. A 25% black overlay darkens the Pause backdrop.</p>
+        <p>In <b>Tune</b>, branches connect categories such as <b>Brake</b> to their settings. Driving physics stay unchanged.</p>
+        <p>The Convoy roster gives names more space and keeps the car class. The floating class badge is hidden. Car cards in the menus and driving HUD match in size and tilt.</p>
         <p>Welcome has flat rows with a thin gradient around the current choice. Arrows mark rows that open another list.</p>
         <img src="assets/pause-52.jpg" alt="The pause menu as a list on the left, with Campaign picked" width="1920" height="800" loading="lazy">
         <p class="hint">In-game, VHO 5.2. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/menus-and-boot.md">More ↗</a></p>
@@ -84,24 +93,31 @@
         <p>Close FH6 and open <b>GAME → Drive Lab</b>. All options are off by default. Try one change at a time. Select <b>Keep choices</b> and press <b>APPLY</b>.</p>
         <p>Under <b>Distant trees</b>, choose extra detail, later fades or both. VHO builds the extra detail from your original game archive and the included patch. Leave detail off if the file doesn’t match.</p>
         <p><b>Grass</b> stays visible farther away. Dense adds more layers. Skip dense grass and extra tree detail if video memory is tight. We’re still checking memory use and scenery pop-in. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/menus-and-boot.md#drive-lab">Scenery guide ↗</a></p>
-        <img src="assets/game-544.png" alt="VHO 5.4.4 Game tab with Drive Lab in the bottom right" width="1044" height="808" loading="lazy" class="app">
+        <img src="assets/game-545.png" alt="VHO 5.4.5 Game tab with Drive Lab in the bottom right" width="1044" height="808" loading="lazy" class="app">
       </section>
       <section id="own" aria-labelledby="t-own">
-        <h2 id="t-own">Your own screens</h2>
+        <h2 id="t-own">Cars and media</h2>
+        <p>Under <b>CUSTOM</b>, choose <b>Enhanced cars</b> for a deeper rear tint on 107 variants, including 48 Nissan and 47 Toyota variants with traffic models. The ’97 Soarer GT-T, ’97 Chaser Tourer V and ’91 Chaser GT Twin Turbo are included. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/custom.md#smoked-tails">Full car list ↗</a></p>
+        <p>The same switch darkens both rear bumper variants, tail lamp dividers and surrounds on the ’69 Fairlady Z 432. The ’71 Skyline 2000GT-R gets darker rear bumper chrome, side marker trim and center rear lamp trim. Light sources stay unchanged. Brightness and reflections still need an in-game check.</p>
+        <p><b>Blacked-out badges</b> darkens the exterior logos on 577 supported variants. This separate checkbox starts off. Use it alone or with Enhanced cars.</p>
+        <img src="assets/custom-545.png" alt="CUSTOM tab with separate Enhanced cars and Blacked-out badges checkboxes" width="1044" height="808" loading="lazy" class="app">
+        <h2>Loading screens and audio</h2>
         <p>Choose your splash screens, loader icon, pictures and videos under <b>MEDIA</b>. For Improved audio, add your own compatible 2.0.1 ZIP or folder to <b>audio</b> and select <b>Rescan</b>.</p>
-        <p>With the VHO HUD and no loading pictures or video picked, you’ll see a Soarer setup guide. The loading icon stays in the bottom left.</p>
-        <img src="assets/media-544.png" alt="VHO 5.4.4 Media tab with splash images, loader icon, audio, pictures and videos" width="1044" height="808" loading="lazy" class="app">
+        <p>With the VHO HUD on, leave loading pictures and video off to see the ViBunny ’71 Skyline guide. The loading icon stays in the bottom left.</p>
+        <img src="assets/guide-545.png" alt="Offline preview of the ViBunny Skyline loading guide" width="3840" height="1600" loading="lazy">
+        <p class="hint">Loading guide · offline preview</p>
+        <img src="assets/media-545.png" alt="VHO 5.4.5 Media tab with splash images, loader icon, audio, pictures and videos" width="1044" height="808" loading="lazy" class="app">
         <p class="hint"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/custom.md">Cars and media guide ↗</a></p>
       </section>
       <section id="install" aria-labelledby="t-install">
-        <h2 id="t-install">Install VHO 5.4.4 Beta</h2>
-        <p><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Full.zip"><b>Full · 688 MB</b></a> includes the Gen4 map, foliage and road textures. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Light.zip"><b>Light · 135 MB</b></a> starts with Gen2. Both include Enhanced cars, Overhauled signage and Drive Lab.</p>
+        <h2 id="t-install">Install VHO 5.4.5 Beta</h2>
+        <p><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Full.zip"><b>Full · 690 MB</b></a> includes the Gen4 map, foliage and road textures. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Light.zip"><b>Light · 136 MB</b></a> starts with Gen2. Both include Enhanced cars, Blacked-out badges, Overhauled signage and Drive Lab.</p>
         <ul class="steps">
-          <li>Close FH6. If you installed the old standalone HD map, remove it with its original rollback tool. Extract one installer ZIP and open its new VHO 5.4.4 Light or VHO 5.4.4 Full folder. Keep VHO.exe, Custom, maps and audio together.</li>
+          <li>Close FH6. If you installed the old standalone HD map, remove it with its original rollback tool. Extract one installer ZIP and open its new VHO 5.4.5 Light or VHO 5.4.5 Full folder. Keep VHO.exe, Custom, maps and audio together.</li>
           <li>Open VHO.exe and check the HUD tab. Full finds its Gen4 map automatically. Existing terrain choices carry over.</li>
           <li>Choose your options and press <b>APPLY</b>. The percentage tracks the whole job. The file count tracks the current step. For Gen4 terrain, look for <b>Installed · 340/340</b> before starting the game.</li>
         </ul>
-        <p><b>Adding Gen4 to Light?</b> Keep <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/HD-Map.zip">HD-Map.zip · 554 MB</a> zipped. Select it with <b>HUD → Browse…</b> or put it in <b>maps</b> and press <b>Rescan</b>. Check <b>HD Maps (Gen4)</b>. Foliage and surfaces have their own switches under <b>GAME</b>.</p>
+        <p><b>Adding Gen4 to Light?</b> Keep <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/HD-Map.zip">HD-Map.zip · 554 MB</a> zipped. Select it with <b>HUD → Browse…</b> or put it in <b>maps</b> and press <b>Rescan</b>. Check <b>HD Maps (Gen4)</b>. Foliage and surfaces have their own switches under <b>GAME</b>.</p>
         <p class="hint"><b>Updating?</b> Download the new ZIP and do the same 3 steps. Don't delete your old VHO folder. Your backups are in it.</p>
         <p class="hint">In FH6, set User Interface Scale to 66% and both safe zone sliders all the way left.</p>
         <p class="hint"><b>Heads-up:</b> modding can get an account or PC banned. It happened to me during testing, so use this at your own risk.</p>

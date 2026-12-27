@@ -1,4 +1,10 @@
-# How Forza Horizon 6 (PC) builds its UI, HUD and map
+# VHO visual research
+
+**[Visual FX & Dev Notes (PDF)](visual-fx-and-dev-notes.pdf)** — a short illustrated introduction to particle systems and developer discoveries.
+
+[Archived release notes](release-history-through-5.4.7.md)
+
+## Detailed reference
 
 My reference notes for modding the game's UI and visuals without guessing. Each one was built by reading the stock
 files in full (not samples) and then re-checked; each ends with a "Verification" section that says what it was

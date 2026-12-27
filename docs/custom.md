@@ -8,7 +8,7 @@ Close FH6, make your picks and press **APPLY**.
 
 **Enhanced cars** and **Blacked-out badges** have separate checkboxes. Pick either or both. Select a thumbnail for a closer look.
 
-![VHO 5.4.7 Beta CUSTOM tab with the two vehicle choices](images/547/custom.png)
+![VHO 5.4.8 Beta CUSTOM tab with the two vehicle choices](images/548/custom.png)
 
 ### Blacked-out badges
 
@@ -159,7 +159,7 @@ VHO leaves the light emitters intact. Check the brake lights, indicators and rev
 
 </details>
 
-[Skyline photos and HUD card from an earlier build](README.md#skyline-gallery)
+[Skyline photos and HUD card from an earlier build](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#hud)
 
 ### Dark interiors
 

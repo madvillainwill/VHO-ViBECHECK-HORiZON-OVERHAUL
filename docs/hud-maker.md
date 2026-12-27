@@ -31,27 +31,25 @@ Gen2 terrain comes with the Light installer. Gen4 sharpens the minimap and pause
 
 **Checking a missing arrow?** Compare the same convoy partner on the minimap and the pause map. Stop, then drive slowly in free roam. Repeat at the Estate and after leaving it.
 
-1. Close FH6. Remove the old standalone HD map with its original rollback tool if you used that tool to install it.
-2. Extract [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/VHO-5.4.7-Light.7z) once. Open `VHO 5.4.7 Light`. Keep `VHO.exe`, `Custom`, `maps` and `audio` together.
-3. Open **HUD** and select **VHO (suggested)** or your saved HUD with terrain.
-4. The installer includes Gen2 terrain with higher detail in popular areas.
-5. **Light** starts with Gen2. For Gen4, use **Browse…** to select [HD-Map.7z](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z), or put it in `maps` and press **Rescan**. Leave the 7Z archive intact and check **HD Maps (Gen4)**.
-6. Press **APPLY**. **Selected · Apply to install** means the change is pending. **Installed · 340/340** means VHO verified all the installed tiles.
+1. Close FH6. Remove any legacy standalone HD map with its original rollback tool.
+2. Extract [Light or Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest). Keep the installer files together.
+3. Select **VHO (suggested)** or a saved HUD with terrain, then press **APPLY**.
+4. Light installs Gen2; Full installs the bundled Gen4 terrain. Choose **VHO, no terrain** for the original minimap style.
 
-![Detail priority across the Gen4 map](images/547/map-priority.png)
-![Light with the optional pack browser](images/547/hud-light.png)
-
-**Browse…** appears when VHO needs a usable pack. The earlier `Custom/HD Map.zip` and the previous HD-Map.zip still work for terrain. A single unencrypted RAR or 7Z with a recognized map ZIP or all 340 verified tiles also works when Windows `tar` can read it. Keep your selected archive available.
-
-The current pack also supplies [Gen4 foliage and surfaces](menus-and-boot.md#gen4-foliage-and-surfaces). Five new independently selectable scenery trials are available too; use the latest HD-Map.7z to try them on Light. Clear **HD Maps (Gen4)** and apply for Gen2, or choose **VHO, no terrain** for the original minimap style.
+![Light installer](images/548/hud-light.png)
+![Full installer](images/548/hud-full.png)
 
 ### Gen4 terrain detail
 
-Each season has 85 tiles. At the closest zoom, 57 tiles per season use 2048 × 2048 artwork. The bridges on the coastal route are easiest to see on the right.
+Each season has 85 tiles. The compact Gen4 edition prioritizes busy areas and drift zones with 24 highest-detail tiles per season. Quieter tiles use selectively reduced detail. The bridges on the coastal route are easiest to see on the right.
 
 ![Coastal road map render showing the island bridges in VHO 5.2 on the left and Gen4 on the right](images/set/gen4-coast.jpg)
 
-[See the four seasons and docks](README.md#gen4)
+[Map priority and release overview](README.md)
+
+## Car-card effects
+
+The driving car card now uses cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Streaks are clipped behind the front tire and the chain score is 20% smaller. Live gameplay validation remains open.
 
 ## Night effects
 

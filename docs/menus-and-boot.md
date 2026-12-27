@@ -49,7 +49,7 @@ Start with one scenery option on a familiar road. If you have little free video 
 
 ## Overhauled signage
 
-Check **GAME → Overhauled signage** and press **APPLY** to install all 145 files. Clear the checkbox and apply again to remove them together. The HD map has its own switch under **HUD**.
+Check **GAME → Overhauled signage** and press **APPLY** to install all 145 files. Clear the checkbox and apply again to remove them together. Full includes the Gen4 terrain map under **HUD**.
 
 The set covers signs, festival flags and screens, club icons, spring blossoms, flower clusters, a tunnel sign and a workshop crate.
 
@@ -57,7 +57,7 @@ Leave `Custom/World.zip` zipped. Streamed world textures are experimental, so FH
 
 ## Gen4 foliage and surfaces
 
-The expanded texture pack is separate. Choose [HD-Map.7z](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using the texture options. The older HD pack still works for the original foliage and surface choices. Use the latest pack for the additional trials.
+The scenery pack is bundled in [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest). The corresponding switches are unavailable in Light. Choose the scenery changes you want under **GAME**.
 
 - **Gen4 foliage** adds a 4K spring cherry texture and 22 leaf and petal textures.
 - **Gen4 surfaces** changes 14 road and ground textures, including concrete, mud and moss.

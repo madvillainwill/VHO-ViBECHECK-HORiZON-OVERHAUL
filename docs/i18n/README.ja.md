@@ -1,16 +1,16 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>PC版 Forza Horizon 6 に新しいHUD、手描きのマップ、すっきりしたポーズメニューを追加します。</b><br>車の外観やロード画面も選べます。インジェクションやDLLは使いません。プレイ中はVHOを終了できます。</p>
+<p align="center"><b>PC版 Forza Horizon 6 に新しいHUD、手描きのマップ、すっきりしたポーズメニューを追加します。</b><br>車の外観やロード画面も選べます。プレイ中はVHOを終了できます。</p>
 
 <p align="center"><sub>アプリは7言語、このページは9言語に対応：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-**Light** と **Full** のどちらかを選んでください。どちらにも看板の刷新用ファイル145個が含まれます。
+**Light** と **Full** のどちらかを選んでください。両方に **看板の刷新** と **車の外観を強化** が含まれます。
 
-| ダウンロード · VHO 5.4.1 Beta | 容量 | 内容 |
+| ダウンロード · VHO 5.4.2 Beta | 容量 | 内容 |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) | 85 MB | 標準のGen2マップを収録したインストーラー。 |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) | 557 MB | Gen4マップ付き。**HUD → HD マップ** にチェックを入れるだけで、ファイル選択は不要です。 |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) | 471 MB | Light用のGen4マップのみ。ZIPは展開せずに保存してください。 |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) | 87 MB | 標準はGen2。Gen4のZIPまたはRARも選べます。 |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) | 640 MB | Gen4マップとテクスチャを同梱。VHOが自動検出します。 |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) | 554 MB | LightにGen4のマップ、草木、路面と地面を追加します。ZIPは展開しないでください。 |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -22,8 +22,10 @@
 <a id="quick-start"></a>
 
 1. FH6を終了します。旧HDマップを単体で導入している場合は、先に付属の復元ツールで削除してください。
-2. **Light** または **Full** のZIPを一度だけ展開します。`VHO.exe` と `Custom/World.zip` はそのまま一緒に保存し、内側のZIPは展開しないでください。
-3. `VHO.exe` を開きます。Gen4を使う場合は **HUD → VHO（おすすめ）** を選びます。**Full** では **HD マップ** にチェックを入れます。**Light** では **HD マップ → 参照…** で `HD-Map.zip` を指定します。**適用** を押してから FH6 を起動します。
+2. インストーラーのZIPを一度だけ展開します。すべてのフォルダーを `VHO.exe` と同じ場所に置き、内側のZIPは展開しないでください。
+3. `VHO.exe` を開き、地形表示付きのHUDを選びます。**Light** でGen4が見つからない場合は **HUD → 参照…** で `HD-Map.zip` または対応するRARを指定します。Gen4の地形を使うには **HD Maps (Gen4)** にチェックを入れ、**適用** を押します。
+
+VHOはファイルを確認し、必要に応じて元のファイルをバックアップします。変更を適用し、結果を確認するまでに1分ほどかかる場合があります。
 
 **更新するとき：** 新しいZIPをダウンロードして、同じ3つの手順を行ってください。古いVHOフォルダーは消さないでください。バックアップが入っています。
 
@@ -31,22 +33,26 @@
 
 **注意：** MODの使用でアカウントやPCがBANされることがあります。私もテスト中にBANされました。自己責任で使ってください。
 
-**元に戻すには？** **ツール → 導入済みの Mod を削除** で元のファイルに戻ります。
+**元に戻すには？** 項目のチェックを外し、**適用** を押します。すべて削除するには **ツール → 導入済みの Mod を削除** を選びます。
 
 ---
 
 <details>
-<summary><b>VHO 5.4.1 Beta の新機能</b></summary>
+<summary><b>VHO 5.4.2 Beta の新機能</b></summary>
 
-- **HUD → 参照…** でZIPを直接選べます。既存の `Custom/HD Map.zip` もそのまま使えます。
-  Windows の `tar` が RAR に対応していれば、検証済みのZIPまたは検証済みの地図タイル全340枚を収めた、暗号化や分割をしていないRARも使えます。
+- 画面に **Light** または **Full** と表示されます。
+- **Full** は `maps/Gen4.zip` と `Custom/Textures.zip` を自動検出します。ファイルの選択は不要です。新規インストールではGen4が有効になり、更新時は以前の選択が残ります。
+  RARはWindowsの `tar` が対応している場合のみ使用できます。分割や暗号化のないファイルを選んでください。
+- **HUD** の **フォルダーを開く** でフォルダーを開き、**Rescan** でパックを再検索できます。VHOが地図タイル全340枚を検証します。
+- **ゲーム** では **Gen4 の草木** と **Gen4 の路面と地面** を個別に設定できます。Light用の追加パックを使えば、手作業でのコピーは不要です。
+- 別途用意した対応音声パック（バージョン2.0.1）のZIPまたは展開済みフォルダーを `audio` に入れます。**Rescan** を押し、**Improved audio** にチェックを入れます。音声パックは同梱されていません。
 - 車両カードだけに光を加えるテスト機能は初期設定でオフです。
 - **カスタム → 車の外観を強化** のチェックひとつで、26台のスモークテール、6台のダークインテリア、1995年式 Corvette ZR-1 の白い液晶をまとめて設定できます。
   同じ設定でタイヤのツヤ（Wet Look）、ホイールのブラー除去、バックファイア（50–200）も適用されます。
   5.2で一部だけ選んでいた場合、チェックを切り替えるまでその設定が残ります。
   サムネイルを選ぶと拡大できます。**カスタムメーター** に対象のメーターが一覧表示されます。
 - **メディア** で大小2種類の起動画面、Bulmaの読み込みアイコン、最大3枚の読み込み画像、手持ちのメニュー用・読み込み用動画を設定できます。
-- **ゲーム → 看板の刷新** で145個のファイルをまとめて導入・削除できます。HDマップは別に設定できます。背景のテクスチャはテスト中のため、元の画像が表示される場合があります。
+- **ゲーム → 看板の刷新** で145個のファイルをまとめて導入・削除できます。背景のテクスチャはテスト中のため、元の画像が表示される場合があります。
 - **ツール** では設定や操作履歴の確認、MODの削除ができます。
 - **注意。**「天候を固定」がオンのとき、フォトモードで天候をデフォルトに戻すとFH6がクラッシュすることがあります。
 
@@ -56,7 +62,7 @@
 
 <sub>VHO 5.2</sub>
 
-[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.1-beta)
+[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.2-beta)
 
 </details>
 

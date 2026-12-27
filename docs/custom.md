@@ -17,7 +17,7 @@ Check **CUSTOM → Enhanced cars** to install all six changes together. Select a
 
 **Updating from 5.2?** If you picked only some of those changes, VHO keeps them until you toggle **Enhanced cars**. Check it for the full set or clear it to remove the set, then press **APPLY**. Your HUD, HD map and Overhauled signage choices stay separate.
 
-![VHO 5.4.1 Beta installer](images/set/installer.png)
+![VHO 5.4.2 Beta installer](images/set/installer.png)
 
 ### Smoked tails
 
@@ -47,6 +47,16 @@ This list shows the dashboards included in **Enhanced cars**. The checkbox above
 ## MEDIA
 
 ![Media tab with splash images, loader icon, pictures and videos](images/set/media.png)
+
+## Improved audio
+
+This optional switch uses your own compatible 2.0.1 pack. Both editions ship with an empty `audio` folder.
+
+1. Open **MEDIA → Improved audio → Open folder**. Add your original ZIP or extracted pack. Keep the pack's internal folders intact.
+2. Press **Rescan**. VHO checks the supported audio files and required loader components. It skips unrelated splash and interface files.
+3. Close FH6, check **Improved audio** and press **APPLY**. To remove the files VHO installed, clear the box and apply again.
+
+If VHO detects a conflicting audio install, it leaves the existing files alone. Other VHO options work without an audio pack.
 
 ## Splash screen
 

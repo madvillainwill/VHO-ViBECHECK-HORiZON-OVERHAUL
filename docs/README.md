@@ -1,16 +1,16 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>A new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC.</b><br>Pick car details, loading screens and club art in one place. No injection or DLLs. Nothing runs while you play.</p>
+<p align="center"><b>A new HUD, hand-drawn maps and a cleaner pause menu for Forza Horizon 6 on PC.</b><br>Pick car details, loading screens and club art in one place.</p>
 
-<p align="center"><sub>The app is in 7 languages. This page is in 9:<br><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
+<p align="center"><sub>The app is in 7 languages. Read this page in 9 languages.<br><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
 
-Choose **Light** or **Full**. Both include the same signed installer, all car options and 145 signage and scenery files.
+**Download Full** to get the Gen4 map, foliage and road textures in one go. Pick **Light** for the smaller Gen2 install. Both include Enhanced cars and Overhauled signage.
 
-| Download · VHO 5.4.1 Beta | Size | What's included |
+| Download · VHO 5.4.2 Beta | Size | What's included |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) | 85 MB | Gen2 terrain minimap. Add Gen4 whenever you like. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) | 557 MB | Gen4 HD terrain for all four seasons. Check **HUD → HD map** to use it. |
-| [**Gen4 map only**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) | 471 MB | Already have Light? Leave this ZIP closed and select it with **Browse…**. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) | 87 MB | Signed installer with the Gen2 terrain minimap |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) | 640 MB | Signed installer with Gen2 and the complete Gen4 pack |
+| [**HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) | 554 MB | Add Gen4 to Light later. Keep the ZIP intact. Full already has these files. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -22,11 +22,13 @@ Choose **Light** or **Full**. Both include the same signed installer, all car op
 <a id="quick-start"></a>
 
 1. Close FH6. If you use the old standalone HD map, remove it first with its original rollback tool.
-2. Extract **Light** or **Full** once. Keep `VHO.exe` and the `Custom` folder together. Leave the ZIP files inside `Custom` zipped.
-3. Open `VHO.exe` and choose **HUD → VHO (suggested)**. Leave **HD map** off for Gen2. For Gen4 with Full, check **HD map**. With Light, use **Browse…** to select the separate `HD-Map.zip`.
-4. Check your other choices, press **APPLY** and start FH6.
+2. Extract **Light** or **Full** once. Keep `VHO.exe`, `Custom`, `maps` and `audio` together. Leave the inner ZIPs intact.
+3. Open `VHO.exe` and choose **HUD → VHO (suggested)**. Fresh installs start with Gen2 on Light and Gen4 on Full. If you're adding Gen4 to Light, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip), then check **HD Maps (Gen4)**.
+4. Review the checked options and press **APPLY**. Wait for completion before starting FH6. **Installed · 340/340** confirms the HD tiles are in place.
 
-**Updating?** Follow the same steps. Keep the old VHO folder for your backups.
+**While VHO works**, the Apply window shows the current task, elapsed time and file counts. VHO checks your selections, backs up originals as needed and verifies the result. To undo one change, uncheck it and apply again.
+
+**Updating?** Keep your old folder for backups. Existing terrain selections carry over. To switch from Gen2 to Gen4 on Full, check **HD Maps (Gen4)** and apply.
 
 <sub>In FH6, set User Interface Scale to 66% and both safe zone sliders all the way left.</sub>
 
@@ -37,20 +39,22 @@ Choose **Light** or **Full**. Both include the same signed installer, all car op
 ---
 
 <details>
-<summary><b>What's new in VHO 5.4.1 Beta</b></summary>
+<summary><b>What's new in VHO 5.4.2 Beta</b></summary>
 
-- **HUD → Browse…** opens the map ZIP directly. An existing `Custom/HD Map.zip` still works.
-  VHO also accepts a single, unencrypted RAR containing the verified ZIP or all 340 verified tiles when Windows `tar` supports RAR.
-- Try **Car card – Night FX test** for headlight glow and a red edge at the rear of the HUD car. It's off by default.
+- **HUD** distinguishes an included map, a selection waiting for Apply and 340 verified installed tiles. The minimap is easier to see and stays closer at speed.
+- **GAME → Pause list** stacks upgrade choices on the left with details below. Menu cards share a thin border, the profile fits its text and convoy icons are violet.
+- Skill XP moves up when the feed clears. **Car card – Night FX test** remains optional.
 - **CUSTOM → Enhanced cars** covers six changes with one checkbox. You get smoked tails for 26 cars, dark interiors for six and the 1995 Corvette ZR-1 White LCD.
   The same switch adds Wet Look tire shine, removes wheel blur and enables 50–200 backfire.
-- **MEDIA** puts both splash images, Bulma, up to three loading pictures and your own menu and loading videos together.
-- **GAME → Overhauled signage** installs or removes 145 files together, from signs and festival art to scenery and club icons. The HD map stays separate. FH6 may still show the original scenery.
+- **MEDIA → Improved audio** recognizes your own compatible 2.0.1 ZIP or folder. [Audio setup](custom.md#improved-audio)
+- **GAME** has separate switches for Gen4 foliage and Gen4 surfaces. **Overhauled signage** still controls all 145 signage and scenery files. [See the options](menus-and-boot.md#gen4-foliage-and-surfaces)
 - **TOOLS** keeps setup, saved configurations, the activity log and removal together.
 
-![VHO 5.4.1 Beta HUD tab with the HD map Browse button](images/set/hud-setup.png)
+![Full detects its bundled Gen4 pack and shows when Apply is still needed](images/set/hud-full.png)
 
-[5.4.1 release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.1-beta) · [Changelog](CHANGELOG.md)
+![Apply showing the elapsed time and progress through 340 verified map tiles](images/set/applying.png)
+
+[5.4.2 release notes ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.2-beta) · [Changelog](CHANGELOG.md)
 
 </details>
 
@@ -77,7 +81,7 @@ Choose **Light** or **Full**. Both include the same signed installer, all car op
 
 <a name="gen4"></a>
 
-**VHO (suggested)** includes the Gen2 terrain minimap. For sharper detail on the minimap and pause map, turn on **HD map · All four seasons** in Full. If you have Light, download the [Gen4 HD map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) and select it using **Browse…**. [Map setup](hud-maker.md#hd-map)
+Full comes with **HD Maps (Gen4)** ready to use. Light owners can choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) with **Browse…** or put it in `maps` and press **Rescan**. Keep the ZIP intact. [Map setup and older packs](hud-maker.md#hd-map)
 
 ![Gen4 map render of the same Tokyo junction in spring, summer, autumn and winter](images/set/gen4-seasons.jpg)
 
@@ -132,9 +136,9 @@ We redrew the docks, Ito Airfield, the festival grounds and the roads around 18 
 <details>
 <summary><b>Custom cars, loading screens and videos</b></summary>
 
-Open **CUSTOM** for cars and **MEDIA** for pictures and videos. Select a thumbnail for a larger view. [Car list and media guide](custom.md)
+Open **CUSTOM** for cars and **MEDIA** for pictures, videos and optional audio. Select a thumbnail for a larger view. [Car list and media guide](custom.md)
 
-![VHO 5.4.1 Beta Media tab](images/set/media.png)
+![VHO 5.4.2 Beta Media tab](images/set/media.png)
 
 <blockquote>
 
@@ -185,7 +189,7 @@ If you picked only some car changes in 5.2, VHO keeps those picks until you togg
 - **No traffic in free roam:** that's the No Traffic switch under GAME.
 - **Photo Mode warning.** Switching the weather back to **Default** with **Weather fix** on can crash FH6.
 - **A file conflict?** Back up the named file and use the mod that installed it to restore it. Leave the rest of `mediapc` alone.
-- **Missing files?** Extract **Light** or **Full** again for `Custom/World.zip`. For the optional map, select the downloaded **HD-Map.zip** under **HUD → HD map → Browse…**.
+- **Missing files?** Extract the installer ZIP again. To add Gen4 to Light, use **HUD → Browse…** or put `HD-Map.zip` in `maps` and press **Rescan**.
 
 <blockquote>
 
@@ -196,7 +200,9 @@ Keep the extracted folder together when you move VHO. Leave the old folder in pl
 
 | Next to the app | Why |
 | --- | --- |
-| `Custom/` | Both installers include `World.zip` for Overhauled signage. Full also includes `HD Map.zip` for Gen4. |
+| `Custom/` | Both editions include `World.zip` for Overhauled signage. Full adds `Textures.zip` for Gen4 foliage and surfaces. |
+| `maps/` | Full includes `Gen4.zip`. Light can find an optional `HD-Map.zip` here. |
+| `audio/` | Optional compatible 2.0.1 ZIP or folder supplied by you. |
 | `VML-Lite.state.txt` | Remembers what's installed. |
 | `VML-Lite backups/` | Your original files. |
 | `HUD Backups/` | Your earlier HUD layouts. |
@@ -213,7 +219,7 @@ Lost the folder? VHO keeps a second copy in `%LOCALAPPDATA%\VML-Lite\records` an
 <details>
 <summary><b>Credits</b></summary>
 
-These FH6 mods inspired my first changes to the game. Thanks to their creators for sharing them.
+These FH6 mods inspired my first changes to the game. You can also find these credits under **TOOLS → Credits**. Thanks to their creators for sharing them.
 
 | Inspired by | By |
 |---|---|
@@ -222,13 +228,12 @@ These FH6 mods inspired my first changes to the game. Thanks to their creators f
 | [Atmosphere Max](https://www.nexusmods.com/forzahorizon6/mods/432) | MikeSaito |
 | [No Vignette](https://www.nexusmods.com/forzahorizon6/mods/1572) | Bigdaddy2I42 |
 | [Rosy Sunsets And Sunrises](https://www.nexusmods.com/forzahorizon6/mods/1682) | TheBlackHand666 |
-| [Fast Startup](https://www.nexusmods.com/forzahorizon6/mods/522) | TigerHix |
 | [Silent Startup](https://www.nexusmods.com/forzahorizon6/mods/255) | MadMERCY |
 | [True No Traffic](https://www.nexusmods.com/forzahorizon6/mods/541) | ItsReaperGirl |
 | [No Transmission Whine](https://www.nexusmods.com/forzahorizon6/mods/97) | TheCordisDie |
 | [Quick Wheelspins](https://www.nexusmods.com/forzahorizon6/mods/793) | Nelethor |
 
-How I built it: [map notes and UI reference](notes/README.md) · [colors, effects and animations (PDF)](notes/interface-reference.pdf) · [Python tools](../tools/README.md)
+[Map notes and UI reference](notes/README.md) · [colors, effects and animations (PDF)](notes/interface-reference.pdf) · [Python tools](../tools/README.md)
 
 </details>
 

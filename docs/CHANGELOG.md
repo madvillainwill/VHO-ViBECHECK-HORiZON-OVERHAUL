@@ -1,11 +1,20 @@
 # Changelog
 
-[5.4.1 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.1-beta) · [Install or update](README.md#quick-start)
+[5.4.2 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.2-beta) · [Install or update](README.md#quick-start)
+
+## VHO 5.4.2 Beta
+
+- [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) includes the Gen2 minimap. [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) adds the four-season Gen4 terrain pack and separate controls for 4K foliage and road surfaces. The [optional pack](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) adds the same files to Light.
+- Full finds its map automatically. The HUD tab distinguishes a pending selection from all 340 installed and verified tiles. Both map and audio folders can be rescanned.
+- Improved audio accepts your own compatible 2.0.1 ZIP or folder. VHO checks the audio files and required loader components before applying.
+- A live progress panel shows the current task, elapsed time and file counts. The version wave is back in the footer. Open **TOOLS → Credits** to see the creators who inspired VHO.
+- The minimap is less transparent and stays closer at speed. The XP display moves with the skill feed. Car cards, profile panels and convoy icons have updated spacing and colors.
+- Pause list puts upgrade choices down the left and details below. The installer also handles longer file paths.
 
 ## VHO 5.4.1 Beta
 
-- [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) (85 MB) includes Gen2 terrain. [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) (557 MB) also includes Gen4. In Full, turn on **HUD → HD map** and press **APPLY**.
-- With Light, select the [Gen4 map pack](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) (471 MB) with the new **Browse…** button. No map extraction needed.
+- Light and Full made the terrain download optional.
+- Added a file picker for the Gen4 map pack.
 - VHO still recognizes `Custom/HD Map.zip`. Where Windows `tar` supports RAR, you can also select a single, unencrypted RAR containing the verified ZIP or all 340 verified tiles. [Map setup](hud-maker.md#hd-map)
 
 ## VHO 5.4 Beta

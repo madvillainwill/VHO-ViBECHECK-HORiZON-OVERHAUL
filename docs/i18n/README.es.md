@@ -1,16 +1,16 @@
 <h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
 
-<p align="center"><b>Un HUD nuevo, mapas dibujados a mano y un menú de pausa más limpio para Forza Horizon 6 en PC.</b><br>Personaliza los coches y las pantallas de carga. Sin inyección ni DLL. VHO no se ejecuta mientras juegas.</p>
+<p align="center"><b>Un HUD nuevo, mapas dibujados a mano y un menú de pausa más limpio para Forza Horizon 6 en PC.</b><br>Personaliza los coches y las pantallas de carga. VHO no se ejecuta mientras juegas.</p>
 
 <p align="center"><sub>La app está en 7 idiomas. Esta página está en 9:<br><a href="../README.md">English</a> · <b>Español</b> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-Elige **Light** o **Full**. Ambos incluyen los 145 archivos de señalización.
+Elige **Light** o **Full**. Ambas ediciones incluyen **Señalización renovada** y **Coches mejorados**.
 
-| Descarga · VHO 5.4.1 Beta | Tamaño | Qué incluye |
+| Descarga · VHO 5.4.2 Beta | Tamaño | Qué incluye |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) | 85 MB | Instalador con el mapa estándar Gen2. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) | 557 MB | Instalador con Gen4. Activa **HUD → Mapa HD** sin buscar archivos. |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) | 471 MB | Solo el mapa Gen4 para Light. Deja el ZIP sin extraer. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) | 87 MB | Mapa Gen2 con opción de cargar Gen4 desde un ZIP o RAR. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) | 640 MB | Incluye el mapa Gen4 y las texturas. VHO los detecta automáticamente. |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip) | 554 MB | Añade a Light el mapa Gen4, el follaje y las superficies. Deja el ZIP sin extraer. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -22,8 +22,10 @@ Elige **Light** o **Full**. Ambos incluyen los 145 archivos de señalización.
 <a id="quick-start"></a>
 
 1. Cierra FH6. Si usas el antiguo mapa HD independiente, quítalo primero con su herramienta de restauración.
-2. Extrae el ZIP de **Light** o **Full** una vez. Conserva `VHO.exe` y la carpeta `Custom` con `Custom/World.zip`. Deja los ZIP internos sin extraer.
-3. Abre `VHO.exe`. Para Gen4, elige **HUD → VHO (recomendado)**. Con **Full**, marca **Mapa HD**. Con **Light**, usa **Mapa HD → Examinar…** para elegir `HD-Map.zip`. Pulsa **APLICAR** y abre FH6.
+2. Extrae el ZIP del instalador una vez. Conserva todas las carpetas junto a `VHO.exe` y deja los ZIP internos sin extraer.
+3. Abre `VHO.exe` y elige un HUD con terreno. En **Light**, si falta Gen4, selecciona `HD-Map.zip` o un RAR compatible en **HUD → Examinar…**. Activa **HD Maps (Gen4)** para el terreno Gen4 y pulsa **APLICAR**.
+
+VHO revisa los archivos, guarda una copia de los originales cuando hace falta, instala los cambios y comprueba el resultado. Puede tardar un minuto.
 
 **¿Actualizar?** Descarga el ZIP nuevo y haz los mismos 3 pasos. No borres tu carpeta antigua de VHO. Ahí están tus copias.
 
@@ -31,22 +33,26 @@ Elige **Light** o **Full**. Ambos incluyen los 145 archivos de señalización.
 
 **Ojo:** los mods pueden hacer que bloqueen tu cuenta o tu PC. A mí me pasó durante las pruebas, así que úsalo bajo tu responsabilidad.
 
-**¿Quieres quitarlo?** **HERRAMIENTAS → Quitar mods instalados** devuelve tus archivos originales.
+**¿Quieres deshacer un cambio?** Desmarca la opción y pulsa **APLICAR**. Para quitarlo todo, usa **HERRAMIENTAS → Quitar mods instalados**.
 
 ---
 
 <details>
-<summary><b>Novedades de VHO 5.4.1 Beta</b></summary>
+<summary><b>Novedades de VHO 5.4.2 Beta</b></summary>
 
-- **HUD → Examinar…** abre el ZIP directamente. Si ya tienes `Custom/HD Map.zip`, sigue funcionando.
-  Si `tar` de Windows admite RAR, también puedes usar un RAR sin cifrar de un solo volumen con el ZIP verificado o los 340 mosaicos verificados.
+- La ventana indica si usas **Light** o **Full**.
+- **Full** detecta `maps/Gen4.zip` y `Custom/Textures.zip` sin buscar archivos. Gen4 viene activo en una instalación nueva. Al actualizar se conserva tu selección.
+  Para usar RAR, el archivo debe ser de un solo volumen y sin cifrar, y `tar` de Windows debe admitirlo.
+- En **HUD**, **Abrir carpeta** abre la carpeta y **Rescan** vuelve a buscar los paquetes. VHO comprueba los 340 mosaicos.
+- En **JUEGO**, **Follaje Gen4** y **Superficies Gen4** se activan por separado. Con el nuevo paquete de Light no tienes que copiar archivos.
+- Pon tu paquete de audio compatible 2.0.1 en `audio` como ZIP o carpeta extraída. Pulsa **Rescan** y activa **Improved audio**. VHO no incluye el paquete.
 - La prueba de luces solo afecta a la ficha del coche y viene desactivada.
 - **PERSONALIZAR → Coches mejorados** reúne en una sola casilla los pilotos ahumados para 26 coches, los interiores oscuros para seis y la pantalla LCD blanca del Corvette ZR-1 de 1995.
   La misma casilla añade brillo a los neumáticos (Wet Look), elimina el desenfoque de las ruedas y activa las llamaradas del escape (50–200).
   Si en 5.2 elegiste solo algunos cambios, se conservan hasta que marques o desmarques la casilla.
   Pulsa una miniatura para ampliarla. **Tableros personalizados** muestra la lista de pantallas incluidas.
 - **MULTIMEDIA** reúne las dos imágenes de inicio, el icono de Bulma, hasta tres fotos de carga y tus vídeos de menú y carga.
-- **JUEGO → Señalización renovada** instala o quita los 145 archivos a la vez. El mapa HD va por separado. Las texturas del entorno están en pruebas y FH6 puede seguir mostrando las originales.
+- **JUEGO → Señalización renovada** instala o quita los 145 archivos a la vez. Las texturas del entorno están en pruebas y FH6 puede seguir mostrando las originales.
 - **HERRAMIENTAS** reúne la configuración, el registro de actividad y la desinstalación.
 - **Aviso.** Con **Fijar el clima** activado, volver al clima predeterminado en el modo Foto puede hacer que FH6 se cierre.
 
@@ -56,7 +62,7 @@ Elige **Light** o **Full**. Ambos incluyen los 145 archivos de señalización.
 
 <sub>VHO 5.2</sub>
 
-[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.1-beta)
+[Todos los cambios (inglés) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.2-beta)
 
 </details>
 

@@ -19,22 +19,21 @@ Then **Save layout** and **APPLY** with the game closed. The preview is close, n
 
 ## HD map
 
-Gen2 terrain comes with both installers. Gen4 adds 340 HD terrain tiles across all four seasons to the minimap and pause map.
+Gen2 terrain comes with both editions. Gen4 sharpens the minimap and pause map with 340 terrain tiles across four seasons. Both editions now keep the free-roam map closer at speed and make the map 15% less transparent.
 
-1. Close FH6. Remove any old standalone HD map with its original rollback tool.
-2. Extract [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Light.zip) (85 MB) or [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/VHO-5.4.1-Full.zip) (557 MB) once. Keep `VHO.exe` with the `Custom` folder. Leave the ZIP files inside it zipped.
-3. Open `VHO.exe`. In **HUD**, pick **VHO (suggested)** or a saved layout with terrain.
-4. For **Full**, check **HD map · All four seasons**. VHO finds the bundled Gen4 archive automatically.
-   For **Light**, download [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.1-beta/HD-Map.zip) (471 MB) and choose it with **Browse…**. Leave it zipped.
-5. Confirm **HD map** is on, then press **APPLY**.
+1. Close FH6. Remove the old standalone HD map with its original rollback tool if you used that tool to install it.
+2. Extract [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Full.zip) or [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/VHO-5.4.2-Light.zip) once. Keep `VHO.exe`, `Custom`, `maps` and `audio` together.
+3. Open **HUD** and select **VHO (suggested)** or your saved HUD with terrain.
+4. **Full** finds `maps/Gen4.zip` automatically. A fresh install starts with Gen4 selected. If you already use Gen2, check **HD Maps (Gen4)** to switch.
+5. **Light** starts with Gen2. For Gen4, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.2-beta/HD-Map.zip), or put it in `maps` and press **Rescan**. Leave the ZIP intact and check **HD Maps (Gen4)**.
+6. Press **APPLY**. **Full · Included** means the pack is present. **Selected · Apply to install** means the change is pending. **Installed · 340/340** means VHO verified all the installed tiles.
 
-![The HD map control and Browse button on the VHO 5.4.1 Beta HUD tab](images/set/hud-setup.png)
+![Full with its bundled Gen4 map selected](images/set/hud-full.png)
+![Light with the optional pack browser](images/set/hud-setup.png)
 
-Already have `Custom/HD Map.zip` from 5.4? Leave it in place and turn on **HD map**. You can reuse that ZIP. If you previously selected a different file, VHO remembers it. Use **Browse…** to change it or to point to `Custom/HD Map.zip` inside Full.
+**Browse…** appears when VHO needs a usable pack. The earlier `Custom/HD Map.zip` and the previous HD-Map.zip still work for terrain. A single unencrypted RAR with a recognized map ZIP or all 340 verified tiles also works when Windows `tar` can read it. Keep your selected archive available.
 
-**Using a RAR?** If Windows `tar` supports RAR on your PC, **Browse…** also accepts a single, unencrypted `.rar` with the verified map ZIP or all 340 verified tiles. For a password-protected or split archive, use the official ZIP instead.
-
-To go back to standard terrain, clear the HD map checkbox and apply again. **VHO, no terrain** uses the original minimap style and disables the HD option.
+The 5.4.2 pack also supplies [Gen4 foliage and surfaces](menus-and-boot.md#gen4-foliage-and-surfaces). Each has a separate switch. Clear **HD Maps (Gen4)** and apply for Gen2, or choose **VHO, no terrain** for the original minimap style.
 
 ### Gen4 terrain detail
 

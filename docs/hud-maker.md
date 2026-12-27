@@ -17,15 +17,25 @@ Open **HUD → Customize HUD**.
 
 Then **Save layout** and **APPLY** with the game closed. The preview is close, not exact, so have a look in the car.
 
+## Driving HUD
+
+- The GPS and Live Stats panels share the same edge fade. Menu and driving car cards match in size and tilt.
+- Enable the frame counter in FH6 to show it inside the minimap at the lower left. The number stays white through 30 FPS, then gradually turns violet. It stays violet from 120 FPS up. Some localized readings may use violet throughout.
+- The white rear warning sits closer to your car. It can appear earlier for friends and rivals when FH6 supplies a position. The game’s detection range stays the same.
+
+Check counter placement, colors and warning timing in FH6 with your usual HUD scale.
+
 ## HD map
 
-Gen2 terrain comes with both editions. Gen4 sharpens the minimap and pause map with 340 terrain tiles across four seasons. The overhead minimap rotates with your car. In free roam it tries two more marker states from the pause map for friends and convoy members. We still need to check in game whether their arrows blink out while driving. Both editions keep the free-roam map closer at speed and make the map 15% less transparent.
+Gen2 terrain comes with both editions. Gen4 sharpens the minimap and pause map with 340 terrain tiles across four seasons. The overhead minimap rotates with your car. In free roam it tries two more marker states from the pause map for friends and convoy members. Arrow pop-in still needs a check on this build. Both editions keep the free-roam map closer at speed and make the map 15% less transparent.
+
+**Checking a missing arrow?** Compare the same convoy partner on the minimap and the pause map. Stop, then drive slowly in free roam. Repeat at the Estate and after leaving it.
 
 1. Close FH6. Remove the old standalone HD map with its original rollback tool if you used that tool to install it.
-2. Extract [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Full.zip) or [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Light.zip) once. Open `VHO 5.4.4 Full` or `VHO 5.4.4 Light`. Keep `VHO.exe`, `Custom`, `maps` and `audio` together.
+2. Extract [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Full.zip) or [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Light.zip) once. Open `VHO 5.4.5 Full` or `VHO 5.4.5 Light`. Keep `VHO.exe`, `Custom`, `maps` and `audio` together.
 3. Open **HUD** and select **VHO (suggested)** or your saved HUD with terrain.
 4. **Full** finds `maps/Gen4.zip` automatically. A fresh install starts with Gen4 selected. If you already use Gen2, check **HD Maps (Gen4)** to switch.
-5. **Light** starts with Gen2. For Gen4, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/HD-Map.zip), or put it in `maps` and press **Rescan**. Leave the ZIP intact and check **HD Maps (Gen4)**.
+5. **Light** starts with Gen2. For Gen4, use **Browse…** to select [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/HD-Map.zip), or put it in `maps` and press **Rescan**. Leave the ZIP intact and check **HD Maps (Gen4)**.
 6. Press **APPLY**. **Full · Included** means the pack is present. **Selected · Apply to install** means the change is pending. **Installed · 340/340** means VHO verified all the installed tiles.
 
 ![Full with its bundled Gen4 map selected](images/set/hud-full.png)

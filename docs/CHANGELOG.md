@@ -1,10 +1,23 @@
 # Changelog
 
-[5.4.4 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.4-beta) · [Install or update](README.md#quick-start)
+[5.4.5 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.5-beta) · [Install or update](README.md#quick-start)
+
+## VHO 5.4.5 Beta
+
+- Download [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Light.zip) or [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Full.zip). The [Gen4 download](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/HD-Map.zip) is optional for Light.
+- **CUSTOM → Enhanced cars** deepens the tint on [107 rear-light variants](custom.md#smoked-tails), including 48 Nissan and 47 Toyota variants with traffic models. Highlights include the ’97 Soarer GT-T, ’97 Chaser Tourer V and ’91 Chaser GT Twin Turbo.
+- **Enhanced cars** also darkens both rear bumper variants, lamp dividers and surrounds on the ’69 Fairlady Z 432. The ’71 Skyline 2000GT-R gets darker rear bumper chrome, side marker trim and center rear lamp trim. The light emitters stay unchanged.
+- **CUSTOM → Blacked-out badges** has its own checkbox for 577 supported variants. It starts off.
+- The [ViBunny Skyline loading guide](custom.md#loading-pictures) replaces the Soarer when you leave loading pictures and video off with the VHO HUD.
+- Title controls stay at the top left. Pause and submenu prompts sit beside the profile with thin outlines that fade from violet to teal vertically. A 25% black overlay darkens the Pause backdrop.
+- **Tune** connects categories including **Brake** to their settings. Driving physics stay unchanged.
+- **Convoy** gives names more room and keeps the car class in the roster. The floating class badge is hidden. Menu and driving car cards match in size and tilt.
+- GPS and Live Stats share an edge fade. The FH6 counter moves to the lower left inside the minimap. It stays white through 30 FPS and reaches violet at 120 FPS and above.
+- The white rear warning sits closer to your car and can appear earlier when FH6 supplies a position.
+- In-game checks remain open for vehicle finishes, menus, FPS colors, warning timing and arrow pop-in in free roam and at the Estate.
 
 ## VHO 5.4.4 Beta
 
-- Download [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Light.zip) or [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Full.zip). The [Gen4 download](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/HD-Map.zip) is optional for Light.
 - Title screen prompts now sit at the top left. The game and VHO versions stay at the bottom left.
 - The name on the driving card tilts with the car. The drift score sits closer to the skill feed.
 - VHO hides the English “Festival Playlist Drift Zone Complete” pop-up.

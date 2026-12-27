@@ -4,17 +4,23 @@
 
 **GAME → Pause list** opens the pause menu and the garage as lists on the left. **Stock menus** keeps the original layout. The VHO HUD still gives it a dark look.
 
-Title screen prompts now sit at the top left. The game and VHO versions stay at the bottom left.
+Title controls sit at the top left. The game and VHO versions stay at the bottom left.
+
+In Pause and its submenus, the shared button prompts sit beside your profile at the top left. Each thin outline fades from violet at the top to teal at the bottom. A 25% black overlay darkens the Pause backdrop.
 
 Welcome uses flat rows with a thin gradient around the current choice. Arrows mark rows that open another list.
 
 ![The pause menu closed, with Cars open and with Creative Hub open](images/set/pause-tree.jpg)
 
 - Only the main rows show at first. Enter or Right opens a row's list beside it, Left or Esc folds it.
-- The map stays at the bottom left. The driving minimap uses the same overhead angle as the pause map and rotates with your car.
+- The map stays at the bottom left. The driving minimap uses the same overhead angle as the pause map and rotates with your car. [Friend and convoy arrows](hud-maker.md#hd-map) still need a check in free roam and at the Estate.
 - Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. Right targets the first available item. Left targets its parent category.
 - The upgrade list fits up to six rows. A larger part preview sits on the right, with the stats below. The selected row gets a thin violet-to-teal outline. The list stays on the left when you switch to the performance graph. Look for **Engine Swaps and Bodykits** in English.
-- The player strip uses a fitted panel and a CREDITS label. The car card stays at the top right on supported menus. Convoy car and star icons are violet.
+- In **Tune**, branches connect each category to its settings, including **Brake**. Driving physics stay unchanged.
+- **Convoy** gives the driver and car columns more room. The roster keeps the car class. The floating class badge is hidden.
+- The menu and driving car cards share the same size and tilt. The player strip keeps the CREDITS label.
+
+We still need to check keyboard and controller prompts, Tune spacing and Convoy navigation in FH6.
 
 ![The garage with Cars open and with Buy & Sell open](images/set/garage-tree.jpg)
 
@@ -51,7 +57,7 @@ Leave `Custom/World.zip` zipped. Streamed world textures are experimental, so FH
 
 ## Gen4 foliage and surfaces
 
-Full includes both sets. On Light, choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/HD-Map.zip) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using either set.
+Full includes both sets. On Light, choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/HD-Map.zip) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using either set.
 
 - **Gen4 foliage** adds a 4K spring cherry texture and 22 leaf and petal textures.
 - **Gen4 surfaces** changes 14 road and ground textures, including concrete, mud and moss.

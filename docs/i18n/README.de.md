@@ -6,11 +6,11 @@
 
 Wähle **Light** oder **Full**. Beide enthalten **Neue Beschilderung** und **Verbesserte Autos**.
 
-| Download · VHO 5.4.4 Beta | Größe | Inhalt |
+| Download · VHO 5.4.5 Beta | Größe | Inhalt |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Light.zip) | 135 MB | Gen2 als Standard. Gen4 lässt sich aus einer ZIP- oder RAR-Datei laden. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Full.zip) | 688 MB | Gen4-Karte und Texturen enthalten. VHO erkennt beide automatisch. |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/HD-Map.zip) | 554 MB | Ergänzt Light um Gen4-Karte, Laub und Oberflächen. Lass die ZIP gepackt. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Light.zip) | 136 MB | Gen2 als Standard. Gen4 lässt sich aus einer ZIP- oder RAR-Datei laden. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/VHO-5.4.5-Full.zip) | 690 MB | Gen4-Karte und Texturen enthalten. VHO erkennt beide automatisch. |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.5-beta/HD-Map.zip) | 554 MB | Ergänzt Light um Gen4-Karte, Laub und Oberflächen. Lass die ZIP gepackt. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -22,7 +22,7 @@ Wähle **Light** oder **Full**. Beide enthalten **Neue Beschilderung** und **Ver
 <a id="quick-start"></a>
 
 1. Schließe FH6. Falls du die alte HD-Karte separat installiert hast, entferne sie zuerst mit dem zugehörigen Wiederherstellungstool.
-2. Entpacke die ZIP des Installers einmal. Öffne den Ordner `VHO 5.4.4 Light` oder `VHO 5.4.4 Full`. Lass alle Ordner neben `VHO.exe` und die inneren ZIPs gepackt.
+2. Entpacke die ZIP des Installers einmal. Öffne den Ordner `VHO 5.4.5 Light` oder `VHO 5.4.5 Full`. Lass alle Ordner neben `VHO.exe` und die inneren ZIPs gepackt.
 3. Öffne `VHO.exe` und wähle ein HUD mit Gelände. Falls bei **Light** Gen4 fehlt, wähle unter **HUD → Durchsuchen…** die Datei `HD-Map.zip` oder eine kompatible RAR-Datei. Aktiviere **HD Maps (Gen4)** für das Gen4-Gelände und drücke **ANWENDEN**. Die Prozentanzeige zeigt den Gesamtfortschritt. Der Dateizähler gilt für den aktuellen Schritt.
 
 VHO prüft die Dateien, sichert bei Bedarf die Originale, installiert die Änderungen und prüft das Ergebnis. Das kann eine Minute dauern.
@@ -38,17 +38,29 @@ VHO prüft die Dateien, sichert bei Bedarf die Originale, installiert die Änder
 ---
 
 <details>
-<summary><b>Neu in VHO 5.4.4 Beta</b></summary>
+<summary><b>Neu in VHO 5.4.5 Beta</b></summary>
 
-- Auf dem Titelbildschirm stehen die Tastenhinweise oben links. Die Versionen von FH6 und VHO bleiben unten links.
-- Auf der Fahrzeugkarte im HUD folgt der Name der Neigung des Autos. Die Driftpunkte stehen näher an der Fähigkeitenanzeige. VHO blendet die englische Meldung „Festival Playlist Drift Zone Complete“ aus.
-- Die Minikarte dreht sich in der Draufsicht mit dem Auto. In der freien Fahrt testet sie zwei zusätzliche Darstellungsvarianten der Pausenkarte für Freunde und Kolonnenmitglieder. Ob die Pfeile noch kurz verschwinden, muss sich im Spiel zeigen.
+- **Verbesserte Autos** tönt die Rückleuchten von [107 Varianten](../custom.md#smoked-tails) stärker, darunter 48 Nissan- und 47 Toyota-Varianten. Darin sind Fahrzeuge aus dem Straßenverkehr enthalten. Mit dabei sind der Soarer GT-T von 1997, der Chaser Tourer V von 1997 und der Chaser GT Twin Turbo von 1991.
+- Dieselbe Option dunkelt beim Fairlady Z 432 von 1969 beide Varianten der hinteren Stoßstange sowie die Trennstege und Einfassungen der Rückleuchten ab.
+- Beim Skyline 2000GT-R von 1971 werden auch das Chrom der hinteren Stoßstange und die Einfassungen der Seitenmarkierungsleuchten und der mittleren Rückleuchte dunkler. Die Lichtquellen bleiben unverändert. Die Helligkeit muss noch im Spiel geprüft werden.
+- **EIGENES → Schwarze Embleme** dunkelt die Außenembleme von 577 unterstützten Varianten ab. Diese separate Option ist standardmäßig aus.
+- Mit dem VHO-HUD und ohne eigene Ladebilder oder Ladevideo erscheint die Kurzanleitung mit dem ViBunny-Skyline von 1971.
+- Im Pausenmenü und den Untermenüs stehen die Tastenhinweise oben links neben dem Profil. Der dünne Rahmen verläuft von Violett oben zu Türkis unten. Eine schwarze Ebene mit 25 % Deckkraft dunkelt den Pausenhintergrund ab.
+- Im Tuning-Menü verbinden Linien jede Kategorie mit ihren Einstellungen, auch die Bremsen. Die Fahrphysik bleibt unverändert.
+- Die Kolonnenliste bietet mehr Platz für Namen und zeigt weiter die Fahrzeugklasse. Das schwebende Klassensymbol entfällt. Die Fahrzeugkarten im Menü und im HUD haben dieselbe Größe und Neigung.
+- GPS und Live-Statistiken haben denselben Randverlauf. Der FH6-Zähler sitzt unten links in der Minikarte. Bis 30 FPS bleibt er weiß, dann wird er allmählich violett. Ab 120 FPS bleibt er violett.
+- Die weiße Heckwarnung sitzt näher am Auto und kann früher erscheinen, sobald FH6 eine Position liefert.
+
+[Vorschau des Ladebildschirms](../images/545/guide.png) · [Skyline und HUD-Fahrzeugkarte in einer früheren Version](../README.md#skyline-gallery)
 
 **In beiden Editionen enthalten**
 
+- Auf dem Titelbildschirm stehen die Tastenhinweise oben links. Die Versionen von FH6 und VHO bleiben unten links.
+- Auf der Fahrzeugkarte im HUD folgt der Name der Neigung des Autos. Die Driftpunkte stehen näher an der Fähigkeitenanzeige. VHO blendet die englische Meldung „Festival Playlist Drift Zone Complete“ aus.
+- Die Minikarte dreht sich in der Draufsicht mit dem Auto. Ein Test dieser Version im Spiel steht noch aus. Vergleiche die Pfeile für Freunde und Kolonnenmitglieder in freier Fahrt und auf dem Anwesen (Estate) mit der Pausenkarte. Achte auf kurz verschwindende Pfeile.
 - **SPIEL → Drive Lab** ist in beiden Editionen enthalten. Alle Tests sind anfangs aus. Wähle für entfernte Bäume Details oder längere Übergänge und für Gras mehr Sichtweite oder Dichte. Klicke auf **Übernehmen** und dann auf **ANWENDEN**.
 - Die Baumdetails setzen die passende Originaldatei von FH6 voraus. Verzichte bei wenig Grafikspeicher auf zusätzliche Details und dichtes Gras. Speicherbedarf und plötzlich auftauchende Objekte müssen noch im Spiel geprüft werden.
-- Der Startbildschirm hat flache Zeilen mit einem dünnen Farbverlauf am Rand. Ohne eigene Ladebilder oder Ladevideo erscheint die Kurzanleitung mit dem Soarer.
+- Der Startbildschirm hat flache Zeilen mit einem dünnen Farbverlauf am Rand.
 - Im Fenster steht, ob du **Light** oder **Full** verwendest.
 - **Full** erkennt `maps/Gen4.zip` und `Custom/Textures.zip` ohne Dateiauswahl. Bei einer Neuinstallation ist Gen4 aktiv. Beim Update bleibt deine Auswahl erhalten.
   Für RAR brauchst du ein unverschlüsseltes, einteiliges Archiv und RAR-Unterstützung durch Windows `tar`.
@@ -56,7 +68,7 @@ VHO prüft die Dateien, sichert bei Bedarf die Originale, installiert die Änder
 - Unter **SPIEL** kannst du **Gen4-Laub** und **Gen4-Oberflächen** einzeln einschalten. Mit der Erweiterung für Light entfällt das manuelle Kopieren.
 - Lege dein kompatibles Audiopaket der Version 2.0.1 als ZIP oder entpackten Ordner in `audio` ab. Klicke auf **Rescan** und aktiviere **Improved audio**. Das Audiopaket ist nicht enthalten.
 - Der Lichttest für die Fahrzeugkarte ist standardmäßig aus.
-- **EIGENES → Verbesserte Autos** bündelt getönte Rückleuchten für 26 Autos, dunkle Innenräume für sechs und das weiße LCD der Corvette ZR-1 von 1995.
+- **EIGENES → Verbesserte Autos** bündelt getönte Rückleuchten für 107 Varianten, dunkle Innenräume für sechs und das weiße LCD der Corvette ZR-1 von 1995.
   Das Paket enthält auch Reifenglanz (Wet Look), entfernt die Bewegungsunschärfe der Räder und aktiviert die Auspuffflammen (50–200).
   Ein Häkchen gilt für das ganze Paket. Deine bisherige Teilauswahl aus 5.2 bleibt erhalten, bis du das Häkchen änderst.
   Wähle ein Vorschaubild zum Vergrößern. **Eigene Armaturen** zeigt die enthaltenen Anzeigen.
@@ -71,7 +83,7 @@ VHO prüft die Dateien, sichert bei Bedarf die Originale, installiert die Änder
 
 <sub>VHO 5.2</sub>
 
-[Alle Änderungen (Englisch) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.4-beta)
+[Alle Änderungen (Englisch) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.5-beta)
 
 </details>
 

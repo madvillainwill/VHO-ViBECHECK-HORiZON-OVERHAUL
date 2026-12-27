@@ -6,11 +6,11 @@
 
 **Light** と **Full** のどちらかを選んでください。両方に **看板の刷新** と **車の外観を強化** が含まれます。
 
-| ダウンロード · VHO 5.4.3 Beta | 容量 | 内容 |
+| ダウンロード · VHO 5.4.4 Beta | 容量 | 内容 |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 135 MB | 標準はGen2。Gen4のZIPまたはRARも選べます。 |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 688 MB | Gen4マップとテクスチャを同梱。VHOが自動検出します。 |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) | 554 MB | LightにGen4のマップ、草木、路面と地面を追加します。ZIPは展開しないでください。 |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Light.zip) | 135 MB | 標準はGen2。Gen4のZIPまたはRARも選べます。 |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Full.zip) | 688 MB | Gen4マップとテクスチャを同梱。VHOが自動検出します。 |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/HD-Map.zip) | 554 MB | LightにGen4のマップ、草木、路面と地面を追加します。ZIPは展開しないでください。 |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -22,7 +22,7 @@
 <a id="quick-start"></a>
 
 1. FH6を終了します。旧HDマップを単体で導入している場合は、先に付属の復元ツールで削除してください。
-2. インストーラーのZIPを一度だけ展開します。`VHO 5.4.3 Light` または `VHO 5.4.3 Full` フォルダーを開きます。すべてのフォルダーを `VHO.exe` と同じ場所に置き、内側のZIPは展開しないでください。
+2. インストーラーのZIPを一度だけ展開します。`VHO 5.4.4 Light` または `VHO 5.4.4 Full` フォルダーを開きます。すべてのフォルダーを `VHO.exe` と同じ場所に置き、内側のZIPは展開しないでください。
 3. `VHO.exe` を開き、地形表示付きのHUDを選びます。**Light** でGen4が見つからない場合は **HUD → 参照…** で `HD-Map.zip` または対応するRARを指定します。Gen4の地形を使うには **HD Maps (Gen4)** にチェックを入れ、**適用** を押します。 パーセントは全体の進捗を、ファイル数は現在の処理の進捗を示します。
 
 VHOはファイルを確認し、必要に応じて元のファイルをバックアップします。変更を適用し、結果を確認するまでに1分ほどかかる場合があります。
@@ -38,15 +38,17 @@ VHOはファイルを確認し、必要に応じて元のファイルをバッ�
 ---
 
 <details>
-<summary><b>VHO 5.4.3 Beta の新機能</b></summary>
+<summary><b>VHO 5.4.4 Beta の新機能</b></summary>
+
+- タイトル画面の操作案内を左上に移動しました。FH6とVHOのバージョンは引き続き左下に表示されます。
+- 走行中のHUDでは車両カードの車名が車に合わせて傾き、ドリフトスコアがスキル表示に近づきました。英語の通知「Festival Playlist Drift Zone Complete」は非表示になります。
+- 真上から見たミニマップは車の向きに合わせて回転します。フリー走行では、ポーズ画面のマップからフレンドとコンボイのマーカー表示を2パターン追加して試しています。矢印が一瞬消える現象が続くかどうかは実走行で未確認です。
+
+**両エディションの共通機能**
 
 - どちらの版でも **ゲーム → Drive Lab** を使えます。初期設定ではすべてオフです。遠景の木の解像度やフェード、草の表示距離や密度を選び、**選択を保持**、**適用** の順に押します。
 - 木の高精細化には、対応するFH6の元のアーカイブが必要です。ビデオメモリが少ない場合は、高精細化と草の高密度設定を避けてください。メモリ使用量や景色が急に表示される現象への影響は実走行で未確認です。
 - ウェルカム画面の項目をフラットにし、選択枠に細いグラデーションを使いました。読み込み画像と動画が未設定の場合は、ソアラのクイックガイドが表示されます。
-- 走行中のミニマップはポーズ画面と同じ真上からの視点になり、車の向きに合わせて回転します。他のプレイヤーの矢印が一瞬消えることがあります。
-
-**両エディションの共通機能**
-
 - 画面に **Light** または **Full** と表示されます。
 - **Full** は `maps/Gen4.zip` と `Custom/Textures.zip` を自動検出します。ファイルの選択は不要です。新規インストールではGen4が有効になり、更新時は以前の選択が残ります。
   RARはWindowsの `tar` が対応している場合のみ使用できます。分割や暗号化のないファイルを選んでください。
@@ -69,7 +71,7 @@ VHOはファイルを確認し、必要に応じて元のファイルをバッ�
 
 <sub>VHO 5.2</sub>
 
-[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.3-beta)
+[すべての変更点（英語）↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.4-beta)
 
 </details>
 

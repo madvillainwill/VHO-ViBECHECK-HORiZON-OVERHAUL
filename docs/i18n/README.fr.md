@@ -6,11 +6,11 @@
 
 Choisissez **Light** ou **Full**. Les deux éditions proposent **Signalisation revisitée** et **Voitures améliorées**.
 
-| Téléchargement · VHO 5.4.3 Beta | Taille | Contenu |
+| Téléchargement · VHO 5.4.4 Beta | Taille | Contenu |
 | --- | ---: | --- |
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Light.zip) | 135 Mo | Carte Gen2 avec possibilité de charger Gen4 depuis un ZIP ou un RAR. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/VHO-5.4.3-Full.zip) | 688 Mo | Carte Gen4 et textures incluses, détectées automatiquement. |
-| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) | 554 Mo | Ajoute à Light la carte Gen4, la végétation et les surfaces. Laissez le ZIP compressé. |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Light.zip) | 135 Mo | Carte Gen2 avec possibilité de charger Gen4 depuis un ZIP ou un RAR. |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/VHO-5.4.4-Full.zip) | 688 Mo | Carte Gen4 et textures incluses, détectées automatiquement. |
+| [**Gen4 · HD-Map.zip**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/HD-Map.zip) | 554 Mo | Ajoute à Light la carte Gen4, la végétation et les surfaces. Laissez le ZIP compressé. |
 
 <p align="center">
   <sub>Windows 10/11 &nbsp;·&nbsp; Xbox app / PC Game Pass</sub><br>
@@ -22,7 +22,7 @@ Choisissez **Light** ou **Full**. Les deux éditions proposent **Signalisation r
 <a id="quick-start"></a>
 
 1. Fermez FH6. Si vous utilisez l’ancienne carte HD installée séparément, retirez-la d’abord avec son outil de restauration.
-2. Extrayez le ZIP de l’installateur une seule fois. Ouvrez le dossier `VHO 5.4.3 Light` ou `VHO 5.4.3 Full`. Gardez tous les dossiers à côté de `VHO.exe` et laissez les ZIP internes compressés.
+2. Extrayez le ZIP de l’installateur une seule fois. Ouvrez le dossier `VHO 5.4.4 Light` ou `VHO 5.4.4 Full`. Gardez tous les dossiers à côté de `VHO.exe` et laissez les ZIP internes compressés.
 3. Ouvrez `VHO.exe` et choisissez un HUD avec relief. Avec **Light**, si Gen4 manque, sélectionnez `HD-Map.zip` ou un RAR compatible via **HUD → Parcourir…**. Cochez **HD Maps (Gen4)** pour le terrain Gen4 et cliquez sur **APPLIQUER**. Le pourcentage indique la progression globale. Le compteur de fichiers concerne l’étape en cours.
 
 VHO vérifie les fichiers, sauvegarde les originaux si nécessaire, installe les modifications et vérifie le résultat. Cela peut prendre une minute.
@@ -38,15 +38,17 @@ VHO vérifie les fichiers, sauvegarde les originaux si nécessaire, installe les
 ---
 
 <details>
-<summary><b>Nouveautés de VHO 5.4.3 Beta</b></summary>
+<summary><b>Nouveautés de VHO 5.4.4 Beta</b></summary>
+
+- Sur l’écran titre, les commandes s’affichent en haut à gauche. Les versions de FH6 et de VHO restent en bas à gauche.
+- Sur la fiche du HUD, le nom suit l’inclinaison de la voiture. Le score de drift se rapproche du fil des prouesses. VHO masque la notification en anglais « Festival Playlist Drift Zone Complete ».
+- La mini-carte vue de dessus tourne avec la voiture. En conduite libre, elle teste deux états supplémentaires des marqueurs d’amis et de convoi issus de la carte du menu pause. Il reste à vérifier en jeu si les flèches disparaissent encore par moments.
+
+**Dans les deux éditions**
 
 - **JEU → Drive Lab** est disponible dans les deux éditions. Les essais sont désactivés par défaut. Réglez le détail ou le fondu des arbres lointains et la portée ou la densité de l’herbe. Cliquez sur **Valider**, puis sur **APPLIQUER**.
 - Le détail des arbres exige la bonne version du fichier d’origine de FH6. Si la mémoire vidéo est limitée, évitez les détails supplémentaires et l’herbe dense. La consommation et l’apparition brusque des objets restent à vérifier en jeu.
 - L’écran d’accueil affiche des lignes plates et un fin contour en dégradé. Sans photo ni vidéo de chargement, le guide rapide s’affiche avec la Soarer.
-- La mini-carte reprend la vue de dessus du menu de pause et tourne avec la voiture. Les flèches des autres joueurs peuvent encore disparaître brièvement.
-
-**Dans les deux éditions**
-
 - La fenêtre indique si vous utilisez **Light** ou **Full**.
 - **Full** détecte `maps/Gen4.zip` et `Custom/Textures.zip` sans sélection manuelle. Gen4 est actif à la première installation. Une mise à jour conserve vos choix.
   Pour les RAR, utilisez une archive non chiffrée en un seul volume, compatible avec `tar` sous Windows.
@@ -69,7 +71,7 @@ VHO vérifie les fichiers, sauvegarde les originaux si nécessaire, installe les
 
 <sub>VHO 5.2</sub>
 
-[Tous les changements (anglais) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.3-beta)
+[Tous les changements (anglais) ↗](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.4-beta)
 
 </details>
 

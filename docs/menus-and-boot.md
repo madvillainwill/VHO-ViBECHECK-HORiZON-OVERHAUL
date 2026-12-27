@@ -4,6 +4,8 @@
 
 **GAME → Pause list** opens the pause menu and the garage as lists on the left. **Stock menus** keeps the original layout. The VHO HUD still gives it a dark look.
 
+Title screen prompts now sit at the top left. The game and VHO versions stay at the bottom left.
+
 Welcome uses flat rows with a thin gradient around the current choice. Arrows mark rows that open another list.
 
 ![The pause menu closed, with Cars open and with Creative Hub open](images/set/pause-tree.jpg)
@@ -49,7 +51,7 @@ Leave `Custom/World.zip` zipped. Streamed world textures are experimental, so FH
 
 ## Gen4 foliage and surfaces
 
-Full includes both sets. On Light, choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.3-beta/HD-Map.zip) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using either set.
+Full includes both sets. On Light, choose [HD-Map.zip](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.4-beta/HD-Map.zip) under **HUD → Browse…**, or place it in `maps` and press **Rescan**. You can keep Gen2 terrain while using either set.
 
 - **Gen4 foliage** adds a 4K spring cherry texture and 22 leaf and petal textures.
 - **Gen4 surfaces** changes 14 road and ground textures, including concrete, mud and moss.

@@ -53,7 +53,7 @@ The driving car card now uses cherry petals in spring and summer, leaves in autu
 
 ## Night effects
 
-**Car card – Night FX test** is off by default. Turn it on to try headlight glow and a red rear edge on supported car cards when the lights are on. The effect is confined to the card.
+**Car card – Night FX test** is off by default. Turn it on to try headlight glow and a red rear edge on supported car cards when the lights are on. The effect is confined to the card. The standard card uses a small cool-white glow and sparkle. Night FX adds warm cream/amber headlamp halos and a mapped red rear-edge glow. [Research notes](notes/car-card-and-menu-research.md).
 
 The HUD's night color tables have 15% higher RGB values. How bright a scene looks depends on the game.
 

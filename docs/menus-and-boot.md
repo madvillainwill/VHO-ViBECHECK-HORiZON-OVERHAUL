@@ -2,6 +2,10 @@
 
 [← Back to VHO](README.md)
 
+![Current menu design, offline reconstruction using earlier game captures](images/548/menu-preview.png)
+
+*Menu layout preview. In-game controller navigation and spacing are still being tested.*
+
 **GAME → Pause list** opens the pause menu and the garage as lists on the left. **Stock menus** keeps the original layout. The VHO HUD still gives it a dark look.
 
 Title controls sit at the top left. The game and VHO versions stay at the bottom left.

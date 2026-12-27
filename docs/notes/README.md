@@ -2,7 +2,7 @@
 
 **[Visual FX & Dev Notes (PDF)](visual-fx-and-dev-notes.pdf)** — a short illustrated introduction to particle systems and developer discoveries.
 
-[Archived release notes](release-history-through-5.4.7.md)
+[Car card and menu research](car-card-and-menu-research.md) · [Archived release notes](release-history-through-5.4.7.md)
 
 ## Detailed reference
 

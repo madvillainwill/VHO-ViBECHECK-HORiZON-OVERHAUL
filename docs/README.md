@@ -6,6 +6,8 @@
 
 ## New in 6.0 Beta
 
+- **Installer fixes:** no more freezing at start or while applying, and APPLY clears once everything is installed
+- **Tidier start menu:** even button sizes and thin single-color outlines
 - **Four HUDs and three menu styles:** mix them any way you like
 - **New installer:** four tabs and a separate switch for each car option
 - **GEN5 HD Textures:** the new name for the HD map and scenery, built into Full

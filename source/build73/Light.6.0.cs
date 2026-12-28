@@ -38,12 +38,12 @@ using VHO59;
 [assembly: AssemblyDescription("VHO v6.0 (beta) installer and HUD layout editor for Forza Horizon 6")]
 [assembly: AssemblyProduct("ViBECHECK HORiZON OVERHAUL")]
 [assembly: AssemblyCompany("ViBECHECK Car Club")]
-[assembly: AssemblyFileVersion("6.0.0.72")]
+[assembly: AssemblyFileVersion("6.0.0.73")]
 [assembly: AssemblyInformationalVersion("v6.0 (beta)")]
 [assembly: AssemblyTitle("VHO v6.0 (beta) Light")]
 [assembly: CompilationRelaxations(8)]
 [assembly: RuntimeCompatibility(WrapNonExceptionThrows = true)]
-[assembly: AssemblyVersion("6.0.0.72")]
+[assembly: AssemblyVersion("6.0.0.73")]
 internal static class VhoStartup58
 {
 	[STAThread]

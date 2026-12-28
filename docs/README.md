@@ -60,10 +60,9 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 
 <img src="images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD with numbered parts, four HUD presets, three menu styles, HUD Maker, opacity sliders, map colors and extras">
 
-<img src="images/shots/hud-supra.jpg" width="100%" alt="Driving a red Toyota Supra beside a track with the VHO HUD: convoy list, terrain minimap, car card and gauges">
-<img src="images/shots/hud-190e.jpg" width="100%" alt="Driving a black Mercedes 190E through a yard with the VHO HUD: convoy list, terrain minimap with a route, car card and gauges">
+<img src="images/shots/hud-labelled.jpg" width="100%" alt="Driving a red Toyota Supra with the VHO HUD, each part labelled: compass, convoy list, terrain minimap, car card, skill feed, drift radar and gauges">
 
-<sub>The VHO HUD while driving. Other drivers' names are changed.</sub>
+<sub>The VHO HUD while driving, with its parts labelled. The skill feed box is from a second screenshot. Other drivers' names are changed.</sub>
 
 **With the VHO HUDs**
 

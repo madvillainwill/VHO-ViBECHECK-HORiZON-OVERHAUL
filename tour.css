@@ -202,3 +202,38 @@ li.on b { color: var(--teal) }
   ol { grid-template-columns: 1fr }
   section { scroll-margin-top: 14px }
 }
+
+/* 6.0: one text size, short lines, one content width */
+header { display: block }
+header p { margin-top: 6px; font-size: 16px }
+.panels { max-width: 1180px }
+section > p, section > p.hint, section a { font-size: 16px }
+section > p.hint { font-size: 14px }
+section > p.hint a { font-size: inherit }
+section > p, .steps li { max-width: 760px }
+.steps li { font-size: 16px }
+.cards, .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 0 16px }
+.pair img { display: block; width: 100%; height: auto; border-radius: 6px }
+.dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 14px 16px; background: var(--box); border: 1.5px solid var(--teal); border-radius: 4px; color: var(--ink) }
+.dl:hover { text-decoration: none; background: #15302c }
+.dl b { font-size: 20px; color: var(--teal) }
+.dl i { font-style: normal; align-self: center; white-space: nowrap }
+.dl span { grid-column: 1 / -1; font-weight: 400; font-size: 15px; color: var(--soft) }
+.opts { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px }
+.opts li { padding: 10px 14px; border: 0; background: var(--box); border-radius: 3px }
+.opts li::before { content: none }
+.opts li span { font-size: 15px }
+section > img.crop { width: min(560px,100%) }
+@media (max-width: 660px) { .cards, .opts { grid-template-columns: 1fr } }
+h3 { margin: 26px 0 12px; font-size: 19px; line-height: 1.3 }
+.feats { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin: 0 0 14px }
+.feats figure { background: var(--box); border-radius: 4px; overflow: hidden }
+.feats img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover }
+.feats img[src*=radar], .feats img[src*=gauges] { object-fit: contain; background: #15151a }
+.feats figcaption { margin: 0; padding: 10px 14px 12px; color: var(--soft); font-size: 15px }
+.feats b { display: block; color: var(--ink); font-size: 16px }
+@media (max-width: 660px) { .feats { grid-template-columns: 1fr } }
+
+/* 6.0: hero pictures */
+section > img { max-width: 100%; height: auto }
+section > h3 { margin: 18px 0 8px }

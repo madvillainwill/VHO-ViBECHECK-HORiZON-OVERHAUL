@@ -5,45 +5,75 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="A new HUD, hand-drawn maps and car details and a cleaner pause menu for Forza Horizon 6 on PC. Click through the HUD, try the HUD Maker and download VHO.">
+  <meta name="description" content="A terrain minimap, a redrawn pause menu world map, a custom HUD and cleaner menus for Forza Horizon 6 on PC.">
   <title>ViBECHECK HORiZON OVERHAUL 6.0 · Forza Horizon 6</title>
-  <link rel="stylesheet" href="tour.css?v=52b">
-  <script src="tour.js?v=52b" defer></script>
-  <script src="tree.js?v=b42" defer></script>
+  <link rel="stylesheet" href="tour.css?v=60h">
+  <script src="tour.js?v=60h" defer></script>
+  <script src="tree.js?v=60h" defer></script>
 </head>
 <body>
 <main>
   <header>
     <h1><span>ViBE<em>CHECK</em></span> HORiZON OVERHAUL</h1>
-    <p>For Forza Horizon 6 on PC. A cleaner HUD, hand-drawn maps and your choice of car details.</p>
+    <p>A terrain minimap, a redrawn pause menu world map, a custom HUD and cleaner menus for Forza Horizon 6 on PC.</p>
   </header>
   <div class="tree">
     <nav aria-label="Pages">
       <i class="comet" aria-hidden="true"></i>
-      <ul>
-        <li><a href="#install">Download</a></li>
-        <li><a href="#hud">The HUD</a></li>
-        <li><a href="#customize">HUD Maker</a></li>
-        <li><a href="#menus">Menus</a></li>
-        <li><a href="#drive-lab">Drive Lab</a></li>
-        <li><a href="#own">Cars and media</a></li>
-      </ul>
+      <ul><li><a href="#install">Download</a></li><li><a href="#mods">All mods</a></li><li><a href="#textures">Textures</a></li><li><a href="#maps">Maps</a></li><li><a href="#hud">The HUD</a></li><li><a href="#customize">HUD Maker</a></li><li><a href="#menus">Menu styles</a></li><li><a href="#own">The QOL tab</a></li><li><a href="#media">Add your own media</a></li><li><a href="#drive-lab">Scenery tests</a></li></ul>
     </nav>
     <div class="panels">
       <section id="install" aria-labelledby="t-install">
-        <h2 id="t-install">VHO 6.0 Beta</h2>
-        <p>Experimental beta. About 95% there. Installs tested across multiple resolutions; the new menus haven’t been checked in the game yet. Bugs are expected. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues">Feedback welcome.</a></p>
-        <p><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z"><b>Light · 117 MB</b></a> — all HUD, menu and car features, with the Gen2 terrain minimap.</p>
-        <p><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z"><b>Full · 692 MB</b></a> — everything in Light, plus GEN5 HD Textures: the HD map and upgraded cherry blossoms, foliage, grass and surfaces.</p>
-        <ul class="steps"><li>Close FH6 and extract either installer.</li><li>Run VHO.exe, select your features, and press <b>APPLY</b>.</li><li>Start FH6. Full adds the HD map and scenery automatically.</li></ul>
-        <p class="hint">Both installers are signed by vibecheck, LLC. Keep your old installer folder for backups. Mod at your own risk.</p>
-        <p><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/notes/visual-fx-and-dev-notes.pdf"><b>Visual FX &amp; Dev Notes (PDF) ↗</b></a> — particle artwork and developer discoveries.</p>
-        <div style="display:flex;gap:12px;flex-wrap:wrap"><img src="assets/hud-light-600.png" alt="Light installer HUD tab" width="420" loading="lazy" class="app" style="flex:1;max-width:48%"><img src="assets/hud-full-600.png" alt="Full installer HUD tab" width="420" loading="lazy" class="app" style="flex:1;max-width:48%"></div>
-      </section>
-
-      <section id="hud" aria-labelledby="t-hud">
-        <h2 id="t-hud">The HUD</h2>
-        <p id="instruction" hidden>Point at a part, or tap its number.</p>
+<h2 id="t-install">New in 6.0 Beta</h2>
+<img src="assets/hud-legend-60.jpg" alt="VHO 6.0 HUD with numbered parts and every HUD and menu option" width="1920" height="1738">
+<ul class="opts"><li><b>Four HUDs and three menu styles</b><span>mix them any way you like</span></li><li><b>New installer</b><span>four tabs and a separate switch for each car option</span></li><li><b>GEN5 HD Textures</b><span>the new name for the HD map and scenery, built into Full</span></li><li><b>Sharper car chevrons</b><span>one clean shape on the minimap, drift radar and pause map</span></li><li><b>Clearer minimap</b><span>you are drawn on top, then convoy, friends and strangers</span></li><li><b>Lenore joins Bulma</b><span>they take turns when a skill chain ends</span></li><li><b>Coming from 5.4.8</b><span>your layout, menus and car picks carry over</span></li></ul>
+<div class="cards"><a class="dl" href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z"><b>Light</b><i>108 MB</i><span>Every feature and car mod, with the Gen2 terrain minimap</span></a>
+<a class="dl" href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z"><b>Full</b><i>687 MB</i><span>Everything in Light, plus GEN5 HD Textures for the maps and scenery</span></a></div>
+<ul class="steps"><li>Close FH6 and extract the whole download to any folder.</li><li>Run VHO.exe, pick what you want and press <b>APPLY</b>.</li><li>In FH6, set UI scale to 66% and both safe-zone sliders all the way left.</li></ul>
+<div class="pair"><img src="assets/hud-light-60.png" alt="VHO 6.0 Light installer, HUD tab" width="984" height="1081" loading="lazy"><img src="assets/hud-full-60.png" alt="VHO 6.0 Full installer, HUD tab" width="984" height="1081" loading="lazy"></div>
+<p>Experimental beta. Installing, upgrading and removing are tested. I haven't checked this version in the game yet, so expect bugs. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues">Send feedback</a></p>
+<p>Made of game UI files, textures and .xml edits that work together. No DLLs and no injection, with one exception: the optional Improved audio pack, which you add yourself, includes a DLL that goes in the game folder. Modding still carries account risk.</p>
+<p class="hint">Nothing runs in the background while you play. I haven't measured frame rates. GEN5 textures can use more video memory, so pick Light if yours is tight. Installer languages: English, Español, Português (BR), Français, Deutsch, 日本語 and 简体中文. Signed by vibecheck, LLC.</p>
+</section>
+<section id="mods" aria-labelledby="t-mods">
+<h2 id="t-mods">Every mod in the pack</h2>
+<img src="assets/skyline-flagship-60.jpg" alt="Black and teal 1971 Nissan Skyline 2000GT-R with ViBECHECK livery, parked on a mountain road" width="1920" height="800" loading="lazy">
+<p class="hint">My 1971 Skyline 2000GT-R, the VHO flagship. Showcase photo, so no HUD in this one.</p>
+<h3>HUD</h3>
+<ul class="opts"><li><b>VHO+</b><span>Terrain minimap, GPS, gauges, drift radar, convoy list, skill feed and seasonal car card</span></li><li><b>VHO (no terrain)</b><span>Same HUD with the original minimap style</span></li><li><b>VHO Lite</b><span>Compact classic minimap with the VHO driving features</span></li><li><b>Vanilla</b><span>Original driving HUD with VHO markers</span></li><li><b>HUD Maker</b><span>Move, resize or hide each part. Saves up to 10 presets</span></li><li><b>HUD opacity</b><span>One slider for the driving HUD</span></li></ul>
+<h3>With the VHO HUDs</h3>
+<ul class="opts"><li><b>Car card</b><span>Your car in its own livery, with petals, leaves or snow by season</span></li><li><b>Night FX</b><span>Headlight glow and a red rear edge on the car card</span></li><li><b>Rear warning</b><span>A white marker when someone is close behind</span></li><li><b>Bulma and Lenore</b><span>Take turns on the skill feed</span></li><li><b>Wet Look tires</b><span>Dark, shiny sidewalls</span></li><li><b>No wheel blur</b><span>Rims stay sharp at speed</span></li><li><b>More backfire</b><span>Backfires can come more often</span></li><li><b>Faster starts</b><span>Quiet Boot, Skip Festival Clips, quick transitions and Quick Wheelspins</span></li></ul>
+<h3>Menus</h3>
+<ul class="opts"><li><b>Stock Menus + Dark Mode</b><span>Original layout, darker panels</span></li><li><b>VHO Dark Tree Menus</b><span>Left-side navigation with nested pages</span></li><li><b>Vanilla Menus</b><span>Original look</span></li><li><b>Menu opacity</b><span>Its own slider</span></li></ul>
+<h3>Cars and QOL</h3>
+<ul class="opts"><li><b>Smoked tails</b><span>107 car variants</span></li><li><b>Black badges</b><span>577 car variants</span></li><li><b>Dark interiors</b><span>Starion, Chaser, Gloria, Soarer, Impreza 22B and LFA</span></li><li><b>Reworked dashboards</b><span>Corvette ZR-1 (1995) with a white LCD</span></li><li><b>Chrome delete</b><span>Fairlady Z 432 (1969) and Skyline 2000GT-R (1971)</span></li><li><b>No Traffic</b><span>On by default. Street races may lose traffic too</span></li><li><b>Weather fix</b><span>Keeps Photo Mode weather in free roam, but some sessions reset it. Switching back to Default can crash FH6</span></li></ul>
+<h3>Media</h3>
+<ul class="opts"><li><b>Startup Splash</b><span>Club art or your own picture</span></li><li><b>Loading Icon</b><span>Club icon or your own loop</span></li><li><b>Loading pictures</b><span>Up to three of your own</span></li><li><b>Loading Menu and Main Menu Video</b><span>Your own Bink 2 videos</span></li><li><b>Improved audio</b><span>Uses your own copy of the 2.0.1 audio pack. That pack includes a DLL</span></li></ul>
+<h3>Drive Lab</h3>
+<ul class="opts"><li><b>Distant trees</b><span>More detail, later fades or both</span></li><li><b>Grass</b><span>Stays visible farther out, with a denser option</span></li></ul>
+</section>
+<section id="textures" aria-labelledby="t-textures">
+<h2 id="t-textures">GEN5 HD Textures</h2>
+<p>Included in Full. I rebuilt the game's own textures with sharper detail. The cherry trees are twice the original size in each direction. Most other trees and the groundcover keep their original size. The maps, signs and club art are redrawn.</p>
+<img src="assets/textures-60.jpg" alt="Before and after renders of blossoms, bark, asphalt, concrete, moss, petals and the map" width="1920" height="1506" loading="lazy">
+<ul class="opts"><li><b>Cherry trees</b><span>7 textures. All 4096 × 4096. Blossoms have real edges and folds instead of white blobs, and bark has clean cracks</span></li><li><b>Petals, leaves and small plants</b><span>22 textures. Crisp outlines on falling petals, fallen leaves, grass blades and lily pads</span></li><li><b>Other trees</b><span>47 textures. Cleaner leaves, branches and bark</span></li><li><b>Roads and ground</b><span>14 textures. Asphalt, concrete, mud and moss. 13 are 4096 × 4096</span></li><li><b>Grass and groundcover</b><span>5 textures. Sharper blades and seed heads, plus the festival grass</span></li><li><b>Signs and club art</b><span>144 files. Signs, posters, festival art and club icons</span></li><li><b>HD map</b><span>340 tiles. All four seasons. The busiest areas and drift zones get the most detail</span></li></ul>
+<p class="hint">Renders of the texture files. Some ship smaller to keep the download down.</p>
+</section>
+<section id="maps" aria-labelledby="t-maps">
+<h2 id="t-maps">Maps</h2>
+<p><b>Terrain minimap:</b> drive with real terrain, roads and buildings around you. It turns with your car.</p>
+<img src="assets/maps-minimap.jpg" alt="Terrain minimap at the Horizon Festival, industrial area and Ito Airfield" width="1600" height="800">
+<p><b>Pause menu world map:</b> the same map art across the full map, for all four seasons.</p>
+<img src="assets/maps-pause.jpg" alt="Pause menu world map at the industrial area, Ito Airfield and countryside" width="1600" height="800">
+<ul class="opts"><li><b>Light</b><span>Gen2 terrain minimap</span></li><li><b>Full</b><span>GEN5 detail on the minimap and pause map</span></li></ul>
+<img src="assets/maps-seasons.jpg" alt="Map art for Tokyo City in spring, summer, autumn and winter" width="2560" height="1440" loading="lazy">
+<p class="hint">In-game pictures are from earlier VHO builds. The four seasons picture is the map art itself.</p>
+</section>
+<section id="hud" aria-labelledby="t-hud">
+<h2 id="t-hud">The HUD</h2>
+<p>Pick one of four presets under <b>HUD</b>.</p>
+<ul class="opts"><li><b>VHO+</b><span>Terrain minimap, GPS, gauges, convoy and seasonal car card</span></li><li><b>VHO (no terrain)</b><span>Same HUD with the original minimap style</span></li><li><b>VHO Lite</b><span>Compact classic minimap and VHO driving features</span></li><li><b>Vanilla</b><span>Original driving HUD with VHO markers</span></li></ul>
+<p id="instruction" hidden>Point at a part, or tap its number.</p>
         <figure>
           <div id="scene"><img id="art" src="assets/hud-52.jpg" alt="The driving HUD with seven numbered parts. Convoy list, messages and minimap on the left, compass at the top, car card and skill feed at the top right, radar and gauges at the bottom right." width="1920" height="800"></div>
           <aside id="zoom" hidden aria-hidden="true"><div id="crop"></div><strong></strong></aside>
@@ -52,25 +82,20 @@
           <li><b>Compass</b><span>Your heading, without opening the map.</span></li>
           <li><b>Convoy</b><span>Who's with you, and who just joined.</span></li>
           <li><b>Messages</b><span>They show up over the map and fade out upward.</span></li>
-          <li><b>Minimap</b><span>Gen2 or GEN5 terrain, with a closer view at speed.</span></li>
-          <li><b>Drift radar</b><span>Cars beside you while you run tandems.</span></li>
+          <li><b>Minimap</b><span>Terrain or classic style, with a closer view at speed.</span></li>
+          <li><b>Drift radar</b><span>Cars near you while you run tandems.</span></li>
           <li><b>Gauges</b><span>Speed, gear and revs in one dial.</span></li>
-          <li><b>Car card</b><span>Your livery, with XP tucked under the skill feed.</span></li>
+          <li><b>Car card</b><span>Your car in its own livery, with seasonal effects.</span></li>
         </ol>
-        <p class="hint">In-game, VHO 5.2. The HUD is shown at its real size. The other names are changed.</p>
-        <img src="assets/map-spots.jpg" alt="The minimap at the Horizon Festival, the industrial area and the Ito Airfield runway" width="1660" height="780" loading="lazy">
-        <p class="hint">The minimap in game, zoomed in.</p>
-        <p>Seasonal car-card particles, smaller skill score and updated terrain minimaps. Live driving tests are ongoing.</p>
-        <h2>1971 Skyline <small>Gallery · earlier build</small></h2>
-        <p>Here’s the ViBunny Skyline on the road and on the HUD card. These shots and the clip predate the new tint, trim and badge options.</p>
-        <img src="assets/skyline-545.jpg" alt="Teal and black Skyline 2000GT-R in the ViBECHECK club livery" width="3840" height="1600" loading="lazy">
-        <img src="assets/car-card-545.png" alt="The same Skyline and its livery on the driving HUD card" width="566" height="304" style="max-width:566px" loading="lazy">
-        <p class="hint"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/images/545/skyline.mp4">Skyline on the road · 8 seconds · silent MP4 ↗</a></p>
-      </section>
-      <section id="customize" aria-labelledby="custom-title">
-        <h2 id="custom-title">HUD Maker <small>Try it here</small></h2>
-        <p>Drag a label. Scroll over it to resize.</p>
-        <div class="editor">
+        <h3>Features up close</h3>
+<div class="feats"><figure><img src="assets/feat-card.jpg" alt="Car card with a green and black Soarer livery and a drift score" loading="lazy"><figcaption><b>Car card</b>Shows your car in its own livery, with your drift score underneath</figcaption></figure><figure><img src="assets/feat-radar.jpg" alt="Round drift radar above the gauges" loading="lazy"><figcaption><b>Drift radar</b>A round radar for cars near you, made for tandems</figcaption></figure><figure><img src="assets/feat-map.jpg" alt="Terrain minimap with a violet route" loading="lazy"><figcaption><b>Minimap</b>Terrain view with your route and other drivers</figcaption></figure><figure><img src="assets/feat-nametags.jpg" alt="Small see-through driver names above two parked cars" loading="lazy"><figcaption><b>Name tags</b>Small, see-through names above other drivers</figcaption></figure><figure><img src="assets/feat-tails.jpg" alt="Smoked tail lights on a black Altezza" loading="lazy"><figcaption><b>Smoked tails</b>Darker rear lenses on 107 variants. Turn it on under QOL</figcaption></figure><figure><img src="assets/feat-cabin.jpg" alt="Black Toyota Soarer cabin" loading="lazy"><figcaption><b>Dark interiors</b>Black cabins for six cars. Turn it on under QOL</figcaption></figure></div>
+<ul class="opts"><li><b>Seasonal effects</b><span>Cherry petals in spring and summer, leaves in autumn, snow in winter</span></li><li><b>Night FX</b><span>Headlight glow and a red rear edge on the car card when your lights are on</span></li><li><b>Rear warning</b><span>A white marker behind your car when someone is close</span></li><li><b>Speedlines</b><span>Streaks behind the front tire on the car card</span></li><li><b>Skill feed</b><span>Drift name, points and multiplier. Bulma and Lenore pop in when a chain ends. Can sit under the car card</span></li><li><b>Convoy list</b><span>Up to 12 names, with join messages below</span></li><li><b>Map colors</b><span>You are violet, friends teal, convoy mint, everyone else light grey. In free roam, strangers are smaller and see-through</span></li><li><b>Driving effects</b><span>Wet Look tire shine, no wheel blur and more frequent backfires</span></li><li><b>Faster starts</b><span>Quiet Boot, Skip Festival Clips and Quick Wheelspins</span></li><li><b>HUD opacity</b><span>Fade the whole driving HUD with one slider</span></li></ul>
+<p class="hint">In-game pictures are from earlier VHO builds. The name tag picture is a render. Other names are changed.</p>
+</section>
+<section id="customize" aria-labelledby="t-customize">
+<h2 id="t-customize">HUD Maker <small>Try it here</small></h2>
+<p>Drag a label. Scroll over it to resize.</p>
+<div class="editor">
           <div class="workbench" aria-label="Example HUD layout"><div id="stage"></div></div>
           <div class="controls">
             <label for="item">HUD item</label>
@@ -82,41 +107,38 @@
             <button id="resetAll" type="button">Restore defaults</button>
           </div>
         </div>
-        <p class="hint">Just a demo, it can't touch your game. The real one is in VHO under <b>HUD → Customize HUD</b>. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/hud-maker.md">More ↗</a></p>
-      </section>
-      <section id="menus" aria-labelledby="t-menus">
-        <h2 id="t-menus">Menus</h2>
-        <p>The pause menu is a list on the left. The garage stacks each submenu beside its parent, with My Cars level with Cars. Upgrades show up to six rows on the left and a larger part preview on the right. Choose <b>HUD → VHO Dark Tree Menus</b>.</p>
-        <p>Title controls sit at the top left. The game and VHO versions stay at the bottom left. In Pause and its submenus, button prompts sit beside your profile at the top left. Each thin outline fades from violet at the top to teal at the bottom. A 25% black overlay darkens the Pause backdrop.</p>
-        <p>In <b>Tune</b>, branches connect categories such as <b>Brake</b> to their settings. Driving physics stay unchanged.</p>
-        <p>The Convoy roster gives names more space and keeps the car class. The floating class badge is hidden. Car cards in the menus and driving HUD match in size and tilt.</p>
-        <p>Welcome has flat rows with a thin gradient around the current choice. Arrows mark rows that open another list.</p>
-        <img src="assets/menu-548.png" alt="Offline reconstruction of Pause, Garage, Upgrade and Tuning menus" width="1600" height="1040" loading="lazy">
-        <p class="hint">Offline layout preview from 5.4.8. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/menus-and-boot.md">More ↗</a></p>
-      </section>
-      <section id="drive-lab" aria-labelledby="t-drive-lab">
-        <h2 id="t-drive-lab">Drive Lab <small>Optional</small></h2>
-        <p>Close FH6 and open <b>TOOLS → Drive Lab</b>. All options are off by default. Try one change at a time. Select <b>Keep choices</b> and press <b>APPLY</b>.</p>
-        <p>Under <b>Distant trees</b>, choose extra detail, later fades or both. VHO builds the extra detail from your original game archive and the included patch. Leave detail off if the file doesn’t match.</p>
-        <p><b>Grass</b> stays visible farther away. Dense adds more layers. Skip dense grass and extra tree detail if video memory is tight. I’m still checking memory use and scenery pop-in. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/menus-and-boot.md#drive-lab">Scenery guide ↗</a></p>
-      </section>
-      <section id="own" aria-labelledby="t-own">
-        <h2 id="t-own">Cars and media</h2>
-        <p>Under <b>QOL</b>, choose <b>Smoked tails</b> for a deeper rear tint on 107 variants, including 48 Nissan and 47 Toyota variants with traffic models. The ’97 Soarer GT-T, ’97 Chaser Tourer V and ’91 Chaser GT Twin Turbo are included. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/custom.md#smoked-tails">Full car list ↗</a></p>
-        <p><b>Chrome delete</b> darkens both rear bumper variants, tail lamp dividers and surrounds on the ’69 Fairlady Z 432. The ’71 Skyline 2000GT-R gets darker rear bumper chrome, side marker trim and center rear lamp trim. Light sources stay unchanged. Brightness and reflections still need an in-game check.</p>
-        <p><b>Black badges</b> darkens the exterior logos on 577 supported variants. Dark interiors and reworked dashboards have their own switches too.</p>
-        <img src="assets/qol-600.png" alt="QOL tab with five separate car options" width="984" height="1081" loading="lazy" class="app">
-        <h2>Loading screens and audio</h2>
-        <p>Choose your splash screens, loader icon, pictures and videos under <b>MEDIA</b>. For Improved audio, add your own compatible 2.0.1 ZIP or folder to <b>audio</b> and select <b>Rescan</b>.</p>
-        <p>With the VHO HUD on, leave loading pictures and video off to see the ViBunny ’71 Skyline guide. The loading icon stays in the bottom left.</p>
-        <img src="assets/guide-545.png" alt="Offline preview of the ViBunny Skyline loading guide" width="3840" height="1600" loading="lazy">
-        <p class="hint">Loading guide · offline preview</p>
-        <p class="hint"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/custom.md">Cars and media guide ↗</a></p>
-      </section>
+        <p class="hint">This demo can't touch your game. In VHO, open <b>HUD → Customize HUD</b> and save up to 10 presets. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/hud-maker.md">Guide ↗</a></p>
+</section>
+<section id="menus" aria-labelledby="t-menus">
+<h2 id="t-menus">Menu styles</h2>
+<p>Menu style is separate from the HUD, so any preset works with any menu.</p>
+<ul class="opts"><li><b>Stock Menus + Dark Mode</b><span>Original layout, VHO darkness</span></li><li><b>VHO Dark Tree Menus</b><span>Left-side navigation and nested trees</span></li><li><b>Vanilla Menus</b><span>Original menu appearance</span></li></ul>
+<p class="hint">Find it under <b>HUD → Menu layout</b>. Menu opacity has its own slider.</p>
+</section>
+<section id="own" aria-labelledby="t-own">
+<h2 id="t-own">The QOL tab</h2>
+<p>Every option under <b>QOL</b> has its own switch.</p>
+<img src="assets/cars-60.jpg" alt="Three drift cars at the docks, smoked tails, a black cabin and every car option" width="1920" height="1672" loading="lazy">
+<ul class="opts"><li><b>Smoked tails</b><span>107 variants</span></li><li><b>Dark interiors</b><span>Starion, Chaser, Gloria, Soarer, Impreza 22B and LFA</span></li><li><b>Reworked dashboards</b><span>Corvette ZR-1 (1995) with a white LCD</span></li><li><b>Chrome delete</b><span>Fairlady Z 432 (1969) and Skyline 2000GT-R (1971)</span></li><li><b>Black badges</b><span>577 variants</span></li><li><b>No Traffic</b><span>On by default. Street races may also lose traffic</span></li><li><b>Weather fix</b><span>Keeps Photo Mode weather in free roam, but some sessions reset it. Switching back to Default can crash FH6</span></li></ul>
+<img src="assets/qol-60.png" alt="VHO 6.0 QOL tab" width="984" height="1081" loading="lazy" class="app">
+</section>
+<section id="media" aria-labelledby="t-media">
+<h2 id="t-media">Add your own media</h2>
+<p>Use the club artwork or add your own under <b>MEDIA</b>.</p>
+<ul class="opts"><li><b>Startup Splash</b><span>PNG, JPG or BMP up to 24 MB</span></li><li><b>Loading Icon</b><span>Transparent Bink 2 loop up to 24 MB</span></li><li><b>Loading Menu</b><span>Your own Bink 2 video</span></li><li><b>Loading pictures</b><span>Up to three</span></li><li><b>Main Menu Video</b><span>Your own Bink 2 video</span></li><li><b>Improved audio</b><span>Add your own 2.0.1 ZIP or folder, then Rescan. That pack includes a DLL</span></li></ul>
+<img src="assets/media-60.png" alt="VHO 6.0 MEDIA tab" width="984" height="1081" loading="lazy" class="app">
+</section>
+<section id="drive-lab" aria-labelledby="t-drive-lab">
+<h2 id="t-drive-lab">Scenery tests <small>Optional</small></h2>
+<p>Optional scenery tests under <b>TOOLS → Drive Lab</b>. Try one at a time.</p>
+<ul class="opts"><li><b>Distant trees</b><span>Extra detail, later fades or both</span></li><li><b>Grass</b><span>Stays visible farther away. Dense adds more layers</span></li></ul>
+<p class="hint">Skip dense grass and extra tree detail if video memory is tight.</p>
+</section>
+
 
     </div>
   </div>
 </main>
-<script src="layout.js?v=b17"></script>
+<script src="layout.js?v=60h"></script>
 </body>
 </html>

@@ -4,18 +4,18 @@
 
 <p align="center"><sub>O app está em 7 idiomas. Esta página está em 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-**VHO 5.4.8 · Beta experimental. Testado em várias resoluções. Os menus ainda estão sendo ajustados; bugs podem aparecer. Comentários e sugestões são bem-vindos.** [Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+**VHO 6.0 · Beta experimental. Testado em várias resoluções. Os menus ainda estão sendo ajustados; bugs podem aparecer. Comentários e sugestões são bem-vindos.** [Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
 | Edition | MB | |
 |---|---:|---|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.8-beta/VHO-5.4.8-Light.7z) | 117 | Todos os recursos, minimapa Gen2 atualizado e todos os mods de carros. |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.8-beta/VHO-5.4.8-Full.7z) | 692 | Tudo do Light, mais mapa HD Gen4, cerejeiras, folhagem, grama e superfícies aprimoradas. |
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 117 | Todos os recursos, minimapa Gen2 atualizado e todos os mods de carros. |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 692 | Tudo do Light, mais mapa HD GEN5, cerejeiras, folhagem, grama e superfícies aprimoradas. |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 
-<img src="../images/548/hud-light.png" width="47%" alt="Light"><img src="../images/548/hud-full.png" width="47%" alt="Full">
+<img src="../images/600/hud-light.png" width="47%" alt="Light"><img src="../images/600/hud-full.png" width="47%" alt="Full">
 
-Feche FH6, extraia uma edição, abra VHO.exe e clique em APPLY. Full inclui Gen4.
+Feche FH6, extraia uma edição, abra VHO.exe e clique em APPLY. Full inclui GEN5.
 
 **Guias e documentação**
 

@@ -4,6 +4,13 @@
 
 Open **HUD → Customize HUD**.
 
+| Preset | What you get |
+| --- | --- |
+| **VHO+** | Terrain minimap, GPS, gauges, convoy and seasonal car card |
+| **VHO (no terrain)** | The same HUD with the original minimap style |
+| **VHO Lite** | A compact classic minimap with VHO driving features |
+| **Vanilla** | The original driving HUD with VHO markers |
+
 ![HUD Maker with the minimap selected](images/app/maker.png)
 
 | Do this | To |
@@ -27,23 +34,23 @@ Check counter placement, colors and warning timing in FH6 with your usual HUD sc
 
 ## HD map
 
-Gen2 terrain comes with the Light installer. Gen4 sharpens the minimap and pause map with 340 terrain tiles across four seasons. The overhead minimap rotates with your car. In free roam the shared vehicle profile now covers additional friend and convoy states across the HUD variants, with corresponding edge and compass handling. Arrow pop-in still needs a live driving check. VHO keeps the free-roam map closer at speed and make the map 15% less transparent.
+Gen2 terrain comes with the Light installer. GEN5 sharpens the minimap and pause map with 340 terrain tiles across four seasons. The overhead minimap rotates with your car. In free roam the shared vehicle profile now covers additional friend and convoy states across the HUD variants, with corresponding edge and compass handling. Arrow pop-in still needs a live driving check. VHO keeps the free-roam map closer at speed and make the map 15% less transparent.
 
 **Checking a missing arrow?** Compare the same convoy partner on the minimap and the pause map. Stop, then drive slowly in free roam. Repeat at the Estate and after leaving it.
 
 1. Close FH6. Remove any legacy standalone HD map with its original rollback tool.
 2. Extract [Light or Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest). Keep the installer files together.
-3. Select **VHO (suggested)** or a saved HUD with terrain, then press **APPLY**.
-4. Light installs Gen2; Full installs the bundled Gen4 terrain. Choose **VHO, no terrain** for the original minimap style.
+3. Select **VHO+** or a saved HUD with terrain, then press **APPLY**.
+4. Light installs Gen2; Full installs the bundled GEN5 terrain. Choose **VHO (no terrain)** for the original minimap style.
 
-![Light installer](images/548/hud-light.png)
-![Full installer](images/548/hud-full.png)
+![Light installer](images/600/hud-light.png)
+![Full installer](images/600/hud-full.png)
 
-### Gen4 terrain detail
+### GEN5 terrain detail
 
-Each season has 85 tiles. The compact Gen4 edition prioritizes busy areas and drift zones with 24 highest-detail tiles per season. Quieter tiles use selectively reduced detail. The bridges on the coastal route are easiest to see on the right.
+Each season has 85 tiles. The compact GEN5 edition prioritizes busy areas and drift zones with 24 highest-detail tiles per season. Quieter tiles use selectively reduced detail. The bridges on the coastal route are easiest to see on the right.
 
-![Coastal road map render showing the island bridges in VHO 5.2 on the left and Gen4 on the right](images/set/gen4-coast.jpg)
+![Coastal road map render showing the island bridges in VHO 5.2 on the left and GEN5 on the right](images/set/gen4-coast.jpg)
 
 [Map priority and release overview](README.md)
 
@@ -53,11 +60,11 @@ The driving car card now uses cherry petals in spring and summer, leaves in autu
 
 ## Night effects
 
-**Car card – Night FX test** is off by default. Turn it on to try headlight glow and a red rear edge on supported car cards when the lights are on. The effect is confined to the card. The standard card uses a small cool-white glow and sparkle. Night FX adds warm cream/amber headlamp halos and a mapped red rear-edge glow. [Research notes](notes/car-card-and-menu-research.md).
+**Night FX** comes with every VHO HUD preset. It adds headlight glow and a red rear edge on supported car cards when the lights are on. The effect is confined to the card. The standard card uses a small cool-white glow and sparkle. Night FX adds warm cream/amber headlamp halos and a mapped red rear-edge glow. [Research notes](notes/car-card-and-menu-research.md).
 
 The HUD's night color tables have 15% higher RGB values. How bright a scene looks depends on the game.
 
-For Wet Look tire shine, wheel blur removal and 50–200 backfire, use [CUSTOM → Enhanced cars](custom.md#custom).
+Wet Look tire shine, wheel blur removal and 50–200 backfire come with the VHO+, VHO (no terrain) and VHO Lite presets.
 
 ## Good to know
 

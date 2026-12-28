@@ -4,35 +4,31 @@
 
 Close FH6, make your picks and press **APPLY**.
 
-## CUSTOM
+## Custom
 
-**Enhanced cars** and **Blacked-out badges** have separate checkboxes. Pick either or both. Select a thumbnail for a closer look.
+Each car option under **QOL** has its own switch. Pick any mix.
 
-![VHO 5.4.8 Beta CUSTOM tab with the two vehicle choices](images/548/custom.png)
+![VHO 6.0 Beta QOL tab with the five car options](images/600/qol.png)
 
-### Blacked-out badges
+| Option | What it changes |
+| --- | --- |
+| **Smoked tails** | Darker rear lenses on 107 variants, including traffic models |
+| **Dark interiors** | Black cabins for six cars |
+| **Reworked dashboards** | White LCD for the 1995 Corvette ZR-1 |
+| **Chrome delete** | Darker rear trim on the 1969 Fairlady Z 432 and 1971 Skyline 2000GT-R |
+| **Black badges** | Darker exterior logos on 577 variants |
 
-This separate option starts off. It darkens exterior logos on 577 supported vehicle variants. To keep the factory badges while using the rear tint, leave **Blacked-out badges** unchecked. To undo just the logos, clear it and press **APPLY**.
+Wet Look tire shine, wheel blur removal and 50–200 backfire come with the VHO+, VHO (no terrain) and VHO Lite presets.
 
-### Enhanced cars
-
-One checkbox applies the following changes together.
-
-- Deeper smoked tails for 107 variants, including traffic models
-- Darker rear trim on the 1969 Fairlady Z 432 and 1971 Skyline 2000GT-R
-- Dark interiors for six cars
-- 1995 Corvette ZR-1 White LCD
-- Wet Look tire shine
-- Wheel blur removal
-- 50–200 backfire
-
-**Updating from 5.2?** If you picked only some of those changes, VHO keeps them until you toggle **Enhanced cars**. Check it for the full set or clear it to remove the set, then press **APPLY**. Your HUD, HD map and Overhauled signage choices stay separate.
+**Updating from 5.4.8?** VHO keeps the cars you already picked. Check an option for the full set or clear it to remove it, then press **APPLY**.
 
 ### Smoked tails
 
 All 107 variants get darker rear lenses. The 48 Nissan and 47 Toyota variants include traffic versions of the Stagea, Crown Super Deluxe Taxi and JPN Taxi. The 1997 Soarer GT-T, 1997 Chaser Tourer V and 1991 Chaser GT Twin Turbo are included.
 
-**Enhanced cars** also changes the rear trim on two Nissans.
+### Chrome delete
+
+This changes the rear trim on two Nissans.
 
 - **1969 Fairlady Z 432** gets a dark finish on both rear bumper variants, the tail lamp dividers and their surrounds. Front trim keeps its factory finish.
 - **1971 Skyline 2000GT-R** gets darker chrome on the rear bumper, side marker trim and center rear lamp trim.
@@ -165,15 +161,13 @@ VHO leaves the light emitters intact. Check the brake lights, indicators and rev
 
 Black cabins for the Starion '88, Chaser GT '91, Gloria '95, Soarer 2.5 GT-T '97, Impreza 22B '98 and LFA '10. Factory wood trim stays.
 
-### Custom dashboards
-
-This list shows the dashboards included in **Enhanced cars**. The checkbox above controls the whole list.
+### Reworked dashboards
 
 - **1995 Corvette ZR-1 White LCD** changes the center display.
 
 ## MEDIA
 
-![Media tab with splash images, loader icon, pictures and videos](images/set/media.png)
+![Media tab with splash images, loader icon, pictures and videos](images/600/media.png)
 
 ## Improved audio
 

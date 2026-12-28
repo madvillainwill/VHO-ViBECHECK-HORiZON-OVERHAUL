@@ -1,12 +1,18 @@
-# Game settings
+# Menus and game settings
 
 [← Back to VHO](README.md)
 
-![Current menu design, offline reconstruction using earlier game captures](images/548/menu-preview.png)
+![Menu layout from 5.4.8, offline reconstruction using earlier game captures](images/548/menu-preview.png)
 
-*Menu layout preview. In-game controller navigation and spacing are still being tested.*
+*Layout preview from 5.4.8. 6.0 adds darker panels and sharper outlines. Navigation and spacing haven’t been checked in the game yet.*
 
-**GAME → Pause list** opens the pause menu and the garage as lists on the left. **Stock menus** keeps the original layout. The VHO HUD still gives it a dark look.
+Pick one under **HUD → Menu layout**. Your HUD preset doesn't change it.
+
+| Choice | What you get |
+| --- | --- |
+| **Stock Menus + Dark Mode** | The original layout with VHO's dark look |
+| **VHO Dark Tree Menus** | Pause and garage as lists on the left, with nested trees |
+| **Vanilla Menus** | The original menus |
 
 Title controls sit at the top left. The game and VHO versions stay at the bottom left.
 
@@ -24,52 +30,48 @@ Welcome uses flat rows with a thin gradient around the current choice. Arrows ma
 - **Convoy** gives the driver and car columns more room. The roster keeps the car class. The floating class badge is hidden.
 - The menu and driving car cards share the same size and tilt. The player strip keeps the CREDITS label.
 
-We still need to check keyboard and controller prompts, Tune spacing and Convoy navigation in FH6.
+I still need to check keyboard and controller prompts, Tune spacing and Convoy navigation in FH6.
 
 ![The garage with Cars open and with Buy & Sell open](images/set/garage-tree.jpg)
 
 <sub>Drawings made from the menus' own files.</sub>
 
-**Menu opacity** fades the panels down to 30%. Words and pop-ups stay solid.
+**Menu opacity** in the HUD tab fades the panels down to 30%. Words and pop-ups stay solid.
 
-Having trouble with a menu? Close FH6, choose **Stock menus** and press **APPLY**. If the supercharger screen crashes, please [report the car, input device and last action](mailto:will@vibecheckcarclub.net). The cause is still open.
+Having trouble with a menu? Close FH6, choose **Vanilla Menus** and press **APPLY**. If the supercharger screen crashes, please [report the car, input device and last action](mailto:will@vibecheckcarclub.net). The cause is still open.
 
 ## Drive Lab
 
-![GAME tab with Gen4 scenery tests and Drive Lab](images/547/game.png)
-
-VHO includes **GAME → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
+VHO includes **TOOLS → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
 
 - **Distant trees → Detail only**. VHO builds the extra tree detail from the matching original FH6 archive. The patch is included in both downloads. If your game files differ, leave tree detail off. Keep your original VHO folder for its backup.
 - **Fades only** lets tree animation and shading fade farther out. **Detail + fades** combines both changes. Neither setting moves the tree models.
 - **Grass → Longer fade** extends visibility. **Dense · higher cost** keeps the longer range and adds layers. Pick one.
 
-Start with one scenery option on a familiar road. If you have little free video memory, skip distant tree detail and dense grass. We still need in-game comparisons of memory use and how abruptly scenery appears.
+Start with one scenery option on a familiar road. If you have little free video memory, skip distant tree detail and dense grass. I still need in-game comparisons of memory use and how abruptly scenery appears.
 
 ## Weather fix and No Traffic
+
+Both are under **QOL**. No Traffic is on in the suggested setup.
 
 - **Weather fix** tries to keep Photo Mode weather in free roam. Some sessions reset it. **Switching back to Default can crash FH6.**
 - **No Traffic** removes traffic and Drivatars in free roam. Street races may lose traffic too.
 
 ## Overhauled signage
 
-Check **GAME → Overhauled signage** and press **APPLY** to install all 145 files. Clear the checkbox and apply again to remove them together. Full includes the Gen4 terrain map under **HUD**.
+Overhauled signage is part of [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest). It installs all 145 files with the rest of GEN5 HD Textures.
 
 The set covers signs, festival flags and screens, club icons, spring blossoms, flower clusters, a tunnel sign and a workshop crate.
 
 Leave `Custom/World.zip` zipped. Streamed world textures are experimental, so FH6 may still show the original artwork.
 
-## Gen4 foliage and surfaces
+## GEN5 HD Textures
 
-The scenery pack is bundled in [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest). The corresponding switches are unavailable in Light. Choose the scenery changes you want under **GAME**.
+Full installs the whole pack when you press **APPLY**. There are no separate scenery switches. Light doesn't include it. GEN5 is the new name for the current HD map and scenery. The artwork carries over from 5.4.8.
 
-- **Gen4 foliage** adds a 4K spring cherry texture and 22 leaf and petal textures.
-- **Gen4 surfaces** changes 14 road and ground textures, including concrete, mud and moss.
+- **HD map:** 340 terrain tiles across four seasons.
+- **Cherry trees:** a 4K spring texture, three other seasonal canopies and three bark textures.
+- **Foliage and trees:** 22 leaf and petal textures, plus 47 tree atlas and bark textures.
+- **Ground:** 14 road and ground textures, four groundcover textures and a higher-detail festival grass.
 
-- **Gen4 cherry seasons** adds three other seasonal cherry canopies.
-- **Gen4 cherry bark** adds three cherry trunk and bark textures.
-- **Gen4 tree detail** adds 47 other tree atlas and bark textures.
-- **Gen4 groundcover** adds four groundcover textures.
-- **Gen4 festival grass** adds a higher-detail festival grass surface.
-
-The five new switches start off. Turn on one or more under **GAME** and press **APPLY**. Start with cherry seasons, then compare the other options in the same location. The selective lower-resolution texture tier reduces the additional allocation compared with the earlier all-4K expansion. Actual performance depends on the game’s streaming. If Overhauled signage is on, Gen4 foliage takes priority for the shared blossom texture. Clearing foliage brings back the signage version. Visibility can vary as the game streams scenery. Clear individual choices and apply to restore them independently.
+Actual performance depends on the game’s streaming. To go back to the original scenery, use Light or **TOOLS → Remove installed mods**.

@@ -2,7 +2,7 @@
 
 <p align="center"><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></p>
 
-<img src="images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD with numbered parts, four HUD presets, three menu styles, HUD Maker, opacity sliders, map colors and extras">
+<img src="images/shots/soarer-festival.jpg" width="100%" alt="Black and teal Toyota Soarer drift car with ViBECHECK livery at the Horizon Festival">
 
 ## New in 6.0 Beta
 
@@ -51,6 +51,13 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 | Vanilla | Original driving HUD with VHO markers |
 | HUD Maker | Move, resize or hide each part. Saves up to 10 presets |
 | HUD opacity | One slider for the driving HUD |
+
+<img src="images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD with numbered parts, four HUD presets, three menu styles, HUD Maker, opacity sliders, map colors and extras">
+
+<img src="images/shots/hud-supra.jpg" width="100%" alt="Driving a red Toyota Supra beside a track with the VHO HUD: convoy list, terrain minimap, car card and gauges">
+<img src="images/shots/hud-190e.jpg" width="100%" alt="Driving a black Mercedes 190E through a yard with the VHO HUD: convoy list, terrain minimap with a route, car card and gauges">
+
+<sub>The VHO HUD while driving. Other drivers' names are changed.</sub>
 
 **With the VHO HUDs**
 
@@ -105,6 +112,10 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 
 <img src="images/600/cars.jpg" width="100%" alt="RX-7, Supra and Silvia at the docks, smoked tail lights, a black Soarer cabin and the list of car options">
 
+<img src="images/shots/cars-ingame.jpg" width="100%" alt="Eight game screenshots: smoked tail lights on a white Nissan hatchback, a black Skyline GT-R, a black 350Z, a red Supra, a black Soarer and a green Fairlady Z, plus a glossy black tire">
+
+<sub>Smoked tails on my own cars, and Wet Look tires at the bottom right.</sub>
+
 ## GEN5 HD Textures
 
 Included in Full. I rebuilt the game's own textures with sharper detail. The cherry trees are twice the original size in each direction. Most other trees and the groundcover keep their original size. The maps, signs and club art are redrawn.
@@ -121,6 +132,10 @@ Included in Full. I rebuilt the game's own textures with sharper detail. The che
 
 <img src="images/600/textures.jpg" width="100%" alt="Before and after renders of cherry blossoms, bark, asphalt, concrete, moss, petals and the coast road on the map">
 
+<p><img src="images/shots/cherry-tree.jpg" width="49.5%" alt="Cherry tree in bloom beside a road in the game"> <img src="images/shots/cherry-canopy.jpg" width="49.5%" alt="Looking up through cherry blossom branches in the game"></p>
+
+<sub>Cherry trees in the game.</sub>
+
 ## Maps
 
 <img src="images/maps/minimap.jpg" width="100%" alt="Terrain minimap at the Horizon Festival, industrial area and Ito Airfield">
@@ -128,7 +143,7 @@ Included in Full. I rebuilt the game's own textures with sharper detail. The che
 
 The minimap shows real terrain, roads and buildings, and turns with your car. The pause map uses the same art.
 
-<sub>Game screenshots are from earlier VHO builds. Texture pictures are renders of the files.</sub>
+<sub>The numbered HUD, docks and map pictures are from earlier VHO builds. Texture pictures are renders of the files.</sub>
 
 ## Languages
 

@@ -4,6 +4,8 @@
 
 <p align="center"><a href="../README.md">English</a> · <b>Español</b> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
+<img src="../images/shots/soarer-festival.jpg" width="100%" alt="Toyota Soarer, ViBECHECK">
+
 <img src="../images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD">
 
 ### VHO 6.0 · Beta experimental

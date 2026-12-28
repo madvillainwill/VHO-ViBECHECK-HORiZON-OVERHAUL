@@ -8,15 +8,17 @@ Close FH6, make your picks and press **APPLY**. I haven’t checked 6.0 in the g
 
 Each car option under **QOL** has its own switch. Pick any mix.
 
-![VHO 6.0 Beta QOL tab with the five car options](images/600/qol.png)
+![VHO 6.0 Beta QOL tab, pictured in an earlier build](images/600/qol.png)
 
 | Option | What it changes |
 | --- | --- |
-| **Smoked tails** | Darker rear lenses on 107 variants, including traffic models |
+| **Smoked tails** | Darker rear lenses on 749 variants, including traffic models |
+| **Smoked front lights** | A light tint on the clear front lenses, indicators and side markers of 694 variants |
+| **Tint strength** | A slider from 40% to 100% for how dark the tails and front lights are. It starts at 85% |
 | **Dark interiors** | Black cabins for six cars |
 | **Reworked dashboards** | White LCD for the 1995 Corvette ZR-1 |
-| **Chrome delete** | Darker rear trim on the 1969 Fairlady Z 432 and 1971 Skyline 2000GT-R |
-| **Black badges** | Darker exterior logos on 577 variants |
+| **Chrome blackout** | Darker rear trim on the 1969 Fairlady Z 432 and 1971 Skyline 2000GT-R |
+| **Black badges** | Darker exterior logos on 638 variants |
 
 Wet Look tires, no wheel blur and more frequent backfires come with the VHO+, VHO (no terrain) and VHO Lite presets.
 
@@ -24,9 +26,13 @@ Wet Look tires, no wheel blur and more frequent backfires come with the VHO+, VH
 
 ### Smoked tails
 
-All 107 variants get darker rear lenses. The 48 Nissan and 47 Toyota variants include traffic versions of the Stagea, Crown Super Deluxe Taxi and JPN Taxi. The 1997 Soarer GT-T, 1997 Chaser Tourer V and 1991 Chaser GT Twin Turbo are included.
+749 variants get darker rear lenses, and the installer lists them by make. The lists below are the first 107, which I tuned by hand: the 48 Nissan and 47 Toyota variants include traffic versions of the Stagea, Crown Super Deluxe Taxi and JPN Taxi. The 1997 Soarer GT-T, 1997 Chaser Tourer V and 1991 Chaser GT Twin Turbo are included.
 
-### Chrome delete
+### Smoked front lights and tint strength
+
+The clear front lenses, indicators and side markers get a light smoke on 694 variants. Lenses the game already tints are never made darker than that light smoke. The **Tint strength** slider sets how dark the tails and front lights are in five steps: 40%, 55%, 70%, 85% and 100%. It starts at 85%, and you can move it and press **APPLY** at any time.
+
+### Chrome blackout
 
 This changes the rear trim on two Nissans.
 

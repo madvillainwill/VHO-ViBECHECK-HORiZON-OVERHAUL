@@ -1,7 +1,11 @@
 # VHO 6.0 Beta
 
-Updated December 27, 2026
+Updated December 28, 2026
 
+- **More cars covered:** black badges on 638 car variants, smoked tails on 749 and new smoked front lights on 694
+- **Tint strength slider:** pick how dark the smoked tails and front lights are, from 40% to 100%
+- **No Traffic fix:** traffic can be switched back on when its files were left over from an older install
+- **Opens with a please-wait window:** it shows the moment you start VHO, so a slow start no longer looks frozen
 - **Estate minimap fix:** you and other drivers should stay visible inside estates. The map also shows a wider area
 - **Pause menu controls:** moving left and right in the tree menu should no longer stick or jump around
 - **Installer fixes:** no more freezing at start or while applying, and APPLY clears once everything is installed

@@ -6,6 +6,10 @@
 
 ## New in 6.0 Beta
 
+- **More cars covered:** black badges on 638 car variants, smoked tails on 749 and new smoked front lights on 694
+- **Tint strength slider:** pick how dark the smoked tails and front lights are, from 40% to 100%
+- **No Traffic fix:** traffic can be switched back on when its files were left over from an older install
+- **Opens with a please-wait window:** it shows the moment you start VHO, so a slow start no longer looks frozen
 - **Estate minimap fix:** you and other drivers should stay visible inside estates. The map also shows a wider area
 - **Pause menu controls:** moving left and right in the tree menu should no longer stick or jump around
 - **Installer fixes:** no more freezing at start or while applying, and APPLY clears once everything is installed
@@ -24,14 +28,16 @@ Experimental beta. Installing, upgrading and removing are tested. I haven't chec
 
 | Edition | Size | What you get |
 |:--|:--|:--|
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 108&nbsp;MB | Every feature and car mod, with the Gen2 terrain minimap |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 687&nbsp;MB | Everything in Light, plus GEN5 HD Textures for the maps and scenery |
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 110&nbsp;MB | Every feature and car mod, with the Gen2 terrain minimap |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 674&nbsp;MB | Everything in Light, plus GEN5 HD Textures for the maps and scenery |
 
 1. Close FH6 and extract the whole download to any folder.
 2. Run VHO.exe, pick what you want and press **APPLY**.
 3. In FH6, set UI scale to 66% and both safe-zone sliders all the way left.
 
 New version? Same steps, any folder. **TOOLS → Remove installed mods** puts the original files back. Files that changed after you installed are left alone.
+
+**Hit a snag?** Use **TOOLS → Remove installed mods**. If VHO itself gives you trouble, close the game, delete the `mediapc` folder in the game's Content folder (this removes every mod in it, not only VHO's), then open VHO and press **Remove installed mods** once to put back the few game files VHO swaps outside that folder.
 
 Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318).
 
@@ -85,11 +91,13 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 
 | Mod | What it does |
 |:--|:--|
-| Smoked tails | 107 car variants |
-| Black badges | 577 car variants |
+| Smoked tails | 749 car variants |
+| Smoked front lights | 694 car variants, lightly tinted |
+| Tint strength | A slider for how dark the tails and front lights are |
+| Black badges | 638 car variants |
 | Dark interiors | Starion, Chaser, Gloria, Soarer, Impreza 22B and LFA |
 | Reworked dashboards | Corvette ZR-1 (1995) with a white LCD |
-| Chrome delete | Fairlady Z 432 (1969) and Skyline 2000GT-R (1971) |
+| Chrome blackout | Fairlady Z 432 (1969) and Skyline 2000GT-R (1971) |
 | No Traffic | On by default. Street races may lose traffic too |
 | Weather fix | Keeps Photo Mode weather in free roam, but some sessions reset it. Switching back to Default can crash FH6 |
 

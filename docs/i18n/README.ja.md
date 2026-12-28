@@ -16,8 +16,8 @@
 
 | Edition | | |
 |:--|:--|:--|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 108&nbsp;MB | 全機能、更新されたGen2ミニマップ、すべての車両Mod。 |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 687&nbsp;MB | Lightの全機能に加え、GEN5 HDマップ、桜、草木、草地、路面の強化。 |
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 110&nbsp;MB | 全機能、更新されたGen2ミニマップ、すべての車両Mod。 |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 674&nbsp;MB | Lightの全機能に加え、GEN5 HDマップ、桜、草木、草地、路面の強化。 |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 

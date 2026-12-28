@@ -1,15 +1,17 @@
 # VHO 6.0 Beta
 
-- **New installer layout:** HUD, QOL, MEDIA and TOOLS tabs.
-- **Four HUD presets:** VHO+, VHO (no terrain), VHO Lite and Vanilla. HUD Maker still saves up to 10 of your own.
-- **Three menu choices**, separate from the HUD: Stock Menus + Dark Mode, VHO Dark Tree Menus and Vanilla Menus.
-- **Sharper menus:** darker panels with thin violet-to-teal outlines. Menu car cards now match the driving card.
-- **Car options on their own switches:** smoked tails, dark interiors, reworked dashboards, chrome delete and black badges.
-- **Car effects come with the VHO HUD presets:** Night FX, tire shine, wheel blur removal and backfire.
-- **Full installs GEN5 HD Textures automatically.** GEN5 is the new name for the current HD map and scenery pack. The artwork carries over from 5.4.8.
-- **Overhauled signage is now part of Full.** It was also an option in Light 5.4.8.
-- **Upgrading from 5.4.8** keeps your layout, menus and car picks, including saved configs.
+Updated December 27, 2026
 
-Install, upgrade, edition switching and removal were tested on copies of the game files. It hasn’t been checked in the game yet.
+- **Four HUDs and three menu styles:** mix them any way you like
+- **New installer:** four tabs and a separate switch for each car option
+- **GEN5 HD Textures:** the new name for the HD map and scenery, built into Full
+- **Sharper car chevrons:** one clean shape on the minimap, drift radar and pause map
+- **Clearer minimap:** you are drawn on top, then convoy, friends and strangers
+- **Lenore joins Bulma:** they take turns when a skill chain ends
+- **Coming from 5.4.8:** your layout, menus and car picks carry over
+- **Sharper dark menus:** thin violet-to-teal outlines, and menu car cards that match the driving card
+- **Simpler download:** no archives inside, just normal folders
 
-[Archived release notes](notes/release-history-through-5.4.8.md) · [Research](notes/README.md)
+Experimental beta. Installing, upgrading and removing are tested. I haven't checked this version in the game yet, so expect bugs.
+
+[Older versions](notes/release-history-through-5.4.8.md)

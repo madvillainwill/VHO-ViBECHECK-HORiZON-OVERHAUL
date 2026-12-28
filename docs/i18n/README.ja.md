@@ -2,20 +2,40 @@
 
 <p align="center"><b>PC版 Forza Horizon 6 に新しいHUD、手描きのマップ、すっきりしたポーズメニューを追加します。</b><br>車の外観やロード画面も選べます。</p>
 
-<p align="center"><sub>アプリは7言語、このページは9言語に対応：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-**VHO 6.0 · 実験的なベータ版です。複数の解像度でテスト済み。メニューは調整中のため、不具合が発生する場合があります。ご意見・ご提案を歓迎します。** [Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+<img src="../images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD">
 
-| Edition | MB | |
-|---|---:|---|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 117 | 全機能、更新されたGen2ミニマップ、すべての車両Mod。 |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 692 | Lightの全機能に加え、GEN5 HDマップ、桜、草木、草地、路面の強化。 |
+### VHO 6.0 · 実験的なベータ版です
+
+このバージョンはまだゲーム内で確認していません。不具合が出る場合があります。
+
+[Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+
+| Edition | | |
+|:--|:--|:--|
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 108&nbsp;MB | 全機能、更新されたGen2ミニマップ、すべての車両Mod。 |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 687&nbsp;MB | Lightの全機能に加え、GEN5 HDマップ、桜、草木、草地、路面の強化。 |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 
-<img src="../images/600/hud-light.png" width="47%" alt="Light"><img src="../images/600/hud-full.png" width="47%" alt="Full">
+ゲームのUIファイル、テクスチャ、.xmlの編集を組み合わせたものです。DLLやインジェクションは使いません。ただし例外が1つあります。ご自身で追加する任意の音声強化パックにはDLLが含まれ、ゲームフォルダーに入ります。Modの使用には引き続きアカウントのリスクがあります。
 
-FH6を終了し、どちらかを展開してVHO.exeを開き、APPLYを押してください。FullにはGEN5が含まれます。
+### マップ
+
+**地形ミニマップ**
+
+<img src="../images/maps/minimap.jpg" width="100%" alt="地形ミニマップ">
+
+**ポーズメニューのワールドマップ**
+
+<img src="../images/maps/pause-map.jpg" width="100%" alt="ポーズメニューのワールドマップ">
+
+<sub>ゲーム画面は以前のVHOビルドのものです。</sub>
+
+<img src="../images/600/hud-light.png" width="47%" alt="Light">&nbsp;&nbsp;<img src="../images/600/hud-full.png" width="47%" alt="Full">
+
+FH6を終了し、どちらかを展開してVHO.exeを開き、APPLYを押してください。FullにはGEN5が含まれます。その後、FH6でUIスケールを66%にし、セーフゾーンのスライダーを2つとも左端にしてください。
 
 **ガイドと資料**
 

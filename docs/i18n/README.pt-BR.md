@@ -2,20 +2,40 @@
 
 <p align="center"><b>Um HUD novo, mapas desenhados à mão e um menu de pausa mais limpo para Forza Horizon 6 no PC.</b><br>Escolha o visual dos carros e as telas de carregamento.</p>
 
-<p align="center"><sub>O app está em 7 idiomas. Esta página está em 9:<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-**VHO 6.0 · Beta experimental. Testado em várias resoluções. Os menus ainda estão sendo ajustados; bugs podem aparecer. Comentários e sugestões são bem-vindos.** [Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+<img src="../images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD">
 
-| Edition | MB | |
-|---|---:|---|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 117 | Todos os recursos, minimapa Gen2 atualizado e todos os mods de carros. |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 692 | Tudo do Light, mais mapa HD GEN5, cerejeiras, folhagem, grama e superfícies aprimoradas. |
+### VHO 6.0 · Beta experimental
+
+Esta versão ainda não foi testada dentro do jogo. Pode haver erros.
+
+[Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+
+| Edition | | |
+|:--|:--|:--|
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 108&nbsp;MB | Todos os recursos, minimapa Gen2 atualizado e todos os mods de carros. |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 687&nbsp;MB | Tudo do Light, mais mapa HD GEN5, cerejeiras, folhagem, grama e superfícies aprimoradas. |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 
-<img src="../images/600/hud-light.png" width="47%" alt="Light"><img src="../images/600/hud-full.png" width="47%" alt="Full">
+Feito com arquivos de interface do jogo, texturas e edições .xml que funcionam juntos. Sem DLLs e sem injeção, com uma exceção: o pacote opcional de áudio melhorado, que você mesmo adiciona, inclui uma DLL que vai para a pasta do jogo. Usar mods ainda traz risco para a sua conta.
 
-Feche FH6, extraia uma edição, abra VHO.exe e clique em APPLY. Full inclui GEN5.
+### Os mapas
+
+**Minimapa com relevo**
+
+<img src="../images/maps/minimap.jpg" width="100%" alt="Minimapa com relevo">
+
+**Mapa-múndi do menu de pausa**
+
+<img src="../images/maps/pause-map.jpg" width="100%" alt="Mapa-múndi do menu de pausa">
+
+<sub>As capturas do jogo são de versões anteriores do VHO.</sub>
+
+<img src="../images/600/hud-light.png" width="47%" alt="Light">&nbsp;&nbsp;<img src="../images/600/hud-full.png" width="47%" alt="Full">
+
+Feche FH6, extraia uma edição, abra VHO.exe e clique em APPLY. Full inclui GEN5. Depois, no FH6, defina a escala da interface em 66% e os dois controles de zona segura totalmente à esquerda.
 
 **Guias e documentação**
 

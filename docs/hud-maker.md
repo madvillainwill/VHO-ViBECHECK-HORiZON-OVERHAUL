@@ -34,7 +34,7 @@ Check counter placement, colors and warning timing in FH6 with your usual HUD sc
 
 ## HD map
 
-Gen2 terrain comes with the Light installer. GEN5 sharpens the minimap and pause map with 340 terrain tiles across four seasons. The overhead minimap rotates with your car. In free roam the shared vehicle profile now covers additional friend and convoy states across the HUD variants, with corresponding edge and compass handling. Arrow pop-in still needs a live driving check. VHO keeps the free-roam map closer at speed and make the map 15% less transparent.
+Gen2 terrain comes with the Light installer. GEN5 sharpens the minimap and pause map with 340 terrain tiles across four seasons. The overhead minimap rotates with your car. In free roam, friends and convoy members should show on the minimap, at its edge and on the compass. I still need to check in the game that their arrows don’t pop in and out. The map stays zoomed in closer at speed and is 15% less transparent.
 
 **Checking a missing arrow?** Compare the same convoy partner on the minimap and the pause map. Stop, then drive slowly in free roam. Repeat at the Estate and after leaving it.
 
@@ -52,26 +52,26 @@ Each season has 85 tiles. The compact GEN5 edition prioritizes busy areas and dr
 
 ![Coastal road map render showing the island bridges in VHO 5.2 on the left and GEN5 on the right](images/set/gen4-coast.jpg)
 
-[Map priority and release overview](README.md)
+[See every GEN5 texture group](README.md#gen5-hd-textures)
 
 ## Car-card effects
 
-The driving car card now uses cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Streaks are clipped behind the front tire and the chain score is 20% smaller. Live gameplay validation remains open.
+The car card shows cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Speed streaks start behind the front tire. I haven’t checked 6.0 in the game yet, so expect bugs.
 
 ## Night effects
 
-**Night FX** comes with every VHO HUD preset. It adds headlight glow and a red rear edge on supported car cards when the lights are on. The effect is confined to the card. The standard card uses a small cool-white glow and sparkle. Night FX adds warm cream/amber headlamp halos and a mapped red rear-edge glow. [Research notes](notes/car-card-and-menu-research.md).
+**Night FX** comes with every VHO HUD preset. It adds headlight glow and a red rear edge on supported car cards when the lights are on. It only changes the card, not the world around you. The headlight glow is a warm cream color. [Research notes](notes/car-card-and-menu-research.md).
 
-The HUD's night color tables have 15% higher RGB values. How bright a scene looks depends on the game.
+HUD colors are also 15% brighter at night. How bright a scene looks depends on the game.
 
-Wet Look tire shine, wheel blur removal and 50–200 backfire come with the VHO+, VHO (no terrain) and VHO Lite presets.
+Wet Look tires, no wheel blur and more frequent backfires come with the VHO+, VHO (no terrain) and VHO Lite presets.
 
 ## Good to know
 
 - The name on the driving card tilts with the car. The drift score sits closer to the skill feed.
 - VHO hides the English “Festival Playlist Drift Zone Complete” pop-up.
-- **Map colors:** you're violet, friends are teal, the rest of your convoy is mint, everyone else is off-white.
+- **Map colors:** you're violet, friends are teal, the rest of your convoy is mint, everyone else is light grey. You, friends and convoy share one size. In free roam, strangers are 25% smaller and half see-through.
 - **Convoy list:** 12 names. The join line and FORZALINK messages have their own room under it, right over the map.
-- **Skill feed:** choose **Below car** to put it under the car card.
+- **Skill feed:** it sits under the car card and moves with it. **VHO layout** puts every piece back.
 - **HUD opacity:** the slider in the HUD tab fades the whole driving HUD. Pop-ups and menus stay visible.
 - **Undo a layout:** VHO saves the old one when you edit an installed HUD. **Restore HUD**, next to **Customize HUD**, brings it back.

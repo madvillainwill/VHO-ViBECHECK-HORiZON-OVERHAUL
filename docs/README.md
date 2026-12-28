@@ -1,42 +1,148 @@
 # ViBECHECK HORiZON OVERHAUL
 
-A custom HUD, terrain minimap, cleaner menus and car details for Forza Horizon 6 on PC.
+<p align="center"><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><sub>The app is in 7 languages. Read this page in 9 languages.<br><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
+<img src="images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD with numbered parts, four HUD presets, three menu styles, HUD Maker, opacity sliders, map colors and extras">
 
-**VHO 6.0 · Experimental beta** — About 95% there. Installs tested across multiple resolutions. The new menus haven’t been checked in the game yet, so expect bugs. [Feedback and suggestions welcome](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues).
+## New in 6.0 Beta
 
-| Download | Size | Includes |
-|---|---:|---|
-| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 117 MB | All HUD, menu and car features, with the Gen2 terrain minimap. |
-| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 692 MB | Everything in Light, plus GEN5 HD Textures: the HD map and upgraded cherry blossoms, foliage, grass and surfaces. |
+- **Four HUDs and three menu styles:** mix them any way you like
+- **New installer:** four tabs and a separate switch for each car option
+- **GEN5 HD Textures:** the new name for the HD map and scenery, built into Full
+- **Sharper car chevrons:** one clean shape on the minimap, drift radar and pause map
+- **Clearer minimap:** you are drawn on top, then convoy, friends and strangers
+- **Lenore joins Bulma:** they take turns when a skill chain ends
+- **Coming from 5.4.8:** your layout, menus and car picks carry over
 
-Both installers are digitally signed by vibecheck, LLC. Windows 10/11 · Xbox app / PC Game Pass. [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318) — manual file review pending.
+Experimental beta. Installing, upgrading and removing are tested. I haven't checked this version in the game yet, so expect bugs. [Send feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
-<a href="https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/"><img src="images/set/hud.jpg" width="100%" alt="Driving HUD with terrain minimap, drift radar, car card and gauges"></a>
-<sub>Earlier in-game screenshot (5.2). [Explore the HUD](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/).</sub>
+## Download
 
-## What's new
+| Edition | Size | What you get |
+|:--|:--|:--|
+| [**Light**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 108&nbsp;MB | Every feature and car mod, with the Gen2 terrain minimap |
+| [**Full**](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 687&nbsp;MB | Everything in Light, plus GEN5 HD Textures for the maps and scenery |
 
-- New installer with HUD, QOL, MEDIA and TOOLS tabs, four HUD presets and three separate menu choices.
-- Sharper dark menus with violet-to-teal outlines. Menu car cards match the driving card.
-- Smoked tails, dark interiors, dashboards, chrome delete and black badges each have their own switch.
-- Full installs GEN5 HD Textures automatically. GEN5 is the new name for the current HD map and scenery. Overhauled signage is now part of Full.
+1. Close FH6 and extract the whole download to any folder.
+2. Run VHO.exe, pick what you want and press **APPLY**.
+3. In FH6, set UI scale to 66% and both safe-zone sliders all the way left.
 
-<p align="center"><img src="images/600/hud-light.png" width="47%" alt="Light HUD installer"><img src="images/600/hud-full.png" width="47%" alt="Full HUD installer"></p>
+New version? Same steps, any folder. **TOOLS → Remove installed mods** puts the original files back. Files that changed after you installed are left alone.
 
-## Setup
+Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318).
 
-1. Close FH6 and extract either installer. Keep its files together.
-2. Run VHO.exe, select your features, and press **APPLY**. Full adds the HD map and scenery automatically.
-3. Start FH6. Suggested UI scale 66%, with safe-zone sliders all the way left.
+<img src="images/600/skyline-flagship.jpg" width="100%" alt="Black and teal 1971 Nissan Skyline 2000GT-R with ViBECHECK livery, parked on a mountain road">
 
-Keep your previous installer folder for backups. **TOOLS → Remove installed mods** restores available originals.
+<sub>My 1971 Skyline 2000GT-R, the VHO flagship. Showcase photo, so no HUD in this one.</sub>
 
-Modding carries account risk. Use at your own risk.
+## Every mod in the pack
 
-## Find out more
+**HUD**
 
-- [Visual FX & Dev Notes (PDF)](notes/visual-fx-and-dev-notes.pdf) — particle illustrations and hidden developer features.
-- [HUD and minimap](hud-maker.md) · [Menus and Drive Lab](menus-and-boot.md) · [Cars and media](custom.md)
-- [Research archive](notes/README.md) · [Latest changes](CHANGELOG.md) · [Source and build review](../source/README.md)
+| Mod | What it does |
+|:--|:--|
+| VHO+ | Terrain minimap, GPS, gauges, drift radar, convoy list, skill feed and seasonal car card |
+| VHO (no terrain) | Same HUD with the original minimap style |
+| VHO Lite | Compact classic minimap with the VHO driving features |
+| Vanilla | Original driving HUD with VHO markers |
+| HUD Maker | Move, resize or hide each part. Saves up to 10 presets |
+| HUD opacity | One slider for the driving HUD |
+
+**With the VHO HUDs**
+
+| Mod | What it does |
+|:--|:--|
+| Car card | Your car in its own livery, with petals, leaves or snow by season |
+| Night FX | Headlight glow and a red rear edge on the car card |
+| Rear warning | A white marker when someone is close behind |
+| Bulma and Lenore | Take turns on the skill feed |
+| Wet Look tires | Dark, shiny sidewalls |
+| No wheel blur | Rims stay sharp at speed |
+| More backfire | Backfires can come more often |
+| Faster starts | Quiet Boot, Skip Festival Clips, quick transitions and Quick Wheelspins |
+
+**Menus**
+
+| Mod | What it does |
+|:--|:--|
+| Stock Menus + Dark Mode | Original layout, darker panels |
+| VHO Dark Tree Menus | Left-side navigation with nested pages |
+| Vanilla Menus | Original look |
+| Menu opacity | Its own slider |
+
+**Cars and QOL**
+
+| Mod | What it does |
+|:--|:--|
+| Smoked tails | 107 car variants |
+| Black badges | 577 car variants |
+| Dark interiors | Starion, Chaser, Gloria, Soarer, Impreza 22B and LFA |
+| Reworked dashboards | Corvette ZR-1 (1995) with a white LCD |
+| Chrome delete | Fairlady Z 432 (1969) and Skyline 2000GT-R (1971) |
+| No Traffic | On by default. Street races may lose traffic too |
+| Weather fix | Keeps Photo Mode weather in free roam, but some sessions reset it. Switching back to Default can crash FH6 |
+
+**Media**
+
+| Mod | What it does |
+|:--|:--|
+| Startup Splash | Club art or your own picture |
+| Loading Icon | Club icon or your own loop |
+| Loading pictures | Up to three of your own |
+| Loading Menu and Main Menu Video | Your own Bink 2 videos |
+| Improved audio | Uses your own copy of the 2.0.1 audio pack. That pack includes a DLL |
+
+**Drive Lab**
+
+| Mod | What it does |
+|:--|:--|
+| Distant trees | More detail, later fades or both |
+| Grass | Stays visible farther out, with a denser option |
+
+<img src="images/600/cars.jpg" width="100%" alt="RX-7, Supra and Silvia at the docks, smoked tail lights, a black Soarer cabin and the list of car options">
+
+## GEN5 HD Textures
+
+Included in Full. I rebuilt the game's own textures with sharper detail. The cherry trees are twice the original size in each direction. Most other trees and the groundcover keep their original size. The maps, signs and club art are redrawn.
+
+| Group | Amount | What improved |
+|:--|:--|:--|
+| Cherry trees | 7 textures | All 4096 × 4096. Blossoms have real edges and folds instead of white blobs, and bark has clean cracks |
+| Petals, leaves and small plants | 22 textures | Crisp outlines on falling petals, fallen leaves, grass blades and lily pads |
+| Other trees | 47 textures | Cleaner leaves, branches and bark |
+| Roads and ground | 14 textures | Asphalt, concrete, mud and moss. 13 are 4096 × 4096 |
+| Grass and groundcover | 5 textures | Sharper blades and seed heads, plus the festival grass |
+| Signs and club art | 144 files | Signs, posters, festival art and club icons |
+| HD map | 340 tiles | All four seasons. The busiest areas and drift zones get the most detail |
+
+<img src="images/600/textures.jpg" width="100%" alt="Before and after renders of cherry blossoms, bark, asphalt, concrete, moss, petals and the coast road on the map">
+
+## Maps
+
+<img src="images/maps/minimap.jpg" width="100%" alt="Terrain minimap at the Horizon Festival, industrial area and Ito Airfield">
+<img src="images/maps/pause-map.jpg" width="100%" alt="Pause menu world map at the industrial area, Ito Airfield and countryside">
+
+The minimap shows real terrain, roads and buildings, and turns with your car. The pause map uses the same art.
+
+<sub>Game screenshots are from earlier VHO builds. Texture pictures are renders of the files.</sub>
+
+## Languages
+
+The installer comes in English, Español, Português (BR), Français, Deutsch, 日本語 and 简体中文. Pick yours from the menu at the top of the window, and VHO remembers it.
+
+## How it works
+
+Made of game UI files, textures and .xml edits that work together. No DLLs and no injection, with one exception: the optional Improved audio pack, which you add yourself, includes a DLL that goes in the game folder. Modding still carries account risk.
+
+Nothing runs in the background while you play. I haven't measured frame rates. GEN5 textures can use more video memory, so pick Light if yours is tight.
+
+## More
+
+- [HUD Maker and minimap](hud-maker.md)
+- [Menus and Drive Lab](menus-and-boot.md)
+- [Cars and media](custom.md)
+- [Try the HUD in your browser](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/)
+- [Visual FX & Dev Notes (PDF)](notes/visual-fx-and-dev-notes.pdf)
+- [Research archive](notes/README.md)
+- [Change log](CHANGELOG.md)
+- [Source and build review](../source/README.md)

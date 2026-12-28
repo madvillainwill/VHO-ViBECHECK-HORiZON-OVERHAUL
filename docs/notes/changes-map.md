@@ -6,6 +6,8 @@ This is the full teardown of the map side of the VHO HUD. Every file I ship for 
 
 ## What you see in game
 
+> **Changed in the Dec 27 files for 6.0:** every car chevron now uses the drift radar's shape and two tones. The map draws your own chevron, so it should turn with your car. Friends and convoy match your size. In free roam, strangers are 25% smaller and half see-through. The tables below describe the earlier version.
+
 - **The minimap** sits bottom-left, bigger (393.6 x 526 units instead of 300 x 300) and rectangular. It is solid on the left and fades to clear toward the screen centre, with a hairline black frame and small white comets that lap the frame.
 - **A sharp map.** The game draws the map into an offscreen copy and the HUD then scales it up, which blurs it. I make the copy 1.375x bigger and shrink it back down, so the scale-up lands on 1:1 and the roads stay crisp.
 - **A tilted camera.** The map looks across the ground at 35 degrees instead of 60, with your car in the dead centre instead of low in the frame.

@@ -2,7 +2,7 @@
 
 [← Back to VHO](README.md) · [Jump to MEDIA](#media)
 
-Close FH6, make your picks and press **APPLY**.
+Close FH6, make your picks and press **APPLY**. I haven’t checked 6.0 in the game yet, so expect bugs.
 
 ## Custom
 
@@ -18,7 +18,7 @@ Each car option under **QOL** has its own switch. Pick any mix.
 | **Chrome delete** | Darker rear trim on the 1969 Fairlady Z 432 and 1971 Skyline 2000GT-R |
 | **Black badges** | Darker exterior logos on 577 variants |
 
-Wet Look tire shine, wheel blur removal and 50–200 backfire come with the VHO+, VHO (no terrain) and VHO Lite presets.
+Wet Look tires, no wheel blur and more frequent backfires come with the VHO+, VHO (no terrain) and VHO Lite presets.
 
 **Updating from 5.4.8?** VHO keeps the cars you already picked. Check an option for the full set or clear it to remove it, then press **APPLY**.
 
@@ -171,7 +171,9 @@ Black cabins for the Starion '88, Chaser GT '91, Gloria '95, Soarer 2.5 GT-T '97
 
 ## Improved audio
 
-This optional switch uses your own compatible 2.0.1 pack. Both editions ship with an empty `audio` folder.
+This optional switch uses your own compatible 2.0.1 pack. VHO doesn’t include the pack.
+
+**This pack includes a loader DLL (`wevtapi.dll`), and VHO copies it into the game folder.** It’s the only VHO option that adds a DLL, so leave it off if you don’t want one.
 
 1. Open **MEDIA → Improved audio → Open folder**. Add your original ZIP or extracted pack. Keep the pack's internal folders intact.
 2. Press **Rescan**. VHO checks the supported audio files and required loader components. It skips unrelated splash and interface files.
@@ -198,11 +200,11 @@ For your own icon, use a transparent [Bink 2 loop](#make-a-bink-2-video) up to 2
 
 ## Loading pictures
 
-Pick a VHO HUD and choose up to three pictures. They rotate every 12 seconds. PNG, JPG or BMP up to 24 MB each. 3840 × 2160 works well.
+Choose up to three pictures. They install with any HUD preset. They rotate every 12 seconds. PNG, JPG or BMP up to 24 MB each. 3840 × 2160 works well.
 
 A loading video takes priority. Turn it off to see the pictures again.
 
-With the VHO HUD on, leave loading pictures and video off to see [the ViBunny ’71 Skyline guide](images/545/guide.png). Set interface scale to 66% and move both safe zone sliders all the way left. The loading icon stays in the bottom left. Title screen prompts now sit at the top left. The game and VHO versions stay at the bottom left.
+With the VHO HUD on, leave loading pictures and video off to see [the ViBunny ’71 Skyline guide](images/545/guide.png). Set interface scale to 66% and move both safe zone sliders all the way left. The loading icon stays in the bottom left. Title screen prompts sit at the top left. The game and VHO versions stay at the bottom left.
 
 ## Menu video
 

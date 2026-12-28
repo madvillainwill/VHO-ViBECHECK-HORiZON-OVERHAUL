@@ -59,11 +59,11 @@ Both are under **QOL**. No Traffic is on in the suggested setup.
 
 ## Overhauled signage
 
-Overhauled signage is part of [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest). It installs all 145 files with the rest of GEN5 HD Textures.
+Overhauled signage is part of [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest). It installs 144 files with the rest of GEN5 HD Textures.
 
-The set covers signs, festival flags and screens, club icons, spring blossoms, flower clusters, a tunnel sign and a workshop crate.
+The set covers signs, festival flags and screens, club icons, flower clusters, a tunnel sign and a workshop crate.
 
-Leave `Custom/World.zip` zipped. Streamed world textures are experimental, so FH6 may still show the original artwork.
+Extract the whole download and keep the `Custom` and `maps` folders next to `VHO.exe`. Streamed world textures are experimental, so FH6 may still show the original artwork.
 
 ## GEN5 HD Textures
 

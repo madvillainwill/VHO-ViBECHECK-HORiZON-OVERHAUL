@@ -2,20 +2,40 @@
 
 <p align="center"><b>为 PC 版《极限竞速：地平线 6》带来全新 HUD、手绘地图和更清爽的暂停菜单。</b><br>还可以自定义车辆外观和加载画面。</p>
 
-<p align="center"><sub>应用支持 7 种语言，本页面有 9 种语言：<br><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></sub></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></p>
 
-**VHO 6.0 · 实验性测试版。已在多种分辨率下测试。菜单仍在优化，可能出现错误。欢迎反馈和建议。** [Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+<img src="../images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD">
 
-| Edition | MB | |
-|---|---:|---|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 117 | 全部功能、更新后的 Gen2 地形小地图和所有自定义车辆模组。 |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 692 | Light 的全部内容，另含 GEN5 高清地图及升级的樱花、植被、草地和地表。 |
+### VHO 6.0 · 实验性测试版
+
+此版本尚未在游戏中测试，可能出现错误。
+
+[Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+
+| Edition | | |
+|:--|:--|:--|
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 108&nbsp;MB | 全部功能、更新后的 Gen2 地形小地图和所有自定义车辆模组。 |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 687&nbsp;MB | Light 的全部内容，另含 GEN5 高清地图及升级的樱花、植被、草地和地表。 |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 
-<img src="../images/600/hud-light.png" width="47%" alt="Light"><img src="../images/600/hud-full.png" width="47%" alt="Full">
+由游戏 UI 文件、贴图和 .xml 修改配合组成。没有 DLL，也没有注入，只有一个例外：由你自行添加的可选音频增强包包含一个会放入游戏文件夹的 DLL。使用模组仍有账号风险。
 
-关闭 FH6，解压任一版本，运行 VHO.exe 并点击 APPLY。Full 已包含 GEN5。
+### 地图
+
+**地形小地图**
+
+<img src="../images/maps/minimap.jpg" width="100%" alt="地形小地图">
+
+**暂停菜单世界地图**
+
+<img src="../images/maps/pause-map.jpg" width="100%" alt="暂停菜单世界地图">
+
+<sub>游戏截图来自较早的 VHO 版本。</sub>
+
+<img src="../images/600/hud-light.png" width="47%" alt="Light">&nbsp;&nbsp;<img src="../images/600/hud-full.png" width="47%" alt="Full">
+
+关闭 FH6，解压任一版本，运行 VHO.exe 并点击 APPLY。Full 已包含 GEN5。然后在 FH6 中将 UI 缩放设为 66%，并把两个安全区滑块都拉到最左。
 
 **指南和资料**
 

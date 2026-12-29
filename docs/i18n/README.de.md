@@ -2,7 +2,8 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/corvette-smoked-lights.jpg" width="49%" alt="Rot-schwarze Corvette mit getönten Rückleuchten und schwarzem Schriftzug"> <img src="../images/shots/skyline-corner.jpg" width="49%" alt="Hellblauer Nissan Skyline in einer Rechtskurve"></p>
+<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="Schwarzer Kombi mit violetten Akzenten und schwarzen Felgen"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="Rot-schwarze Corvette mit getönten Rückleuchten"></p>
+<p align="center"><a href="../images/shots/README.md">Alle neun Bilder ansehen</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
@@ -45,19 +46,14 @@ Schließe FH6. Wähle in **TOOLS** die Option **Remove installed mods**. VHO kan
 
 Nach einem fehlgeschlagenen Fast Startup-Update kannst du es erneut versuchen. Bei fehlendem Installationsnachweis prüft VHO auch Änderungen an Zuschauergeräuschen und Hupen.
 
-## Die Karten
+## HUD und Zierleisten
 
-<sub>Die Spiel-Screenshots stammen aus früheren VHO-Versionen.</sub>
+<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="Corvette aus der Cockpitperspektive mit Minikarte links und Fahrzeugkarte rechts">
 
-<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO HUD">
+<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Fairlady Z 432 mit schwarzen Zierleisten"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="Dasselbe Auto mit Chromleisten"></p>
+<p align="center"><em>Fairlady Z 432 · Nachher (schwarz) / Vorher (Chrom)</em></p>
 
-**Gelände-Minimap**
-
-<img src="../images/maps/minimap.jpg" width="100%" alt="Gelände-Minimap">
-
-**Weltkarte im Pausenmenü**
-
-<img src="../images/maps/pause-map.jpg" width="100%" alt="Weltkarte im Pausenmenü">
+[Minikarte und Weltkarte](../hud-maker.md#hd-map)
 
 ## Anleitungen und Dokumentation
 

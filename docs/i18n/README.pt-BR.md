@@ -2,6 +2,8 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
+<p align="center"><img src="../images/shots/corvette-smoked-lights.jpg" width="49%" alt="Corvette vermelho e preto com lanternas traseiras fumê e letras pretas"> <img src="../images/shots/skyline-corner.jpg" width="49%" alt="Nissan Skyline azul-claro em uma curva à direita"></p>
+
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
 O Full Suite instala os novos arquivos dos carros mais rápido. As duas edições verificam se há pastas redirecionadas antes de remover arquivos. Ainda falta testar as mudanças no jogo. [Enviar sugestões](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

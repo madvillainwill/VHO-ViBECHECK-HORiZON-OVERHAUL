@@ -117,8 +117,6 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 | Distant trees | More detail, later fades or both |
 | Grass | Stays visible farther out, with a denser option |
 
-<img src="images/600/cars.jpg" width="100%" alt="RX-7, Supra and Silvia at the docks, smoked tail lights, a black Soarer cabin and the list of car options">
-
 <img src="images/shots/cars-ingame.jpg" width="100%" alt="Eight game screenshots: smoked tail lights on a white Nissan hatchback, a black Skyline GT-R, a black 350Z, a red Supra, a black Soarer and a green Fairlady Z, plus a glossy black tire">
 
 <sub>Smoked tails on my own cars, and Wet Look tires at the bottom right.</sub>

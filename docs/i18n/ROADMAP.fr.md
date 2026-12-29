@@ -11,7 +11,7 @@
 
 **Plus tard**
 
-- Taper une lettre pour aller à une voiture.
+- Accéder à une voiture en tapant une lettre. La [recherche par marque, modèle ou année](../custom.md#car-options) est déjà disponible.
 - Une carte plus nette.
 - Plus de lieux et des ponts plus lisibles.
 - La version Steam du jeu.

@@ -12,9 +12,9 @@
 
 이 버전은 아직 게임에서 확인하지 않았습니다. 버그가 있을 수 있습니다.
 
-[Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[의견 보내기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
-| Edition | | |
+| 에디션 | 용량 | 구성 |
 |:--|:--|:--|
 | [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | 모든 기능, 업데이트된 Gen2 미니맵 및 모든 차량 모드. |
 | [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 704&nbsp;MB | Light의 모든 기능과 GEN5 HD 지도, 향상된 벚꽃, 식생, 잔디 및 표면. |
@@ -45,4 +45,4 @@ Fast Startup 업데이트에 실패하면 다시 시도할 수 있습니다. 설
 
 **가이드 및 문서**
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menus](../menus-and-boot.md) · [Cars](../custom.md) · [Research](../notes/README.md)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [메뉴](../menus-and-boot.md) · [차량](../custom.md) · [연구 자료](../notes/README.md) · [향후 계획](ROADMAP.ko.md)

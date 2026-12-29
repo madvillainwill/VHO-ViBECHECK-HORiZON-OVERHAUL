@@ -2,7 +2,8 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/corvette-smoked-lights.jpg" width="49%" alt="Corvette rossa e nera con fanali posteriori fumé e scritta nera"> <img src="../images/shots/skyline-corner.jpg" width="49%" alt="Nissan Skyline azzurra in una curva a destra"></p>
+<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="Station wagon nera con dettagli viola e cerchi neri"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="Corvette rossa e nera con fanali posteriori fumé"></p>
+<p align="center"><a href="../images/shots/README.md">Vedi tutte e nove le immagini</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
@@ -45,19 +46,14 @@ Chiudi FH6. In **TOOLS**, scegli **Remove installed mods**. VHO può salvare le 
 
 Se un aggiornamento di Fast Startup fallisce, puoi riprovare. Se manca il registro, VHO controlla anche i suoni del pubblico e dei clacson.
 
-## Le mappe
+## HUD e finiture
 
-<sub>Gli screenshot del gioco provengono da versioni precedenti di VHO.</sub>
+<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="Abitacolo della Corvette con la minimappa a sinistra e la scheda auto a destra">
 
-<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO HUD">
+<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Fairlady Z 432 con finiture nere"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="La stessa auto con finiture cromate"></p>
+<p align="center"><em>Fairlady Z 432 · Dopo (nero) / Prima (cromature)</em></p>
 
-**Minimappa con rilievo**
-
-<img src="../images/maps/minimap.jpg" width="100%" alt="Minimappa con rilievo">
-
-**Mappa del mondo nel menu di pausa**
-
-<img src="../images/maps/pause-map.jpg" width="100%" alt="Mappa del mondo nel menu di pausa">
+[Minimappa e mappa del mondo](../hud-maker.md#hd-map)
 
 ## Guide e documentazione
 

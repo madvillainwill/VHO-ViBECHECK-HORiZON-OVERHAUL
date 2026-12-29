@@ -28,8 +28,8 @@
 <p class="hint"><b>ViBECHECK HORiZON OVERHAUL</b></p>
 <p>A cleaner driving screen, darker menus, blacked-out cars and sharper scenery.</p>
 <img src="assets/top-picture.jpg" alt="Smoked tail lights, black badges, Wet Look tires, HD cherry trees and the VHO driving screen, each one labelled" width="2000" height="1124">
-<p><b>Extract the download. Double-click VHO.exe. Press APPLY.</b> You can undo it from the same window.</p>
-<div class="cards"><a class="dl" href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z"><b>Light</b><i>125 MB</i><span>Every feature and car option</span></a> <a class="dl" href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z"><b>Full</b><i>688 MB</i><span>Everything in Light, plus sharper trees, roads, signs and maps</span></a></div>
+<p><b>Close FH6. Extract the whole folder. Open VHO.exe and press APPLY.</b> You can undo it from the same window.</p>
+<div class="cards"><a class="dl" href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z"><b>Light</b><i>125 MB</i><span>Every feature and car option</span></a> <a class="dl" href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z"><b>Full</b><i>704 MB</i><span>Everything in Light, plus sharper trees, roads, signs and maps</span></a></div>
 <p class="hint">For Windows 10 and 11, Xbox app or PC Game Pass. Close the game before you install. This is a beta, and I haven't checked this version in the game yet, new menus included, so expect bugs.</p>
 <img src="assets/hud-full-60.png" alt="The VHO installer window with its four tabs and the APPLY button" width="984" height="1081" loading="lazy" class="app">
 </section>
@@ -83,13 +83,18 @@
 
 <section id="help" aria-labelledby="t-help">
 <h2 id="t-help">Help</h2>
+<h3>Installer fixes</h3>
+<ul><li>If a Fast Startup update fails, VHO keeps track of the installed file so you can retry or remove it. Browse and install now asks you to confirm the destination.</li><li>If the install record goes missing, VHO checks for sound edits even when you installed only crowd or horn changes. It asks before restoring verified originals and lists files that still need attention.</li><li>Apply reuses verified texture data and car file checksums to reduce repeated work. Windows now identifies the Full installer correctly.</li></ul>
+
 <h3>If something goes wrong</h3>
-<p>Open VHO, go to <b>TOOLS</b> and press <b>Remove installed mods</b>. That puts the original files back. Files that changed after you installed are left alone.</p>
-<p>If VHO itself won't work, close the game and delete the <code>mediapc</code> folder in the game's Content folder. This removes every mod in it, not only VHO's. Then open VHO and press <b>Remove installed mods</b> once, to put back the few game files VHO swaps outside that folder.</p>
+<p>Close FH6. In <b>TOOLS</b>, choose <b>Remove installed mods</b>. VHO can move edited screens to <b>Set aside</b>. Check the location in the results. If the install record is missing, review the file list before approving the move.</p>
+<p>Keep your VHO backups. If a game file still needs repair, back up your other mods before using <b>Verify and repair</b> in the Xbox app. Check the menu music, crowd and horns before reinstalling.</p>
+<p>As a last resort, close FH6 and back up the entire mediapc folder outside the game. Check that the backup opens before deleting mediapc. Deleting it removes every mod in that folder. It cannot restore audio files in media or remove separate DLLs.</p>
+<p>Some car titles can overlap the character on the car card. On the 1974 Mazda 808 wagon, the grille and trim above the plate follow the Badges setting.</p>
 <h3>Good to know</h3>
 <ul class="opts"><li><b>Best fit</b><span>Set the game's UI scale to 66% and both safe-zone sliders all the way left.</span></li><li><b>Darker nights</b><span>Nights are darker and fog is thicker with the VHO driving screen. Glare and lens flare are off.</span></li><li><b>Backfires and wheels</b><span>Backfires start blue, turn orange and are timed to feel more like a real car's. Wheels stay sharp at speed instead of blurring.</span></li><li><b>Traffic</b><span>Off by default. Some street races may lose their traffic too. You can turn it back on in VHO.</span></li><li><b>Photo Mode weather</b><span>Can stay on while you drive, but some sessions reset it. Switching back to Default can crash the game.</span></li><li><b>Video memory</b><span>Sharper scenery can use more of it. Pick Light if your card is short on it.</span></li></ul>
 <h3>How it works</h3>
-<p>VHO is made of game UI files, textures and .xml edits. No DLLs and no injection, with two exceptions that you add yourself: the optional Improved audio pack and the optional Fast Startup mod each include a DLL. Modding still carries account risk.</p>
+<p>VHO changes game screens, textures and XML files. Improved audio and Fast Startup are separate, optional downloads. Each installs a DLL in the game folder. Modding still carries account risk.</p>
 <p class="hint">Signed by vibecheck, LLC. <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/README.md">Guide</a> · <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/tree/main/source">Source</a> · <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues">Send feedback</a> · <a href="https://www.nexusmods.com/forzahorizon6/mods/2318">Nexus Mods</a></p>
 </section>
 </div>

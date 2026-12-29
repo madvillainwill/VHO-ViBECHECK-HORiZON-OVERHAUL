@@ -2,9 +2,7 @@
 
 [← Back to VHO](README.md)
 
-![Menu layout from 5.4.8, offline reconstruction using earlier game captures](images/548/menu-preview.png)
-
-*Layout preview from 5.4.8. Build 1134 retains the darker panels and sharper outlines from 6.0 Beta. Navigation and spacing haven’t been checked in the game yet.*
+The darker panels and sharper outlines still need an in-game check for spacing and navigation.
 
 If another theme redirects a menu folder, switch back to the original folder in the theme manager before you apply or remove VHO. The installer checks that folder even when both themes use an identical page.
 
@@ -22,9 +20,7 @@ In Pause and its submenus, the shared button prompts sit beside your profile at 
 
 The start menu buttons are one size, each with a thin single-color outline. Arrows mark rows that open another list.
 
-The drawings below show how the **VHO Dark Tree Menus** branches open. They come from an earlier layout, so some labels and selections have changed.
-
-![Earlier pause menu mock-up with branches closed, Cars open and Creative Hub open](images/set/pause-tree.jpg)
+**VHO Dark Tree Menus**
 
 - A main row shows its list beside it when you land on it. In the garage, that takes a quarter of a second, so holding the key doesn't race through the rows. Enter or Right goes in, Left or Esc comes back. The column you aren't in fades.
 - The map stays at the bottom left. The driving minimap uses the same overhead angle as the pause map and rotates with your car. [Friend and convoy arrows](hud-maker.md#hd-map) still need a check in free roam and at the Estate.
@@ -37,8 +33,6 @@ The drawings below show how the **VHO Dark Tree Menus** branches open. They come
 - The menu and driving car cards share the same size and tilt. The player strip keeps the CREDITS label.
 
 Upgrade and paint menus, keyboard and controller prompts, Tune spacing and Convoy navigation still need in-game checks.
-
-![Earlier garage mock-up with Cars open and Buy & Sell open](images/set/garage-tree.jpg)
 
 **Menu opacity** in the HUD tab fades the panels down to 30%. Words and pop-ups stay solid.
 
@@ -95,6 +89,8 @@ The set covers signs, festival flags and screens, club icons, flower clusters, a
 Extract the whole download and keep the `Custom` and `maps` folders next to `VHO.exe`. Streamed world textures are experimental, so FH6 may still show the original artwork.
 
 ## GEN5 HD Textures
+
+<p align="center"><img src="images/shots/07-roadside-flowers.jpg" width="49%" alt="Pink and purple flowers in the roadside ground cover"> <img src="images/shots/08-cherry-blossoms.jpg" width="49%" alt="Cherry blossom branches over the grass beside the road"></p>
 
 In Full Suite, choose **HD scenery** for the detailed world textures below. **GEN5 Map** controls the 340 minimap and pause map tiles separately. In Light, [install the map add-on](hud-maker.md#gen5-in-light) to get those tiles.
 

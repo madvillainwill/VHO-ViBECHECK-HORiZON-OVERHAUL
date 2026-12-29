@@ -2,7 +2,8 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/corvette-smoked-lights.jpg" width="49%" alt="스모크 테일램프와 검은색 레터링을 적용한 빨강과 검정 투톤 콜벳"> <img src="../images/shots/skyline-corner.jpg" width="49%" alt="오른쪽 커브를 도는 하늘색 닛산 스카이라인"></p>
+<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="보라색 포인트와 검은색 휠이 돋보이는 검은색 왜건"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="후미등을 어둡게 한 빨간색과 검은색 조합의 콜벳"></p>
+<p align="center"><a href="../images/shots/README.md">게임 사진 9장 모두 보기</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
@@ -45,19 +46,14 @@ FH6를 종료하고 **TOOLS**에서 **Remove installed mods**를 선택하세요
 
 Fast Startup 업데이트에 실패하면 다시 시도할 수 있습니다. 설치 기록이 없어도 관중과 경적 소리 변경 사항을 확인합니다.
 
-## 지도
+## HUD와 외장 트림
 
-<sub>게임 스크린샷은 이전 VHO 빌드에서 촬영한 것입니다.</sub>
+<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="왼쪽에 미니맵, 오른쪽에 차량 카드가 보이는 콜벳 운전석 시점">
 
-<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO HUD">
+<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="블랙 트림을 적용한 페어레이디 Z 432"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="같은 차량의 크롬 트림"></p>
+<p align="center"><em>페어레이디 Z 432 · 변경 후(블랙) / 변경 전(크롬)</em></p>
 
-**지형 미니맵**
-
-<img src="../images/maps/minimap.jpg" width="100%" alt="지형 미니맵">
-
-**일시 정지 메뉴의 월드맵**
-
-<img src="../images/maps/pause-map.jpg" width="100%" alt="일시 정지 메뉴의 월드맵">
+[미니맵과 월드 맵](../hud-maker.md#hd-map)
 
 ## 가이드 및 문서
 

@@ -1,0 +1,6 @@
+# Preserve compiler inputs on Windows and in source archives.
+*.cs -text
+*.manifest -text
+*.ico binary
+build-candidates.ps1 text eol=lf
+build-inputs.json text eol=lf

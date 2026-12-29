@@ -2,7 +2,8 @@
 
 <p align="center"><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="images/shots/corvette-smoked-lights.jpg" width="49%" alt="Red and black Corvette with smoked taillights and black lettering"> <img src="images/shots/skyline-corner.jpg" width="49%" alt="Light blue Nissan Skyline rounding a right-hand bend"></p>
+<p align="center"><img src="images/shots/01-purple-on-black.jpg" width="49%" alt="Black wagon with purple accents and black wheels"> <img src="images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="Red and black Corvette with smoked taillights and black lettering"></p>
+<p align="center"><a href="images/shots/README.md">View all nine photos</a></p>
 
 **[VHO 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1134)** speeds up large car installations and checks for redirected folders before removal. Choose one installer for Forza Horizon 6 on Windows 10 or 11 with the Xbox app or PC Game Pass.
 
@@ -30,51 +31,20 @@
 
 ## A driving screen you can read at a glance
 
-<img src="images/shots/hud-labelled.jpg" width="100%" alt="Red Toyota Supra with labels for the compass, convoy list, terrain minimap, car card, skill feed, drift radar and gauges">
+<img src="images/shots/03-corvette-cockpit.jpg" width="100%" alt="Corvette cockpit with the minimap at lower left, car card at upper right and drift radar below">
 
 The minimap shows real roads and buildings. Your own car, in its own paint, sits in the corner. Move, resize or hide any part with the HUD Maker.
-
-<sub>The skill feed box is from a second screenshot. Other drivers’ names are changed. Game images show earlier versions.</sub>
 
 ## Vehicle customization in Full Suite
 
 Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. A slider sets how dark the lights get. You can also change the badge color, take the badges off, or fit bigger exhaust pipes.
 
-<details open>
-<summary><b>Smoked tail lights</b></summary>
-<p>
-<img src="images/shots/groups/tails-9.jpg" width="32%" alt="Black Supra from behind with smoked tail lights and black badges">
-<img src="images/shots/groups/tails-8.jpg" width="32%" alt="Black WRX from behind with smoked tail lights">
-<img src="images/shots/groups/tails-1.jpg" width="32%" alt="Smoked tail lights on a red Toyota Supra">
-<img src="images/shots/groups/tails-5.jpg" width="32%" alt="Smoked tail lights on a black Toyota Soarer with teal graphics">
-<img src="images/shots/groups/tails-11.jpg" width="32%" alt="Close-up of smoked round tail lights on a black Skyline">
-<img src="images/shots/groups/tails-6.jpg" width="32%" alt="White 240SX with smoked tail lights">
-</p>
-</details>
-
-<details>
-<summary><b>Black badges</b></summary>
-<p>
-<img src="images/shots/groups/badges-1.jpg" width="32%" alt="Black Mazda emblem above the front grille">
-<img src="images/shots/groups/badges-3.jpg" width="32%" alt="Black Toyota Supra lettering below the right tail light">
-<img src="images/shots/groups/badges-2.jpg" width="32%" alt="Black MAZDASPEED lettering on a white tailgate">
-<img src="images/shots/groups/badges-7.jpg" width="32%" alt="Black Toyota and Supra badges on a black Supra">
-<img src="images/shots/groups/badges-5.jpg" width="32%" alt="Subaru emblem in a black grille beside a red STI badge">
-</p>
-</details>
-
-<details>
-<summary><b>Glossy black tires</b></summary>
-<p>
-<img src="images/shots/groups/tires-1.jpg" width="32%" alt="Glossy black tire sidewall on a black wheel">
-</p>
-</details>
+<p align="center"><img src="images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Green Fairlady Z 432 with black trim around the rear lights and bumper"> <img src="images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="The same Fairlady Z 432 with chrome around the rear lights and bumper"></p>
+<p align="center"><em>Fairlady Z 432 · After (black trim) / Before (chrome trim)</em></p>
 
 ## Scenery in Full Suite
 
-<p><img src="images/shots/cherry-tree.jpg" width="49.5%" alt="Cherry tree in bloom beside a road in the game"> <img src="images/shots/cherry-canopy.jpg" width="49.5%" alt="Looking up through cherry blossom branches in the game"></p>
-
-Turn on **HD scenery** for sharper cherry trees, foliage, roads and signs. You can keep GEN2 with the new scenery or use the GEN5 map with the original scenery. With HD scenery on, open [TOOLS → Drive Lab](menus-and-boot.md#drive-lab) for tree and grass settings.
+Turn on **HD scenery** for sharper [cherry trees and foliage](menus-and-boot.md#gen5-hd-textures), roads and signs. You can keep GEN2 with the new scenery or use the GEN5 map with the original scenery. With HD scenery on, open [TOOLS → Drive Lab](menus-and-boot.md#drive-lab) for tree and grass settings.
 
 ## Custom media and optional downloads
 

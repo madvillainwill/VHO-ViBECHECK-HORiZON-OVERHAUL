@@ -1,8 +1,15 @@
 # VHO release notes
 
+## Build 1134
+
+- **Full Suite** writes new vehicle files in small groups. It skips a second preparation pass for unchanged cars and keeps a verified copy for rollback when replacing or removing files.
+- **Both editions** save progress in groups of up to 64 verified loose removals. Restoring an original still gets its own check. The installer stops if a linked folder would redirect the operation.
+- **Backups** use the install record to identify the files VHO owns. If another program blocks a destination, keep its files intact, close the program and retry. A failed rollback now reports which files need attention.
+- **Upgrading** from 1133 requires only the [new installer](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1134). Keep the existing backups. The optional GEN5 files are unchanged.
+
 ## Build 1133
 
-[VHO 1.0 Beta](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1133) follows 6.0 Beta Build 82. The version starts over at 1.0. Both editions now share one cumulative build number.
+VHO 1.0 Beta follows 6.0 Beta Build 82. The version starts over at 1.0. Both editions now share one cumulative build number.
 
 ### Which edition should I use?
 

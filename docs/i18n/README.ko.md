@@ -2,6 +2,8 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
+<p align="center"><img src="../images/shots/corvette-smoked-lights.jpg" width="49%" alt="스모크 테일램프와 검은색 레터링을 적용한 빨강과 검정 투톤 콜벳"> <img src="../images/shots/skyline-corner.jpg" width="49%" alt="오른쪽 커브를 도는 하늘색 닛산 스카이라인"></p>
+
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
 Full Suite에서 새 차량 파일을 더 빠르게 설치합니다. 두 버전 모두 파일을 삭제하기 전에 폴더가 다른 위치로 연결되어 있는지 확인합니다. 게임 내 동작은 아직 확인하지 않았습니다. [의견 보내기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

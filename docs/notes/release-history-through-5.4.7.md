@@ -4,7 +4,7 @@
 
 ## VHO 5.4.7 Beta
 
-- Separate [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/VHO-5.4.7-Light.7z) and [HD pack](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v5.4.7-beta/HD-Map.7z) downloads. The HD pack is now 668 MB.
+- The Light installer and 668 MB HD pack were separate downloads in this version.
 - The HD redraws keep 24 high-detail tiles (2048) per season, including all 21 mapped drift-zone locations. The 40 quieter level-3 tiles use the existing 1024 detail. All 448 tile joins passed the seam screen. The pack retains all 95 texture records. 42 tree and ground textures use a selectively reduced BC7 resolution, with composited structural similarity at least 0.965 at a 2048-pixel view. The spring and seasonal cherry textures, cherry bark and previously shipped foliage and surfaces are byte-identical.
 - Compatible older ZIP and RAR packs remain supported.
 

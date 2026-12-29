@@ -22,7 +22,7 @@ The start menu buttons are one size, each with a thin single-color outline. Arro
 
 ![The pause menu closed, with Cars open and with Creative Hub open](images/set/pause-tree.jpg)
 
-- A main row shows its list beside it as soon as you land on it. Enter or Right goes in, Left or Esc comes back. The column you aren't in fades.
+- A main row shows its list beside it when you land on it. In the garage, that takes a quarter of a second, so holding the key doesn't race through the rows. Enter or Right goes in, Left or Esc comes back. The column you aren't in fades.
 - The map stays at the bottom left. The driving minimap uses the same overhead angle as the pause map and rotates with your car. [Friend and convoy arrows](hud-maker.md#hd-map) still need a check in free roam and at the Estate.
 - Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. Right targets the first available item. Left targets its parent category.
 - With **VHO Dark Tree Menus**, upgrade and paint menus show details on the left and a row of big tiles along the bottom, with the car in clear view. Look for **Engine Swaps and Bodykits** in English. The basket and the saved tune and design lists keep their old look for now.

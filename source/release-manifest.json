@@ -1,12 +1,12 @@
 [
   {
     "name": "VHO-6.0-Light.7z",
-    "bytes": 110712416,
-    "sha256": "6033d4978810d949faecbe7c675fa60236218164d2cec9417ff63bdfd59c2a90"
+    "bytes": 110705918,
+    "sha256": "e3c07554dc6d3629a542b6400fb999470380211f34c7bb793f658f7c71f838b9"
   },
   {
     "name": "VHO-6.0-Full.7z",
-    "bytes": 674540909,
-    "sha256": "3ea55e6e4db65d92a28d0dba1397c1129af22e4fd32e08bcbcbeb752a1d4681f"
+    "bytes": 674515275,
+    "sha256": "0baa3ba0fa036fd48e9f2566b39b9eb86721bb62332268b83ac3b2aa760363e2"
   }
 ]

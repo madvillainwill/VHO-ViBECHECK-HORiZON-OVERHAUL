@@ -119,7 +119,16 @@ def garage(t):
     t=''.join(out)+t[pos:]
     parts=t.split('<FZButton PropertySetter.Property="{x:Null}" Grid.Column="0" '); assert len(parts)==6,len(parts)
     assert all('Value="{StaticResource VML_GarageRowOpen}"' in p.split('</FZButton>')[0] for p in parts[1:])
-    return '<FZButton PropertySetter.Property="{x:Null}" TileMenuNavigationManager.InitialSelection="True" Grid.Column="0" '.join(parts)
+    return rest('<FZButton PropertySetter.Property="{x:Null}" TileMenuNavigationManager.InitialSelection="True" Grid.Column="0" '.join(parts))
+def rest(t):
+    # A closed main row used to swap the whole group the moment it was picked; the new group lands on its own
+    # main row with the key still down, which counts as a new press, so one tap ran on through the rows. Now the row has to stay picked for a quarter second.
+    # Same trick as VML_LinkReturn in the HUD: a hidden element's opacity reaches 1, and that is what the trigger watches. Enter still opens at once.
+    names=re.findall(r'IsKeyboardFocused, ElementName=VHO_Dest_(\w+)\}',t); assert len(names)==24==len(set(names)),len(names)
+    key=lambda *k:'<BeginStoryboard HandoffBehavior="SnapshotAndReplace"><Storyboard><DoubleAnimationUsingKeyFrames Storyboard.TargetProperty="Opacity">'+''.join('<DiscreteDoubleKeyFrame KeyTime="0:0:%s" Value="%d"/>'%q for q in k)+'</DoubleAnimationUsingKeyFrames></Storyboard></BeginStoryboard>'
+    timers=''.join('        <Grid x:Name="VHO_Rest79_%s" Width="1" Height="1" HorizontalAlignment="Left" VerticalAlignment="Top" IsHitTestVisible="False"><Grid.Style><Style TargetType="Grid"><Setter Property="Opacity" Value="0"/><Style.Triggers><DataTrigger Binding="{Binding IsKeyboardFocused, ElementName=VHO_Dest_%s}" Value="True"><DataTrigger.EnterActions>%s</DataTrigger.EnterActions><DataTrigger.ExitActions>%s</DataTrigger.ExitActions></DataTrigger></Style.Triggers></Style></Grid.Style></Grid>\n'%(n,n,key(('0',0),('0.25',1)),key(('0',0))) for n in names)
+    for n in names: t=rep(t,'<DataTrigger Binding="{Binding IsKeyboardFocused, ElementName=VHO_Dest_%s}" Value="True"><DataTrigger.EnterActions><CommandAction '%n,'<DataTrigger Binding="{Binding Opacity, ElementName=VHO_Rest79_%s}" Value="1"><DataTrigger.EnterActions><CommandAction '%n)
+    a='        <!-- Back goes one step up: from a list row to its open main row;'; return rep(t,a,timers+a)
 
 INK='<StrokeHighlightControl x:Name="VHO_EntryInk59" Style="{StaticResource VHO_MenuContainerStroke60}" '
 def ink(s):                                     # this stroke is drawn outside its box, so it is moved in by its own width

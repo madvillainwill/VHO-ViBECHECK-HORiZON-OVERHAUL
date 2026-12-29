@@ -2,7 +2,7 @@
 
 <p align="center"><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></p>
 
-<img src="images/shots/hud-190e.jpg" width="100%" alt="An earlier VHO HUD with the Mercedes-Benz 190E, convoy list, terrain map and gauges">
+<p align="center"><img src="images/shots/corvette-smoked-lights.jpg" width="49%" alt="Red and black Corvette with smoked taillights and black lettering"> <img src="images/shots/skyline-corner.jpg" width="49%" alt="Light blue Nissan Skyline rounding a right-hand bend"></p>
 
 **[VHO 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1134)** speeds up large car installations and checks for redirected folders before removal. Choose one installer for Forza Horizon 6 on Windows 10 or 11 with the Xbox app or PC Game Pass.
 

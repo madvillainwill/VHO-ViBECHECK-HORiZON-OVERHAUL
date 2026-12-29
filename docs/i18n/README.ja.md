@@ -2,18 +2,18 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-**VHO 1.0 Beta · Build 1133** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
+**VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
-6.0 Beta（ビルド 82）に続くベータ版です。変更点はまだゲーム内で確認していません。 [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+Full Suite で車両ファイルの新規インストールを高速化しました。どちらのエディションも、ファイルの削除前にフォルダーの参照先が変更されていないか確認します。ゲーム内での動作は未確認です。 [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
 <p align="center"><b>PC 版 Forza Horizon 6 用のインストーラーをどちらか一つ選んでください。</b></p>
 
 | エディション | 内容 |
 | --- | --- |
-| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Light.7z) | VHO の HUD、HUD Maker、GEN2 マップ、GPS、メーター、コンボイ一覧、ダークメニュー、基本設定。 |
-| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Full-Suite.7z) | Light の全機能に加え、GEN5、車の外観変更、視覚効果、HD の風景や標識、読み込み画面、カスタムメディア。 |
+| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) | VHO の HUD、HUD Maker、GEN2 マップ、GPS、メーター、コンボイ一覧、ダークメニュー、基本設定。 |
+| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z) | Light の全機能に加え、GEN5、車の外観変更、視覚効果、HD の風景や標識、読み込み画面、カスタムメディア。 |
 
-**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-GEN5-Map.7z)** · Light 用の任意の追加データです。ミニマップとポーズ画面の地図が鮮明になります。Full Suite には同梱されています。
+**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Light 用の任意の追加データです。ミニマップとポーズ画面の地図が鮮明になります。Full Suite には同梱されています。
 
 これまで Light を使っていた場合でも、車の外観変更、独自の画像や動画、Drive Lab を引き続き使うには Full Suite を選んでください。HUD のプリセット名は **VHO Lite** から **VHO Compact** に変わりました。
 
@@ -27,7 +27,7 @@ Full Suite では **GEN5 Map**、**HD scenery**、**Vehicle customization** が�
 
 適用すると、チェックを外した導入済みの機能は削除されます。Light に切り替える場合は Full Suite 専用の機能も削除されます。
 
-<img src="../images/1133/hud-light.png" width="47%" alt="VHO Light · Build 1133">&nbsp;&nbsp;<img src="../images/1133/hud-full.png" width="47%" alt="VHO Full Suite · Build 1133">
+<img src="../images/1134/hud-light.png" width="47%" alt="VHO Light · Build 1134">&nbsp;&nbsp;<img src="../images/1134/hud-full.png" width="47%" alt="VHO Full Suite · Build 1134">
 
 Full Suite で **Vehicle customization** をオンにすると **CARS** タブが表示されます。画像や動画は **MEDIA** で設定します。**HD scenery** をオンにすると **TOOLS → Drive Lab** が使えます。
 
@@ -59,4 +59,4 @@ Fast Startup の更新に失敗しても再試行できます。インストー�
 
 ## ガイドと資料
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [今後の予定](ROADMAP.ja.md) · [リリースノート（英語）](../CHANGELOG.md#build-1133)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [今後の予定](ROADMAP.ja.md) · [リリースノート（英語）](../CHANGELOG.md#build-1134)

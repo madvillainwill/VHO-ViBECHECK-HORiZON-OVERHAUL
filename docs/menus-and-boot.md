@@ -68,6 +68,8 @@ Two switches under **QOL** change the game's own sounds. Both start off.
 
 They only work with the game version they were made for. If your sound file is different, VHO leaves it alone. I haven't heard either one in the game yet.
 
+If VHO loses its install record, open **TOOLS → Remove installed mods**. Review the list before confirming. VHO can restore verified crowd and horn backups. If a file still needs repair, [follow the recovery steps](README.md#if-something-goes-wrong).
+
 ## Fast Startup
 
 [Fast Startup by TigerHix](https://www.nexusmods.com/forzahorizon6/mods/522) is a separate mod that shortens the game's start. VHO doesn't include it.
@@ -82,7 +84,7 @@ If another mod already put a `version.dll` there, VHO leaves it alone.
 
 ## Overhauled signage
 
-Overhauled signage is part of [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest). It installs 144 files with the rest of GEN5 HD Textures.
+Overhauled signage is part of [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v6.0-beta). It installs 144 files with the rest of GEN5 HD Textures.
 
 The set covers signs, festival flags and screens, club icons, flower clusters, a tunnel sign and a workshop crate.
 

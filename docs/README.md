@@ -16,7 +16,7 @@
 
 **[Get Full, 704 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z)** · everything in Light, plus sharper trees, roads, signs and maps
 
-For Windows 10 and 11, Xbox app or PC Game Pass. Close the game before you install. This is a beta, and I haven't checked this version in the game yet, new menus included, so expect bugs.
+For Windows 10 and 11, Xbox app or PC Game Pass. I haven’t tested this beta in the game yet, including the new menus.
 
 ## A driving screen you can read at a glance
 
@@ -84,9 +84,7 @@ Use your own startup picture, loading screens and menu video. Pick darker menus,
 
 ## Installer fixes
 
-- If a Fast Startup update fails, VHO keeps track of the installed file so you can retry or remove it. Browse and install now asks you to confirm the destination.
-- If the install record goes missing, VHO checks for sound edits even when you installed only crowd or horn changes. It asks before restoring verified originals and lists files that still need attention.
-- Apply reuses verified texture data and car file checksums to reduce repeated work. Windows now identifies the Full installer correctly.
+[Build 82](CHANGELOG.md#build-82) improves sound recovery and keeps Fast Startup removable after a failed update.
 
 ## If something goes wrong
 
@@ -104,4 +102,4 @@ VHO changes game screens, textures and XML files. Improved audio and Fast Startu
 
 Signed by vibecheck, LLC. Also on [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318). [Send feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
-<sub>Guides: [HUD Maker](hud-maker.md) · [Menus](menus-and-boot.md) · [Cars and media](custom.md) · [What changed](CHANGELOG.md) · [Source](../source/README.md) · [Research](notes/README.md) · [Try it in your browser](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/)</sub>
+<sub>[HUD Maker](hud-maker.md) · [Menus](menus-and-boot.md) · [Cars and media](custom.md) · [What changed](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Source](../source/README.md) · [Research](notes/README.md) · [Try it in your browser](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/)</sub>

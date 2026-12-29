@@ -1,10 +1,10 @@
 # Cars, loading screens and videos
 
-[← Back to VHO](README.md) · [Jump to MEDIA](#media)
+[← Back to VHO](README.md) · [Car options](#car-options) · [Media](#media) · [Make a Bink 2 video](#make-a-bink-2-video)
 
 Close FH6, make your picks and press **APPLY**. I haven’t checked 6.0 in the game yet, so expect bugs.
 
-## Custom
+## Car options
 
 Each car option under **QOL** has its own switch. Pick any mix.
 
@@ -33,11 +33,11 @@ The numbers include traffic versions. Open **Supported cars** under an option to
 
 On the 1974 Mazda 808 wagon, **Badges** controls the grille and the trim above the plate. To darken both, select black badges. On the Mercedes-Benz 190E the grille also follows **Badges**. BMW and Subaru logos are darkened less, so you can still read them. I haven’t checked the brightness in the game yet. Compare your lights in daylight and at dusk.
 
-## MEDIA
+## Media
 
 ![Media tab with splash images, loader icon, pictures and videos](images/600/media.png)
 
-## Improved audio
+### Improved audio
 
 This optional switch uses your own compatible 2.0.1 pack. VHO doesn’t include the pack.
 
@@ -52,7 +52,7 @@ VHO remembers where the pack is, so you only pick it once.
 
 If VHO detects a conflicting audio install, it leaves the existing files alone. Other VHO options work without an audio pack.
 
-## Splash screen
+### Splash screen
 
 Choose club artwork or browse for your own PNG, JPG or BMP up to 24 MB. Select a thumbnail to check the crop.
 
@@ -63,13 +63,13 @@ Choose club artwork or browse for your own PNG, JPG or BMP up to 24 MB. Select a
 
 **Use club image** resets that picture.
 
-## Loader icon
+### Loader icon
 
 Turn the icon on for the club character. Uncheck it for the original FH6 animation.
 
 For your own icon, use a transparent [Bink 2 loop](#make-a-bink-2-video) up to 24 MB. Mine is 624 × 624, two seconds at 30 frames a second.
 
-## Loading pictures
+### Loading pictures
 
 Choose up to three pictures. They install with any HUD preset. They rotate every 12 seconds. PNG, JPG or BMP up to 24 MB each. 3840 × 2160 works well.
 
@@ -77,11 +77,11 @@ A loading video takes priority. Turn it off to see the pictures again.
 
 With the VHO HUD on, leave loading pictures and video off to see [the ViBunny ’71 Skyline guide](images/545/guide.png). Set interface scale to 66% and move both safe zone sliders all the way left. The loading icon stays in the bottom left. Title screen prompts sit at the top left. The game and VHO versions stay at the bottom left.
 
-## Menu video
+### Menu video
 
 Choose a local 16:9 [Bink 2 video](#make-a-bink-2-video) for the start menu. It loops, so try to match the first and last frames.
 
-## Loading video
+### Loading video
 
 Choose a separate `.bk2` for loading screens. Large files can slow down loading.
 

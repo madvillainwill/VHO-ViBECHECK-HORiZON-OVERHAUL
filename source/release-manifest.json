@@ -1,16 +1,16 @@
 [
   {
-    "name": "VHO-1.0-Beta-Build-1133-Light.7z",
-    "bytes": 36352824,
-    "sha256": "f6bc1eb00f838521fc5d14b8750af4660be53ca7b301b94d10df48f2328e7351"
+    "name": "VHO-1.0-Beta-Build-1134-Light.7z",
+    "bytes": 36365469,
+    "sha256": "cbaf984d254f97404b0feebb0188154377e2f94133b7b888d54153df049c5d9b"
   },
   {
-    "name": "VHO-1.0-Beta-Build-1133-Full-Suite.7z",
-    "bytes": 700981672,
-    "sha256": "5471e77e5e720ac447e30c4c78bb9c01b46c466252f3ed36663bf68dc4b7b3f1"
+    "name": "VHO-1.0-Beta-Build-1134-Full-Suite.7z",
+    "bytes": 700978278,
+    "sha256": "9d9d6857a8114cd4eadf2cb7c9edc2da3f74ca8e7f6231a6a749f1c41b062432"
   },
   {
-    "name": "VHO-1.0-Beta-Build-1133-GEN5-Map.7z",
+    "name": "VHO-1.0-Beta-Build-1134-GEN5-Map.7z",
     "bytes": 187024975,
     "sha256": "6a30b57f5a68bb4b6149657eff1588366073264e74fa0a1f08398ed9538db044"
   }

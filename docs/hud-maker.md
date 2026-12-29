@@ -27,7 +27,7 @@ Then **Save layout** and **APPLY** with the game closed. The preview is close, n
 ## Driving HUD
 
 - The GPS and Live Stats panels share the same edge fade. Menu and driving car cards match in size and tilt.
-- Enable the frame counter in FH6 to show it inside the minimap at the lower left. The number stays white through 30 FPS, then gradually turns violet. It stays violet from 120 FPS up. Some localized readings may use violet throughout.
+- Enable the frame counter in FH6 to show it inside the minimap at the lower left. It is 25% smaller and more see-through in 6.0. The number stays white through 30 FPS, then gradually turns violet. It stays violet from 120 FPS up. Some localized readings may use violet throughout.
 - The white rear warning sits closer to your car. It can appear earlier for friends and rivals when FH6 supplies a position. The game’s detection range stays the same.
 
 Check counter placement, colors and warning timing in FH6 with your usual HUD scale.

@@ -7,7 +7,7 @@ This page covers the parts of the VHO HUD that sit around your car and your scor
 - **The speedo.** I threw out the stock analog speedometer and built one combined dial: a tacho with white-to-red rev numbers that stay upright while the dial is turned 20 degrees, 186 rev tick dots and 480 minor notch dots I place myself from the game's own rev data, a thin white needle with a shadow, a slow comet that laps the rim, a big gear number in the middle, the speed in a digital font under it, little `RPM x 1000` and `MPH` / `KM/H` labels, and a red shift alert that flashes the ring and the gear. A teal glow sits behind the speed when you are in the 30 to 49 mph drift band.
 - **The telemetry page.** The General page of the game's telemetry screen becomes one compact glass panel that lines up with the minimap: a rotating steering wheel, an H-pattern gear gate whose knob jumps to your gear, a slanted VIBECHECK watermark that echoes on every shift, and nine live rows (throttle, brake, clutch, e-brake, speed, RPM, power, torque, boost).
 - **The skill feed.** The stock centred, shaking, italic score feed becomes a left-aligned column 440 units wide: white and silver text, dark rows, small chevrons instead of skill icons, and a banked score with a white-to-teal glow, a glint that sweeps the digits, six twinkles, 30 rising sparks and a cheer line that cycles through 70 shout-outs in five languages.
-- **Name tags.** Smaller, see-through, no backing bar, plain white names that shrink when long, teal pointers for friends and convoy members, and in free roam only the name. The "action" prompt that floats over other cars is made invisible (the button still works).
+- **Name tags.** Smaller, see-through, no backing bar, plain white names that shrink when long, no pointer under them, and in free roam only the name. The "action" prompt that floats over other cars is made invisible (the button still works).
 
 Every table below lists one change per row. "Stock" is the value in the game's own file, "Modded" is what my file ships. Where a value is long, I give the part that matters.
 
@@ -289,12 +289,12 @@ The whole stock `A_ControlTemplate_AnalogSpeedometer` (288 x 288, stock gauge pr
 |---|---|---|---|---|
 | 1 | Label size | `ScaleTransform` 1.3 | 0.64 | Less than half the stock size. |
 | 2 | Opacity | 1 | 0.7 on the label body | See-through tags. |
-| 3 | Offset | none | `TranslateTransform Y="150"` on the label body | The label sits 150 units lower, closer to the car. |
+| 3 | Offset | none | `TranslateTransform Y="210"` on the label body | The label sits 210 units lower, closer to the car. |
 | 4 | Left boxes (prestige / wristband icons) | always | `Collapsed` when `CarLabelSessionMode` is `Freeroam` | No side icons in free roam. |
 | 5 | Right box | always | `Collapsed` in free roam | Same. |
 | 6 | Trim strip | shown unless interacting | `Collapsed` | Gone. |
 | 7 | Interaction highlight stroke | shown while interacting | `Collapsed` | Gone. |
-| 8 | Far-away pointer (`Arrow.png`, 164 x 164) | game colour | style: `#FF26E0C4` when `IsInConvoy` or `IsFriend` | Friends and convoy members get a teal pointer. |
+| 8 | Far-away pointer (`Arrow.png`, 164 x 164) | game colour | removed in 6.0 | No pointer under the name. |
 | 9 | Name backing bar (`LightweightBackground`) | visible | `Visibility="Collapsed"` | No bar behind the name. |
 | 10 | Name | drop-shadow copy (`Margin 7,7`, `A_Color_DropShadow`) + name in the style colour | shadow copy removed; name `#FFFFFFFF`, tracking 0.12, inside a `Viewbox` `MaxWidth 520`, `DownOnly`, opacity 1 for everyone | A clean white name in the same lettering as the map. Long gamertags shrink to fit instead of running wide. |
 | 11 | Player badge (`PlayerAdornmentControl`) | always | wrapped in a `Decorator`, `Collapsed` in free roam | No badge in free roam; it comes back in events. |

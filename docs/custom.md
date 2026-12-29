@@ -200,7 +200,7 @@ Choose club artwork or browse for your own PNG, JPG or BMP up to 24 MB. Select a
 
 ## Loader icon
 
-Turn the icon on for Bulma. Uncheck it for the original FH6 animation.
+Turn the icon on for the club character. Uncheck it for the original FH6 animation.
 
 For your own icon, use a transparent [Bink 2 loop](#make-a-bink-2-video) up to 24 MB. Mine is 624 × 624, two seconds at 30 frames a second.
 

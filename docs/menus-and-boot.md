@@ -16,9 +16,9 @@ Pick one under **HUD → Menu layout**. Your HUD preset doesn't change it.
 
 Title controls sit at the top left. The game and VHO versions stay at the bottom left.
 
-In Pause and its submenus, the shared button prompts sit beside your profile at the top left. Each thin outline fades from violet at the top to teal at the bottom. A 25% black overlay darkens the Pause backdrop.
+In Pause and its submenus, the shared button prompts sit beside your profile at the top left. Each button has one thin outline color, from violet at the top of the stack to teal at the bottom. A 25% black overlay darkens the Pause backdrop.
 
-Welcome uses flat rows with a thin gradient around the current choice. Arrows mark rows that open another list.
+The start menu buttons are one size, each with a thin single-color outline. Arrows mark rows that open another list.
 
 ![The pause menu closed, with Cars open and with Creative Hub open](images/set/pause-tree.jpg)
 

@@ -11,7 +11,7 @@
 
 **Mais adiante**
 
-- Digitar uma letra para pular até um carro.
+- Ir até um carro com uma só letra. Já é possível [buscar por marca, modelo ou ano](../custom.md#car-options).
 - Um mapa mais nítido.
 - Mais pontos de referência e viadutos mais claros.
 - A versão do jogo na Steam.

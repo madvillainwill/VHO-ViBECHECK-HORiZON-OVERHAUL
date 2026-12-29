@@ -2,18 +2,18 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></p>
 
-**VHO 1.0 Beta · Build 1133** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
+**VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
-本测试版接续 6.0 Beta（构建 82），改动尚未经过游戏内测试。 [提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+Full Suite 加快了新车辆文件的安装速度。两个版本都会在删除文件前检查文件夹是否被重定向。尚未在游戏内验证。 [提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
 <p align="center"><b>请选择一个适用于 PC 版《极限竞速：地平线 6》的安装程序。</b></p>
 
 | 版本 | 内容 |
 | --- | --- |
-| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Light.7z) | VHO 驾驶界面、HUD Maker、GEN2 地图、GPS、仪表、车队列表、深色菜单和基础设置。 |
-| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Full-Suite.7z) | 包含 Light 的全部功能，另有 GEN5 地图、车辆外观定制、视觉特效、高清场景和标牌、加载画面及自定义媒体。 |
+| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) | VHO 驾驶界面、HUD Maker、GEN2 地图、GPS、仪表、车队列表、深色菜单和基础设置。 |
+| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z) | 包含 Light 的全部功能，另有 GEN5 地图、车辆外观定制、视觉特效、高清场景和标牌、加载画面及自定义媒体。 |
 
-**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-GEN5-Map.7z)** · Light 的可选地图包，提升小地图和暂停菜单地图的清晰度。Full Suite 已包含此地图包。
+**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Light 的可选地图包，提升小地图和暂停菜单地图的清晰度。Full Suite 已包含此地图包。
 
 即使之前用的是 Light，若要继续使用车辆外观定制、自定义媒体或 Drive Lab，请选择 Full Suite。原来的 **VHO Lite** HUD 预设已更名为 **VHO Compact**。
 
@@ -27,7 +27,7 @@ Full Suite 默认开启 **GEN5 Map**、**HD scenery** 和 **Vehicle customizatio
 
 应用时，VHO 会移除已安装但未勾选的功能。切换到 Light 时，Full Suite 独有的功能也会被移除。
 
-<img src="../images/1133/hud-light.png" width="47%" alt="VHO Light · Build 1133">&nbsp;&nbsp;<img src="../images/1133/hud-full.png" width="47%" alt="VHO Full Suite · Build 1133">
+<img src="../images/1134/hud-light.png" width="47%" alt="VHO Light · Build 1134">&nbsp;&nbsp;<img src="../images/1134/hud-full.png" width="47%" alt="VHO Full Suite · Build 1134">
 
 在 Full Suite 中开启 **Vehicle customization** 即可显示 **CARS** 选项卡。图片和视频在 **MEDIA** 中设置。开启 **HD scenery** 后可使用 **TOOLS → Drive Lab**。
 
@@ -59,4 +59,4 @@ Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检
 
 ## 指南和资料
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [后续计划](ROADMAP.zh-CN.md) · [发行说明（英文）](../CHANGELOG.md#build-1133)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [后续计划](ROADMAP.zh-CN.md) · [发行说明（英文）](../CHANGELOG.md#build-1134)

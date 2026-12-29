@@ -117,9 +117,39 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 | Distant trees | More detail, later fades or both |
 | Grass | Stays visible farther out, with a denser option |
 
-<img src="images/shots/cars-ingame.jpg" width="100%" alt="Eight game screenshots: smoked tail lights on a white Nissan hatchback, a black Skyline GT-R, a black 350Z, a red Supra, a black Soarer and a green Fairlady Z, plus a glossy black tire">
+<details open>
+<summary><b>Smoked tails</b> · six examples at 100% tint</summary>
+<p>
+<img src="images/shots/groups/tails-1.jpg" width="32%" alt="Smoked tail lights on a red car, seen from behind">
+<img src="images/shots/groups/tails-2.jpg" width="32%" alt="Smoked tail light bar on a white car">
+<img src="images/shots/groups/tails-3.jpg" width="32%" alt="Smoked round tail lights on a black car">
+<img src="images/shots/groups/tails-4.jpg" width="32%" alt="Smoked tail lights on a green classic coupe">
+<img src="images/shots/groups/tails-5.jpg" width="32%" alt="Smoked tail lights on a black coupe with a teal livery">
+<img src="images/shots/groups/tails-6.jpg" width="32%" alt="Smoked tail lights on a white car at the festival">
+</p>
+<sub>The tint slider runs from 40% to 100%. These are at 100%.</sub>
+</details>
 
-<sub>Smoked tails on my own cars, and Wet Look tires at the bottom right.</sub>
+<details>
+<summary><b>Black badges</b> · four close-ups</summary>
+<p>
+<img src="images/shots/groups/badges-1.jpg" width="32%" alt="Black front emblem on a white hatchback">
+<img src="images/shots/groups/badges-2.jpg" width="32%" alt="Black model badge on a white tailgate">
+<img src="images/shots/groups/badges-3.jpg" width="32%" alt="Black model badge on a red car, under the tail light">
+<img src="images/shots/groups/badges-4.jpg" width="32%" alt="Front of a white hatchback with a black emblem">
+</p>
+<sub>Emblems and model badges go black instead of chrome.</sub>
+</details>
+
+<details>
+<summary><b>Wet Look tires</b> · one close-up</summary>
+<p>
+<img src="images/shots/groups/tires-1.jpg" width="32%" alt="Glossy black tire sidewall on a black wheel">
+</p>
+<sub>Darker, glossier sidewalls.</sub>
+</details>
+
+<sub>Screenshots of my own cars.</sub>
 
 ## GEN5 HD Textures
 

@@ -12,9 +12,9 @@
 
 Esta versão ainda não foi testada dentro do jogo. Pode haver erros.
 
-[Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[Enviar sugestões](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
-| Edition | | |
+| Edição | Tamanho | Conteúdo |
 |:--|:--|:--|
 | [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | Todos os recursos, minimapa Gen2 atualizado e todos os mods de carros. |
 | [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 704&nbsp;MB | Tudo do Light, mais mapa HD GEN5, cerejeiras, folhagem, grama e superfícies aprimoradas. |
@@ -45,4 +45,4 @@ Se uma atualização do Fast Startup falhar, você pode tentar de novo. Sem o re
 
 **Guias e documentação**
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menus](../menus-and-boot.md) · [Cars](../custom.md) · [Research](../notes/README.md)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menus](../menus-and-boot.md) · [Carros](../custom.md) · [Pesquisa](../notes/README.md) · [Próximos passos](ROADMAP.pt-BR.md)

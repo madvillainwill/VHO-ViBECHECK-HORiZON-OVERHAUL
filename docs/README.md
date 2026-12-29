@@ -30,7 +30,7 @@
 
 ## A driving screen you can read at a glance
 
-<img src="images/shots/hud-labelled.jpg" width="100%" alt="Driving a red Toyota Supra with each part of the VHO screen labelled: compass, convoy list, terrain minimap, car card, skill feed, drift radar and gauges">
+<img src="images/shots/hud-labelled.jpg" width="100%" alt="Red Toyota Supra with labels for the compass, convoy list, terrain minimap, car card, skill feed, drift radar and gauges">
 
 The minimap shows real roads and buildings. Your own car, in its own paint, sits in the corner. Move, resize or hide any part with the HUD Maker.
 
@@ -45,8 +45,8 @@ Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one 
 <p>
 <img src="images/shots/groups/tails-9.jpg" width="32%" alt="Black Supra from behind with smoked tail lights and black badges">
 <img src="images/shots/groups/tails-8.jpg" width="32%" alt="Black WRX from behind with smoked tail lights">
-<img src="images/shots/groups/tails-1.jpg" width="32%" alt="Smoked tail lights on a red car, seen from behind">
-<img src="images/shots/groups/tails-2.jpg" width="32%" alt="Smoked tail light bar on a white car">
+<img src="images/shots/groups/tails-1.jpg" width="32%" alt="Smoked tail lights on a red Toyota Supra">
+<img src="images/shots/groups/tails-5.jpg" width="32%" alt="Smoked tail lights on a black Toyota Soarer with teal graphics">
 <img src="images/shots/groups/tails-11.jpg" width="32%" alt="Close-up of smoked round tail lights on a black Skyline">
 <img src="images/shots/groups/tails-6.jpg" width="32%" alt="White 240SX with smoked tail lights">
 </p>
@@ -55,11 +55,11 @@ Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one 
 <details>
 <summary><b>Black badges</b></summary>
 <p>
+<img src="images/shots/groups/badges-1.jpg" width="32%" alt="Black Mazda emblem above the front grille">
+<img src="images/shots/groups/badges-3.jpg" width="32%" alt="Black Toyota Supra lettering below the right tail light">
+<img src="images/shots/groups/badges-2.jpg" width="32%" alt="Black MAZDASPEED lettering on a white tailgate">
 <img src="images/shots/groups/badges-7.jpg" width="32%" alt="Black Toyota and Supra badges on a black Supra">
-<img src="images/shots/groups/badges-1.jpg" width="32%" alt="Black front emblem on a white hatchback">
-<img src="images/shots/groups/badges-2.jpg" width="32%" alt="Black model badge on a white tailgate">
-<img src="images/shots/groups/badges-3.jpg" width="32%" alt="Black model badge on a red car, under the tail light">
-<img src="images/shots/groups/badges-4.jpg" width="32%" alt="Front of a white hatchback with a black emblem">
+<img src="images/shots/groups/badges-5.jpg" width="32%" alt="Subaru emblem in a black grille beside a red STI badge">
 </p>
 </details>
 

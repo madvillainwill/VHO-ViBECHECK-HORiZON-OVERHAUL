@@ -38,12 +38,12 @@ using VHO59;
 [assembly: AssemblyDescription("VHO v6.0 (beta) installer and HUD layout editor for Forza Horizon 6")]
 [assembly: AssemblyProduct("ViBECHECK HORiZON OVERHAUL")]
 [assembly: AssemblyCompany("ViBECHECK Car Club")]
-[assembly: AssemblyFileVersion("6.0.0.76")]
+[assembly: AssemblyFileVersion("6.0.0.77")]
 [assembly: AssemblyInformationalVersion("v6.0 (beta)")]
 [assembly: AssemblyTitle("VHO v6.0 (beta) Light")]
 [assembly: CompilationRelaxations(8)]
 [assembly: RuntimeCompatibility(WrapNonExceptionThrows = true)]
-[assembly: AssemblyVersion("6.0.0.76")]
+[assembly: AssemblyVersion("6.0.0.77")]
 internal static class VhoStartup58
 {
 	[STAThread]
@@ -3264,7 +3264,7 @@ internal static class Program
 
 	private const string AudioPin58 = "D16B97199899B722004665B488DE393F5790192548CC283C2A76A254B0D6632F";
 
-	private const string AudioNeed58 = "Put a compatible 2.0.1 ZIP or folder in audio, then select Rescan.";
+	private const string AudioNeed58 = "Browse to the 2.0.1 pack ZIP, or put its folder in audio and select Rescan.";
 
 	private const string AudioBad58 = "Incompatible or incomplete audio pack. Use the complete 2.0.1 ZIP or folder.";
 
@@ -3389,7 +3389,7 @@ internal static class Program
 			Id = "audio58",
 			Group = "MEDIA",
 			Title = "Improved audio",
-			Blurb = "Put a compatible 2.0.1 ZIP or folder in audio, then select Rescan.",
+			Blurb = "Browse to the 2.0.1 pack ZIP, or put its folder in audio and select Rescan.",
 			Untested = true
 		},
 		new Mod
@@ -4625,6 +4625,8 @@ internal static class Program
 
 	private static string AudioSourceStatus58;
 
+	private static string AudioPick58;
+
 	private static bool AudioScanning58;
 
 	private static readonly Dictionary<string, WorldFile56> WorldFiles56;
@@ -4963,7 +4965,7 @@ internal static class Program
 				bool num;
 				if (!World56(mod.Id))
 				{
-					if (AllowedVehicle(mod, file) || (!(mod.Id != "carextras") && CarExtras.Contains(file)) || file == "media/audio/fmodbanks/GLB_RadioPressStart.assets.bank" || Splash.Contains(file))
+					if (AllowedVehicle(mod, file) || (mod.Id == "huda" && mod.Src[file] == "flames76" && file == "mediapc/PopcornFX/particles/car/car_exhaust_fire.pkfx") || (!(mod.Id != "carextras") && CarExtras.Contains(file)) || file == "media/audio/fmodbanks/GLB_RadioPressStart.assets.bank" || Splash.Contains(file))
 					{
 						continue;
 					}
@@ -6851,10 +6853,16 @@ internal static class Program
 	{
 		try
 		{
+			string picked = AudioPick58;
+			if (picked != null && AudioNatural58(picked, folder: false))
+			{
+				AudioZip58(picked, result);
+				return "Audio pack 2.0.1 verified.";
+			}
 			string audioFolder = AudioFolder58;
 			if (!AudioNatural58(audioFolder, folder: true))
 			{
-				return "Put a compatible 2.0.1 ZIP or folder in audio, then select Rescan.";
+				return "Browse to the 2.0.1 pack ZIP, or put its folder in audio and select Rescan.";
 			}
 			HashSet<string> hashSet = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 			bool flag = false;
@@ -6911,7 +6919,7 @@ internal static class Program
 			}
 			if (hashSet.Count == 0)
 			{
-				return flag ? "Incompatible or incomplete audio pack. Use the complete 2.0.1 ZIP or folder." : "Put a compatible 2.0.1 ZIP or folder in audio, then select Rescan.";
+				return flag ? "Incompatible or incomplete audio pack. Use the complete 2.0.1 ZIP or folder." : "Browse to the 2.0.1 pack ZIP, or put its folder in audio and select Rescan.";
 			}
 			string text3 = hashSet.First();
 			if (Directory.Exists(text3))
@@ -7146,6 +7154,10 @@ internal static class Program
 			{
 				AudioScanning58 = false;
 				AudioSourceStatus58 = outcome;
+				if (outcome != "Audio pack 2.0.1 verified.")
+				{
+					AudioPick58 = null;
+				}
 				if (!Applying)
 				{
 					AudioText58();
@@ -7172,7 +7184,7 @@ internal static class Program
 			}
 			if (!AudioNatural58(AudioFolder58, folder: true))
 			{
-				throw new IOException(T("Put a compatible 2.0.1 ZIP or folder in audio, then select Rescan."));
+				throw new IOException(T("Browse to the 2.0.1 pack ZIP, or put its folder in audio and select Rescan."));
 			}
 			Process.Start(new ProcessStartInfo(AudioFolder58)
 			{
@@ -7180,10 +7192,26 @@ internal static class Program
 			});
 		});
 		Button rescan = PictureButton("Rescan", StartAudioScan58);
+		Button pick = PictureButton("Browse…", delegate
+		{
+			if (!AudioScanning58 && !Applying && !Selecting && !Checking58)
+			{
+				string file = PickFile("ZIP 2.0.1", "ZIP (*.zip)|*.zip");
+				if (file != null)
+				{
+					AudioPick58 = file;
+					StartAudioScan58();
+				}
+			}
+		});
+		pick.Name = "AudioBrowse77";
+		CompactButton56(pick);
+		pick.Margin = new Thickness(0.0, 0.0, 5.0, 0.0);
 		CompactButton56(button);
 		CompactButton56(rescan);
 		button.Margin = new Thickness(0.0, 0.0, 5.0, 0.0);
 		rescan.Margin = new Thickness(0.0);
+		wrapPanel.Children.Add(pick);
 		wrapPanel.Children.Add(button);
 		wrapPanel.Children.Add(rescan);
 		stackPanel.Children.Add(hint);
@@ -7193,10 +7221,12 @@ internal static class Program
 			bool flag = AudioManaged58();
 			bool flag2 = AudioSourceStatus58 == "Audio pack 2.0.1 verified.";
 			bool flag3 = State.ContainsKey("cfg|audio58-pending");
-			string text = (flag3 ? "Audio update interrupted. Apply again to recover." : ((flag && !flag2 && !AudioScanning58 && AudioSourceStatus58 == "Put a compatible 2.0.1 ZIP or folder in audio, then select Rescan.") ? "Audio is installed. You can turn it off without the pack." : AudioSourceStatus58));
+			string text = (flag3 ? "Audio update interrupted. Apply again to recover." : ((flag && !flag2 && !AudioScanning58 && AudioSourceStatus58 == "Browse to the 2.0.1 pack ZIP, or put its folder in audio and select Rescan.") ? "Audio is installed. You can turn it off without the pack." : AudioSourceStatus58));
 			hint.Text = T(text);
 			hint.Foreground = Brush((flag3 || text == "Incompatible or incomplete audio pack. Use the complete 2.0.1 ZIP or folder." || text == "Keep one audio ZIP or extracted pack in the audio folder.") ? "#FFC767" : (flag2 ? "#81E3CA" : "#BEB3DB"));
 			rescan.IsEnabled = !AudioScanning58;
+			pick.IsEnabled = !AudioScanning58;
+			AutomationProperties.SetName(pick, T("Browse…") + " · ZIP 2.0.1");
 			check.IsEnabled = flag || flag2 || flag3;
 			if (!check.IsEnabled && check.IsChecked == true)
 			{
@@ -19204,7 +19234,7 @@ internal static class Program
 				{
 					BitmapImage image = new BitmapImage(); image.BeginInit(); image.CacheOption = BitmapCacheOption.OnLoad; image.StreamSource = stream; image.EndInit(); image.Freeze();
 					details.Children.Add(new Image { Source = image, Height = 110, Stretch = Stretch.Uniform, HorizontalAlignment = HorizontalAlignment.Left, Margin = new Thickness(0,5,0,0) });
-					details.Children.Add(Words2("1080p gameplay reference · earlier layout", 11, "#BEB3DB"));
+					details.Children.Add(Words2("In-game picture from an earlier version", 11, "#BEB3DB"));
 				}
 			}
 		}
@@ -24714,7 +24744,7 @@ internal static class Program
 			},
 			{
 				"No Traffic is on too. Turn it off under QOL.",
-				new string[6] { "Sin tráfico también está activado. Puedes quitarlo en JUEGO.", "Sem trânsito também está ativado. Desative em JOGO.", "Sans circulation est aussi activé. Désactivez-le dans JEU.", "Ohne Verkehr ist auch an. Abschalten unter SPIEL.", "「一般車なし」もオンです。「ゲーム」でオフにできます。", "“关闭交通车辆”也已开启，可在“游戏”中关闭。" }
+				new string[6] { "Sin tráfico también está activado. Puedes quitarlo en QOL.", "Sem trânsito também está ativado. Desative em QOL.", "Sans circulation est aussi activé. Désactivez-le dans QOL.", "Ohne Verkehr ist auch an. Abschalten unter QOL.", "「一般車なし」もオンです。「QOL」でオフにできます。", "“关闭交通车辆”也已开启，可在“QOL”中关闭。" }
 			},
 			{
 				"HUD backup selected. Review it before applying.",
@@ -25072,8 +25102,8 @@ internal static class Program
 				new string[6] { "Volver a buscar", "Buscar de novo", "Rechercher", "Neu suchen", "再スキャン", "重新扫描" }
 			},
 			{
-				"Put a compatible 2.0.1 ZIP or folder in audio, then select Rescan.",
-				new string[6] { "Guarda el ZIP 2.0.1 o el paquete extraído en audio y pulsa Volver a buscar.", "Coloque o ZIP 2.0.1 ou o pacote extraído em audio e clique em Buscar de novo.", "Placez le ZIP 2.0.1 ou le pack extrait dans audio et cliquez sur Rechercher.", "ZIP oder entpacktes Paket 2.0.1 in audio ablegen und Neu suchen wählen.", "2.0.1 の ZIP または展開したパックを audio フォルダーに入れ、再スキャンしてください。", "将 2.0.1 ZIP 或已解压的包放入 audio 文件夹并重新扫描。" }
+				"Browse to the 2.0.1 pack ZIP, or put its folder in audio and select Rescan.",
+				new string[6] { "Pulsa Examinar y elige el ZIP 2.0.1, o guarda la carpeta en audio y pulsa Volver a buscar.", "Clique em Procurar e escolha o ZIP 2.0.1, ou coloque a pasta em audio e clique em Buscar de novo.", "Cliquez sur Parcourir et choisissez le ZIP 2.0.1, ou placez le dossier dans audio et cliquez sur Rechercher.", "Mit Durchsuchen das ZIP 2.0.1 wählen oder den Ordner in audio ablegen und Neu suchen wählen.", "「参照」で 2.0.1 の ZIP を選ぶか、展開したフォルダーを audio に入れて再スキャンしてください。", "点击“浏览”选择 2.0.1 ZIP，或将文件夹放入 audio 并重新扫描。" }
 			},
 			{
 				"Checking audio pack…",
@@ -25116,8 +25146,8 @@ internal static class Program
 				new string[6] { "Coches mejorados", "Carros aprimorados", "Voitures améliorées", "Verbesserte Autos", "車の外観を強化", "车辆外观增强" }
 			},
 			{
-				"Wet Look tire shine, wheel blur removal and 50–200 backfire.",
-				new string[6] { "Brillo de neumáticos Wet Look, ruedas sin desenfoque y petardeo de 50 a 200.", "Brilho Wet Look nos pneus, rodas sem desfoque e estouros de 50 a 200.", "Pneus brillants Wet Look, roues sans flou et retours de flamme de 50 à 200.", "Wet-Look-Reifenglanz, scharfe Räder und Fehlzündungen von 50 bis 200.", "タイヤに光沢を追加し、ホイールのブラーを除去。バックファイアは50～200。", "湿亮轮胎、移除车轮模糊、排气回火间隔 50–200。" }
+				"Glossy tires, sharp wheels at speed and bigger backfires.",
+				new string[6] { "Neumáticos brillantes, ruedas nítidas a alta velocidad y llamas de escape más grandes.", "Pneus brilhantes, rodas nítidas em alta velocidade e chamas de escape maiores.", "Pneus brillants, roues nettes à grande vitesse et retours de flamme plus grands.", "Glänzende Reifen, scharfe Räder bei hohem Tempo und größere Fehlzündungsflammen.", "タイヤに光沢を追加し、高速でもホイールをくっきり表示。バックファイアの炎も大きくなります。", "亮泽轮胎、高速时车轮依然清晰、回火火焰更大。" }
 			},
 			{
 				"Includes Quiet Boot, Skip Festival Clips and Quick Wheelspins.",
@@ -25177,7 +25207,7 @@ internal static class Program
 			},
 			{
 				"Keep the original HUD. Menu layout is a separate choice under Game.",
-				new string[6] { "Conserva el HUD original. Elige el diseño de los menús en Juego.", "Mantenha o HUD original. Escolha o layout dos menus em Jogo.", "Conservez le HUD d’origine. Choisissez la disposition des menus dans Jeu.", "Behalte das Original-HUD. Wähle das Menülayout unter Spiel.", "標準の HUD を使います。メニューの配置は「ゲーム」で別に選べます。", "保留原版 HUD。可在“游戏”中单独选择菜单布局。" }
+				new string[6] { "Conserva el HUD original. Elige el diseño de los menús en QOL.", "Mantenha o HUD original. Escolha o layout dos menus em QOL.", "Conservez le HUD d’origine. Choisissez la disposition des menus dans QOL.", "Behalte das Original-HUD. Wähle das Menülayout unter QOL.", "標準の HUD を使います。メニューの配置は「QOL」で別に選べます。", "保留原版 HUD。可在“QOL”中单独选择菜单布局。" }
 			},
 			{
 				"BEFORE",
@@ -25683,7 +25713,7 @@ internal static class Program
 		AddExpansionText62();
 		AudioFiles58 = AudioTable58();
 		AudioByPath58 = AudioFiles58.ToDictionary((AudioRecord58 x) => x.Rel, StringComparer.OrdinalIgnoreCase);
-		AudioSourceStatus58 = "Put a compatible 2.0.1 ZIP or folder in audio, then select Rescan.";
+		AudioSourceStatus58 = "Browse to the 2.0.1 pack ZIP, or put its folder in audio and select Rescan.";
 		WorldFiles56 = new Dictionary<string, WorldFile56>(StringComparer.Ordinal)
 		{
 			{

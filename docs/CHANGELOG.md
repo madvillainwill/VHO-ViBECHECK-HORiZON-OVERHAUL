@@ -7,7 +7,8 @@ Updated December 28, 2026
 - The minimap is closer, and other drivers show as small car arrows that point the way they are going.
 - Start menu buttons are all the same size, with a thin outline.
 - You can turn traffic back on, even after an older install.
-- Backfire flames look sharper and are timed to feel more like a real car's.
+- Backfire flames are sharper, and this version makes them about twice as big. They're timed to feel more like a real car's. I haven't seen the new size in the game yet.
+- A Browse button lets you pick the optional audio pack's .zip from any folder.
 - Installing is faster, and VHO can clean up after itself even if its own records go missing.
 
 This is a beta, and I haven't checked this version in the game yet, so expect bugs.

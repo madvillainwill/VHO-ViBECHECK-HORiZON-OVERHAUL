@@ -17,7 +17,7 @@ Cette version n'a pas encore été testée en jeu. Des bugs sont possibles.
 | Edition | | |
 |:--|:--|:--|
 | [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 111&nbsp;MB | Toutes les fonctions, minicarte Gen2 mise à jour et tous les mods de voitures. |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 675&nbsp;MB | Tout le contenu de Light, plus la carte HD GEN5, les cerisiers, le feuillage, l’herbe et les surfaces améliorés. |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 674&nbsp;MB | Tout le contenu de Light, plus la carte HD GEN5, les cerisiers, le feuillage, l’herbe et les surfaces améliorés. |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 

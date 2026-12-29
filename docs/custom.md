@@ -20,7 +20,7 @@ Each car option under **QOL** has its own switch. Pick any mix.
 | **Chrome blackout** | Darker rear trim on the 1969 Fairlady Z 432 and 1971 Skyline 2000GT-R |
 | **Black badges** | Darker exterior logos on 638 variants |
 
-Wet Look tires, no wheel blur and retimed backfires come with the VHO+, VHO (no terrain) and VHO Lite presets.
+Wet Look tires, no wheel blur and bigger, retimed backfires come with the VHO+, VHO (no terrain) and VHO Lite presets.
 
 **Updating from 5.4.8?** VHO keeps the cars you already picked. Check an option for the full set or clear it to remove it, then press **APPLY**.
 
@@ -181,8 +181,9 @@ This optional switch uses your own compatible 2.0.1 pack. VHO doesn’t include 
 
 **This pack includes a loader DLL (`wevtapi.dll`), and VHO copies it into the game folder.** It’s the only VHO option that adds a DLL, so leave it off if you don’t want one.
 
-1. Open **MEDIA → Improved audio → Open folder**. Add your original ZIP or extracted pack. Keep the pack's internal folders intact.
-2. Press **Rescan**. VHO checks the supported audio files and required loader components. It skips unrelated splash and interface files.
+1. Open **MEDIA → Improved audio**, press **Browse…** and pick the pack's original .zip. It can be in any folder.
+   If your pack is already extracted, press **Open folder**, put it there with its folders intact, then press **Rescan**.
+2. VHO checks the supported audio files and required loader components. It skips unrelated splash and interface files.
 3. Close FH6, check **Improved audio** and press **APPLY**. To remove the files VHO installed, clear the box and apply again.
 
 If VHO detects a conflicting audio install, it leaves the existing files alone. Other VHO options work without an audio pack.

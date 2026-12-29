@@ -2,7 +2,9 @@
 
 [← Back to VHO](README.md) · [Car options](#car-options) · [Media](#media) · [Make a Bink 2 video](#make-a-bink-2-video) · [Improved audio](#improved-audio)
 
-Close FH6 before applying changes. The examples below still need in-game checks in Build 1133.
+Close FH6 before applying changes. To make a large selection, set the car groups and finishes first, then press **APPLY** once. Full Suite can write up to four new car files at a time. It checks replacements individually and keeps temporary data for undo. Leave free space for that copy until the operation finishes.
+
+If Windows blocks a file, close the app using it. Check the result for a **Vehicle restore** folder before trying again. VHO keeps earlier car files there when another file occupies their destination. The examples below still need in-game checks.
 
 <a name="custom"></a>
 
@@ -10,7 +12,7 @@ Close FH6 before applying changes. The examples below still need in-game checks 
 
 In Full Suite, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. For a group, choose a feature from the main list. Review the supported cars, then press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
 
-![Full Suite CARS tab with the search box and group options for lights, grilles, badges and more](images/1133/cars.png)
+![Full Suite CARS tab with the search box and group options for lights, grilles, badges and more](images/1134/cars.png)
 
 | Option | What it changes |
 | --- | --- |
@@ -38,7 +40,7 @@ On the 1974 Mazda 808 wagon, **Badges** controls the grille and the trim above t
 
 Open **MEDIA** in Full Suite for pictures and videos. For sound, use **QOL** in either installer.
 
-![Media tab with splash images, loader icon, pictures and videos](images/1133/media.png)
+![Media tab with splash images, loader icon, pictures and videos](images/1134/media.png)
 
 ### Splash screen
 

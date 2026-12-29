@@ -17,7 +17,7 @@
 | Edition | | |
 |:--|:--|:--|
 | [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | 全機能、更新されたGen2ミニマップ、すべての車両Mod。 |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 688&nbsp;MB | Lightの全機能に加え、GEN5 HDマップ、桜、草木、草地、路面の強化。 |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 704&nbsp;MB | Lightの全機能に加え、GEN5 HDマップ、桜、草木、草地、路面の強化。 |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 
@@ -38,6 +38,10 @@ Windows 10/11 · PC Game Pass · vibecheck, LLC
 <img src="../images/600/hud-light.png" width="47%" alt="Light">&nbsp;&nbsp;<img src="../images/600/hud-full.png" width="47%" alt="Full">
 
 FH6を終了し、どちらかを展開してVHO.exeを開き、APPLYを押してください。FullにはGEN5が含まれます。その後、FH6でUIスケールを66%にし、セーフゾーンのスライダーを2つとも左端にしてください。
+
+FH6 を終了し、**TOOLS** で **Remove installed mods** を選びます。編集した画面ファイルは **Set aside** に移動される場合があります。インストール記録がない場合は、続行する前にファイル一覧を確認してください。Xbox アプリでゲームを検証、修復する前に、ほかの MOD のバックアップを取ってください。
+
+Fast Startup の更新に失敗しても再試行できます。インストール記録がない場合は、観客とクラクションの音の変更も確認します。
 
 **ガイドと資料**
 

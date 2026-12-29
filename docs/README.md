@@ -6,7 +6,7 @@
 
 **Give Forza Horizon 6 a new look.** A cleaner driving screen, darker menus, blacked-out cars and sharper scenery.
 
-**Extract the download. Double-click VHO.exe. Press APPLY.** You can undo it from the same window.
+**Close FH6. Extract the whole folder. Open VHO.exe and press APPLY.** You can undo it from the same window.
 
 <img src="images/600/hud-full.png" width="60%" alt="The VHO installer window with its four tabs and the APPLY button">
 
@@ -14,7 +14,7 @@
 
 **[Get Light, 125 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z)** · every feature and car option
 
-**[Get Full, 688 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z)** · everything in Light, plus sharper trees, roads, signs and maps
+**[Get Full, 704 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z)** · everything in Light, plus sharper trees, roads, signs and maps
 
 For Windows 10 and 11, Xbox app or PC Game Pass. Close the game before you install. This is a beta, and I haven't checked this version in the game yet, new menus included, so expect bugs.
 
@@ -82,20 +82,25 @@ Use your own startup picture, loading screens and menu video. Pick darker menus,
 
 </details>
 
+## Installer fixes
+
+- If a Fast Startup update fails, VHO keeps track of the installed file so you can retry or remove it. Browse and install now asks you to confirm the destination.
+- If the install record goes missing, VHO checks for sound edits even when you installed only crowd or horn changes. It asks before restoring verified originals and lists files that still need attention.
+- Apply reuses verified texture data and car file checksums to reduce repeated work. Windows now identifies the Full installer correctly.
+
 ## If something goes wrong
 
-Open VHO, go to **TOOLS** and press **Remove installed mods**. That puts the original files back. Files that changed after you installed are left alone.
+Close FH6. In **TOOLS**, choose **Remove installed mods**. VHO can move edited screens to **Set aside**. Check the location in the results. If the install record is missing, review the file list before approving the move.
 
-<details>
-<summary><b>VHO itself won't work?</b></summary>
+Keep your VHO backups. If a game file still needs repair, back up your other mods before using **Verify and repair** in the Xbox app. Check the menu music, crowd and horns before reinstalling.
 
-Close the game and delete the `mediapc` folder in the game's Content folder. This removes every mod in it, not only VHO's. Then open VHO and press **Remove installed mods** once, to put back the few game files VHO swaps outside that folder.
+As a last resort, close FH6 and back up the entire mediapc folder outside the game. Check that the backup opens before deleting mediapc. Deleting it removes every mod in that folder. It cannot restore audio files in media or remove separate DLLs.
 
-</details>
+Some car titles can overlap the character on the car card. On the 1974 Mazda 808 wagon, the grille and trim above the plate follow the Badges setting.
 
 ## How it works
 
-VHO is made of game UI files, textures and .xml edits. No DLLs and no injection, with two exceptions that you add yourself: the optional Improved audio pack and the optional Fast Startup mod each include a DLL. Modding still carries account risk.
+VHO changes game screens, textures and XML files. Improved audio and Fast Startup are separate, optional downloads. Each installs a DLL in the game folder. Modding still carries account risk.
 
 Signed by vibecheck, LLC. Also on [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318). [Send feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 

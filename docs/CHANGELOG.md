@@ -2,6 +2,9 @@
 
 Updated December 29, 2026
 
+- If a Fast Startup update fails, VHO keeps track of the installed file so you can retry or remove it. Browse and install now asks you to confirm the destination.
+- If the install record goes missing, VHO checks for sound edits even when you installed only crowd or horn changes. It asks before restoring verified originals and lists files that still need attention.
+- Apply reuses verified texture data and car file checksums to reduce repeated work. Windows now identifies the Full installer correctly.
 - Find any car by typing its make, model or year, then set it up on its own.
 - Smoked lights is now one switch for tail lights, front lights, lenses and side markers. A new option blacks out the light surrounds and makes the bulbs 15% brighter.
 - Black out more of the car: chrome trim on 490 cars, grilles on 230, door handles and tow hooks on 384, and a full black interior on 687.
@@ -15,9 +18,11 @@ Updated December 29, 2026
 - Wheelspins are dark instead of bright, and the title and loading screens have new artwork.
 - Backfires start blue, turn orange and throw a few tiny sparks. Exhaust vapor is easier to see.
 - No crowd noise and Quieter horns are two sound options. Both start off.
-- Pressing APPLY on a lot of cars takes about a third less time, and VHO shows which car it's working on.
+- VHO shows which car it’s working on.
 - Fast Startup by TigerHix can go in from VHO. It's a separate mod that you download from its own page, and it includes a DLL.
 
 This is a beta, and I haven't checked this version in the game yet, new menus included, so expect bugs.
+
+Some car titles can overlap the character on the car card. On the 1974 Mazda 808 wagon, the grille and trim above the plate follow the Badges setting.
 
 [Older versions](notes/release-history-through-5.4.8.md)

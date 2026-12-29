@@ -75,8 +75,8 @@ They only work with the game version they were made for. If your sound file is d
 **It includes a DLL (`version.dll`), and VHO copies it into the game folder.** Leave it out if you don't want one.
 
 1. Under **QOL**, press **Open its Nexus page** and download it.
-2. Close the game, press **Browse** and pick the file. It goes in right away.
-3. **Remove** takes it out again.
+2. Close FH6. Choose **Browse and install** and select the download from TigerHix. Check the file before confirming. VHO copies it immediately when you confirm, without waiting for **APPLY**.
+3. Use **Remove** in the same row to uninstall VHO’s copy. If the file has changed, check the message before taking any further action.
 
 If another mod already put a `version.dll` there, VHO leaves it alone.
 

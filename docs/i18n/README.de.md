@@ -17,7 +17,7 @@ Diese Version wurde noch nicht im Spiel getestet. Fehler sind möglich.
 | Edition | | |
 |:--|:--|:--|
 | [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | Alle Funktionen, aktualisierte Gen2-Minimap und sämtliche Fahrzeug-Mods. |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 688&nbsp;MB | Alles aus Light plus GEN5-HD-Karte, verbesserte Kirschblüten, Vegetation, Gras und Oberflächen. |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 704&nbsp;MB | Alles aus Light plus GEN5-HD-Karte, verbesserte Kirschblüten, Vegetation, Gras und Oberflächen. |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 
@@ -38,6 +38,10 @@ Besteht aus UI-Dateien des Spiels, Texturen und .xml-Änderungen, die zusammenar
 <img src="../images/600/hud-light.png" width="47%" alt="Light">&nbsp;&nbsp;<img src="../images/600/hud-full.png" width="47%" alt="Full">
 
 FH6 schließen, eine Edition entpacken, VHO.exe öffnen und APPLY wählen. Full enthält GEN5. Stelle danach in FH6 die UI-Skalierung auf 66 % und beide Safe-Zone-Regler ganz nach links.
+
+Schließe FH6. Wähle in **TOOLS** die Option **Remove installed mods**. VHO kann bearbeitete Menüs unter **Set aside** sichern. Prüfe die Dateiliste, falls der Installationsnachweis fehlt. Sichere andere Mods, bevor du in der Xbox-App die Spieldateien überprüfst und reparierst.
+
+Nach einem fehlgeschlagenen Fast Startup-Update kannst du es erneut versuchen. Bei fehlendem Installationsnachweis prüft VHO auch Änderungen an Zuschauergeräuschen und Hupen.
 
 **Anleitungen und Dokumentation**
 

@@ -20,10 +20,10 @@ I feel VHO is about 95% there. I'm still ironing out the menus, and bugs will po
 
 ## VHO 5.4.5 Beta
 
-- **CUSTOM → Enhanced cars** deepens the tint on [107 rear-light variants](custom.md#smoked-tails), including 48 Nissan and 47 Toyota variants with traffic models. Highlights include the ’97 Soarer GT-T, ’97 Chaser Tourer V and ’91 Chaser GT Twin Turbo.
+- **CUSTOM → Enhanced cars** deepens the tint on [107 rear-light variants](../custom.md#custom), including 48 Nissan and 47 Toyota variants with traffic models. Highlights include the ’97 Soarer GT-T, ’97 Chaser Tourer V and ’91 Chaser GT Twin Turbo.
 - **Enhanced cars** also darkens both rear bumper variants, lamp dividers and surrounds on the ’69 Fairlady Z 432. The ’71 Skyline 2000GT-R gets darker rear bumper chrome, side marker trim and center rear lamp trim. The light emitters stay unchanged.
 - **CUSTOM → Blacked-out badges** has its own checkbox for 577 supported variants. It starts off.
-- The [ViBunny Skyline loading guide](custom.md#loading-pictures) replaces the Soarer when you leave loading pictures and video off with the VHO HUD.
+- The [ViBunny Skyline loading guide](../custom.md#loading-pictures) replaces the Soarer when you leave loading pictures and video off with the VHO HUD.
 - Title controls stay at the top left. Pause and submenu prompts sit beside the profile with thin outlines that fade from violet to teal vertically. A 25% black overlay darkens the Pause backdrop.
 - **Tune** connects categories including **Brake** to their settings. Driving physics stay unchanged.
 - **Convoy** gives names more room and keeps the car class in the roster. The floating class badge is hidden. Menu and driving car cards match in size and tilt.
@@ -47,7 +47,7 @@ I feel VHO is about 95% there. I'm still ironing out the menus, and bugs will po
 - Upgrade rows now have consistent spacing and type size. The list fits up to six rows with a larger part preview on the right and stats below. The selected row gets a thin violet-to-teal outline.
 - Adjusted the Garage and Convoy car card to fit the thumbnail, model and class badge. Increased the size of the driving card’s leaves and grit.
 - Both Light and Full added **GAME → Drive Lab**. The Gen4 download for Light stayed the same.
-- Try extra tree detail, later tree fades or one of two grass settings. All start off. [Scenery setup](menus-and-boot.md#drive-lab)
+- Try extra tree detail, later tree fades or one of two grass settings. All start off. [Scenery setup](../menus-and-boot.md#drive-lab)
 - Welcome uses flat rows with a thin gradient outline. Loading screens show a Soarer setup guide when you haven't picked pictures or video. The loading icon stays in the bottom left. The title screen shows the game and VHO versions beneath it.
 
 ## VHO 5.4.2 Beta
@@ -63,7 +63,7 @@ I feel VHO is about 95% there. I'm still ironing out the menus, and bugs will po
 
 - Light and Full made the terrain download optional.
 - Added a file picker for the Gen4 map pack.
-- VHO still recognizes `Custom/HD Map.zip`. Where Windows `tar` supports RAR, you can also select a single, unencrypted RAR containing the verified ZIP or all 340 verified tiles. [Map setup](hud-maker.md#hd-map)
+- VHO still recognizes `Custom/HD Map.zip`. Where Windows `tar` supports RAR, you can also select a single, unencrypted RAR containing the verified ZIP or all 340 verified tiles. [Map setup](../hud-maker.md#hd-map)
 
 ## VHO 5.4 Beta
 
@@ -76,7 +76,7 @@ I feel VHO is about 95% there. I'm still ironing out the menus, and bugs will po
 
 ## VHO 5.2 Beta
 
-![The minimap, car card and score, convoy list, name tags and gauges up close](images/set/hud-close-up.jpg)
+![The minimap, car card and score, convoy list, name tags and gauges up close](../images/set/hud-close-up.jpg)
 
 Fixes the 5.1 crash while the game loads, and the "Unrecognized start screen" error when updating with a menu video. The race timer has no boxes, Bulma can pop in when a skill chain ends, and she's at the bottom left on loading screens.
 
@@ -135,7 +135,7 @@ Turn them on under **GAME → Tree menus**. Pick something and the next level fo
 
 **Your own screens**
 
-Bring your own splash screen, loader icon, loading pictures, loading video and menu video. [How to](custom.md)
+Bring your own splash screen, loader icon, loading pictures, loading video and menu video. [How to](../custom.md)
 
 Without them, loading is just the small loader on black.
 
@@ -188,11 +188,11 @@ Options stay closed until you pick a category, and picking it again closes them.
 <details>
 <summary><b>Redrawn minimap · Builds 35 and 36</b></summary>
 
-![Hakone and the roads around it before and after the redraw, in spring and winter](images/changelog/map-hakone.jpg)
+![Hakone and the roads around it before and after the redraw, in spring and winter](../images/changelog/map-hakone.jpg)
 
 The roads around 18 drift zones are redrawn for all four seasons: clean dark asphalt, red corners, bridges and dirt tracks, so the hairpins stay readable while you’re sideways.
 
-![Six more drift zones before and after the redraw](images/changelog/map-drift-zones.jpg)
+![Six more drift zones before and after the redraw](../images/changelog/map-drift-zones.jpg)
 
 *Map art straight from the mod files.*
 
@@ -203,7 +203,7 @@ Tokyo North Quay, Daikoku, Ito Airfield and the Main Festival have their own han
 <details>
 <summary><b>Smoked tails and dark interiors</b></summary>
 
-![Smoked tail lights on the 1999 Toyota Altezza](images/changelog/smoked-tails.jpg)
+![Smoked tail lights on the 1999 Toyota Altezza](../images/changelog/smoked-tails.jpg)
 
 *In-game screenshot.* Smoked tail lights for eight cars, from the Altezza to the RX-8 R3.
 

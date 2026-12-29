@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Diagnostics;
@@ -38,12 +38,12 @@ using VHO59;
 [assembly: AssemblyDescription("VHO v6.0 (beta) installer and HUD layout editor for Forza Horizon 6")]
 [assembly: AssemblyProduct("ViBECHECK HORiZON OVERHAUL")]
 [assembly: AssemblyCompany("ViBECHECK Car Club")]
-[assembly: AssemblyFileVersion("6.0.0.81")]
+[assembly: AssemblyFileVersion("6.0.0.82")]
 [assembly: AssemblyInformationalVersion("v6.0 (beta)")]
 [assembly: AssemblyTitle("VHO v6.0 (beta) Light")]
 [assembly: CompilationRelaxations(8)]
 [assembly: RuntimeCompatibility(WrapNonExceptionThrows = true)]
-[assembly: AssemblyVersion("6.0.0.81")]
+[assembly: AssemblyVersion("6.0.0.82")]
 internal static class VhoStartup58
 {
 	[STAThread]
@@ -2798,7 +2798,7 @@ internal static class Program
 			Remove = new VehicleBlobs61(backing);
 		}
 
-		private static void CreateNew(string path, byte[] data)
+		private static void CreateNew(string path, byte[] data, string expectedHash = null)
 		{
 			Changing75(path);
 			if (PlainVehiclePath(path))
@@ -2814,7 +2814,7 @@ internal static class Program
 				{
 					fileStream.Write(data, 0, data.Length);
 				}
-				if (ShaFile(text) != Sha(data))
+				if (ShaFile(text) != (expectedHash ?? Sha(data)))
 				{
 					throw new IOException("Car file failed verification.");
 				}
@@ -2891,7 +2891,8 @@ internal static class Program
 					string[] part81 = item.Key.Split('/');
 					WorkCar81 = (part81.Length > 3 && part81[1] == "cars" && part81[2] != "_library") ? CarName81(part81[2]) : null;
 					ReportWork58(20, ++num, count);
-					Journal81.WriteLine(item.Key + "\t" + Sha(item.Value) + "\t.");
+					string outputHash = Sha(item.Value);
+					Journal81.WriteLine(item.Key + "\t" + outputHash + "\t.");
 					if (Remove.TryGetValue(item.Key, out var value))
 					{
 						if (Sha(value) != State[item.Key])
@@ -2901,9 +2902,9 @@ internal static class Program
 						RemoveOwned(Target(item.Key), State[item.Key]);
 						list2.Add(item.Key);
 					}
-					CreateNew(Target(item.Key), item.Value);
+					CreateNew(Target(item.Key), item.Value, outputHash);
 					list.Add(item.Key);
-					State[item.Key] = Sha(item.Value);
+					State[item.Key] = outputHash;
 					State.Remove("cfg|active-write");
 					if (CarExtras.Contains(item.Key))
 					{
@@ -3646,7 +3647,6 @@ internal static class Program
 		{
 			Id = "loadingpics60", Group = "MEDIA", Title = "Loading pictures", Blurb = "Optional rotating loading pictures."
 		},
-		new Mod { Id = "gen5map60", Group = "HUD", Title = "HD map assets", Blurb = "Included Full map tiles." },
 		new Mod
 		{
 			Id = "huda",
@@ -7972,9 +7972,9 @@ internal static class Program
 	private static string WorldText58(Mod mod)
 	{
 		string text = T(mod.Blurb);
-		if (!Full58 && IsExtra58(mod.Id) && (!StateKeys.TryGetValue(mod.Id, out var value) || value != "INSTALLED") && !HasExtras58())
+		if (IsExtra58(mod.Id))
 		{
-			text = text + "\n" + FormatUI("Select HD-Map.7z under HUD → {0}", T("Browse…"));
+			return text + "\n" + FullIncluded64();
 		}
 		return text;
 	}
@@ -8084,7 +8084,7 @@ internal static class Program
 
 	// Every file name, size and SHA-256 in the folder must match the released set exactly.
 	// Windows Explorer can add Thumbs.db and desktop.ini, so those two names are skipped and never read.
-	private static void CheckFolder67(string folder, int count, string digest)
+	private static void CheckFolder67(string folder, int count, string digest, Func<string, FileStream, string> stage = null)
 	{
 		string text = System.IO.Path.GetFullPath(folder);
 		if ((File.GetAttributes(text) & FileAttributes.ReparsePoint) != 0)
@@ -8116,7 +8116,9 @@ internal static class Program
 					throw new InvalidDataException();
 				}
 				using FileStream fileStream = File.OpenRead(item.FullName);
-				list.Add(item.FullName.Substring(text.Length + 1).Replace('\\', '/') + "|" + fileStream.Length.ToString(CultureInfo.InvariantCulture) + "|" + StreamHashMap56(fileStream) + "\n");
+				string member = item.FullName.Substring(text.Length + 1).Replace('\\', '/');
+				string verifiedHash = stage == null ? StreamHashMap56(fileStream) : stage(member, fileStream);
+				list.Add(member + "|" + fileStream.Length.ToString(CultureInfo.InvariantCulture) + "|" + verifiedHash + "\n");
 			}
 		}
 		list.Sort(StringComparer.Ordinal);
@@ -8180,18 +8182,24 @@ internal static class Program
 		}
 		try
 		{
-			CheckFolder67(text, extra ? 95 : 145, extra ? "41495E33A041649D103AD60D6FE4D947BE76BE89C1FA24272C66BD5BE348DE9D" : "530B40098C2FAF3CCB384E8F0F81951D8D4D012931D2C55E90CE16FB8D1C956C");
-			int num = 0;
-			foreach (KeyValuePair<string, WorldFile56> item in needed)
+			// Retain only requested textures. Publish them after the whole folder passes verification.
+			var requested = needed.ToDictionary(entry => entry.Value.Member, StringComparer.Ordinal);
+			var staged = new Dictionary<string, byte[]>(StringComparer.Ordinal);
+			CheckFolder67(text, extra ? 95 : 145, extra ? "41495E33A041649D103AD60D6FE4D947BE76BE89C1FA24272C66BD5BE348DE9D" : "530B40098C2FAF3CCB384E8F0F81951D8D4D012931D2C55E90CE16FB8D1C956C", delegate(string member, FileStream file)
 			{
-				ReportWork58(10, ++num, needed.Count);
-				byte[] array = File.ReadAllBytes(FolderFile67(text, item.Value.Member));
-				if (!TextureAllocation63(array.Length, item.Value) || UnapprovedTextureHash63(Sha(array), item.Value.Hash))
-				{
+				if (!requested.TryGetValue(member, out var item)) return StreamHashMap56(file);
+				if (file.Length > int.MaxValue || !TextureAllocation63(file.Length, item.Value))
 					throw new InvalidDataException(message);
-				}
-				WorldPending56.Add(item.Key, array);
-			}
+				byte[] bytes = new byte[(int)file.Length];
+				ReadFull(file, bytes, 0, bytes.Length);
+				string hash = Sha(bytes);
+				if (UnapprovedTextureHash63(hash, item.Value.Hash)) throw new InvalidDataException(message);
+				staged.Add(item.Key, bytes);
+				ReportWork58(10, staged.Count, needed.Count);
+				return hash;
+			});
+			if (staged.Count != needed.Count) throw new InvalidDataException(message);
+			foreach (var item in needed) WorldPending56.Add(item.Key, staged[item.Key]);
 			return true;
 		}
 		catch (Exception ex) when (ex is InvalidDataException || ex is IOException || ex is UnauthorizedAccessException || ex is NotSupportedException || ex is ArgumentException)
@@ -8849,6 +8857,7 @@ internal static class Program
 
 	private static string FastStatus81()
 	{
+		SettleFast81();
 		bool there = Root != null && File.Exists(FastFile81);
 		if (State.TryGetValue(FastKey81, out var hash)) return !there ? "Not installed" : string.Equals(ShaFile(FastFile81), hash, StringComparison.OrdinalIgnoreCase) ? "Installed" : "Changed outside VHO";
 		return there ? "Another version.dll is in the game folder" : "Not installed";
@@ -8882,6 +8891,17 @@ internal static class Program
 		return dll;
 	}
 
+	private const string FastNext81 = "cfg|fast81new"; // VHO_Review81: the hash going in, until the swap is proven
+
+	// after a failed or interrupted swap, the record follows the file that is really there
+	private static void SettleFast81()
+	{
+		if (Root == null || !State.TryGetValue(FastNext81, out var next)) return;
+		if (File.Exists(FastFile81) && string.Equals(ShaFile(FastFile81), next, StringComparison.OrdinalIgnoreCase)) State[FastKey81] = next;
+		State.Remove(FastNext81);
+		SaveState();
+	}
+
 	private static void InstallFast81(string source)
 	{
 		if (Root == null) throw new IOException("Choose the game folder first.");
@@ -8895,18 +8915,33 @@ internal static class Program
 		{
 			throw new InvalidDataException("That isn't the Fast Startup file from Nexus.");
 		}
+		SettleFast81();
 		bool mine = State.TryGetValue(FastKey81, out var had);
-		if (File.Exists(FastFile81) && (!mine || !string.Equals(ShaFile(FastFile81), had, StringComparison.OrdinalIgnoreCase))) throw new IOException("Another mod already uses version.dll. VHO left it alone.");
+		bool there = File.Exists(FastFile81);
+		string now = there ? ShaFile(FastFile81) : null;
+		if (there && (!mine || !string.Equals(now, had, StringComparison.OrdinalIgnoreCase))) throw new IOException("Another mod already uses version.dll. VHO left it alone.");
 		string hash = Sha(dll);
+		if (there && string.Equals(now, hash, StringComparison.OrdinalIgnoreCase)) return; // this exact file is already in
 		string temp = FastFile81 + "." + Guid.NewGuid().ToString("N").Substring(0, 8) + ".tmp";
 		try
 		{
 			File.WriteAllBytes(temp, dll);
-			if (ShaFile(temp) != hash) throw new IOException("Fast Startup didn't copy correctly. Try again.");
-			State[FastKey81] = hash; // recorded first: a crash can never leave a file VHO doesn't know
+			if (!string.Equals(ShaFile(temp), hash, StringComparison.OrdinalIgnoreCase)) throw new IOException("Fast Startup didn't copy correctly. Try again.");
+			State[FastNext81] = hash; // the old file's record stays until the new one is in place
 			SaveState();
-			if (File.Exists(FastFile81)) File.Delete(FastFile81);
-			File.Move(temp, FastFile81);
+			try
+			{
+				if (there) File.Replace(temp, FastFile81, null); else File.Move(temp, FastFile81);
+				if (!string.Equals(ShaFile(FastFile81), hash, StringComparison.OrdinalIgnoreCase)) throw new IOException("Fast Startup didn't copy correctly. Try again.");
+			}
+			catch
+			{
+				SettleFast81();
+				throw;
+			}
+			State[FastKey81] = hash;
+			State.Remove(FastNext81);
+			SaveState();
 		}
 		finally
 		{
@@ -8914,17 +8949,25 @@ internal static class Program
 		}
 	}
 
-	private static void RemoveFast81()
+	// false: the file was changed outside VHO and stays
+	private static bool RemoveFast81()
 	{
-		if (Root == null || !State.TryGetValue(FastKey81, out var hash)) return;
+		SettleFast81();
+		if (Root == null || !State.TryGetValue(FastKey81, out var hash)) return true;
 		if (GameRunning()) throw new IOException("Close FH6 before applying changes.");
+		bool gone = true;
 		if (File.Exists(FastFile81))
 		{
 			if (string.Equals(ShaFile(FastFile81), hash, StringComparison.OrdinalIgnoreCase)) File.Delete(FastFile81);
-			else Notes.Add("version.dll was changed outside VHO and stays in the game folder.");
+			else
+			{
+				Notes.Add("version.dll was changed outside VHO and stays in the game folder.");
+				gone = false;
+			}
 		}
 		State.Remove(FastKey81);
 		SaveState();
+		return gone;
 	}
 
 	private static Border FastRow81()
@@ -8961,9 +9004,12 @@ internal static class Program
 		Button browse = Button81("", delegate
 		{
 			OpenFileDialog pick = new OpenFileDialog { Filter = "Fast Startup (*.zip, *.rar, *.7z, version.dll)|*.zip;*.rar;*.7z;version.dll" };
-			if (pick.ShowDialog(W) == true) run(delegate { InstallFast81(pick.FileName); SetStatus("Fast Startup is in."); });
+			if (pick.ShowDialog(W) != true) return;
+			string ask = T("VHO can't check that this file is Fast Startup. It will copy version.dll from it into the game folder now:") + "\n" + (Root == null ? "" : FastFile81) + "\n\n" + T("Only continue if you downloaded it from the Fast Startup page on Nexus.");
+			if (MessageBox.Show(W, ask, "Fast Startup", MessageBoxButton.OKCancel, MessageBoxImage.Warning, MessageBoxResult.Cancel) != MessageBoxResult.OK) return;
+			run(delegate { InstallFast81(pick.FileName); SetStatus("Fast Startup is in."); });
 		});
-		Button remove = Button81("", delegate { run(delegate { RemoveFast81(); SetStatus("Fast Startup is out."); }); });
+		Button remove = Button81("", delegate { run(delegate { SetStatus(RemoveFast81() ? "Fast Startup is out." : "version.dll was changed outside VHO and stays in the game folder."); }); });
 		foreach (Button b in new Button[3] { page, browse, remove })
 		{
 			b.Margin = new Thickness(0.0, 0.0, 6.0, 0.0);
@@ -8979,7 +9025,7 @@ internal static class Program
 		UiText(delegate
 		{
 			page.Content = T("Open its Nexus page");
-			browse.Content = T("Browse");
+			browse.Content = T("Browse and install");
 			remove.Content = T("Remove");
 			foreach (Button b in new Button[3] { page, browse, remove }) AutomationProperties.SetName(b, "Fast Startup: " + b.Content);
 			show();
@@ -9542,12 +9588,12 @@ internal static class Program
 
 	private static string FindSource57()
 	{
-		return System.IO.Path.Combine(FolderMaps58, "Gen4.zip");
+		return null;
 	}
 
 	private static IEnumerable<string> Sources58(string chosen)
 	{
-		return new string[1] { FindSource57() };
+		return new string[0];
 	}
 
 	private static bool MapOwned58()
@@ -10142,10 +10188,6 @@ internal static class Program
 
 	internal static bool HasExtras58()
 	{
-		if (!Full58 && (MapExtras58 || TestMode))
-		{
-			return File.Exists(FindSource57());
-		}
 		return false;
 	}
 
@@ -11887,7 +11929,7 @@ internal static class Program
 		{
 			State["cfg|machine"] = Pc;
 			recordStamp = "";
-			Lost = PointerFile != null && (File.Exists(PointerFile) || Orphan76()) && LostFiles().Length > 0;
+			Lost = PointerFile != null && (File.Exists(PointerFile) || Orphan76()) && (LostFiles().Length > 0 || LostGameFiles82().Length > 0);
 			return;
 		}
 		string[] array2 = array;
@@ -11919,7 +11961,7 @@ internal static class Program
 		}
 		State["cfg|machine"] = Pc;
 		recordStamp = RecordStamp();
-		Lost = PointerFile != null && !State.Keys.Any(InPlace) && (File.Exists(PointerFile) || Orphan76()) && LostFiles().Length > 0;
+		Lost = PointerFile != null && !State.Keys.Any(InPlace) && (File.Exists(PointerFile) || Orphan76()) && (LostFiles().Length > 0 || LostGameFiles82().Length > 0);
 		ImportLegacyMediaDigests();
 		ReadSplashes();
 	}
@@ -13285,7 +13327,7 @@ internal static class Program
 	{
 		Grid grid = Find<Grid>("BackupReview");
 		Find<TextBlock>("BackupTitle").Text = T(lost ? "Install record not found" : "Before we apply your changes");
-		Find<TextBlock>("BackupCopy").Text = T(lost ? "Select Continue to move the listed files out of the game folder. Nothing is deleted." : "Other mods may use these files. Select Continue to save and verify a backup before VHO replaces them.");
+		Find<TextBlock>("BackupCopy").Text = T(lost ? "Continue to set aside loose overrides and restore only verified crowd and horn backups. Other game files stay in place." : "Other mods may use these files. Select Continue to save and verify a backup before VHO replaces them.");
 		Find<TextBlock>("BackupRestore").Text = T(lost ? "Still have the old VHO folder? Cancel and open VHO from there to restore your original files." : "Cancel to keep your current files. Leave MediaPC intact. Removing VHO restores the files saved here.");
 		Expander expander = Find<Expander>("BackupDetails");
 		expander.Header = T("View details") + " (" + paths.Length + ")";
@@ -13692,6 +13734,7 @@ internal static class Program
 		SelectBlossom58(want2.Contains("plants4"));
 		CheckWorldPaths56(want2);
 		RecoverLost();
+		NoteRepair81();
 		RefillBackups();
 		string settled75 = recordStamp;
 		SettleRecord();
@@ -14970,7 +15013,7 @@ internal static class Program
 		W = (Window)XamlReader.Parse("\r\n<Window xmlns='http://schemas.microsoft.com/winfx/2006/xaml/presentation' xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml'\r\n        Title='VHO' Width='1060' Height='847' MinWidth='790' MinHeight='520' WindowStartupLocation='CenterScreen'\r\n        Background='#07040F' Foreground='#F4F1FF' FontFamily='Bahnschrift, Segoe UI' FontSize='15' UseLayoutRounding='True'\r\n        TextOptions.TextFormattingMode='Display'>\r\n  <Window.Resources>\r\n    <Style x:Key='RailPage' TargetType='RepeatButton'>\r\n      <Setter Property='Focusable' Value='False'/>\r\n      <Setter Property='Template'><Setter.Value><ControlTemplate TargetType='RepeatButton'><Border Background='Transparent'/></ControlTemplate></Setter.Value></Setter>\r\n    </Style>\r\n    <Style TargetType='ScrollBar'>\r\n      <Setter Property='Background' Value='#000000'/>\r\n      <Setter Property='Width' Value='15'/>\r\n      <Setter Property='Template'><Setter.Value>\r\n        <ControlTemplate TargetType='ScrollBar'>\r\n          <Border Background='{TemplateBinding Background}'>\r\n            <Track x:Name='PART_Track' Orientation='{TemplateBinding Orientation}' IsDirectionReversed='True'>\r\n              <Track.DecreaseRepeatButton><RepeatButton x:Name='Less' Style='{StaticResource RailPage}' Command='ScrollBar.PageUpCommand'/></Track.DecreaseRepeatButton>\r\n              <Track.Thumb>\r\n                <Thumb Focusable='False'>\r\n                  <Thumb.Template>\r\n                    <ControlTemplate TargetType='Thumb'>\r\n                      <Border Background='Transparent' Padding='3'><Border x:Name='Grip' Background='#63567E' CornerRadius='4'/></Border>\r\n                      <ControlTemplate.Triggers>\r\n                        <Trigger Property='IsMouseOver' Value='True'><Setter TargetName='Grip' Property='Background' Value='#AD91E6'/></Trigger>\r\n                        <Trigger Property='IsDragging' Value='True'><Setter TargetName='Grip' Property='Background' Value='#67F7DF'/></Trigger>\r\n                      </ControlTemplate.Triggers>\r\n                    </ControlTemplate>\r\n                  </Thumb.Template>\r\n                </Thumb>\r\n              </Track.Thumb>\r\n              <Track.IncreaseRepeatButton><RepeatButton x:Name='More' Style='{StaticResource RailPage}' Command='ScrollBar.PageDownCommand'/></Track.IncreaseRepeatButton>\r\n            </Track>\r\n          </Border>\r\n          <ControlTemplate.Triggers>\r\n            <Trigger Property='Orientation' Value='Horizontal'>\r\n              <Setter TargetName='PART_Track' Property='IsDirectionReversed' Value='False'/>\r\n              <Setter TargetName='Less' Property='Command' Value='ScrollBar.PageLeftCommand'/>\r\n              <Setter TargetName='More' Property='Command' Value='ScrollBar.PageRightCommand'/>\r\n            </Trigger>\r\n          </ControlTemplate.Triggers>\r\n        </ControlTemplate>\r\n      </Setter.Value></Setter>\r\n      <Style.Triggers>\r\n        <Trigger Property='Orientation' Value='Horizontal'>\r\n          <Setter Property='Width' Value='Auto'/><Setter Property='Height' Value='15'/>\r\n        </Trigger>\r\n      </Style.Triggers>\r\n    </Style>\r\n    <LinearGradientBrush x:Key='Hot' StartPoint='0,0' EndPoint='1,0'><GradientStop Color='#80F3DE' Offset='0'/><GradientStop Color='#59DDD4' Offset='1'/></LinearGradientBrush>\r\n    <LinearGradientBrush x:Key='RowSel' StartPoint='0,0' EndPoint='1,0'><GradientStop Color='#493D3269' Offset='0'/><GradientStop Color='#36312D49' Offset='0.6'/><GradientStop Color='#33333145' Offset='1'/></LinearGradientBrush>\r\n    <Style TargetType='Button'>\r\n      <Setter Property='Foreground' Value='#E6E1FA'/><Setter Property='Background' Value='#211D32'/><Setter Property='BorderBrush' Value='#504665'/>\r\n      <Setter Property='FontWeight' Value='SemiBold'/><Setter Property='FontSize' Value='14'/><Setter Property='Padding' Value='16,8'/>\r\n      <Setter Property='Margin' Value='0,0,6,0'/><Setter Property='Cursor' Value='Hand'/>\r\n      <Setter Property='Template'><Setter.Value>\r\n        <ControlTemplate TargetType='Button'>\r\n          <Border x:Name='b' Background='{TemplateBinding Background}' BorderBrush='{TemplateBinding BorderBrush}' BorderThickness='1.5' Padding='{TemplateBinding Padding}' CornerRadius='4'>\r\n            <ContentPresenter HorizontalAlignment='Center' VerticalAlignment='Center'/>\r\n          </Border>\r\n          <ControlTemplate.Triggers>\r\n            <Trigger Property='IsMouseOver' Value='True'><Setter TargetName='b' Property='BorderBrush' Value='#9AEFE3'/></Trigger>\r\n            <Trigger Property='IsKeyboardFocused' Value='True'><Setter TargetName='b' Property='BorderBrush' Value='#F6E6FF'/></Trigger>\r\n            <Trigger Property='IsEnabled' Value='False'><Setter Property='Opacity' Value='0.35'/></Trigger>\r\n          </ControlTemplate.Triggers>\r\n        </ControlTemplate>\r\n      </Setter.Value></Setter>\r\n    </Style>\r\n    <Style x:Key='Primary' TargetType='Button' BasedOn='{StaticResource {x:Type Button}}'>\r\n      <Setter Property='Background' Value='{StaticResource Hot}'/><Setter Property='BorderBrush' Value='#72DDD3'/>\r\n      <Setter Property='Foreground' Value='#12061F'/><Setter Property='FontWeight' Value='Bold'/><Setter Property='FontSize' Value='15'/><Setter Property='Padding' Value='24,9'/>\r\n    </Style>\r\n    <Style x:Key='TabOn' TargetType='Button' BasedOn='{StaticResource {x:Type Button}}'>\r\n      <Setter Property='Background' Value='{StaticResource Hot}'/><Setter Property='BorderBrush' Value='#72DDD3'/><Setter Property='Foreground' Value='#12061F'/><Setter Property='FontWeight' Value='Bold'/>\r\n    </Style>\r\n    <Style x:Key='MapChoice' TargetType='RadioButton'>\r\n      <Setter Property='Foreground' Value='#DED9EF'/>\r\n      <Setter Property='Cursor' Value='Hand'/>\r\n      <Setter Property='HorizontalContentAlignment' Value='Stretch'/>\r\n      <Setter Property='Margin' Value='0'/>\r\n      <Setter Property='Template'><Setter.Value>\r\n        <ControlTemplate TargetType='RadioButton'>\r\n          <Border x:Name='card' CornerRadius='0' Padding='10,6,10,6' Background='#B0000000' BorderThickness='1' BorderBrush='#000000'>\r\n            <Grid>\r\n              <Grid.ColumnDefinitions><ColumnDefinition Width='26'/><ColumnDefinition Width='*'/></Grid.ColumnDefinitions>\r\n              <Grid Width='14' Height='14' HorizontalAlignment='Left' VerticalAlignment='Center'>\r\n                <Ellipse x:Name='ring' Stroke='#8A7FAC' StrokeThickness='1.5'/>\r\n                <Ellipse x:Name='dot' Margin='3' Fill='#36E2D0' Visibility='Collapsed'/>\r\n              </Grid>\r\n              <ContentPresenter Grid.Column='1' VerticalAlignment='Center'/>\r\n            </Grid>\r\n          </Border>\r\n          <ControlTemplate.Triggers>\r\n            <Trigger Property='IsMouseOver' Value='True'><Setter TargetName='card' Property='Background' Value='#251B40'/></Trigger>\r\n            <Trigger Property='IsChecked' Value='True'>\r\n              <Setter TargetName='ring' Property='Stroke' Value='#36E2D0'/>\r\n              <Setter TargetName='dot' Property='Visibility' Value='Visible'/>\r\n              <Setter TargetName='card' Property='Background' Value='#B0000000'/>\r\n              <Setter TargetName='card' Property='BorderBrush' Value='{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}'/>\r\n              <Setter Property='Foreground' Value='#FFFFFF'/>\r\n            </Trigger>\r\n            <Trigger Property='IsKeyboardFocused' Value='True'><Setter TargetName='card' Property='BorderBrush' Value='#36E2D0'/></Trigger>\r\n          </ControlTemplate.Triggers>\r\n        </ControlTemplate>\r\n      </Setter.Value></Setter>\r\n    </Style>\r\n    <Style x:Key='Fader' TargetType='Slider'>\r\n      <Setter Property='Height' Value='26'/><Setter Property='Cursor' Value='Hand'/>\r\n      <Setter Property='Template'><Setter.Value><ControlTemplate TargetType='Slider'>\r\n        <Grid Background='Transparent'>\r\n          <Border Height='4' CornerRadius='2' Background='#33284F' VerticalAlignment='Center' Margin='8,0'/>\r\n          <Track x:Name='PART_Track'>\r\n            <Track.DecreaseRepeatButton><RepeatButton Command='Slider.DecreaseLarge' Focusable='False'><RepeatButton.Template><ControlTemplate TargetType='RepeatButton'><Grid Background='Transparent'><Border Height='4' CornerRadius='2' Background='#46E5D4' VerticalAlignment='Center' Margin='8,0,0,0'/></Grid></ControlTemplate></RepeatButton.Template></RepeatButton></Track.DecreaseRepeatButton>\r\n            <Track.Thumb><Thumb Width='16' Height='16'><Thumb.Template><ControlTemplate TargetType='Thumb'><Ellipse x:Name='dot' Fill='#F4F1FF' Stroke='#46E5D4' StrokeThickness='3'/><ControlTemplate.Triggers><Trigger Property='IsDragging' Value='True'><Setter TargetName='dot' Property='Stroke' Value='#A970FF'/></Trigger><Trigger Property='IsMouseOver' Value='True'><Setter TargetName='dot' Property='Fill' Value='#FFFFFF'/></Trigger></ControlTemplate.Triggers></ControlTemplate></Thumb.Template></Thumb></Track.Thumb>\r\n            <Track.IncreaseRepeatButton><RepeatButton Command='Slider.IncreaseLarge' Focusable='False'><RepeatButton.Template><ControlTemplate TargetType='RepeatButton'><Border Background='Transparent'/></ControlTemplate></RepeatButton.Template></RepeatButton></Track.IncreaseRepeatButton>\r\n          </Track>\r\n          <Border x:Name='ring' BorderBrush='Transparent' BorderThickness='1.5' CornerRadius='6'/>\r\n        </Grid>\r\n        <ControlTemplate.Triggers><Trigger Property='IsKeyboardFocused' Value='True'><Setter TargetName='ring' Property='BorderBrush' Value='#6B5FA0'/></Trigger></ControlTemplate.Triggers>\r\n      </ControlTemplate></Setter.Value></Setter>\r\n    </Style>\r\n    <Style x:Key='Check' TargetType='CheckBox'>\r\n      <Setter Property='Cursor' Value='Hand'/><Setter Property='VerticalAlignment' Value='Center'/>\r\n      <Setter Property='Template'><Setter.Value>\r\n        <ControlTemplate TargetType='CheckBox'>\r\n          <Grid Width='24' Height='24' Background='Transparent'>\r\n            <Border x:Name='box' Background='#120C24' BorderBrush='#6B5FA0' BorderThickness='2' CornerRadius='3'/>\r\n            <Border x:Name='partial56' Margin='5,10' CornerRadius='2' Background='#79E7D8' Visibility='Collapsed'/>\r\n            <Path x:Name='tick' Data='M5,12 L10,17 L19,7' Stroke='#12061F' StrokeThickness='3' StrokeStartLineCap='Round' StrokeEndLineCap='Round' Visibility='Collapsed'/>\r\n          </Grid>\r\n          <ControlTemplate.Triggers>\r\n            <Trigger Property='IsChecked' Value='{x:Null}'><Setter TargetName='partial56' Property='Visibility' Value='Visible'/></Trigger>\r\n            <Trigger Property='IsChecked' Value='True'>\r\n              <Setter TargetName='box' Property='Background' Value='{StaticResource Hot}'/><Setter TargetName='box' Property='BorderBrush' Value='#72DDD3'/>\r\n              <Setter TargetName='tick' Property='Visibility' Value='Visible'/>\r\n            </Trigger>\r\n            <Trigger Property='IsMouseOver' Value='True'><Setter TargetName='box' Property='BorderBrush' Value='#78E8D7'/></Trigger>\r\n            <Trigger Property='IsKeyboardFocused' Value='True'><Setter TargetName='box' Property='BorderBrush' Value='#F5E7FF'/></Trigger>\r\n            <Trigger Property='IsEnabled' Value='False'><Setter TargetName='box' Property='Opacity' Value='.4'/></Trigger>\r\n          </ControlTemplate.Triggers>\r\n        </ControlTemplate>\r\n      </Setter.Value></Setter>\r\n    </Style>\r\n  </Window.Resources>\r\n  <Grid Background='#07040F'>\r\n    <Grid x:Name='Stage' Background='#07040F'>\r\n      <Grid.RowDefinitions><RowDefinition Height='Auto'/><RowDefinition Height='Auto'/><RowDefinition Height='*'/><RowDefinition Height='Auto'/></Grid.RowDefinitions>\r\n      <!-- the ViBECiTY night cruise across the top: a looping video (a still if the PC can't play it), music on top -->\r\n      <Grid x:Name='Head' Height='200' ClipToBounds='True' Background='#07040F'>\r\n        <!-- Keep all layers in design coordinates. The title and text stay sharp at desktop DPI. -->\r\n        <Viewbox x:Name='VML_TitleMedia' Stretch='UniformToFill' HorizontalAlignment='Center' VerticalAlignment='Center' IsHitTestVisible='False'>\r\n          <Grid Width='984' Height='300' ClipToBounds='True' UseLayoutRounding='False' TextOptions.TextFormattingMode='Ideal'>\r\n            <Image x:Name='HeadStill' Stretch='Fill' RenderOptions.BitmapScalingMode='HighQuality'/>\r\n            <MediaElement x:Name='HeadVideo' Stretch='Fill' LoadedBehavior='Manual' UnloadedBehavior='Stop' IsMuted='True' ScrubbingEnabled='False' RenderOptions.BitmapScalingMode='HighQuality'/>\r\n            <Rectangle HorizontalAlignment='Right' Width='595' Height='147' VerticalAlignment='Top'>\r\n              <Rectangle.Fill>\r\n                <RadialGradientBrush Center='0.54,0.24' GradientOrigin='0.54,0.24' RadiusX='0.56' RadiusY='0.72'>\r\n                  <GradientStop Color='#CF0A071C' Offset='0'/><GradientStop Color='#8A0A071C' Offset='0.63'/>\r\n                  <GradientStop Color='#000A071C' Offset='1'/>\r\n                </RadialGradientBrush>\r\n              </Rectangle.Fill>\r\n            </Rectangle>\r\n            <Canvas x:Name='RoadOverlay' Width='984' Height='300'/>\r\n          </Grid>\r\n        </Viewbox>\r\n            <!-- A single right-aligned design surface keeps the V, seat and underline registered. -->\r\n            <Viewbox x:Name='Brand56' Width='318' IsHitTestVisible='False' Stretch='Uniform' HorizontalAlignment='Right' VerticalAlignment='Top' Margin='0,8,33,0'>\r\n              <Grid x:Name='ReleaseGroup' Width='360' Height='128'>\r\n                <TextBlock HorizontalAlignment='Center' VerticalAlignment='Top' Margin='0,1,0,0' Text='madvillainwill presents' FontFamily='Segoe UI' FontStyle='Italic' FontWeight='SemiBold' FontSize='13' Foreground='#FFCCE6'/>\r\n                <Border HorizontalAlignment='Right' VerticalAlignment='Top' Margin='0,1,6,0' BorderBrush='#FF66B5' BorderThickness='1.25' CornerRadius='3' Padding='5,1' Background='#D7160926' RenderTransformOrigin='0.5,0.5'>\r\n                  <Border.RenderTransform><RotateTransform Angle='-6'/></Border.RenderTransform>\r\n                  <TextBlock FontFamily='Consolas' FontWeight='Bold' FontSize='10.5' Foreground='#FFD2EA' Text='SiNCE &apos;22'/>\r\n                </Border>\r\n                <Grid x:Name='ShelfAnchor' Width='350' Height='19' HorizontalAlignment='Left' VerticalAlignment='Top' Margin='3,75,0,0'>\r\n                  <Border CornerRadius='2' Background='#AEE035B4'>\r\n                    <Border.Effect><DropShadowEffect Color='#E02DBB' BlurRadius='11' ShadowDepth='1' Direction='270' Opacity='.55'/></Border.Effect>\r\n                  </Border>\r\n                  <Border x:Name='ReleaseShelf' CornerRadius='2' BorderThickness='0,1,0,0' BorderBrush='#A9FFD3F7' SnapsToDevicePixels='True'>\r\n                    <Border.Background>\r\n                      <LinearGradientBrush StartPoint='0,0' EndPoint='1,0'>\r\n                        <GradientStop Color='#FF40AC' Offset='0'/><GradientStop Color='#CC1989' Offset='.36'/>\r\n                        <GradientStop Color='#A02BCB' Offset='.68'/><GradientStop Color='#7042D8' Offset='1'/>\r\n                      </LinearGradientBrush>\r\n                    </Border.Background>\r\n                    <StackPanel Orientation='Horizontal' Margin='59,0,1,1' VerticalAlignment='Center' HorizontalAlignment='Center'>\r\n                      <TextBlock x:Name='HeaderRelease' VerticalAlignment='Center' Foreground='White' FontFamily='Consolas' FontWeight='Bold' FontSize='14'/>\r\n                      <Border Width='1' Height='12' Margin='10,0' VerticalAlignment='Center' Background='#AFFFFFFF'/>\r\n                      <TextBlock VerticalAlignment='Center' Foreground='#FFF8FF' FontFamily='Yu Gothic UI, Meiryo UI, MS Gothic' FontWeight='Bold' FontSize='12.5' Text='ドリフト・ラボ'/>\r\n                    </StackPanel>\r\n                  </Border>\r\n                </Grid>\r\n                <Canvas x:Name='LogoCanvas'/>\r\n              </Grid>\r\n            </Viewbox>\r\n        <TextBlock x:Name='VerTag' Visibility='Collapsed' FontSize='12' FontWeight='SemiBold' Foreground='#E6E1FA'/>\r\n        <StackPanel Orientation='Horizontal' HorizontalAlignment='Right' VerticalAlignment='Bottom' Margin='0,0,10,8'>\r\n          <ComboBox x:Name='VML_Language' Width='155' MinHeight='27' FontFamily='Segoe UI, Yu Gothic UI, Microsoft YaHei UI' FontSize='12.5'\r\n                    Foreground='#F5F1FF' Background='#E5110920' Cursor='Hand' Margin='0,0,7,0' VerticalContentAlignment='Center'>\r\n            <ComboBox.ItemContainerStyle>\r\n              <Style TargetType='ComboBoxItem'>\r\n                <Setter Property='Padding' Value='11,5'/>\r\n                <Setter Property='Foreground' Value='#E4DDF9'/>\r\n                <Setter Property='Template'><Setter.Value>\r\n                  <ControlTemplate TargetType='ComboBoxItem'>\r\n                    <Border x:Name='itemFrame' Background='Transparent' Padding='{TemplateBinding Padding}'>\r\n                      <ContentPresenter/>\r\n                    </Border>\r\n                    <ControlTemplate.Triggers>\r\n                      <Trigger Property='IsSelected' Value='True'>\r\n                        <Setter Property='Foreground' Value='#70FFED'/>\r\n                        <Setter TargetName='itemFrame' Property='Background' Value='#27203A'/>\r\n                      </Trigger>\r\n                      <Trigger Property='IsHighlighted' Value='True'>\r\n                        <Setter TargetName='itemFrame' Property='Background' Value='#553A87'/>\r\n                      </Trigger>\r\n                    </ControlTemplate.Triggers>\r\n                  </ControlTemplate>\r\n                </Setter.Value></Setter>\r\n              </Style>\r\n            </ComboBox.ItemContainerStyle>\r\n            <ComboBox.Template>\r\n              <ControlTemplate TargetType='ComboBox'>\r\n                <Grid>\r\n                  <ToggleButton Focusable='False' ClickMode='Press' IsChecked='{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}, Mode=TwoWay}'>\r\n                    <ToggleButton.Template><ControlTemplate TargetType='ToggleButton'>\r\n                      <Border x:Name='langFrame' Background='#E5110920' BorderBrush='#75629C' BorderThickness='1.5' CornerRadius='4'/>\r\n                      <ControlTemplate.Triggers>\r\n                        <Trigger Property='IsMouseOver' Value='True'><Setter TargetName='langFrame' Property='BorderBrush' Value='#BC8BFF'/></Trigger>\r\n                        <Trigger Property='IsChecked' Value='True'><Setter TargetName='langFrame' Property='BorderBrush' Value='#54E8DC'/></Trigger>\r\n                      </ControlTemplate.Triggers>\r\n                    </ControlTemplate></ToggleButton.Template>\r\n                  </ToggleButton>\r\n                  <Grid IsHitTestVisible='False' Margin='10,3,10,3'>\r\n                    <Grid.ColumnDefinitions><ColumnDefinition Width='24'/><ColumnDefinition Width='*'/><ColumnDefinition Width='12'/></Grid.ColumnDefinitions>\r\n                    <Grid Width='14' Height='14' HorizontalAlignment='Left'>\r\n                      <Ellipse Stroke='#56E3D4' StrokeThickness='1.2'/>\r\n                      <Ellipse Width='6' Stroke='#56E3D4' StrokeThickness='1'/>\r\n                      <Path Stroke='#56E3D4' Data='M1,7 L13,7'/>\r\n                    </Grid>\r\n                    <ContentPresenter Grid.Column='1' VerticalAlignment='Center' Content='{TemplateBinding SelectionBoxItem}'/>\r\n                    <Path Grid.Column='2' HorizontalAlignment='Right' VerticalAlignment='Center' Data='M0,0 L4,4 L8,0' Stroke='#C4A2FF' StrokeThickness='1.6'/>\r\n                  </Grid>\r\n                  <Border x:Name='kbd' IsHitTestVisible='False' CornerRadius='4' BorderThickness='1.5' BorderBrush='Transparent'/>\r\n                  <Popup x:Name='PART_Popup' Placement='Bottom' AllowsTransparency='True' Focusable='False'\r\n                         IsOpen='{TemplateBinding IsDropDownOpen}' PopupAnimation='None'>\r\n                    <Border MinWidth='{TemplateBinding ActualWidth}' Background='#130D24' BorderBrush='#7657B5' BorderThickness='1' CornerRadius='4' Padding='2'>\r\n                      <ScrollViewer MaxHeight='245' VerticalScrollBarVisibility='Auto'>\r\n                        <ItemsPresenter KeyboardNavigation.DirectionalNavigation='Contained'/>\r\n                      </ScrollViewer>\r\n                    </Border>\r\n                  </Popup>\r\n                </Grid>\r\n                <ControlTemplate.Triggers>\r\n                  <Trigger Property='IsKeyboardFocusWithin' Value='True'><Setter TargetName='kbd' Property='BorderBrush' Value='#54E8DC'/></Trigger>\r\n                </ControlTemplate.Triggers>\r\n              </ControlTemplate>\r\n            </ComboBox.Template>\r\n          </ComboBox>\r\n          <Button x:Name='MusicBtn' Style='{StaticResource {x:Type Button}}' Padding='10,4' Margin='0' FontSize='12' Background='#D4070410'/>\r\n        </StackPanel>\r\n      </Grid>\r\n      <Border Grid.Row='1' x:Name='Guide56' Margin='14,5,14,0' Background='#11181F' BorderBrush='#26494E' BorderThickness='1' CornerRadius='5' Padding='11,6'>\r\n      <Grid>\r\n        <Grid.ColumnDefinitions><ColumnDefinition Width='*'/><ColumnDefinition Width='Auto'/></Grid.ColumnDefinitions>\r\n        <StackPanel VerticalAlignment='Center'>\r\n          <TextBlock x:Name='QuickGuide' FontSize='13.5' FontWeight='SemiBold' Foreground='#A7F7EC' TextWrapping='Wrap' Text='All resolutions   ·   User Interface Scale 66%   ·   Both safe zone sliders all the way left'/>\r\n          <TextBlock x:Name='Status' FontSize='13.5' Margin='0,2,0,0' Foreground='#FFF1CB' TextWrapping='Wrap' MaxHeight='64' Visibility='Collapsed'/>\r\n        </StackPanel>\r\n        <WrapPanel Grid.Column='1' Margin='8,0,0,0' VerticalAlignment='Center' HorizontalAlignment='Right' MaxWidth='420'><TextBlock FontSize='13' FontWeight='SemiBold' Margin='5,2' VerticalAlignment='Center'><Hyperlink x:Name='GuideLink' NavigateUri='https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL' Foreground='#73EEE1'><Run x:Name='GuideLabel'/></Hyperlink></TextBlock><TextBlock FontSize='13' FontWeight='SemiBold' Margin='5,2' VerticalAlignment='Center'><Hyperlink x:Name='Social581' TextDecorations='None' Foreground='#9DF4E9' NavigateUri='https://www.nexusmods.com/games/forzahorizon6/mods/2318' ToolTip='https://www.nexusmods.com/games/forzahorizon6/mods/2318'>Nexus Mods ↗</Hyperlink></TextBlock><TextBlock FontSize='13' FontWeight='SemiBold' Margin='5,2' VerticalAlignment='Center'><Hyperlink x:Name='Social582' TextDecorations='None' Foreground='#9DF4E9' NavigateUri='https://www.vibecheckcarclub.net' ToolTip='https://www.vibecheckcarclub.net'>VCCC ↗</Hyperlink></TextBlock><TextBlock FontSize='13' FontWeight='SemiBold' Margin='5,2' VerticalAlignment='Center'><Hyperlink x:Name='Social583' TextDecorations='None' Foreground='#9DF4E9' NavigateUri='https://www.twitch.tv/madvillainwill' ToolTip='https://www.twitch.tv/madvillainwill'>Twitch ↗</Hyperlink></TextBlock><TextBlock FontSize='13' FontWeight='SemiBold' Margin='5,2' VerticalAlignment='Center'><Hyperlink x:Name='NotesLink' Foreground='#C7A7FF' NavigateUri='https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest'><Run x:Name='NotesLabel'/> ↗</Hyperlink></TextBlock></WrapPanel>\r\n      </Grid></Border>\r\n      <Border VerticalAlignment='Stretch' Grid.Row='2' Margin='14,5,14,0' Background='#100E1A' BorderBrush='#37324B' BorderThickness='1.5' CornerRadius='4'>\r\n        <Grid>\r\n          <Grid.RowDefinitions><RowDefinition Height='Auto'/><RowDefinition Height='*'/></Grid.RowDefinitions>\r\n          <Border Background='#55000000' BorderBrush='#2E2550' BorderThickness='0,0,0,1.5' CornerRadius='3,3,0,0' Padding='10,5'>\r\n            <WrapPanel x:Name='Tabs'/>\r\n          </Border>\r\n          <ScrollViewer x:Name='ListScroll' Focusable='False' Grid.Row='1' VerticalScrollBarVisibility='Auto'><StackPanel x:Name='List' Margin='6,2,6,0'/></ScrollViewer>\r\n          <ScrollViewer x:Name='ToolsScroll' Focusable='False' Grid.Row='1' Visibility='Collapsed' VerticalScrollBarVisibility='Auto'><StackPanel x:Name='Tools' Margin='18,14,18,12'>\r\n      <Border Margin='0,0,0,14' Background='#140F24' BorderBrush='#403258' BorderThickness='1' CornerRadius='6' Padding='16,10,10,10'>\r\n        <Grid>\r\n          <Grid.ColumnDefinitions><ColumnDefinition Width='*'/><ColumnDefinition Width='Auto'/></Grid.ColumnDefinitions>\r\n          <StackPanel VerticalAlignment='Center'>\r\n            <TextBlock x:Name='VML_Directions' Text='HUD SETUP' FontSize='15' FontWeight='Bold' Foreground='#5FF6FF'/>\r\n            <TextBlock x:Name='VML_One' FontSize='14.5' Foreground='#F4F1FF' Margin='0,6,0,0' TextWrapping='Wrap'><Run Text='1.' Foreground='#C9A6FF' FontWeight='Bold'/> Set User Interface Scale to <Run Text='66%' FontWeight='Bold'/>.</TextBlock>\r\n            <TextBlock x:Name='VML_Two' FontSize='14.5' Foreground='#F4F1FF' Margin='0,3,0,0' TextWrapping='Wrap'><Run Text='2.' Foreground='#C9A6FF' FontWeight='Bold'/> Move both safe zone sliders <Run Text='all the way left' FontWeight='Bold'/>.</TextBlock>\r\n            <TextBlock x:Name='VML_Three' FontSize='14.5' Foreground='#F4F1FF' Margin='0,3,0,0' TextWrapping='Wrap'><Run Text='3.' Foreground='#C9A6FF' FontWeight='Bold'/> Turn on <Run Text='Drift Radar' FontWeight='Bold'/> and <Run Text='Speedometer' FontWeight='Bold'/> to see them.</TextBlock>\r\n            <TextBlock FontSize='12.5' Foreground='#9A92BA' Margin='0,8,0,0' TextWrapping='Wrap'><Run x:Name='VML_Contact' Text='Feedback  '/><Hyperlink x:Name='Mail' NavigateUri='mailto:will@vibecheckcarclub.net' Foreground='#5FF6FF'>will@vibecheckcarclub.net</Hyperlink></TextBlock>\r\n          </StackPanel>\r\n          <!-- Bulma lying on the card's bottom edge, blowing hearts -->\r\n          <Grid x:Name='VML_Art' Grid.Column='1' Width='231' Height='113' VerticalAlignment='Bottom' Margin='12,0,0,-13' IsHitTestVisible='False'>\r\n            <Canvas x:Name='Hearts' ClipToBounds='False'/>\r\n            <Image x:Name='BunnyLie' Stretch='Uniform' RenderOptions.BitmapScalingMode='HighQuality'/>\r\n          </Grid>\r\n        </Grid>\r\n      </Border>\r\n            <TextBlock Text='GAME FOLDER' FontSize='12' FontWeight='Bold' Foreground='#8E86A8'/>\r\n            <TextBlock x:Name='GamePath' FontSize='13' Foreground='#E6E1FA' Margin='0,4,0,8' TextWrapping='Wrap'/>\r\n            <Button x:Name='PickGame' Style='{StaticResource {x:Type Button}}' HorizontalAlignment='Left' Content='Pick the game folder...'/>\r\n            <TextBlock Text='Select forzahorizon6.exe or gamelaunchhelper.exe in the Content folder.' FontSize='12' Foreground='#8E86A8' Margin='2,6,0,22' TextWrapping='Wrap'/>\r\n            <TextBlock x:Name='InstalledCheck' FontSize='13' Foreground='#82E8DA' Margin='0,0,0,16' TextWrapping='Wrap'/>\r\n            <TextBlock Text='SCREEN SHAPE' FontSize='12' FontWeight='Bold' Foreground='#8E86A8'/>\r\n            <TextBlock x:Name='ScreenName' FontSize='13' Foreground='#E6E1FA' Margin='0,4,0,0' TextWrapping='Wrap'/>\r\n            <TextBlock FontSize='12' Foreground='#8E86A8' Margin='2,6,0,22' TextWrapping='Wrap'\r\n                       Text='The compass, telemetry and My Cars header fit your main display.'/>\r\n            <Button x:Name='RemoveAll' Style='{StaticResource {x:Type Button}}' HorizontalAlignment='Left' Content='Remove installed mods' Foreground='#F29AC8'/>\r\n            <TextBlock Text='Restores available backups and keeps files changed since installation.' FontSize='12' Foreground='#8E86A8' Margin='2,6,0,22' TextWrapping='Wrap'/>\r\n            <TextBlock Text='USING OTHER MODS?' FontSize='12' FontWeight='Bold' Foreground='#8E86A8'/>\r\n            <TextBlock FontSize='13' Foreground='#C9C2E6' Margin='0,4,0,18' TextWrapping='Wrap' Text='Keep your MediaPC folder intact. If VHO flags a conflict, back up the named file and restore it with the mod that installed it. Leave unrelated files alone.'/>\r\n            <TextBlock Text='HUD EXTRAS' FontSize='12' FontWeight='Bold' Foreground='#8E86A8'/>\r\n            <TextBlock FontSize='12.5' Foreground='#C9C2E6' Margin='0,4,0,0' TextWrapping='Wrap'\r\n                       Text='The HUD also changes menus, night lighting and start music. Keep the installer with its backups and install record.'/>\r\n          </StackPanel></ScrollViewer>\r\n        </Grid>\r\n      </Border>\r\n      <Grid Grid.Row='3' Margin='21,9,21,11'>\r\n        <Grid.ColumnDefinitions><ColumnDefinition Width='*'/><ColumnDefinition Width='Auto'/></Grid.ColumnDefinitions>\r\n        <Border x:Name='History56' Background='#060B15' BorderThickness='1' BorderBrush='#27354A' CornerRadius='5' Padding='11,7,4,6'>\r\n          <DockPanel>\r\n            <StackPanel DockPanel.Dock='Top' Orientation='Horizontal' Margin='1,0,0,4'>\r\n              <TextBlock Text='&gt;_' FontFamily='Consolas' Foreground='#40EADA' FontSize='14' FontWeight='Bold'/>\r\n              <TextBlock x:Name='LogTitle' Text='ACTIVITY' Foreground='#B8C9E5' FontWeight='Bold' FontSize='12' Margin='8,2,0,0'/><TextBlock Margin='18,1,0,0' FontSize='12.5'><Hyperlink x:Name='ShowCredits58' Foreground='#ABF4EA'><Run x:Name='CreditsText58'/></Hyperlink></TextBlock>\r\n            </StackPanel>\r\n            <ListBox x:Name='Activity' Height='58' Background='Transparent' BorderThickness='0' Foreground='#ADECD9' FontFamily='Consolas, Segoe UI' FontSize='13'\r\n                     ScrollViewer.HorizontalScrollBarVisibility='Disabled' ScrollViewer.VerticalScrollBarVisibility='Auto' ScrollViewer.CanContentScroll='True' HorizontalContentAlignment='Stretch'>\r\n              <ListBox.Template>\r\n                <ControlTemplate TargetType='ListBox'>\r\n                  <Border Background='#060B15'>\r\n                    <ScrollViewer HorizontalScrollBarVisibility='Disabled' VerticalScrollBarVisibility='Auto' CanContentScroll='True' Background='#060B15' Focusable='False'>\r\n                      <ItemsPresenter/>\r\n                    </ScrollViewer>\r\n                  </Border>\r\n                </ControlTemplate>\r\n              </ListBox.Template>\r\n              <ListBox.ItemContainerStyle>\r\n                <Style TargetType='ListBoxItem'>\r\n                  <Setter Property='Padding' Value='0'/><Setter Property='Focusable' Value='False'/>\r\n                  <Setter Property='Template'><Setter.Value><ControlTemplate TargetType='ListBoxItem'>\r\n                    <ContentPresenter/>\r\n                  </ControlTemplate></Setter.Value></Setter>\r\n                </Style>\r\n              </ListBox.ItemContainerStyle>\r\n            </ListBox>\r\n          </DockPanel>\r\n        </Border>\r\n        <StackPanel VerticalAlignment='Center' Margin='0,0,10,0'>\r\n          <DockPanel>\r\n            <TextBlock x:Name='Info' Foreground='#79EDDC' FontWeight='SemiBold' FontSize='14' Margin='0,0,15,0' DockPanel.Dock='Left'/>\r\n            <TextBlock x:Name='ApplyHint' Foreground='#C5BDDB' FontSize='13' VerticalAlignment='Center' Text='Unchecked mods are removed.' TextWrapping='Wrap'/>\r\n          </DockPanel>\r\n          <TextBlock x:Name='Latest56' TextTrimming='CharacterEllipsis' FontSize='13' Foreground='#DDD9EF' Margin='0,3,0,0'/>\r\n        </StackPanel>\r\n        <StackPanel Grid.Column='1' Orientation='Horizontal' Margin='11,0,0,0' VerticalAlignment='Center'><Viewbox x:Name='FooterLogo58' Width='183' Height='32' VerticalAlignment='Center' Margin='0,0,17,0' Stretch='Uniform' IsHitTestVisible='False'><StackPanel x:Name='VersionWave58' Orientation='Horizontal' Height='34'/></Viewbox>\r\n          <Button x:Name='ApplyBtn' Style='{StaticResource Primary}' Margin='0' Padding='18,10' MinWidth='198'/>\r\n        </StackPanel>\r\n      </Grid>\r\n    </Grid>\r\n    <Grid x:Name='Credits58' Visibility='Collapsed' Background='#D1050310' KeyboardNavigation.TabNavigation='Cycle'><Border Background='#151222' BorderBrush='#756699' BorderThickness='1' CornerRadius='10' Padding='22,19' Width='535' HorizontalAlignment='Center' VerticalAlignment='Center'><StackPanel><TextBlock x:Name='CreditTitle58' Foreground='#8BF1DF' FontWeight='SemiBold' FontSize='20' Margin='0,0,0,6'/><TextBlock x:Name='CreditNote58' FontSize='14' TextWrapping='Wrap' Foreground='#D4CFE5' Margin='0,0,0,12'/><DockPanel LastChildFill='True' Margin='0,5'><TextBlock DockPanel.Dock='Right' Margin='12,0,0,0' Foreground='#C7ABFF' FontWeight='SemiBold' FontSize='13.5' Text='HUUSTL3R'/><TextBlock FontSize='13.5' Foreground='#F3F0FA' TextWrapping='Wrap' Text='Dark UI Overhaul – Dark Mode'/></DockPanel><DockPanel LastChildFill='True' Margin='0,5'><TextBlock DockPanel.Dock='Right' Margin='12,0,0,0' Foreground='#C7ABFF' FontWeight='SemiBold' FontSize='13.5' Text='Extressado'/><TextBlock FontSize='13.5' Foreground='#F3F0FA' TextWrapping='Wrap' Text='Enhanced Minimap HUD more FullScreen Loading'/></DockPanel><DockPanel LastChildFill='True' Margin='0,5'><TextBlock DockPanel.Dock='Right' Margin='12,0,0,0' Foreground='#C7ABFF' FontWeight='SemiBold' FontSize='13.5' Text='MikeSaito'/><TextBlock FontSize='13.5' Foreground='#F3F0FA' TextWrapping='Wrap' Text='Atmosphere Max'/></DockPanel><DockPanel LastChildFill='True' Margin='0,5'><TextBlock DockPanel.Dock='Right' Margin='12,0,0,0' Foreground='#C7ABFF' FontWeight='SemiBold' FontSize='13.5' Text='Bigdaddy2I42'/><TextBlock FontSize='13.5' Foreground='#F3F0FA' TextWrapping='Wrap' Text='No Vignette'/></DockPanel><DockPanel LastChildFill='True' Margin='0,5'><TextBlock DockPanel.Dock='Right' Margin='12,0,0,0' Foreground='#C7ABFF' FontWeight='SemiBold' FontSize='13.5' Text='TheBlackHand666'/><TextBlock FontSize='13.5' Foreground='#F3F0FA' TextWrapping='Wrap' Text='Rosy Sunsets And Sunrises'/></DockPanel><DockPanel LastChildFill='True' Margin='0,5'><TextBlock DockPanel.Dock='Right' Margin='12,0,0,0' Foreground='#C7ABFF' FontWeight='SemiBold' FontSize='13.5' Text='MadMERCY'/><TextBlock FontSize='13.5' Foreground='#F3F0FA' TextWrapping='Wrap' Text='Silent Startup'/></DockPanel><DockPanel LastChildFill='True' Margin='0,5'><TextBlock DockPanel.Dock='Right' Margin='12,0,0,0' Foreground='#C7ABFF' FontWeight='SemiBold' FontSize='13.5' Text='ItsReaperGirl'/><TextBlock FontSize='13.5' Foreground='#F3F0FA' TextWrapping='Wrap' Text='True No Traffic'/></DockPanel><DockPanel LastChildFill='True' Margin='0,5'><TextBlock DockPanel.Dock='Right' Margin='12,0,0,0' Foreground='#C7ABFF' FontWeight='SemiBold' FontSize='13.5' Text='TheCordisDie'/><TextBlock FontSize='13.5' Foreground='#F3F0FA' TextWrapping='Wrap' Text='No Transmission Whine'/></DockPanel><DockPanel LastChildFill='True' Margin='0,5'><TextBlock DockPanel.Dock='Right' Margin='12,0,0,0' Foreground='#C7ABFF' FontWeight='SemiBold' FontSize='13.5' Text='Nelethor'/><TextBlock FontSize='13.5' Foreground='#F3F0FA' TextWrapping='Wrap' Text='Quick Wheelspins'/></DockPanel><Button x:Name='CloseCredits58' HorizontalAlignment='Right' MinWidth='104' Padding='12,6' Margin='0,14,0,0'/></StackPanel></Border></Grid><Grid x:Name='Working58' Visibility='Collapsed' Background='#BD050310' Focusable='False' IsHitTestVisible='True'><Border x:Name='ProgressCard58' Width='492' Padding='25,22,25,22' BorderThickness='1' CornerRadius='12' HorizontalAlignment='Center' VerticalAlignment='Center'><Border.Background><LinearGradientBrush StartPoint='0,0' EndPoint='0.6,1'><GradientStop Color='#211B36' Offset='0'/><GradientStop Color='#110F1E' Offset='1'/></LinearGradientBrush></Border.Background><Border.BorderBrush><LinearGradientBrush StartPoint='0,0' EndPoint='1,0.8'><GradientStop Color='#89EBDC' Offset='0'/><GradientStop Color='#605179' Offset='0.55'/><GradientStop Color='#9678CD' Offset='1'/></LinearGradientBrush></Border.BorderBrush><StackPanel><DockPanel LastChildFill='True'><Grid x:Name='WorkRing72' DockPanel.Dock='Left' Width='28' Height='28' Margin='0,0,13,0' VerticalAlignment='Center' RenderTransformOrigin='0.5,0.5'><Ellipse Stroke='#3C334E' StrokeThickness='3.5'/><Path Stroke='#68E7D9' StrokeThickness='3.5' StrokeStartLineCap='Round' StrokeEndLineCap='Round' Data='M14,1.75 A12.25,12.25 0 0 1 24.6,20.1'/></Grid><Border DockPanel.Dock='Right' Background='#251126' CornerRadius='5' Padding='10,3' VerticalAlignment='Center' Margin='12,0,0,0'><TextBlock x:Name='WorkTime58' Text='0%' MinWidth='43' TextAlignment='Center' VerticalAlignment='Center' FontSize='15' FontFamily='Consolas' FontWeight='SemiBold' Foreground='#E3D9FF'/></Border><TextBlock x:Name='WorkTitle58' FontSize='22' Foreground='#FCFBFF' FontWeight='SemiBold' TextWrapping='Wrap'/></DockPanel><TextBlock x:Name='WorkIntro58' Margin='0,8,0,0' FontSize='14' TextWrapping='Wrap' LineHeight='21' Foreground='#E3DEF3'/><TextBlock x:Name='WorkWait58' Margin='0,3,0,0' FontSize='14' TextWrapping='Wrap' Foreground='#C0B4D6'/><DockPanel Margin='0,21,0,8'><TextBlock x:Name='WorkCount58' DockPanel.Dock='Right' FontSize='15' VerticalAlignment='Center' Margin='12,0,0,0' Foreground='#FAF8FF' FontFamily='Consolas'/><TextBlock x:Name='WorkAction58' TextWrapping='Wrap' FontSize='16' Foreground='#78EFDC' FontWeight='SemiBold'/></DockPanel><Grid x:Name='WorkTrack58' Height='7' Background='#3C334E' ClipToBounds='True'><Border x:Name='WorkBar58' RenderTransformOrigin='0,0.5' CornerRadius='3'><Border.Background><LinearGradientBrush StartPoint='0,0' EndPoint='1,0'><GradientStop Color='#AB8CFF' Offset='0'/><GradientStop Color='#68E7D9' Offset='1'/></LinearGradientBrush></Border.Background><Border.RenderTransform><MatrixTransform/></Border.RenderTransform></Border><Border x:Name='WorkGlint72' Width='120' HorizontalAlignment='Left' Opacity='0.75'><Border.Background><LinearGradientBrush StartPoint='0,0' EndPoint='1,0'><GradientStop Color='#00FFFFFF' Offset='0'/><GradientStop Color='#FFFFFFFF' Offset='0.5'/><GradientStop Color='#00FFFFFF' Offset='1'/></LinearGradientBrush></Border.Background></Border></Grid><Border Height='1' Background='#433A56' Margin='0,23,0,13'/><TextBlock x:Name='WorkUndo58' FontSize='13.5' TextWrapping='Wrap' Foreground='#E0D6F6' LineHeight='20'/><TextBlock x:Name='WorkRestore58' FontSize='13.5' TextWrapping='Wrap' Foreground='#B6F0E8' Margin='0,4,0,0'/></StackPanel></Border></Grid><Grid x:Name='BackupReview' Visibility='Collapsed' Background='#C8030210' KeyboardNavigation.TabNavigation='Cycle'>\r\n      <Border Background='#100B20' BorderBrush='#7755AE' BorderThickness='1.5' CornerRadius='10' Padding='24,21' Width='554' MaxHeight='560' HorizontalAlignment='Center' VerticalAlignment='Center'>\r\n       <ScrollViewer VerticalScrollBarVisibility='Auto' HorizontalScrollBarVisibility='Disabled' Focusable='False'>\r\n        <StackPanel>\r\n          <TextBlock x:Name='BackupTitle' FontSize='24' Foreground='White' FontWeight='Bold' TextWrapping='Wrap'/>\r\n          <TextBlock x:Name='BackupCopy' FontSize='16' Foreground='#67F7DF' TextWrapping='Wrap' Margin='0,12,0,8'/>\r\n          <TextBlock x:Name='BackupRestore' FontSize='14' Foreground='#DDD8EF' TextWrapping='Wrap'/>\r\n          <Expander x:Name='BackupDetails' Foreground='#D2C5FF' Margin='0,12,0,18'>\r\n            <ScrollViewer MaxHeight='150' VerticalScrollBarVisibility='Auto' HorizontalScrollBarVisibility='Disabled'>\r\n              <TextBlock x:Name='BackupFiles' FontSize='13' Foreground='#DDD8EF' TextWrapping='Wrap' Margin='5,6'/>\r\n            </ScrollViewer>\r\n          </Expander>\r\n          <WrapPanel HorizontalAlignment='Right'>\r\n            <Button x:Name='BackupCancel' Style='{StaticResource {x:Type Button}}' Padding='20,10' Margin='0,0,12,0'/>\r\n            <Button x:Name='BackupContinue' Style='{StaticResource Primary}' Padding='20,10' Margin='0'/>\r\n          </WrapPanel>\r\n        </StackPanel>\r\n       </ScrollViewer>\r\n      </Border>\r\n    </Grid>\r\n    <Grid x:Name='AdminPrompt' Visibility='Collapsed' Background='#C8030210' KeyboardNavigation.TabNavigation='Cycle'>\r\n      <Border Background='#100B20' BorderBrush='#7755AE' BorderThickness='1.5' CornerRadius='10' Padding='24,21' Width='516' HorizontalAlignment='Center' VerticalAlignment='Center'>\r\n        <StackPanel>\r\n          <TextBlock x:Name='AdminTitle' Text='Windows blocks the game folder' FontSize='24' Foreground='White' FontWeight='Bold' TextWrapping='Wrap'/>\r\n          <TextBlock x:Name='AdminCopy' FontSize='15' Foreground='#DDD8EF' TextWrapping='Wrap' Margin='0,8,0,18'/>\r\n          <Button x:Name='AdminCancel' Content='Cancel and return' Margin='0,0,0,8' Padding='10,11'/>\r\n          <Button x:Name='AdminSave' Content='Save and close' Margin='0,0,0,8' Padding='10,11'/>\r\n          <Button x:Name='AdminRun' Content='Save, close, run as admin' Style='{StaticResource Primary}' Margin='0' Padding='10,11'/>\r\n        </StackPanel>\r\n      </Border>\r\n    </Grid>\r\n    <Grid x:Name='TestPrompt' Visibility='Collapsed' Background='#C8030210' KeyboardNavigation.TabNavigation='Cycle'>\r\n      <Border Background='#100B20' BorderBrush='#7755AE' BorderThickness='1.5' CornerRadius='10' Padding='24,21' Width='516' HorizontalAlignment='Center' VerticalAlignment='Center'>\r\n        <StackPanel>\r\n          <TextBlock x:Name='PromptTitle' Text='Changes applied' FontSize='26' Foreground='White' FontWeight='Bold' TextWrapping='Wrap'/>\r\n          <TextBlock x:Name='PromptSummary' FontSize='15' Foreground='#67F7DF' TextWrapping='Wrap' Margin='0,6,0,18'/>\r\n          <Button x:Name='SaveClose' Content='Save and close' Style='{StaticResource Primary}' Margin='0,0,0,8' Padding='10,11'/>\r\n          <Button x:Name='KeepWorking' Content='Save and return' Margin='0,0,0,8' Padding='10,11'/>\r\n          <Button x:Name='CancelReturn' Content='Cancel changes and return' Margin='0,0,0,8' Padding='10,11' ToolTipService.ShowOnDisabled='True'/>\r\n          <Button x:Name='CancelClose' Content='Cancel and close' Margin='0,0,0,8' Padding='10,11'/>\r\n          <TextBlock x:Name='PromptUndo' Text='Cancel puts back the setup you had before this Apply.' FontSize='13' Foreground='#BEB3DB' TextWrapping='Wrap' Margin='0,2,0,0'/>\r\n          <Button x:Name='LaunchGame' Content='Save and launch FH6 (as normal user)' Visibility='Collapsed'/>\r\n        </StackPanel>\r\n      </Border>\r\n    </Grid>\r\n  </Grid>\r\n</Window>");
 		PrepareLanguage();
 		WireControls();
-		W.Title = "ViBECHECK HORiZON OVERHAUL   ·   VHO v6.0 (beta)  ·  Full";
+		W.Title = "ViBECHECK HORiZON OVERHAUL   ·   VHO v6.0 (beta)  ·  Light";
 		Rect workArea = SystemParameters.WorkArea;
 		W.MinWidth = Math.Min(W.MinWidth, workArea.Width - 16.0);
 		W.MinHeight = Math.Min(W.MinHeight, workArea.Height - 16.0);
@@ -15848,7 +15891,7 @@ internal static class Program
 			Find<StackPanel>("Tools").MaxWidth = 1260.0;
 		};
 		Find<TextBlock>("HeaderRelease").Text = "HORiZON OVERHAUL";
-		Find<TextBlock>("VerTag").Text = "VHO v6.0 (beta)  ·  Full";
+		Find<TextBlock>("VerTag").Text = "VHO v6.0 (beta)  ·  Light";
 		SplashLinks58();
 		using (Stream stream = asm.GetManifestResourceStream("hdr:still.jpg"))
 		{
@@ -16123,7 +16166,7 @@ internal static class Program
 		for (int i = 0; i < text.Length; i++)
 		{
 			TranslateTransform renderTransform = (WaveLetters58[i] = new TranslateTransform());
-			string c = ((i < 3) ? "#73EFDF" : ((i >= text.Length - "Full".Length) ? "#C59CFF" : "#E5DDF9"));
+			string c = ((i < 3) ? "#73EFDF" : ((i >= text.Length - "Light".Length) ? "#C59CFF" : "#E5DDF9"));
 			TextBlock textBlock = new TextBlock();
 			textBlock.Text = text.Substring(i, 1);
 			textBlock.FontSize = ((i < 3) ? 19 : 16);
@@ -16521,7 +16564,7 @@ internal static class Program
 			item();
 		}
 		ShowConfigs();
-		Find<Button>("RemoveAll").IsEnabled = Root != null && (Lost || State.Keys.Any(InPlace) || Vehicles.Values.Any((Vehicle v) => v.Owned || (StateKeys.TryGetValue(v.Id, out var part) && part == "PARTLY INSTALLED")) || Mods.Any((Mod m) => Unrecorded74(m, (Mod n) => StateKeys.TryGetValue(n.Id, out var known) ? known : "OFF").Count > 0));
+		Find<Button>("RemoveAll").IsEnabled = Root != null && (Lost || State.ContainsKey(RepairKey81) || State.Keys.Any(InPlace) || Vehicles.Values.Any((Vehicle v) => v.Owned || (StateKeys.TryGetValue(v.Id, out var part) && part == "PARTLY INSTALLED")) || Mods.Any((Mod m) => Unrecorded74(m, (Mod n) => StateKeys.TryGetValue(n.Id, out var known) ? known : "OFF").Count > 0));
 		Find<TextBlock>("GamePath").Text = Root ?? T("Not found yet.");
 	}
 
@@ -18935,6 +18978,100 @@ internal static class Program
 			select rel).OrderBy((string rel) => rel, StringComparer.Ordinal).ToArray();
 	}
 
+	// VHO_Review81: game files VHO changes in place. With the record gone, only a proven original goes back; the rest is named until it is the game's again
+	private const string RepairKey81 = "cfg|repair81";
+
+	// Missing, changed and temporarily unreadable are three different results.
+	private static bool? RepairMatch82(string rel)
+	{
+		try
+		{
+			string path = Target(rel);
+			using (FileStream input = File.OpenRead(path))
+			{
+				int index = Array.IndexOf(Quiet79, rel);
+				if (index >= 0)
+				{
+					byte[] list = QuietList79(index == 0 ? "crowd79" : "horns79", rel);
+					return input.Length == BitConverter.ToInt32(list, 0)
+						&& string.Equals(ReviewHash(path), QuietHash79(list, true), StringComparison.OrdinalIgnoreCase);
+				}
+				string have = ReadNow75(path);
+				return have != null && Mods.Any((Mod m) => !m.IsVehicle && m.Files.Contains(rel) && MatchesPayload(m, rel, have));
+			}
+		}
+		catch (FileNotFoundException) { return false; }
+		catch (DirectoryNotFoundException) { return false; }
+		catch (Exception ex) when (ex is IOException || ex is InvalidDataException || ex is UnauthorizedAccessException)
+		{
+			return null;
+		}
+	}
+
+	private static string[] LostGameFiles82()
+	{
+		return Quiet79.Concat(new[] { MenuBank }).Concat(Splash)
+			.Where(rel => !State.ContainsKey(rel) && RepairMatch82(rel) != false).ToArray();
+	}
+
+	private static void Repair81(int aside, string[] reviewed)
+	{
+		int back = 0;
+		foreach (string rel in Quiet79.Intersect(reviewed))
+		{
+			Mod m = Mods.FirstOrDefault((Mod x) => (x.Id == "crowd79" || x.Id == "horns79") && x.Files.Contains(rel));
+			string backup = BackupPath(rel);
+			if (m == null || State.ContainsKey(rel) || !File.Exists(backup) || RepairMatch82(rel) != true) continue;
+			byte[] list = QuietList79(m.Id, rel);
+			if (new FileInfo(backup).Length != BitConverter.ToInt32(list, 0) || !string.Equals(ReviewHash(backup), QuietHash79(list, false), StringComparison.OrdinalIgnoreCase)) continue;
+			Changing75(Target(rel));
+			RestoreOriginal(backup, Target(rel));
+			Seen?.Remove(Target(rel));
+			NotifyActivity("Undo  " + System.IO.Path.GetFileName(rel));
+			back++;
+		}
+		Notes.Add(FormatUI("{0} file(s) set aside, {1} put back from VHO's backups.", aside, back));
+		NoteRepair81(reviewed);
+	}
+
+	// repeated on every Apply and Remove until the files are the game's again
+	private static void NoteRepair81(IEnumerable<string> look = null)
+	{
+		if (Root == null) return;
+		bool had = State.TryGetValue(RepairKey81, out var saved);
+		if (look == null && !had) return;
+		var checkedFiles = (look ?? saved.Split('|')).Intersect(Quiet79.Concat(new[] { MenuBank }).Concat(Splash))
+			.Where(rel => !State.ContainsKey(rel)).ToDictionary(rel => rel, RepairMatch82);
+		string[] open = checkedFiles.Where(pair => pair.Value != false).Select(pair => pair.Key).ToArray();
+		string join = string.Join("|", open);
+		if (open.Length == 0)
+		{
+			if (had)
+			{
+				State.Remove(RepairKey81);
+				SaveState();
+			}
+			return;
+		}
+		if (join != saved)
+		{
+			State[RepairKey81] = join;
+			SaveState();
+		}
+		string[] unreadable = open.Where(rel => checkedFiles[rel] == null).ToArray();
+		if (unreadable.Length > 0)
+		{
+			string warning = T("Could not check these files. Close the game and try Remove again.") + " " + string.Join(", ", unreadable.Select(rel => System.IO.Path.GetFileName(rel)));
+			if (!Notes.Contains(warning)) Notes.Add(warning);
+		}
+		string[] confirmed = open.Except(unreadable).ToArray();
+		if (confirmed.Length == 0) return;
+		string note = T("Still VHO's, because the install record was missing:") + " " + string.Join(", ", confirmed.Select(rel => System.IO.Path.GetFileName(rel)));
+		if (Notes.Contains(note)) return;
+		Notes.Add(note);
+		Notes.Add(T("To get the game's own files back, use Verify and repair in the Xbox app. Back up your other mods first."));
+	}
+
 	private static void RecoverLost()
 	{
 		if (!Lost)
@@ -18956,9 +19093,10 @@ internal static class Program
 		{
 			throw new IOException(T("Turn off the separate HD map before applying or removing VHO."));
 		}
-		if (array.Length > 0)
+		string[] reviewed = LostGameFiles82();
+		if (array.Length + reviewed.Length > 0)
 		{
-			if (!AskReview(array, lost: true))
+			if (!AskReview(array.Concat(reviewed).ToArray(), lost: true))
 			{
 				throw new OperationCanceledException(TestMode ? "Install record missing. No move approved." : T("Changes canceled."));
 			}
@@ -18974,8 +19112,8 @@ internal static class Program
 				PruneEmpty(System.IO.Path.GetDirectoryName(Target(text)));
 				NotifyActivity(T("Set aside") + "  " + System.IO.Path.GetFileName(text));
 			}
-			Notes.Add("Files from the missing install moved to: " + AsideDir);
-			Notes.Add("If the menu audio or splash screens are still VHO's, use Verify and repair in the Xbox app.");
+			if (array.Length > 0) Notes.Add("Files from the missing install moved to: " + AsideDir);
+			Repair81(array.Length, reviewed);
 		}
 		Lost = false;
 		SaveState();
@@ -19046,6 +19184,7 @@ internal static class Program
 			if (!Notes.Contains(item2))
 			{
 				Notes.Add(item2);
+				Notes.Add(T("Edited screens were moved, not deleted. Keep that folder if you want your edits."));
 			}
 		}
 		PreserveUnverifiedMedia(rel, text2);
@@ -27762,7 +27901,7 @@ internal static class Program
 				new string[6] { "VHO (recomendado)", "VHO (sugerido)", "VHO (conseillé)", "VHO (empfohlen)", "VHO（おすすめ）", "VHO（推荐）" }
 			},
 			{
-				"GEN5 HD terrain minimap, with every HUD piece placed and sized.",
+				"Cell-shade Gen2 terrain minimap, with every HUD piece placed and sized.",
 				new string[6] { "Minimapa con terreno Cell-shade Gen2 y cada pieza del HUD en su sitio y tamaño.", "Minimapa com terreno Cell-shade Gen2 e cada peça do HUD no lugar e tamanho certos.", "Minicarte avec terrain Cell-shade Gen2, chaque élément du HUD placé et dimensionné.", "Minikarte mit Cell-shade-Gen2-Gelände, jedes HUD-Teil sitzt und passt.", "Cell-shade Gen2 の地形ミニマップ。HUDの位置とサイズは調整済みです。", "带 Cell-shade Gen2 地形的小地图，所有 HUD 元素都已摆好位置和大小。" }
 			},
 			{
@@ -27932,6 +28071,16 @@ internal static class Program
 			{ "A separate mod. Download it from its Nexus page, then browse to the file.", new string[6] { "Un mod aparte. Descárgalo de su página de Nexus y busca el archivo.", "Um mod separado. Baixe na página do Nexus e selecione o arquivo.", "Un mod à part. Téléchargez-le sur sa page Nexus, puis choisissez le fichier.", "Eine eigene Mod. Von der Nexus-Seite laden, dann die Datei auswählen.", "別のMODです。Nexusのページからダウンロードし、ファイルを選んでください。", "独立的模组。请从其 Nexus 页面下载，然后选择文件。" } }, // VHO_FastWords81
 			{ "Fast Startup by TigerHix", new string[6] { "Fast Startup de TigerHix", "Fast Startup por TigerHix", "Fast Startup par TigerHix", "Fast Startup von TigerHix", "Fast Startup（TigerHix作）", "Fast Startup（作者 TigerHix）" } }, // VHO_FastWords81
 			{ "VHO+ in black, white and gray, and more see-through. The map keeps its colors.", new string[6] { "VHO+ en blanco, negro y gris, y más transparente. El mapa conserva sus colores.", "VHO+ em preto, branco e cinza, e mais transparente. O mapa mantém as cores.", "VHO+ en noir, blanc et gris, plus transparent. La carte garde ses couleurs.", "VHO+ in Schwarz, Weiß und Grau, durchsichtiger. Die Karte behält ihre Farben.", "VHO+を白黒とグレーで表示し、より透明に。地図の色はそのままです。", "黑白灰版 VHO+，更加通透。地图保留原色。" } }, // VHO_MonoWords81
+			{ "Edited screens were moved, not deleted. Keep that folder if you want your edits.", new string[6] { "Las pantallas editadas se movieron, no se borraron. Conserva esa carpeta si quieres tus cambios.", "As telas editadas foram movidas, não apagadas. Guarde essa pasta se quiser suas edições.", "Les écrans modifiés ont été déplacés, pas supprimés. Gardez ce dossier si vous voulez vos modifications.", "Bearbeitete Bildschirme wurden verschoben, nicht gelöscht. Behalte den Ordner, wenn du deine Änderungen willst.", "編集済みの画面は削除せず移動しました。編集内容が必要ならそのフォルダーを残してください。", "已编辑的界面被移走而非删除。如需保留修改，请保留该文件夹。" } }, // VHO_ReviewWords81
+			{ "To get the game's own files back, use Verify and repair in the Xbox app. Back up your other mods first.", new string[6] { "Para recuperar los archivos del juego, usa Verificar y reparar en la app de Xbox. Antes, haz una copia de tus otros mods.", "Para recuperar os arquivos do jogo, use Verificar e reparar no app Xbox. Antes, faça backup dos seus outros mods.", "Pour retrouver les fichiers du jeu, utilisez Vérifier et réparer dans l’app Xbox. Sauvegardez d’abord vos autres mods.", "Um die Dateien des Spiels zurückzubekommen, nutze „Überprüfen und reparieren“ in der Xbox-App. Sichere vorher deine anderen Mods.", "ゲーム本来のファイルに戻すには、Xboxアプリの「確認と修復」を使ってください。先に他のMODをバックアップしてください。", "要恢复游戏自己的文件，请在 Xbox 应用中使用“验证和修复”。请先备份其他模组。" } }, // VHO_ReviewWords81
+			{ "Still VHO's, because the install record was missing:", new string[6] { "Siguen siendo de VHO porque faltaba el registro de instalación:", "Ainda são do VHO, porque o registro de instalação estava ausente:", "Toujours ceux de VHO, car le registre d’installation manquait :", "Noch von VHO, weil der Installationsnachweis fehlte:", "インストール記録がなかったため、VHOのままのファイル:", "因安装记录缺失，以下文件仍是 VHO 的：" } }, // VHO_ReviewWords81
+			{ "{0} file(s) set aside, {1} put back from VHO's backups.", new string[6] { "{0} archivo(s) apartados, {1} restaurados desde las copias de VHO.", "{0} arquivo(s) separados, {1} restaurados dos backups do VHO.", "{0} fichier(s) mis de côté, {1} remis depuis les sauvegardes de VHO.", "{0} Datei(en) beiseitegelegt, {1} aus den VHO-Sicherungen zurückgespielt.", "{0}個のファイルを退避、{1}個をVHOのバックアップから戻しました。", "已移开 {0} 个文件，已从 VHO 备份还原 {1} 个。" } }, // VHO_ReviewWords81
+			{ "version.dll was changed outside VHO and stays in the game folder.", new string[6] { "version.dll se cambió fuera de VHO y se queda en la carpeta del juego.", "O version.dll foi alterado fora do VHO e fica na pasta do jogo.", "version.dll a été modifié hors de VHO et reste dans le dossier du jeu.", "version.dll wurde außerhalb von VHO geändert und bleibt im Spielordner.", "version.dllはVHOの外で変更されたため、ゲームフォルダーに残します。", "version.dll 已在 VHO 之外被更改，将留在游戏文件夹中。" } }, // VHO_ReviewWords81
+			{ "Only continue if you downloaded it from the Fast Startup page on Nexus.", new string[6] { "Continúa solo si lo descargaste de la página de Fast Startup en Nexus.", "Continue apenas se você baixou da página do Fast Startup no Nexus.", "Ne continuez que si vous l’avez téléchargé sur la page Fast Startup de Nexus.", "Nur fortfahren, wenn du sie von der Fast-Startup-Seite auf Nexus geladen hast.", "NexusのFast Startupのページからダウンロードした場合のみ続けてください。", "仅当文件下载自 Nexus 的 Fast Startup 页面时才继续。" } }, // VHO_ReviewWords81
+			{ "VHO can't check that this file is Fast Startup. It will copy version.dll from it into the game folder now:", new string[6] { "VHO no puede comprobar que este archivo sea Fast Startup. Copiará su version.dll a la carpeta del juego ahora:", "O VHO não consegue verificar se este arquivo é o Fast Startup. Ele vai copiar o version.dll dele para a pasta do jogo agora:", "VHO ne peut pas vérifier que ce fichier est Fast Startup. Il va copier son version.dll dans le dossier du jeu maintenant :", "VHO kann nicht prüfen, ob diese Datei Fast Startup ist. Die version.dll daraus wird jetzt in den Spielordner kopiert:", "VHOはこのファイルがFast Startupかどうか確認できません。中のversion.dllを今からゲームフォルダーにコピーします:", "VHO 无法确认此文件是 Fast Startup。现在会把其中的 version.dll 复制到游戏文件夹：" } }, // VHO_ReviewWords81
+			{ "Browse and install", new string[6] { "Buscar e instalar", "Procurar e instalar", "Parcourir et installer", "Durchsuchen und installieren", "参照してインストール", "浏览并安装" } }, // VHO_ReviewWords81
+			{ "Continue to set aside loose overrides and restore only verified crowd and horn backups. Other game files stay in place.", new string[6] { "Continúa para apartar los archivos sueltos y restaurar solo copias verificadas de público y bocinas. Los demás archivos del juego se conservan.", "Continue para separar arquivos avulsos e restaurar apenas cópias verificadas de público e buzinas. Os outros arquivos do jogo permanecem.", "Continuer met les fichiers individuels de côté et restaure uniquement les sauvegardes vérifiées de la foule et des klaxons. Les autres fichiers du jeu restent en place.", "Weiter verschiebt lose Dateien und stellt nur geprüfte Sicherungen von Publikum und Hupen wieder her. Andere Spieldateien bleiben erhalten.", "続行すると上書き用ファイルを退避し、検証済みの観客とクラクションのバックアップだけを復元します。他のゲームファイルはそのままです。", "继续将移出散装覆盖文件，并仅恢复已验证的观众和喇叭声备份。其他游戏文件保持原样。" } },
+			{ "Could not check these files. Close the game and try Remove again.", new string[6] { "No se pudieron comprobar estos archivos. Cierra el juego e intenta quitarlos de nuevo.", "Não foi possível verificar estes arquivos. Feche o jogo e tente remover novamente.", "Impossible de vérifier ces fichiers. Fermez le jeu et réessayez de les retirer.", "Diese Dateien konnten nicht geprüft werden. Schließe das Spiel und versuche erneut, sie zu entfernen.", "ファイルを確認できませんでした。ゲームを閉じて、もう一度削除を実行してください。", "无法检查这些文件。请关闭游戏并再次尝试移除。" } },
 			{ "Tint strength", new string[6] { "Intensidad del tinte", "Intensidade do fumê", "Intensité de la teinte", "Tönungsstärke", "スモークの濃さ", "熏黑程度" } }, // VHO_TintWords74
 			{ "100% is the stock setting. The VHO+ HUDs are designed around it.", new string[6] { "100% es el ajuste original. Los HUD de VHO+ están diseñados para ese valor.", "100% é o ajuste original. Os HUDs do VHO+ foram feitos para esse valor.", "100 % est le réglage d’origine. Les HUD VHO+ sont conçus pour cette valeur.", "100 % ist die Originaleinstellung. Die VHO+-HUDs sind darauf ausgelegt.", "100% がゲーム標準の設定です。VHO+ の HUD はこの値に合わせて作られています。", "100% 为游戏原版设置，VHO+ HUD 均按此设计。" } },
 			{ "Save and return", new string[6] { "Guardar y volver", "Salvar e voltar", "Enregistrer et revenir", "Speichern und zurück", "保存して戻る", "保存并返回" } },
@@ -30305,7 +30454,7 @@ internal static class Program
 				Tuple.Create(524428L, "AE85A7FB70807828840E698F7AAC38A7571C2328BEA37C08C4C3CB6DBF82B47A")
 			}
 		};
-		Full58 = true;
+		Full58 = false;
 		MapStock56 = new Dictionary<string, string>(StringComparer.Ordinal)
 		{
 			{ "mediapc/UI/Textures/Data_Bound/Map_Brio_Autumn/0-0-0.swatchbin", "74E104B8AEFC4E4B672532882F51979B04F3048ACE809F0EB710D2C8596AB136" },

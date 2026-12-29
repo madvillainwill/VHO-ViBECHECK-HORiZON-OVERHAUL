@@ -31,7 +31,7 @@ The numbers include traffic versions. Open **Supported cars** under an option to
 
 **Updating?** VHO keeps the cars you already picked. If an option says **Earlier selection kept**, check it to include every supported car, then press **APPLY**.
 
-On some cars the grille is part of the badge, so it changes with **Badges** instead of **Black grilles**. BMW and Subaru logos are darkened less, so you can still read them. Check your lights in daylight and at dusk: I haven't checked their brightness in the game yet.
+On the 1974 Mazda 808 wagon, **Badges** controls the grille and the trim above the plate. To darken both, select black badges. On the Mercedes-Benz 190E the grille also follows **Badges**. BMW and Subaru logos are darkened less, so you can still read them. I haven’t checked the brightness in the game yet. Compare your lights in daylight and at dusk.
 
 ## MEDIA
 

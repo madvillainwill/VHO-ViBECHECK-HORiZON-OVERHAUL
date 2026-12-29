@@ -1,6 +1,32 @@
-# What's new in VHO 6.0 Beta
+# VHO release notes
 
-## Build 82
+## Build 1133
+
+[VHO 1.0 Beta](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1133) follows 6.0 Beta Build 82. The version starts over at 1.0. Both editions now share one cumulative build number.
+
+### Which edition should I use?
+
+- **VHO Light** focuses on the driving HUD, HUD Maker, GEN2 map, dark menus and core settings. For the sharper minimap and pause map, add the optional [GEN5 Map for Light](hud-maker.md#gen5-in-light).
+- **VHO Full Suite** includes the map and adds vehicle customization, cosmetic effects, HD scenery, signage and custom media. Map, scenery and vehicle options start on and can be changed independently.
+- If you used car cosmetics in the former Light edition, choose Full Suite to keep using them. Both editions support backups, recovery, and the separate Fast Startup and Improved audio downloads.
+
+### Installer changes
+
+- In **HUD**, choose **VHO+** or **VHO+ Mono** for terrain before enabling **GEN5 Map**. **VHO Compact** replaces the preset name **VHO Lite**. HUD Maker sits below the presets with two photo previews, **Customize HUD** and a restore option when a backup exists.
+- **QOL** now holds both optional downloads. With **Weather fix** on, avoid **Default** and **Reset** for time and weather in Photo Mode. FH6 can still crash.
+- In Full Suite, **Vehicle customization** reveals **CARS** for single-car search, tint and group options. **MEDIA** controls pictures and video. Turn on **HD scenery** to use **TOOLS → Drive Lab**.
+- The installer reuses searchable car names as you type and avoids repeatedly scanning large selections to count changes. Features that share a car archive can now use the same reader during preparation.
+- Recovery now checks for an unfinished change from a clear minimap to terrain, even if the previous layout no longer lists the terrain profile.
+
+Total installation time varies with your selection and storage. In-game visuals and menu navigation still need testing.
+
+[Downloads and setup](README.md#download) · [Recovery](README.md#if-something-goes-wrong)
+
+---
+
+## VHO 6.0 Beta history
+
+### Build 82
 
 December 29, 2026
 
@@ -8,7 +34,7 @@ December 29, 2026
 - If the install record goes missing, VHO checks for sound edits even when you installed only crowd or horn changes. It asks before restoring verified originals and lists files that still need attention.
 - Apply reuses verified texture data and car file checksums to reduce repeated work. Windows now identifies the Full installer correctly.
 
-## Cars
+### Cars
 
 - Find any car by typing its make, model or year, then set it up on its own.
 - Smoked lights is now one switch for tail lights, front lights, lenses and side markers. A new option blacks out the light surrounds and makes the bulbs 15% brighter.
@@ -18,7 +44,7 @@ December 29, 2026
 - White, OLED-style dials on 55 cars.
 - VHO shows which car it’s working on.
 
-## HUD and menus
+### HUD and menus
 
 - VHO+ Mono is a new driving screen in black, white and grey. The map keeps its colors.
 - The car card has a bigger tilted title on up to two lines, no heavy black shadow, and tire smoke and sparks as you go faster.
@@ -26,15 +52,13 @@ December 29, 2026
 - With VHO Dark Tree Menus, upgrades and paint show details on the left and big tiles along the bottom, and your favorite cars get a red border. The basket and the saved tune and design lists keep their old look for now.
 - Wheelspins are dark instead of bright, and the title and loading screens have new artwork.
 
-## Effects, sound and startup
+### Effects, sound and startup
 
 - Backfires start blue, turn orange and throw a few tiny sparks. Exhaust vapor is easier to see.
 - No crowd noise and Quieter horns are two sound options. Both start off.
 - Fast Startup by TigerHix can go in from VHO. It's a separate mod that you download from its own page, and it includes a DLL.
 
 ## Known issues
-
-This is a beta, and I haven't checked this version in the game yet, new menus included, so expect bugs.
 
 Some car titles can overlap the character on the car card. On the 1974 Mazda 808 wagon, the grille and trim above the plate follow the Badges setting.
 

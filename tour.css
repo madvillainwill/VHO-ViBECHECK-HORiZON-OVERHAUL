@@ -44,7 +44,7 @@ button { padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; 
   border: 1px solid #736592; border-radius: 9px; overflow: hidden;
   background: #100e1afc; box-shadow: 0 8px 48px #060511a8; pointer-events: none;
 }
-#crop { background: #15121b url(assets/hud-52-zoom.webp) no-repeat; margin: 0 auto }
+#crop { background: #15121b; margin: 0 auto }
 #zoom strong { display: block; text-align: center; border-top: 1px solid var(--edge); color: var(--mint); padding: 6px 8px 7px; font-size: 16px }
 ol { padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,1fr); column-gap: 3.2%; counter-reset: parts }
 li { counter-increment: parts; border-top: 1px solid var(--edge); position: relative; padding: 9px 0 9px 34px }
@@ -96,7 +96,7 @@ h2 small { color: var(--mint); font-size: 13px; text-transform: uppercase; lette
 #customize b { color: var(--ink) }
 .editor { margin: 14px 0 10px; padding: 12px; border: 1px solid #514365; display: grid; gap: 14px; grid-template-columns: minmax(0,1fr) minmax(178px,19%); align-items: center; background: #14101f; border-radius: 12px }
 .workbench { container-type: inline-size }
-#stage { isolation: isolate; position: relative; aspect-ratio: 1942 / 809; background: linear-gradient(#09061e2b,#09061e45), url(assets/drive-game.webp) center/cover; border-radius: 6px; overflow: hidden }
+#stage { isolation: isolate; position: relative; aspect-ratio: 1942 / 809; background: linear-gradient(#09061e2b,#09061e45), url(assets/shot-skyline-corner.jpg) center/cover; border-radius: 6px; overflow: hidden }
 .block { position: absolute; display: flex; align-items: center; justify-content: center; color: #fff; background: #090919cb; border: 1px solid #c5adffc4; border-radius: 4px; font-size: clamp(10px,1.36cqw,22px); font-weight: 650; touch-action: none; user-select: none; cursor: grab; white-space: nowrap; line-height: 1; padding: .56em .8em; min-height: 22px; }
 .block:active { cursor: grabbing }
 .block[aria-pressed="true"] { color: #0b1020; border-color: #d1fff4; background: var(--mint); box-shadow: 0 0 14px #43ffdf70; z-index: 2 }
@@ -132,7 +132,7 @@ h2 small { color: var(--mint); font-size: 13px; text-transform: uppercase; lette
 
 /* The page is a tree: thin line, teal chevrons, dark boxes. */
 :root { --teal: #76edd5; --line: #9aa0ad; --box: #000000eb; --violet: #a970ff }
-body { background: linear-gradient(#0b0a12d9,#0b0a12f2 70%), url(assets/drive-game.webp) center top/cover fixed, #0b0a12 }
+body { background: linear-gradient(#0b0a12d9,#0b0a12f2 70%), url(assets/shot-skyline-corner.jpg) center top/cover fixed, #0b0a12 }
 main { width: min(1720px,95%) }
 header { justify-content: flex-start; align-items: baseline; gap: 4px 18px; flex-wrap: wrap; margin-bottom: 22px }
 header p { color: var(--soft); font-size: 15px }
@@ -214,6 +214,15 @@ section > p, .steps li { max-width: 760px }
 .steps li { font-size: 16px }
 .cards, .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 0 16px }
 .pair img { display: block; width: 100%; height: auto; border-radius: 6px }
+.capture { display: block; min-width: 0; border-radius: 6px }
+.capture img { display: block; width: 100%; height: auto; border-radius: inherit }
+.capture:hover, .capture:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px }
+section > .capture { margin: 0 0 14px }
+.highlights { grid-template-columns: repeat(auto-fit,minmax(min(100%,280px),1fr)); gap: 12px }
+.photo-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px 14px }
+.photo-grid figcaption, .compare figcaption { margin: 6px 0 0; color: var(--soft); font-size: 15px; line-height: 1.35 }
+@media (max-width: 1150px) { .photo-grid { grid-template-columns: repeat(2,minmax(0,1fr)) } }
+@media (max-width: 580px) { .photo-grid { grid-template-columns: minmax(0,1fr) } }
 .dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 14px 16px; background: var(--box); border: 1.5px solid var(--teal); border-radius: 4px; color: var(--ink) }
 .dl:hover { text-decoration: none; background: #15302c }
 .dl b { font-size: 20px; color: var(--teal) }
@@ -233,13 +242,6 @@ h3 { margin: 26px 0 12px; font-size: 19px; line-height: 1.3 }
 .feats figcaption { margin: 0; padding: 10px 14px 12px; color: var(--soft); font-size: 15px }
 .feats b { display: block; color: var(--ink); font-size: 16px }
 @media (max-width: 660px) { .feats { grid-template-columns: 1fr } }
-.more { margin: 0 0 8px; background: var(--box); border: 1px solid var(--edge); border-radius: 4px }
-.more summary { cursor: pointer; padding: 11px 14px; color: var(--ink); font-size: 16px; font-weight: 600 }
-.more summary span { font-weight: 400; color: var(--soft) }
-.more .pics { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; padding: 2px 14px 8px }
-.more .pics img { display: block; width: 100%; min-width: 0; aspect-ratio: 5 / 3; object-fit: contain; background: #15151a; border-radius: 3px }
-.more p { margin: 0; padding: 0 14px 12px; color: var(--soft); font-size: 15px }
-@media (max-width: 660px) { .more .pics { grid-template-columns: repeat(2,1fr) } }
 
 /* 6.0: hero pictures */
 section > img { max-width: 100%; height: auto }

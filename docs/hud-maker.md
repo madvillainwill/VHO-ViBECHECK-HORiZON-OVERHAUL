@@ -2,7 +2,7 @@
 
 [← Back to VHO](README.md) · [Try it in your browser ↗](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize)
 
-Open **HUD → Customize HUD**.
+Open **HUD → Customize HUD**. **VHO Lite** is a HUD preset in both editions. **Light** is the smaller installer.
 
 | Preset | What you get |
 | --- | --- |
@@ -40,9 +40,9 @@ Gen2 terrain comes with the Light installer. GEN5 sharpens the minimap and pause
 **Checking a missing arrow?** Compare the same convoy partner on the minimap and the pause map. Stop, then drive slowly in free roam. Repeat at the Estate and after leaving it.
 
 1. Close FH6. Remove any legacy standalone HD map with its original rollback tool.
-2. Extract [Light or Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest). Keep the installer files together.
+2. Extract [Light or Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v6.0-beta). Keep the installer files together.
 3. Select **VHO+** or a saved HUD with terrain, then press **APPLY**.
-4. Light installs Gen2; Full installs the bundled GEN5 terrain. Choose **VHO (no terrain)** for the original minimap style.
+4. Light installs Gen2. Full installs the bundled GEN5 terrain. Choose **VHO (no terrain)** for the original minimap style.
 
 ![Light installer](images/600/hud-light.png)
 ![Full installer](images/600/hud-full.png)
@@ -53,7 +53,7 @@ Each season has 85 tiles. The compact GEN5 edition prioritizes busy areas and dr
 
 ![Coastal road map render showing the island bridges in VHO 5.2 on the left and GEN5 on the right](images/set/gen4-coast.jpg)
 
-[See every GEN5 texture group](README.md#gen5-hd-textures)
+[See every GEN5 texture group](menus-and-boot.md#gen5-hd-textures)
 
 ## Car-card effects
 

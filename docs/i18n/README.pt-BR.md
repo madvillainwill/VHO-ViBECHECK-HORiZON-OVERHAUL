@@ -4,9 +4,9 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<img src="../images/shots/soarer-festival.jpg" width="100%" alt="Toyota Soarer, ViBECHECK">
+<img src="../images/600/top-picture.jpg" width="100%" alt="ViBECHECK HORiZON OVERHAUL">
 
-<img src="../images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD">
+<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO 6.0 HUD">
 
 ### VHO 6.0 · Beta experimental
 
@@ -16,8 +16,8 @@ Esta versão ainda não foi testada dentro do jogo. Pode haver erros.
 
 | Edition | | |
 |:--|:--|:--|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 110&nbsp;MB | Todos os recursos, minimapa Gen2 atualizado e todos os mods de carros. |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 674&nbsp;MB | Tudo do Light, mais mapa HD GEN5, cerejeiras, folhagem, grama e superfícies aprimoradas. |
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 111&nbsp;MB | Todos os recursos, minimapa Gen2 atualizado e todos os mods de carros. |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 675&nbsp;MB | Tudo do Light, mais mapa HD GEN5, cerejeiras, folhagem, grama e superfícies aprimoradas. |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 

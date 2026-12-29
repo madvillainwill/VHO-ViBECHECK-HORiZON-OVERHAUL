@@ -4,9 +4,9 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></p>
 
-<img src="../images/shots/soarer-festival.jpg" width="100%" alt="Toyota Soarer, ViBECHECK">
+<img src="../images/600/top-picture.jpg" width="100%" alt="ViBECHECK HORiZON OVERHAUL">
 
-<img src="../images/600/hud-legend.jpg" width="100%" alt="VHO 6.0 HUD">
+<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO 6.0 HUD">
 
 ### VHO 6.0 · 实验性测试版
 
@@ -16,8 +16,8 @@
 
 | Edition | | |
 |:--|:--|:--|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 110&nbsp;MB | 全部功能、更新后的 Gen2 地形小地图和所有自定义车辆模组。 |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 674&nbsp;MB | Light 的全部内容，另含 GEN5 高清地图及升级的樱花、植被、草地和地表。 |
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 111&nbsp;MB | 全部功能、更新后的 Gen2 地形小地图和所有自定义车辆模组。 |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 675&nbsp;MB | Light 的全部内容，另含 GEN5 高清地图及升级的樱花、植被、草地和地表。 |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 

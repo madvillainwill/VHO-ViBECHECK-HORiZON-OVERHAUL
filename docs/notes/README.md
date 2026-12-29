@@ -2,7 +2,7 @@
 
 **[Visual FX & Dev Notes (PDF)](visual-fx-and-dev-notes.pdf)** — a short illustrated introduction to particle systems and developer discoveries.
 
-[Car card and menu research](car-card-and-menu-research.md) · [Archived release notes](release-history-through-5.4.7.md)
+[Car card and menu research](car-card-and-menu-research.md) · [5.4.8 and earlier](release-history-through-5.4.8.md) · [Current changes](../CHANGELOG.md)
 
 ## Detailed reference
 
@@ -28,4 +28,4 @@ or an in-game test.
 | [cut-content-data.md](cut-content-data.md) | Cut and tunable visual data outside the UI (time of day, weather, lens flares, colour grades), and which of those files the game really opens. |
 | [changes-map.md](changes-map.md), [changes-gauges.md](changes-gauges.md), [changes-menus.md](changes-menus.md) | What I changed in version 2.1, file by file and line by line. Older than the current build, but still a good map of where things live. |
 
-The tools these notes refer to are in [../tools](../../tools).
+The tools these notes refer to are in [the tools folder](../../tools).

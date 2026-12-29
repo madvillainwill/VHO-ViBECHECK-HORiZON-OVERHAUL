@@ -120,7 +120,7 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 <details open>
 <summary><b>Smoked tails</b> · six examples at 100% tint</summary>
 <p>
-<img src="images/shots/groups/tails-8.jpg" width="32%" alt="Black WRX from behind with smoked tail lights and black badges">
+<img src="images/shots/groups/tails-8.jpg" width="32%" alt="Black WRX from behind with smoked tail lights">
 <img src="images/shots/groups/tails-1.jpg" width="32%" alt="Smoked tail lights on a red car, seen from behind">
 <img src="images/shots/groups/tails-2.jpg" width="32%" alt="Smoked tail light bar on a white car">
 <img src="images/shots/groups/tails-3.jpg" width="32%" alt="Smoked round tail lights on a black car">
@@ -133,10 +133,10 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 <details>
 <summary><b>Black badges</b> · four close-ups</summary>
 <p>
-<img src="images/shots/groups/badges-5.jpg" width="32%" alt="Black grille badge on the front of a black WRX">
 <img src="images/shots/groups/badges-1.jpg" width="32%" alt="Black front emblem on a white hatchback">
 <img src="images/shots/groups/badges-2.jpg" width="32%" alt="Black model badge on a white tailgate">
 <img src="images/shots/groups/badges-3.jpg" width="32%" alt="Black model badge on a red car, under the tail light">
+<img src="images/shots/groups/badges-4.jpg" width="32%" alt="Front of a white hatchback with a black emblem">
 </p>
 <sub>Emblems and model badges go black instead of chrome.</sub>
 </details>

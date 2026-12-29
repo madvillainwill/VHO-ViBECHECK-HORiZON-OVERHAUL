@@ -2,7 +2,8 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/corvette-smoked-lights.jpg" width="49%" alt="Corvette rouge et noire avec feux arrière fumés et lettrage noir"> <img src="../images/shots/skyline-corner.jpg" width="49%" alt="Nissan Skyline bleu clair dans un virage à droite"></p>
+<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="Break noir avec des touches de violet et des jantes noires"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="Corvette rouge et noire aux feux arrière fumés"></p>
+<p align="center"><a href="../images/shots/README.md">Voir les neuf captures</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
@@ -45,19 +46,14 @@ Fermez FH6. Dans **TOOLS**, choisissez **Remove installed mods**. VHO peut sauve
 
 Vous pouvez réessayer si la mise à jour de Fast Startup échoue. En l’absence de journal, VHO vérifie aussi les sons de la foule et des klaxons.
 
-## Les cartes
+## ATH et finitions
 
-<sub>Les captures du jeu proviennent de versions précédentes de VHO.</sub>
+<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="Vue depuis le cockpit de la Corvette avec la minicarte à gauche et la fiche du véhicule à droite">
 
-<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO HUD">
+<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Fairlady Z 432 avec des baguettes noires"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="La même voiture avec des baguettes chromées"></p>
+<p align="center"><em>Fairlady Z 432 · Après (noir) / Avant (chrome)</em></p>
 
-**Minicarte avec relief**
-
-<img src="../images/maps/minimap.jpg" width="100%" alt="Minicarte avec relief">
-
-**Carte du monde du menu pause**
-
-<img src="../images/maps/pause-map.jpg" width="100%" alt="Carte du monde du menu pause">
+[Minicarte et carte du monde](../hud-maker.md#hd-map)
 
 ## Guides et documentation
 

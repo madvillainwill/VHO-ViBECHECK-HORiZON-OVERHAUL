@@ -1,29 +1,53 @@
-<h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
-
-<p align="center"><b>为 PC 版《极限竞速：地平线 6》带来全新 HUD、手绘地图和更清爽的暂停菜单。</b><br>还可以自定义车辆外观和加载画面。</p>
+<h1 align="center">ViBECHECK HORiZON OVERHAUL</h1>
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></p>
 
-<img src="../images/600/top-picture.jpg" width="100%" alt="ViBECHECK HORiZON OVERHAUL">
+**VHO 1.0 Beta · Build 1133** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
-<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO 6.0 HUD">
+本测试版接续 6.0 Beta（构建 82），改动尚未经过游戏内测试。 [提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
-### VHO 6.0 · 实验性测试版
+<p align="center"><b>请选择一个适用于 PC 版《极限竞速：地平线 6》的安装程序。</b></p>
 
-此版本尚未在游戏中测试，可能出现错误。
+| 版本 | 内容 |
+| --- | --- |
+| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Light.7z) | VHO 驾驶界面、HUD Maker、GEN2 地图、GPS、仪表、车队列表、深色菜单和基础设置。 |
+| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Full-Suite.7z) | 包含 Light 的全部功能，另有 GEN5 地图、车辆外观定制、视觉特效、高清场景和标牌、加载画面及自定义媒体。 |
 
-[提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-GEN5-Map.7z)** · Light 的可选地图包，提升小地图和暂停菜单地图的清晰度。Full Suite 已包含此地图包。
 
-| 版本 | 大小 | 内容 |
-|:--|:--|:--|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | 全部功能、更新后的 Gen2 地形小地图和所有自定义车辆模组。 |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 704&nbsp;MB | Light 的全部内容，另含 GEN5 高清地图及升级的樱花、植被、草地和地表。 |
+即使之前用的是 Light，若要继续使用车辆外观定制、自定义媒体或 Drive Lab，请选择 Full Suite。原来的 **VHO Lite** HUD 预设已更名为 **VHO Compact**。
 
-Windows 10/11 · PC Game Pass · vibecheck, LLC
+## 安装和升级
 
-由游戏 UI 文件、贴图和 .xml 修改配合组成。没有 DLL，也没有注入，只有两个例外，均由你自行添加：可选音频增强包和可选模组 Fast Startup 各包含一个会放入游戏文件夹的 DLL。使用模组仍有账号风险。
+关闭 FH6，将其中一个版本解压到新文件夹。请保留旧版 VHO 文件夹和备份。
 
-### 地图
+Light 默认使用 GEN2。如需 GEN5，请将地图包解压到 `VHO.exe` 所在文件夹，合并 `maps` 文件夹并确认存在 `maps/GEN5`。在 **HUD** 中选择 **VHO+** 或 **VHO+ Mono** 等带地形的预设，再勾选 **GEN5 Map**。
+
+Full Suite 默认开启 **GEN5 Map**、**HD scenery** 和 **Vehicle customization**，这三项可以单独切换。确认选择后，在游戏关闭的状态下点击 **APPLY**。
+
+应用时，VHO 会移除已安装但未勾选的功能。切换到 Light 时，Full Suite 独有的功能也会被移除。
+
+<img src="../images/1133/hud-light.png" width="47%" alt="VHO Light · Build 1133">&nbsp;&nbsp;<img src="../images/1133/hud-full.png" width="47%" alt="VHO Full Suite · Build 1133">
+
+在 Full Suite 中开启 **Vehicle customization** 即可显示 **CARS** 选项卡。图片和视频在 **MEDIA** 中设置。开启 **HD scenery** 后可使用 **TOOLS → Drive Lab**。
+
+可在 **QOL** 中找到 Fast Startup 和 Improved audio。这两个可选组件需要单独下载，各自在游戏文件夹中安装一个 DLL。使用模组可能会给账号带来风险。
+
+启用 **Weather fix** 时，请勿在照片模式中对时间或天气使用 **Default** 或 **Reset**，否则 FH6 可能会崩溃。
+
+将界面缩放设为 66%，两个安全区滑块都移到最左端。
+
+## 恢复
+
+关闭 FH6，在 **TOOLS** 中选择 **Remove installed mods**。VHO 可能会将修改过的界面文件移到 **Set aside** 文件夹。如果缺少安装记录，请先检查文件列表再继续。在 Xbox 应用中验证和修复游戏之前，请备份其他模组。
+
+Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检查观众和喇叭音效的修改。
+
+## 地图
+
+<sub>游戏截图来自较早的 VHO 版本。</sub>
+
+<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO HUD">
 
 **地形小地图**
 
@@ -33,16 +57,6 @@ Windows 10/11 · PC Game Pass · vibecheck, LLC
 
 <img src="../images/maps/pause-map.jpg" width="100%" alt="暂停菜单世界地图">
 
-<sub>游戏截图来自较早的 VHO 版本。</sub>
+## 指南和资料
 
-<img src="../images/600/hud-light.png" width="47%" alt="Light">&nbsp;&nbsp;<img src="../images/600/hud-full.png" width="47%" alt="Full">
-
-关闭 FH6，解压任一版本，运行 VHO.exe 并点击 APPLY。Full 已包含 GEN5。然后在 FH6 中将 UI 缩放设为 66%，并把两个安全区滑块都拉到最左。
-
-关闭 FH6，在 **TOOLS** 中选择 **Remove installed mods**。VHO 可能会将修改过的界面文件移到 **Set aside** 文件夹。如果缺少安装记录，请先检查文件列表再继续。在 Xbox 应用中验证和修复游戏之前，请备份其他模组。
-
-Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检查观众和喇叭音效的修改。
-
-**指南和资料**
-
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [后续计划](ROADMAP.zh-CN.md)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [后续计划](ROADMAP.zh-CN.md) · [发行说明（英文）](../CHANGELOG.md#build-1133)

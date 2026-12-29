@@ -1,29 +1,53 @@
-<h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
-
-<p align="center"><b>PC版 Forza Horizon 6 に新しいHUD、手描きのマップ、すっきりしたポーズメニューを追加します。</b><br>車の外観やロード画面も選べます。</p>
+<h1 align="center">ViBECHECK HORiZON OVERHAUL</h1>
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<img src="../images/600/top-picture.jpg" width="100%" alt="ViBECHECK HORiZON OVERHAUL">
+**VHO 1.0 Beta · Build 1133** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
-<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO 6.0 HUD">
+6.0 Beta（ビルド 82）に続くベータ版です。変更点はまだゲーム内で確認していません。 [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
-### VHO 6.0 · 実験的なベータ版です
+<p align="center"><b>PC 版 Forza Horizon 6 用のインストーラーをどちらか一つ選んでください。</b></p>
 
-このバージョンはまだゲーム内で確認していません。不具合が出る場合があります。
+| エディション | 内容 |
+| --- | --- |
+| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Light.7z) | VHO の HUD、HUD Maker、GEN2 マップ、GPS、メーター、コンボイ一覧、ダークメニュー、基本設定。 |
+| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Full-Suite.7z) | Light の全機能に加え、GEN5、車の外観変更、視覚効果、HD の風景や標識、読み込み画面、カスタムメディア。 |
 
-[意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-GEN5-Map.7z)** · Light 用の任意の追加データです。ミニマップとポーズ画面の地図が鮮明になります。Full Suite には同梱されています。
 
-| エディション | 容量 | 内容 |
-|:--|:--|:--|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | 全機能、更新されたGen2ミニマップ、すべての車両Mod。 |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 704&nbsp;MB | Lightの全機能に加え、GEN5 HDマップ、桜、草木、草地、路面の強化。 |
+これまで Light を使っていた場合でも、車の外観変更、独自の画像や動画、Drive Lab を引き続き使うには Full Suite を選んでください。HUD のプリセット名は **VHO Lite** から **VHO Compact** に変わりました。
 
-Windows 10/11 · PC Game Pass · vibecheck, LLC
+## インストールと更新
 
-ゲームのUIファイル、テクスチャ、.xmlの編集を組み合わせたものです。DLLやインジェクションは使いません。ただし例外が2つあります。ご自身で追加する任意の音声強化パックと任意のMod「Fast Startup」にはそれぞれDLLが含まれ、ゲームフォルダーに入ります。Modの使用には引き続きアカウントのリスクがあります。
+FH6 を終了し、どちらか一方を新しいフォルダーに展開します。以前の VHO フォルダーとバックアップは保管してください。
 
-### マップ
+Light の初期設定は GEN2 です。GEN5 を使う場合は `VHO.exe` と同じフォルダーに追加データを展開します。`maps` フォルダーを統合し、`maps/GEN5` があることを確認します。**HUD** で **VHO+** または **VHO+ Mono** などの地形付きプリセットを選び、**GEN5 Map** をオンにします。
+
+Full Suite では **GEN5 Map**、**HD scenery**、**Vehicle customization** が最初からオンです。個別に切り替えられます。設定を確認し、ゲームを終了した状態で **APPLY** を押してください。
+
+適用すると、チェックを外した導入済みの機能は削除されます。Light に切り替える場合は Full Suite 専用の機能も削除されます。
+
+<img src="../images/1133/hud-light.png" width="47%" alt="VHO Light · Build 1133">&nbsp;&nbsp;<img src="../images/1133/hud-full.png" width="47%" alt="VHO Full Suite · Build 1133">
+
+Full Suite で **Vehicle customization** をオンにすると **CARS** タブが表示されます。画像や動画は **MEDIA** で設定します。**HD scenery** をオンにすると **TOOLS → Drive Lab** が使えます。
+
+Fast Startup と Improved audio は **QOL** にあります。必要なものを個別にダウンロードしてください。どちらもゲームフォルダーに DLL を追加します。MOD の使用にはアカウントへのリスクが伴います。
+
+**Weather fix** が有効なときは、フォトモードの時刻と天候の両方で **Default** と **Reset** を使わないでください。FH6 がクラッシュするおそれがあります。
+
+UI スケールを 66% に設定し、セーフゾーンのスライダーを両方とも左端に移動します。
+
+## 復元方法
+
+FH6 を終了し、**TOOLS** で **Remove installed mods** を選びます。編集した画面ファイルは **Set aside** に移動される場合があります。インストール記録がない場合は、続行する前にファイル一覧を確認してください。Xbox アプリでゲームを検証、修復する前に、ほかの MOD のバックアップを取ってください。
+
+Fast Startup の更新に失敗しても再試行できます。インストール記録がない場合は、観客とクラクションの音の変更も確認します。
+
+## マップ
+
+<sub>ゲーム画面は以前のVHOビルドのものです。</sub>
+
+<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO HUD">
 
 **地形ミニマップ**
 
@@ -33,16 +57,6 @@ Windows 10/11 · PC Game Pass · vibecheck, LLC
 
 <img src="../images/maps/pause-map.jpg" width="100%" alt="ポーズメニューのワールドマップ">
 
-<sub>ゲーム画面は以前のVHOビルドのものです。</sub>
+## ガイドと資料
 
-<img src="../images/600/hud-light.png" width="47%" alt="Light">&nbsp;&nbsp;<img src="../images/600/hud-full.png" width="47%" alt="Full">
-
-FH6を終了し、どちらかを展開してVHO.exeを開き、APPLYを押してください。FullにはGEN5が含まれます。その後、FH6でUIスケールを66%にし、セーフゾーンのスライダーを2つとも左端にしてください。
-
-FH6 を終了し、**TOOLS** で **Remove installed mods** を選びます。編集した画面ファイルは **Set aside** に移動される場合があります。インストール記録がない場合は、続行する前にファイル一覧を確認してください。Xbox アプリでゲームを検証、修復する前に、ほかの MOD のバックアップを取ってください。
-
-Fast Startup の更新に失敗しても再試行できます。インストール記録がない場合は、観客とクラクションの音の変更も確認します。
-
-**ガイドと資料**
-
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [今後の予定](ROADMAP.ja.md)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [今後の予定](ROADMAP.ja.md) · [リリースノート（英語）](../CHANGELOG.md#build-1133)

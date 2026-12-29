@@ -12,9 +12,9 @@
 
 此版本尚未在游戏中测试，可能出现错误。
 
-[Feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
-| Edition | | |
+| 版本 | 大小 | 内容 |
 |:--|:--|:--|
 | [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | 全部功能、更新后的 Gen2 地形小地图和所有自定义车辆模组。 |
 | [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 704&nbsp;MB | Light 的全部内容，另含 GEN5 高清地图及升级的樱花、植被、草地和地表。 |
@@ -45,4 +45,4 @@ Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检
 
 **指南和资料**
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menus](../menus-and-boot.md) · [Cars](../custom.md) · [Research](../notes/README.md)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [后续计划](ROADMAP.zh-CN.md)

@@ -2,7 +2,8 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/corvette-smoked-lights.jpg" width="49%" alt="スモークテールランプと黒いエンブレムを装着した赤と黒のコルベット"> <img src="../images/shots/skyline-corner.jpg" width="49%" alt="右カーブを走る水色の日産スカイライン"></p>
+<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="紫のアクセントと黒いホイールを備えた黒のワゴン"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="スモークテールを装着した赤と黒のコルベット"></p>
+<p align="center"><a href="../images/shots/README.md">ゲーム内の写真を全9枚見る</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
@@ -45,19 +46,14 @@ FH6 を終了し、**TOOLS** で **Remove installed mods** を選びます。編
 
 Fast Startup の更新に失敗しても再試行できます。インストール記録がない場合は、観客とクラクションの音の変更も確認します。
 
-## マップ
+## HUDと外装トリム
 
-<sub>ゲーム画面は以前のVHOビルドのものです。</sub>
+<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="コルベットの運転席から見たHUD。左にミニマップ、右に車両カード">
 
-<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO HUD">
+<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="トリムを黒くしたフェアレディZ 432"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="同じ車のクロームトリム"></p>
+<p align="center"><em>フェアレディZ 432　変更後（ブラック）／変更前（クローム）</em></p>
 
-**地形ミニマップ**
-
-<img src="../images/maps/minimap.jpg" width="100%" alt="地形ミニマップ">
-
-**ポーズメニューのワールドマップ**
-
-<img src="../images/maps/pause-map.jpg" width="100%" alt="ポーズメニューのワールドマップ">
+[ミニマップとワールドマップ](../hud-maker.md#hd-map)
 
 ## ガイドと資料
 

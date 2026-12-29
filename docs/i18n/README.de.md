@@ -1,29 +1,53 @@
-<h2 align="center">ViBECHECK HORiZON OVERHAUL</h2>
-
-<p align="center"><b>Ein neues HUD, handgezeichnete Karten und ein aufgeräumtes Pausenmenü für Forza Horizon 6 auf dem PC.</b><br>Wähle Fahrzeugdetails und Ladebilder selbst.</p>
+<h1 align="center">ViBECHECK HORiZON OVERHAUL</h1>
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<img src="../images/600/top-picture.jpg" width="100%" alt="ViBECHECK HORiZON OVERHAUL">
+**VHO 1.0 Beta · Build 1133** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
-<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO 6.0 HUD">
+Diese Beta folgt auf 6.0 Beta, Build 82. Die Änderungen sind noch nicht im Spiel getestet. [Rückmeldung geben](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
-### VHO 6.0 · Experimentelle Beta
+<p align="center"><b>Wähle einen Installer für Forza Horizon 6 auf dem PC.</b></p>
 
-Diese Version wurde noch nicht im Spiel getestet. Fehler sind möglich.
+| Ausgabe | Inhalt |
+| --- | --- |
+| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Light.7z) | VHO-HUD, HUD Maker, GEN2-Karte, GPS, Instrumente, Kolonnenliste, dunkle Menüs und grundlegende Einstellungen. |
+| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Full-Suite.7z) | Alles aus Light sowie GEN5, Fahrzeugdesign, optische Effekte, HD-Landschaften, Schilder, Ladebilder und eigene Medien. |
 
-[Rückmeldung geben](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-GEN5-Map.7z)** · Optional für Light. Schärfere Minikarte und Karte im Pausenmenü. In Full Suite bereits enthalten.
 
-| Ausgabe | Größe | Inhalt |
-|:--|:--|:--|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | Alle Funktionen, aktualisierte Gen2-Minimap und sämtliche Fahrzeug-Mods. |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 704&nbsp;MB | Alles aus Light plus GEN5-HD-Karte, verbesserte Kirschblüten, Vegetation, Gras und Oberflächen. |
+Für Fahrzeugdesign, eigene Medien oder Drive Lab brauchst du jetzt Full Suite, auch wenn du bisher Light genutzt hast. **VHO Lite** heißt als HUD-Profil jetzt **VHO Compact**.
 
-Windows 10/11 · PC Game Pass · vibecheck, LLC
+## Installation und Wechsel
 
-Besteht aus UI-Dateien des Spiels, Texturen und .xml-Änderungen, die zusammenarbeiten. Keine DLLs und keine Injektion, mit zwei Ausnahmen, die du selbst hinzufügst: Das optionale Paket für besseren Sound und die optionale Mod Fast Startup enthalten je eine DLL, die in den Spielordner kommt. Mods bleiben ein Risiko für dein Konto.
+Schließe FH6 und entpacke eine Edition in einen neuen Ordner. Bewahre den alten VHO-Ordner und die Sicherungskopien auf.
 
-### Die Karten
+Light startet mit GEN2. Für GEN5 entpacke die Zusatzdateien im Ordner mit `VHO.exe`. Führe die Ordner `maps` zusammen, sodass dort `maps/GEN5` liegt. Wähle unter **HUD** ein Geländeprofil wie **VHO+** oder **VHO+ Mono** und aktiviere **GEN5 Map**.
+
+In Full Suite sind **GEN5 Map**, **HD scenery** und **Vehicle customization** zunächst aktiv. Du kannst sie unabhängig voneinander ein- und ausschalten. Prüfe deine Auswahl und klicke bei geschlossenem Spiel auf **APPLY**.
+
+Beim Anwenden entfernt VHO abgewählte Änderungen, auch Funktionen von Full Suite beim Wechsel zu Light.
+
+<img src="../images/1133/hud-light.png" width="47%" alt="VHO Light · Build 1133">&nbsp;&nbsp;<img src="../images/1133/hud-full.png" width="47%" alt="VHO Full Suite · Build 1133">
+
+In Full Suite blendet **Vehicle customization** den Reiter **CARS** ein. **MEDIA** ist für Bilder und Videos. Aktiviere **HD scenery** für **TOOLS → Drive Lab**.
+
+Unter **QOL** findest du Fast Startup und Improved audio. Lade sie bei Bedarf separat herunter. Beide installieren jeweils eine DLL im Spielordner. Mods können ein Risiko für dein Konto darstellen.
+
+Wenn **Weather fix** aktiv ist, vermeide im Fotomodus **Default** und **Reset** für Uhrzeit und Wetter. FH6 kann abstürzen.
+
+Richte die Benutzeroberfläche auf 66 % ein und schiebe beide Regler für den sicheren Bereich ganz nach links.
+
+## Wiederherstellung
+
+Schließe FH6. Wähle in **TOOLS** die Option **Remove installed mods**. VHO kann bearbeitete Menüs unter **Set aside** sichern. Prüfe die Dateiliste, falls der Installationsnachweis fehlt. Sichere andere Mods, bevor du in der Xbox-App die Spieldateien überprüfst und reparierst.
+
+Nach einem fehlgeschlagenen Fast Startup-Update kannst du es erneut versuchen. Bei fehlendem Installationsnachweis prüft VHO auch Änderungen an Zuschauergeräuschen und Hupen.
+
+## Die Karten
+
+<sub>Die Spiel-Screenshots stammen aus früheren VHO-Versionen.</sub>
+
+<img src="../images/shots/hud-labelled.jpg" width="100%" alt="VHO HUD">
 
 **Gelände-Minimap**
 
@@ -33,16 +57,6 @@ Besteht aus UI-Dateien des Spiels, Texturen und .xml-Änderungen, die zusammenar
 
 <img src="../images/maps/pause-map.jpg" width="100%" alt="Weltkarte im Pausenmenü">
 
-<sub>Die Spiel-Screenshots stammen aus früheren VHO-Versionen.</sub>
+## Anleitungen und Dokumentation
 
-<img src="../images/600/hud-light.png" width="47%" alt="Light">&nbsp;&nbsp;<img src="../images/600/hud-full.png" width="47%" alt="Full">
-
-FH6 schließen, eine Edition entpacken, VHO.exe öffnen und APPLY wählen. Full enthält GEN5. Stelle danach in FH6 die UI-Skalierung auf 66 % und beide Safe-Zone-Regler ganz nach links.
-
-Schließe FH6. Wähle in **TOOLS** die Option **Remove installed mods**. VHO kann bearbeitete Menüs unter **Set aside** sichern. Prüfe die Dateiliste, falls der Installationsnachweis fehlt. Sichere andere Mods, bevor du in der Xbox-App die Spieldateien überprüfst und reparierst.
-
-Nach einem fehlgeschlagenen Fast Startup-Update kannst du es erneut versuchen. Bei fehlendem Installationsnachweis prüft VHO auch Änderungen an Zuschauergeräuschen und Hupen.
-
-**Anleitungen und Dokumentation**
-
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menüs](../menus-and-boot.md) · [Autos](../custom.md) · [Technische Notizen](../notes/README.md) · [Ausblick](ROADMAP.de.md)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menüs](../menus-and-boot.md) · [Autos](../custom.md) · [Technische Notizen](../notes/README.md) · [Ausblick](ROADMAP.de.md) · [Versionshinweise auf Englisch](../CHANGELOG.md#build-1133)

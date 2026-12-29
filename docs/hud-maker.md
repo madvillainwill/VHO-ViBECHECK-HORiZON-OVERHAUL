@@ -14,7 +14,7 @@ Under the preset list, use **Customize HUD** to edit your layout. **Restore HUD*
 | **VHO Compact** | A compact classic minimap with VHO driving features |
 | **Vanilla** | The original driving HUD with VHO markers |
 
-![Build 1133 HUD Maker showing the selected minimap, layer controls and Save layout](images/1133/maker.png)
+![Build 1134 HUD Maker showing the selected minimap, layer controls and Save layout](images/1134/maker.png)
 
 | Do this | To |
 | --- | --- |
@@ -41,12 +41,14 @@ Check counter placement, colors and warning timing in FH6 with your usual HUD sc
 
 ### GEN5 in Light
 
+If a separate map tool redirects a seasonal map folder or the profile folder, switch it back in that tool before applying or removing VHO. Keep its files intact.
+
 1. Close FH6 and VHO. If you installed a legacy standalone HD map, use its original rollback tool first.
-2. Extract [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Light.7z) to a new folder. Open the folder containing `VHO.exe`.
-3. Extract the [GEN5 Map add-on](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-GEN5-Map.7z) **into that folder**. Merge the `maps` directory. Keep the files out of the game’s Content folder.
+2. Extract [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) to a new folder. Open the folder containing `VHO.exe`.
+3. Extract the [GEN5 Map add-on](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) **into that folder**. Merge the `maps` directory. Keep the files out of the game’s Content folder.
 
 ```text
-VHO 1.0 Beta Build 1133 Light/
+VHO 1.0 Beta Build 1134 Light/
 ├── VHO.exe
 └── maps/
     └── GEN5/
@@ -64,7 +66,7 @@ Reopen VHO and select a terrain preset such as **VHO+** or **VHO+ Mono**. Under 
 
 If the checkbox stays grey, check the preset and look for an extra folder such as `maps/maps/GEN5`. The image below shows Light after detecting the files. GEN2 stays selected until you check the box.
 
-![GEN5 Map available in VHO Light with VHO+ selected and the optional map files present](images/1133/hud-addon.png)
+![GEN5 Map available in VHO Light with VHO+ selected and the optional map files present](images/1134/hud-addon.png)
 
 To return to GEN2, keep a terrain preset, clear **GEN5 Map** and apply again.
 
@@ -84,7 +86,7 @@ Each season has 85 tiles. The GEN5 map prioritizes busy areas and drift zones wi
 
 ## Car-card effects
 
-Full Suite includes additional cosmetic effects. Tire smoke comes off the rear tires on the car card and builds with speed. When the car speeds up further, sparks and a trail follow it. The card shows cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Speed streaks start behind the front tire. These effects still need an in-game check in Build 1133.
+Full Suite includes additional cosmetic effects. Tire smoke comes off the rear tires on the car card and builds with speed. When the car speeds up further, sparks and a trail follow it. The card shows cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Speed streaks start behind the front tire. These effects still need an in-game check in Build 1134.
 
 ## Night effects
 

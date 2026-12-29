@@ -2,18 +2,18 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-**VHO 1.0 Beta · Build 1133** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
+**VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
-Questa beta segue la 6.0 Beta, build 82. Le modifiche devono ancora essere provate nel gioco. [Invia un commento](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+Full Suite installa più rapidamente i nuovi file delle auto. Entrambe le edizioni controllano se le cartelle sono state reindirizzate prima di rimuovere i file. Restano da fare le prove in gioco. [Invia un commento](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
 <p align="center"><b>Scegli un solo programma di installazione per Forza Horizon 6 su PC.</b></p>
 
 | Edizione | Contenuto |
 | --- | --- |
-| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Light.7z) | HUD di VHO, HUD Maker, mappa GEN2, GPS, strumenti, elenco del convoglio, menu scuri e impostazioni di base. |
-| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Full-Suite.7z) | Tutto ciò che offre Light, più GEN5, personalizzazione delle auto, effetti visivi, scenari e cartelli in HD, schermate di caricamento e contenuti multimediali. |
+| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) | HUD di VHO, HUD Maker, mappa GEN2, GPS, strumenti, elenco del convoglio, menu scuri e impostazioni di base. |
+| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z) | Tutto ciò che offre Light, più GEN5, personalizzazione delle auto, effetti visivi, scenari e cartelli in HD, schermate di caricamento e contenuti multimediali. |
 
-**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-GEN5-Map.7z)** · Componente facoltativo per Light. Rende più nitide la minimappa e la mappa del menu di pausa. È già incluso in Full Suite.
+**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Componente facoltativo per Light. Rende più nitide la minimappa e la mappa del menu di pausa. È già incluso in Full Suite.
 
 Per continuare a personalizzare le auto, usare i tuoi contenuti multimediali o accedere a Drive Lab, scegli Full Suite anche se prima usavi Light. Il profilo HUD **VHO Lite** ora si chiama **VHO Compact**.
 
@@ -27,7 +27,7 @@ In Full Suite le opzioni **GEN5 Map**, **HD scenery** e **Vehicle customization*
 
 Quando applichi le modifiche, VHO rimuove le opzioni installate che non sono più selezionate, incluse quelle di Full Suite se passi a Light.
 
-<img src="../images/1133/hud-light.png" width="47%" alt="VHO Light · Build 1133">&nbsp;&nbsp;<img src="../images/1133/hud-full.png" width="47%" alt="VHO Full Suite · Build 1133">
+<img src="../images/1134/hud-light.png" width="47%" alt="VHO Light · Build 1134">&nbsp;&nbsp;<img src="../images/1134/hud-full.png" width="47%" alt="VHO Full Suite · Build 1134">
 
 In Full Suite, attiva **Vehicle customization** per visualizzare la scheda **CARS**. Usa **MEDIA** per immagini e video. Attiva **HD scenery** per accedere a **TOOLS → Drive Lab**.
 
@@ -59,4 +59,4 @@ Se un aggiornamento di Fast Startup fallisce, puoi riprovare. Se manca il regist
 
 ## Guide e documentazione
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menu](../menus-and-boot.md) · [Auto](../custom.md) · [Note tecniche](../notes/README.md) · [Prossimi passi](ROADMAP.it.md) · [Note di rilascio in inglese](../CHANGELOG.md#build-1133)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menu](../menus-and-boot.md) · [Auto](../custom.md) · [Note tecniche](../notes/README.md) · [Prossimi passi](ROADMAP.it.md) · [Note di rilascio in inglese](../CHANGELOG.md#build-1134)

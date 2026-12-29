@@ -2,16 +2,16 @@
 
 [← Back to VHO](README.md)
 
-**On my next drive**
+## In-game checks
 
 - The new stack over the map: names, join line, messages.
 - The sliders, and my own loading screen.
 - Other drivers on the map inside estates.
 - The redrawn roads in every season.
 
-**Further out**
+## Ideas for later
 
-- Typing a letter to jump to a car.
+- Jump to a car with one letter. You can already [search by make, model or year](custom.md#car-options).
 - A sharper map picture.
 - More landmarks, clearer overpasses.
 - The Steam version of the game.

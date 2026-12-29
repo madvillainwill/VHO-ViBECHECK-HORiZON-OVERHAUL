@@ -11,7 +11,7 @@
 
 **Più avanti**
 
-- Digitare una lettera per saltare a un'auto.
+- Passare a un’auto con una sola lettera. Puoi già [cercare per marca, modello o anno](../custom.md#car-options).
 - Una mappa più nitida.
 - Più luoghi e cavalcavia più chiari.
 - La versione Steam del gioco.

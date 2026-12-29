@@ -36,6 +36,13 @@ The numbers include traffic versions. Open **Supported cars** under an option to
 
 On the 1974 Mazda 808 wagon, **Badges** controls the grille and the trim above the plate. To darken both, select black badges. On the Mercedes-Benz 190E the grille also follows **Badges**. BMW and Subaru logos are darkened less, so you can still read them. Brightness still needs an in-game check. Compare your lights in daylight and at dusk.
 
+### Fairlady Z 432
+
+Look at the bumper and the trim around the tail lights. The two photos show the same car from different angles.
+
+<p align="center"><img src="images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Green Fairlady Z 432 with black trim around the rear lights and bumper"> <img src="images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="The same Fairlady Z 432 with chrome around the rear lights and bumper"></p>
+<p align="center"><em>After · Black trim / Before · Chrome trim</em></p>
+
 ## Media
 
 Open **MEDIA** in Full Suite for pictures and videos. For sound, use **QOL** in either installer.
@@ -65,7 +72,7 @@ Choose up to three pictures. They install with any HUD preset. They rotate every
 
 A loading video takes priority. Turn it off to see the pictures again.
 
-With the VHO HUD on, leave loading pictures and video off to see [the ViBunny ’71 Skyline guide](images/545/guide.png). Set interface scale to 66% and move both safe zone sliders all the way left. The loading icon stays in the bottom left. Title screen prompts sit at the top left. The game and VHO versions stay at the bottom left.
+With the VHO HUD on, leave loading pictures and video off to see the ViBunny ’71 Skyline guide. Set interface scale to 66% and move both safe zone sliders all the way left. The loading icon stays in the bottom left. Title screen prompts sit at the top left. The game and VHO versions stay at the bottom left.
 
 ### Menu video
 

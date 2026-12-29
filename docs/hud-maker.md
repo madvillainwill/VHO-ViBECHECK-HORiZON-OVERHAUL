@@ -78,9 +78,7 @@ The overhead minimap turns with your car. It zooms out as you speed up in free r
 
 ### GEN5 terrain detail
 
-Each season has 85 tiles. The GEN5 map prioritizes busy areas and drift zones with 24 highest-detail tiles per season. Quieter tiles use selectively reduced detail. The bridges on the coastal route are easiest to see on the right.
-
-![Coastal road map render showing the island bridges in VHO 5.2 on the left and GEN5 on the right](images/set/gen4-coast.jpg)
+Each season uses 85 map tiles. GEN5 reserves the 24 highest-detail tiles for busy areas and drift zones. The other 61 use a lower resolution to keep the download smaller.
 
 [Explore Full Suite scenery](menus-and-boot.md#gen5-hd-textures)
 

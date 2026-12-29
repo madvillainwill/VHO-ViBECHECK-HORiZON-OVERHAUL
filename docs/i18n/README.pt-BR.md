@@ -16,12 +16,12 @@ Esta versão ainda não foi testada dentro do jogo. Pode haver erros.
 
 | Edition | | |
 |:--|:--|:--|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 111&nbsp;MB | Todos os recursos, minimapa Gen2 atualizado e todos os mods de carros. |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 675&nbsp;MB | Tudo do Light, mais mapa HD GEN5, cerejeiras, folhagem, grama e superfícies aprimoradas. |
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | Todos os recursos, minimapa Gen2 atualizado e todos os mods de carros. |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 688&nbsp;MB | Tudo do Light, mais mapa HD GEN5, cerejeiras, folhagem, grama e superfícies aprimoradas. |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 
-Feito com arquivos de interface do jogo, texturas e edições .xml que funcionam juntos. Sem DLLs e sem injeção, com uma exceção: o pacote opcional de áudio melhorado, que você mesmo adiciona, inclui uma DLL que vai para a pasta do jogo. Usar mods ainda traz risco para a sua conta.
+Feito com arquivos de interface do jogo, texturas e edições .xml que funcionam juntos. Sem DLLs e sem injeção, com duas exceções que você mesmo adiciona: o pacote opcional de áudio melhorado e o mod opcional Fast Startup incluem, cada um, uma DLL que vai para a pasta do jogo. Usar mods ainda traz risco para a sua conta.
 
 ### Os mapas
 

@@ -16,12 +16,12 @@
 
 | Edition | | |
 |:--|:--|:--|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 111&nbsp;MB | 全部功能、更新后的 Gen2 地形小地图和所有自定义车辆模组。 |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 675&nbsp;MB | Light 的全部内容，另含 GEN5 高清地图及升级的樱花、植被、草地和地表。 |
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | 全部功能、更新后的 Gen2 地形小地图和所有自定义车辆模组。 |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 688&nbsp;MB | Light 的全部内容，另含 GEN5 高清地图及升级的樱花、植被、草地和地表。 |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 
-由游戏 UI 文件、贴图和 .xml 修改配合组成。没有 DLL，也没有注入，只有一个例外：由你自行添加的可选音频增强包包含一个会放入游戏文件夹的 DLL。使用模组仍有账号风险。
+由游戏 UI 文件、贴图和 .xml 修改配合组成。没有 DLL，也没有注入，只有两个例外，均由你自行添加：可选音频增强包和可选模组 Fast Startup 各包含一个会放入游戏文件夹的 DLL。使用模组仍有账号风险。
 
 ### 地图
 

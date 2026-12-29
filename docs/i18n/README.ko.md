@@ -16,12 +16,12 @@
 
 | Edition | | |
 |:--|:--|:--|
-| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 111&nbsp;MB | 모든 기능, 업데이트된 Gen2 미니맵 및 모든 차량 모드. |
-| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 675&nbsp;MB | Light의 모든 기능과 GEN5 HD 지도, 향상된 벚꽃, 식생, 잔디 및 표면. |
+| [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z) | 125&nbsp;MB | 모든 기능, 업데이트된 Gen2 미니맵 및 모든 차량 모드. |
+| [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z) | 688&nbsp;MB | Light의 모든 기능과 GEN5 HD 지도, 향상된 벚꽃, 식생, 잔디 및 표면. |
 
 Windows 10/11 · PC Game Pass · vibecheck, LLC
 
-게임 UI 파일, 텍스처, .xml 수정이 함께 작동하는 구성입니다. DLL이나 인젝션은 없습니다. 단, 직접 추가하는 선택형 오디오 개선 팩에는 게임 폴더에 들어가는 DLL이 포함됩니다. 모드 사용에는 여전히 계정 위험이 있습니다.
+게임 UI 파일, 텍스처, .xml 수정이 함께 작동하는 구성입니다. DLL이나 인젝션은 없습니다. 단, 직접 추가하는 선택형 오디오 개선 팩과 선택형 모드 Fast Startup에는 각각 게임 폴더에 들어가는 DLL이 포함됩니다. 모드 사용에는 여전히 계정 위험이 있습니다.
 
 ### 지도
 

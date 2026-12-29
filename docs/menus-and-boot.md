@@ -27,6 +27,8 @@ The start menu buttons are one size, each with a thin single-color outline. Arro
 - Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. Right targets the first available item. Left targets its parent category.
 - With **VHO Dark Tree Menus**, upgrade and paint menus show details on the left and a row of big tiles along the bottom, with the car in clear view. Look for **Engine Swaps and Bodykits** in English. The basket and the saved tune and design lists keep their old look for now.
 - In **Tune**, branches connect each category to its settings, including **Brake**. Driving physics stay unchanged.
+- With **VHO Dark Tree Menus**, the world map is already picked when you pause, so one press opens it. Down from **Exit Game** gets you there too.
+- The tab for new and used cars is now just **Buy Cars**.
 - **Convoy** gives the driver and car columns more room. The roster keeps the car class. The floating class badge is hidden.
 - The menu and driving car cards share the same size and tilt. The player strip keeps the CREDITS label.
 
@@ -65,6 +67,18 @@ Two switches under **QOL** change the game's own sounds. Both start off.
 - **Quieter horns** lowers car horns to about half as loud.
 
 They only work with the game version they were made for. If your sound file is different, VHO leaves it alone. I haven't heard either one in the game yet.
+
+## Fast Startup
+
+[Fast Startup by TigerHix](https://www.nexusmods.com/forzahorizon6/mods/522) is a separate mod that shortens the game's start. VHO doesn't include it.
+
+**It includes a DLL (`version.dll`), and VHO copies it into the game folder.** Leave it out if you don't want one.
+
+1. Under **QOL**, press **Open its Nexus page** and download it.
+2. Close the game, press **Browse** and pick the file. It goes in right away.
+3. **Remove** takes it out again.
+
+If another mod already put a `version.dll` there, VHO leaves it alone.
 
 ## Overhauled signage
 

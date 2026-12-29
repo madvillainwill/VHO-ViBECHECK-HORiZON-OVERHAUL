@@ -12,9 +12,9 @@
 
 ## Download
 
-**[Get Light, 111 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z)** · every feature and car option
+**[Get Light, 125 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z)** · every feature and car option
 
-**[Get Full, 675 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z)** · everything in Light, plus sharper trees, roads, signs and maps
+**[Get Full, 688 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z)** · everything in Light, plus sharper trees, roads, signs and maps
 
 For Windows 10 and 11, Xbox app or PC Game Pass. Close the game before you install. This is a beta, and I haven't checked this version in the game yet, new menus included, so expect bugs.
 
@@ -28,7 +28,7 @@ The minimap shows real roads and buildings. Your own car, in its own paint, sits
 
 ## Blacked-out cars
 
-Darken the lights and badges on hundreds of cars. A slider sets how dark the lights get.
+Darken the lights, badges, chrome and cabins of hundreds of cars. A slider sets how dark the lights get. You can also change the badge color, take the badges off, or fit bigger exhaust pipes.
 
 <details open>
 <summary><b>Smoked tail lights</b></summary>
@@ -75,7 +75,7 @@ Use your own startup picture, loading screens and menu video. Pick darker menus,
 
 - **For the best fit,** set the game's UI scale to 66% and both safe-zone sliders all the way left.
 - **Nights are darker** and fog is thicker with the VHO driving screen. Glare and lens flare are off.
-- **Backfires** have bigger, sharper flames and are timed to feel more like a real car's. Wheels stay sharp at speed instead of blurring.
+- **Backfires** start blue, turn orange and are timed to feel more like a real car's. Wheels stay sharp at speed instead of blurring.
 - **Traffic is off by default.** Some street races may lose their traffic too. You can turn it back on in VHO.
 - **Photo Mode weather** can stay on while you drive, but some sessions reset it. Switching back to Default can crash the game.
 - **Sharper scenery can use more video memory.** Pick Light if your card is short on it.
@@ -95,7 +95,7 @@ Close the game and delete the `mediapc` folder in the game's Content folder. Thi
 
 ## How it works
 
-VHO is made of game UI files, textures and .xml edits. No DLLs and no injection, with one exception: the optional Improved audio pack, which you add yourself, includes a DLL. Modding still carries account risk.
+VHO is made of game UI files, textures and .xml edits. No DLLs and no injection, with two exceptions that you add yourself: the optional Improved audio pack and the optional Fast Startup mod each include a DLL. Modding still carries account risk.
 
 Signed by vibecheck, LLC. Also on [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318). [Send feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 

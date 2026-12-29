@@ -2,6 +2,8 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></p>
 
+<p align="center"><img src="../images/shots/corvette-smoked-lights.jpg" width="49%" alt="红黑双色科尔维特，配有熏黑尾灯和黑色尾标"> <img src="../images/shots/skyline-corner.jpg" width="49%" alt="浅蓝色日产 Skyline 驶过右弯"></p>
+
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
 
 Full Suite 加快了新车辆文件的安装速度。两个版本都会在删除文件前检查文件夹是否被重定向。尚未在游戏内验证。 [提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

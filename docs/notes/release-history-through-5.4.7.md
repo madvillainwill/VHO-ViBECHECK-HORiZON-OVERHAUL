@@ -1,6 +1,6 @@
-# Changelog
+# Release history through 5.4.7
 
-[5.4.7 release notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v5.4.7-beta) · [Install or update](README.md#quick-start)
+[5.4.8 notes](release-history-through-5.4.8.md) · [Current downloads](../README.md#download)
 
 ## VHO 5.4.7 Beta
 
@@ -20,7 +20,7 @@ I feel VHO is about 95% there. I'm still ironing out the menus, and bugs will po
 
 ## VHO 5.4.5 Beta
 
-- **CUSTOM → Enhanced cars** deepens the tint on [107 rear-light variants](../custom.md#custom), including 48 Nissan and 47 Toyota variants with traffic models. Highlights include the ’97 Soarer GT-T, ’97 Chaser Tourer V and ’91 Chaser GT Twin Turbo.
+- **CUSTOM → Enhanced cars** deepens the tint on [107 rear-light variants](../custom.md#car-options), including 48 Nissan and 47 Toyota variants with traffic models. Highlights include the ’97 Soarer GT-T, ’97 Chaser Tourer V and ’91 Chaser GT Twin Turbo.
 - **Enhanced cars** also darkens both rear bumper variants, lamp dividers and surrounds on the ’69 Fairlady Z 432. The ’71 Skyline 2000GT-R gets darker rear bumper chrome, side marker trim and center rear lamp trim. The light emitters stay unchanged.
 - **CUSTOM → Blacked-out badges** has its own checkbox for 577 supported variants. It starts off.
 - The [ViBunny Skyline loading guide](../custom.md#loading-pictures) replaces the Soarer when you leave loading pictures and video off with the VHO HUD.

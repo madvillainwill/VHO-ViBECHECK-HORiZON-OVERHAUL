@@ -11,7 +11,7 @@
 
 **Más adelante**
 
-- Escribir una letra para saltar a un coche.
+- Saltar a un coche con una sola letra. Ya puedes [buscar por marca, modelo o año](../custom.md#car-options).
 - Un mapa más nítido.
 - Más lugares y pasos elevados más claros.
 - La versión de Steam del juego.

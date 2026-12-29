@@ -131,8 +131,9 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 </details>
 
 <details>
-<summary><b>Black badges</b> · four close-ups</summary>
+<summary><b>Black badges</b> · five close-ups</summary>
 <p>
+<img src="images/shots/groups/badges-7.jpg" width="32%" alt="Black Toyota and Supra badges on a black Supra">
 <img src="images/shots/groups/badges-1.jpg" width="32%" alt="Black front emblem on a white hatchback">
 <img src="images/shots/groups/badges-2.jpg" width="32%" alt="Black model badge on a white tailgate">
 <img src="images/shots/groups/badges-3.jpg" width="32%" alt="Black model badge on a red car, under the tail light">

@@ -4,7 +4,7 @@
 
 ![Menu layout from 5.4.8, offline reconstruction using earlier game captures](images/548/menu-preview.png)
 
-*Layout preview from 5.4.8. 6.0 adds darker panels and sharper outlines. Navigation and spacing haven’t been checked in the game yet.*
+*Layout preview from 5.4.8. Build 1133 retains the darker panels and sharper outlines from 6.0 Beta. Navigation and spacing haven’t been checked in the game yet.*
 
 Pick one under **HUD → Menu layout**. Your HUD preset doesn't change it.
 
@@ -32,7 +32,7 @@ The start menu buttons are one size, each with a thin single-color outline. Arro
 - **Convoy** gives the driver and car columns more room. The roster keeps the car class. The floating class badge is hidden.
 - The menu and driving car cards share the same size and tilt. The player strip keeps the CREDITS label.
 
-I still need to check the new upgrade and paint menus, keyboard and controller prompts, Tune spacing and Convoy navigation in FH6.
+Upgrade and paint menus, keyboard and controller prompts, Tune spacing and Convoy navigation still need in-game checks.
 
 ![The garage with Cars open and with Buy & Sell open](images/set/garage-tree.jpg)
 
@@ -44,9 +44,9 @@ Having trouble with a menu? Close FH6, choose **Vanilla Menus** and press **APPL
 
 ## Drive Lab
 
-VHO includes **TOOLS → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
+In Full Suite, turn on **HUD → HD scenery** to unlock **TOOLS → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
 
-- **Distant trees → Detail only**. VHO builds the extra tree detail from the matching original FH6 archive. The patch is included in both downloads. If your game files differ, leave tree detail off. Keep your original VHO folder for its backup.
+- **Distant trees → Detail only**. VHO builds the extra tree detail from the matching original FH6 archive. If your game files differ, leave tree detail off. Keep your original VHO folder for its backup.
 - **Fades only** lets tree animation and shading fade farther out. **Detail + fades** combines both changes. Neither setting moves the tree models.
 - **Grass → Longer fade** extends visibility. **Dense · higher cost** keeps the longer range and adds layers. Pick one.
 
@@ -54,9 +54,11 @@ Start with one scenery option on a familiar road. If you have little free video 
 
 ## Weather fix and No Traffic
 
-Both are under **QOL**. No Traffic is on in the suggested setup.
+Both installers put the following options under **QOL**. The suggested setup enables No Traffic.
 
-- **Weather fix** tries to keep Photo Mode weather in free roam. Some sessions reset it. **Switching back to Default can crash FH6.**
+![Light QOL showing the weather warning, traffic, sound options and the two separate downloads](images/1133/qol.png)
+
+- **Weather fix** tries to keep Photo Mode weather in free roam. Some sessions reset it. While it is on, avoid **Default** and **Reset** for both time and weather. **FH6 can crash.** Build 1133 adds a warning. The crash is still possible.
 - **No Traffic** removes traffic and Drivatars in free roam. Street races may lose traffic too.
 
 ## Crowd and horns
@@ -76,7 +78,7 @@ If VHO loses its install record, open **TOOLS → Remove installed mods**. Revie
 
 **It includes a DLL (`version.dll`), and VHO copies it into the game folder.** Leave it out if you don't want one.
 
-1. Under **QOL**, press **Open its Nexus page** and download it.
+1. Open **QOL → Fast Startup by TigerHix**, press **Open its Nexus page** and download it.
 2. Close FH6. Choose **Browse and install** and select the download from TigerHix. Check the file before confirming. VHO copies it immediately when you confirm, without waiting for **APPLY**.
 3. Use **Remove** in the same row to uninstall VHO’s copy. If the file has changed, check the message before taking any further action.
 
@@ -84,7 +86,7 @@ If another mod already put a `version.dll` there, VHO leaves it alone.
 
 ## Overhauled signage
 
-Overhauled signage is part of [Full](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v6.0-beta). It installs 144 files with the rest of GEN5 HD Textures.
+Enable **HD scenery** in Full Suite to include the new signage. The map add-on for Light contains only map tiles.
 
 The set covers signs, festival flags and screens, club icons, flower clusters, a tunnel sign and a workshop crate.
 
@@ -92,11 +94,10 @@ Extract the whole download and keep the `Custom` and `maps` folders next to `VHO
 
 ## GEN5 HD Textures
 
-Full installs the whole pack when you press **APPLY**. There are no separate scenery switches. Light doesn't include it. GEN5 is the new name for the current HD map and scenery. The artwork carries over from 5.4.8.
+In Full Suite, choose **HD scenery** for the detailed world textures below. **GEN5 Map** controls the 340 minimap and pause map tiles separately. In Light, [install the map add-on](hud-maker.md#gen5-in-light) to get those tiles.
 
-- **HD map:** 340 terrain tiles across four seasons.
 - **Cherry trees:** a 4K spring texture, three other seasonal canopies and three bark textures.
 - **Foliage and trees:** 22 leaf and petal textures, plus 47 tree atlas and bark textures.
 - **Ground:** 14 road and ground textures, four groundcover textures and a higher-detail festival grass.
 
-Actual performance depends on the game’s streaming. To go back to the original scenery, use Light or **TOOLS → Remove installed mods**.
+Actual performance depends on the game’s streaming. To go back to the original scenery, clear **HD scenery** and press **APPLY**. You can leave **GEN5 Map** on.

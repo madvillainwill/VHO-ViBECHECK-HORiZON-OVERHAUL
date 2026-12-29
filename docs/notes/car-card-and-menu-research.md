@@ -22,6 +22,4 @@ Pause and garage use a left-side tree list. The submenu opens beside its parent.
 
 Upgrades use compact left-side choices with part details on the right. Tuning uses branching categories. Convoy retains driver, car and class columns. Live testing is needed for controller traversal, exact spacing, modal overlays and submenu transitions.
 
-![Menu states, offline reconstruction using earlier user captures](../images/548/menu-preview.png)
-
 [Visual FX & Dev Notes (PDF)](visual-fx-and-dev-notes.pdf) · [HUD controls](hud-controls.md) · [Menu guide](../menus-and-boot.md)

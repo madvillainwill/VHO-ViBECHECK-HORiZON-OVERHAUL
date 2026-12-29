@@ -76,8 +76,6 @@ I feel VHO is about 95% there. I'm still ironing out the menus, and bugs will po
 
 ## VHO 5.2 Beta
 
-![The minimap, car card and score, convoy list, name tags and gauges up close](../images/set/hud-close-up.jpg)
-
 Fixes the 5.1 crash while the game loads, and the "Unrecognized start screen" error when updating with a menu video. The race timer has no boxes, Bulma can pop in when a skill chain ends, and she's at the bottom left on loading screens.
 
 ## VHO 5.1 Beta
@@ -203,9 +201,7 @@ Tokyo North Quay, Daikoku, Ito Airfield and the Main Festival have their own han
 <details>
 <summary><b>Smoked tails and dark interiors</b></summary>
 
-![Smoked tail lights on the 1999 Toyota Altezza](../images/changelog/smoked-tails.jpg)
-
-*In-game screenshot.* Smoked tail lights for eight cars, from the Altezza to the RX-8 R3.
+Smoked tail lights for eight cars, from the Altezza to the RX-8 R3.
 
 Dark interiors for six cars, including the 1997 Soarer. Factory wood trim stays.
 

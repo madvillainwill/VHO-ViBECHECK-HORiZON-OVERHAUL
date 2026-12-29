@@ -74,7 +74,7 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 | Bulma and Lenore | Take turns on the skill feed |
 | Wet Look tires | Dark, shiny sidewalls |
 | No wheel blur | Rims stay sharp at speed |
-| More backfire | Backfires can come more often |
+| Backfire timing | Backfires are retimed to feel more like a real car's |
 | Faster starts | Quiet Boot, Skip Festival Clips, quick transitions and Quick Wheelspins |
 
 **Menus**

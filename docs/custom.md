@@ -20,7 +20,7 @@ Each car option under **QOL** has its own switch. Pick any mix.
 | **Chrome blackout** | Darker rear trim on the 1969 Fairlady Z 432 and 1971 Skyline 2000GT-R |
 | **Black badges** | Darker exterior logos on 638 variants |
 
-Wet Look tires, no wheel blur and more frequent backfires come with the VHO+, VHO (no terrain) and VHO Lite presets.
+Wet Look tires, no wheel blur and retimed backfires come with the VHO+, VHO (no terrain) and VHO Lite presets.
 
 **Updating from 5.4.8?** VHO keeps the cars you already picked. Check an option for the full set or clear it to remove it, then press **APPLY**.
 

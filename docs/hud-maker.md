@@ -64,7 +64,7 @@ The car card shows cherry petals in spring and summer, leaves in autumn, and sno
 
 HUD colors are also 15% brighter at night. How bright a scene looks depends on the game.
 
-Wet Look tires, no wheel blur and more frequent backfires come with the VHO+, VHO (no terrain) and VHO Lite presets.
+Wet Look tires, no wheel blur and retimed backfires come with the VHO+, VHO (no terrain) and VHO Lite presets.
 
 ## Good to know
 

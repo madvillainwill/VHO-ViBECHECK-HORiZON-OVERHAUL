@@ -22,7 +22,9 @@ In Pause and its submenus, the shared button prompts sit beside your profile at 
 
 The start menu buttons are one size, each with a thin single-color outline. Arrows mark rows that open another list.
 
-![The pause menu closed, with Cars open and with Creative Hub open](images/set/pause-tree.jpg)
+The drawings below show how the **VHO Dark Tree Menus** branches open. They come from an earlier layout, so some labels and selections have changed.
+
+![Earlier pause menu mock-up with branches closed, Cars open and Creative Hub open](images/set/pause-tree.jpg)
 
 - A main row shows its list beside it when you land on it. In the garage, that takes a quarter of a second, so holding the key doesn't race through the rows. Enter or Right goes in, Left or Esc comes back. The column you aren't in fades.
 - The map stays at the bottom left. The driving minimap uses the same overhead angle as the pause map and rotates with your car. [Friend and convoy arrows](hud-maker.md#hd-map) still need a check in free roam and at the Estate.
@@ -36,9 +38,7 @@ The start menu buttons are one size, each with a thin single-color outline. Arro
 
 Upgrade and paint menus, keyboard and controller prompts, Tune spacing and Convoy navigation still need in-game checks.
 
-![The garage with Cars open and with Buy & Sell open](images/set/garage-tree.jpg)
-
-<sub>Drawings made from the menus' own files.</sub>
+![Earlier garage mock-up with Cars open and Buy & Sell open](images/set/garage-tree.jpg)
 
 **Menu opacity** in the HUD tab fades the panels down to 30%. Words and pop-ups stay solid.
 

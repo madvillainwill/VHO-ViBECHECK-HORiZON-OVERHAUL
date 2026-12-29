@@ -123,7 +123,7 @@ Windows 10/11, Xbox app or PC Game Pass. Signed by vibecheck, LLC. Also on [Nexu
 <img src="images/shots/groups/tails-1.jpg" width="32%" alt="Smoked tail lights on a red car, seen from behind">
 <img src="images/shots/groups/tails-2.jpg" width="32%" alt="Smoked tail light bar on a white car">
 <img src="images/shots/groups/tails-3.jpg" width="32%" alt="Smoked round tail lights on a black car">
-<img src="images/shots/groups/tails-4.jpg" width="32%" alt="Smoked tail lights on a green classic coupe">
+<img src="images/shots/groups/tails-7.jpg" width="32%" alt="Black Nissan Z from behind with smoked tail lights">
 <img src="images/shots/groups/tails-5.jpg" width="32%" alt="Smoked tail lights on a black coupe with a teal livery">
 <img src="images/shots/groups/tails-6.jpg" width="32%" alt="Smoked tail lights on a white car at the festival">
 </p>

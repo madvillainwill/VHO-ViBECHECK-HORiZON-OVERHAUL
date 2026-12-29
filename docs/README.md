@@ -4,16 +4,16 @@
 
 <img src="images/shots/hud-190e.jpg" width="100%" alt="An earlier VHO HUD with the Mercedes-Benz 190E, convoy list, terrain map and gauges">
 
-**[VHO 1.0 Beta · Build 1133](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1133)** follows 6.0 Beta Build 82. Choose one installer for Forza Horizon 6 on Windows 10 or 11 with the Xbox app or PC Game Pass.
+**[VHO 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1134)** speeds up large car installations and checks for redirected folders before removal. Choose one installer for Forza Horizon 6 on Windows 10 or 11 with the Xbox app or PC Game Pass.
 
 ## Download
 
 | Installer | What you get |
 | --- | --- |
-| **[VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Light.7z)** | The VHO driving HUD, HUD Maker, GEN2 terrain map, GPS, gauges, convoy list, dark menus and everyday settings. |
-| **[VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-Full-Suite.7z)** | Everything in Light plus vehicle customization, cosmetic effects, the GEN5 map, HD scenery and signs, loading screens and custom media. |
+| **[VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z)** | The VHO driving HUD, HUD Maker, GEN2 terrain map, GPS, gauges, convoy list, dark menus and everyday settings. |
+| **[VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** | Everything in Light plus vehicle customization, cosmetic effects, the GEN5 map, HD scenery and signs, loading screens and custom media. |
 
-**[Optional GEN5 Map for Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1133/VHO-1.0-Beta-Build-1133-GEN5-Map.7z)** sharpens the minimap and pause map. Full Suite already includes it. The add-on contains map files only.
+**[Optional GEN5 Map for Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** sharpens the minimap and pause map. Full Suite already includes it. The add-on contains map files only.
 
 **Upgrading from 6.0?** Choose Full Suite if you used car cosmetics, custom media or Drive Lab. The former VHO Lite HUD preset is now **VHO Compact** in both installers.
 
@@ -24,7 +24,7 @@
 3. Open `VHO.exe` and review your choices. Light starts with GEN2. For GEN5 in either edition, select a terrain preset such as **VHO+** or **VHO+ Mono** under **HUD** and check **GEN5 Map**. Full Suite starts with **GEN5 Map**, **HD scenery** and **Vehicle customization** on. You can change each independently.
 4. Press **APPLY** with FH6 closed. VHO removes previously installed options you leave unchecked, including Full Suite features when switching to Light. Both editions support [backups and recovery](#if-something-goes-wrong).
 
-<img src="images/1133/hud-light.png" width="48%" alt="VHO Light with its HUD presets and map control"> <img src="images/1133/hud-full.png" width="48%" alt="VHO Full Suite with independent map, scenery and vehicle options">
+<img src="images/1134/hud-light.png" width="48%" alt="VHO Light with its HUD presets and map control"> <img src="images/1134/hud-full.png" width="48%" alt="VHO Full Suite with independent map, scenery and vehicle options">
 
 **Beta status.** This build still needs in-game testing, including the new menus. For the best fit, use 66% interface scale and move both safe-zone sliders all the way left.
 
@@ -94,6 +94,8 @@ In both editions, **QOL** includes [Improved audio](custom.md#improved-audio) an
 </details>
 
 ## If something goes wrong
+
+If VHO reports a linked file or folder, close the game and check whether a theme or mod manager redirected that folder. Restore its original location in that manager and retry. Leave the other folder and your backups intact. If a file is locked, close the app using it before trying again.
 
 Close FH6. To restore just the HUD, choose **HUD Maker → Restore HUD** if a backup is available. Review it and press **APPLY**.
 

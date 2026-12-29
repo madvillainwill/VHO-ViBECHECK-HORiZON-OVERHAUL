@@ -14,9 +14,9 @@
 
 **[Get Light, 111 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Light.7z)** · every feature and car option
 
-**[Get Full, 674 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z)** · everything in Light, plus sharper trees, roads, signs and maps
+**[Get Full, 675 MB](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v6.0-beta/VHO-6.0-Full.7z)** · everything in Light, plus sharper trees, roads, signs and maps
 
-For Windows 10 and 11, Xbox app or PC Game Pass. Close the game before you install. This is a beta, and I haven't checked this version in the game yet, so expect bugs.
+For Windows 10 and 11, Xbox app or PC Game Pass. Close the game before you install. This is a beta, and I haven't checked this version in the game yet, new menus included, so expect bugs.
 
 ## A driving screen you can read at a glance
 

@@ -70,8 +70,9 @@ Wet Look tires, no wheel blur and bigger, retimed backfires come with the VHO+, 
 
 - The name on the driving card tilts with the car. The drift score sits closer to the skill feed.
 - VHO hides the English “Festival Playlist Drift Zone Complete” pop-up.
+- **Your arrow** points where the car is facing, even when you look around.
 - **Map colors:** you're violet, friends are teal, the rest of your convoy is mint, everyone else is light grey. You, friends and convoy share one size. In free roam, strangers are 25% smaller and half see-through.
 - **Convoy list:** 12 names. The join line and FORZALINK messages have their own room under it, right over the map.
 - **Skill feed:** it sits under the car card and moves with it. **VHO layout** puts every piece back.
-- **HUD opacity:** the slider in the HUD tab fades the whole driving HUD. Pop-ups and menus stay visible.
+- **HUD opacity:** the slider in the HUD tab fades the whole driving HUD, down to 5%. 100% is the game's own setting, and the VHO+ HUDs are designed around it. Pop-ups and menus stay visible.
 - **Undo a layout:** VHO saves the old one when you edit an installed HUD. **Restore HUD**, next to **Customize HUD**, brings it back.

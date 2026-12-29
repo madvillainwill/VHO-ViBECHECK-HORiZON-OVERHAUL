@@ -16,21 +16,21 @@ Pick one under **HUD → Menu layout**. Your HUD preset doesn't change it.
 
 Title controls sit at the top left. The game and VHO versions stay at the bottom left.
 
-In Pause and its submenus, the shared button prompts sit beside your profile at the top left. Each button has one thin outline color, from violet at the top of the stack to teal at the bottom. A 25% black overlay darkens the Pause backdrop.
+In Pause and its submenus, the shared button prompts sit beside your profile at the top left. Each prompt has a plain light grey outline. The Pause backdrop is darker, and GAME PAUSED shows above the map, in English only.
 
 The start menu buttons are one size, each with a thin single-color outline. Arrows mark rows that open another list.
 
 ![The pause menu closed, with Cars open and with Creative Hub open](images/set/pause-tree.jpg)
 
-- Only the main rows show at first. Enter or Right opens a row's list beside it, Left or Esc folds it.
+- A main row shows its list beside it as soon as you land on it. Enter or Right goes in, Left or Esc comes back. The column you aren't in fades.
 - The map stays at the bottom left. The driving minimap uses the same overhead angle as the pause map and rotates with your car. [Friend and convoy arrows](hud-maker.md#hd-map) still need a check in free roam and at the Estate.
 - Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. Right targets the first available item. Left targets its parent category.
-- The upgrade list fits up to six rows. A larger part preview sits on the right, with the stats below. The selected row gets a thin violet-to-teal outline. The list stays on the left when you switch to the performance graph. Look for **Engine Swaps and Bodykits** in English.
+- With **VHO Dark Tree Menus**, upgrade and paint menus show details on the left and a row of big tiles along the bottom, with the car in clear view. Look for **Engine Swaps and Bodykits** in English. The basket and the saved tune and design lists keep their old look for now.
 - In **Tune**, branches connect each category to its settings, including **Brake**. Driving physics stay unchanged.
 - **Convoy** gives the driver and car columns more room. The roster keeps the car class. The floating class badge is hidden.
 - The menu and driving car cards share the same size and tilt. The player strip keeps the CREDITS label.
 
-I still need to check keyboard and controller prompts, Tune spacing and Convoy navigation in FH6.
+I still need to check the new upgrade and paint menus, keyboard and controller prompts, Tune spacing and Convoy navigation in FH6.
 
 ![The garage with Cars open and with Buy & Sell open](images/set/garage-tree.jpg)
 
@@ -56,6 +56,15 @@ Both are under **QOL**. No Traffic is on in the suggested setup.
 
 - **Weather fix** tries to keep Photo Mode weather in free roam. Some sessions reset it. **Switching back to Default can crash FH6.**
 - **No Traffic** removes traffic and Drivatars in free roam. Street races may lose traffic too.
+
+## Crowd and horns
+
+Two switches under **QOL** change the game's own sounds. Both start off.
+
+- **No crowd noise** silences the crowds. Some festival background sound may go quiet too.
+- **Quieter horns** lowers car horns to about half as loud.
+
+They only work with the game version they were made for. If your sound file is different, VHO leaves it alone. I haven't heard either one in the game yet.
 
 ## Overhauled signage
 

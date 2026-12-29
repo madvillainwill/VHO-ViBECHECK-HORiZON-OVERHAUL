@@ -8,7 +8,7 @@ Close FH6, make your picks and press **APPLY**. I haven’t checked 6.0 in the g
 
 Each car option under **QOL** has its own switch. Pick any mix.
 
-![VHO 6.0 Beta QOL tab, pictured in an earlier build](images/600/qol.png)
+![The QOL tab, with No Traffic, the sound options and the car options](images/600/qol.png)
 
 | Option | What it changes |
 | --- | --- |
@@ -181,8 +181,8 @@ This optional switch uses your own compatible 2.0.1 pack. VHO doesn’t include 
 
 **This pack includes a loader DLL (`wevtapi.dll`), and VHO copies it into the game folder.** It’s the only VHO option that adds a DLL, so leave it off if you don’t want one.
 
-1. Open **MEDIA → Improved audio**, press **Browse…** and pick the pack's original .zip. It can be in any folder.
-   If your pack is already extracted, press **Open folder**, put it there with its folders intact, then press **Rescan**.
+1. Open **MEDIA → Improved audio**, press **Browse…** and pick the pack (.zip, .rar or .7z). It can be in any folder.
+   You can also press **Open folder** and drop the pack there. VHO notices it by itself.
 2. VHO checks the supported audio files and required loader components. It skips unrelated splash and interface files.
 3. Close FH6, check **Improved audio** and press **APPLY**. To remove the files VHO installed, clear the box and apply again.
 

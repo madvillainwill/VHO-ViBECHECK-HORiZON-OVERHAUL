@@ -11,7 +11,7 @@
 
 **Später**
 
-- Einen Buchstaben tippen und zum Auto springen.
+- Mit einem Buchstaben direkt zu einem Auto springen. Die [Suche nach Marke, Modell oder Baujahr](../custom.md#car-options) ist schon verfügbar.
 - Ein schärferes Kartenbild.
 - Mehr Orte und klarere Überführungen.
 - Die Steam-Version des Spiels.

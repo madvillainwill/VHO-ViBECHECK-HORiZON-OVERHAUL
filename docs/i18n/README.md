@@ -1,6 +1,6 @@
 # VHO language guides
 
-**[VHO 1.0 Beta · Build 1133](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1133)** · [Release notes in English](../CHANGELOG.md#build-1133)
+**[VHO 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1134)** · [Release notes in English](../CHANGELOG.md#build-1134)
 
 | Language | Setup and downloads | Planned changes |
 | --- | --- | --- |

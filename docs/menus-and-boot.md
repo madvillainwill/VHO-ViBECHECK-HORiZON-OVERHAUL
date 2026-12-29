@@ -4,7 +4,9 @@
 
 ![Menu layout from 5.4.8, offline reconstruction using earlier game captures](images/548/menu-preview.png)
 
-*Layout preview from 5.4.8. Build 1133 retains the darker panels and sharper outlines from 6.0 Beta. Navigation and spacing haven’t been checked in the game yet.*
+*Layout preview from 5.4.8. Build 1134 retains the darker panels and sharper outlines from 6.0 Beta. Navigation and spacing haven’t been checked in the game yet.*
+
+If another theme redirects a menu folder, switch back to the original folder in the theme manager before you apply or remove VHO. The installer checks that folder even when both themes use an identical page.
 
 Pick one under **HUD → Menu layout**. Your HUD preset doesn't change it.
 
@@ -56,9 +58,9 @@ Start with one scenery option on a familiar road. If you have little free video 
 
 Both installers put the following options under **QOL**. The suggested setup enables No Traffic.
 
-![Light QOL showing the weather warning, traffic, sound options and the two separate downloads](images/1133/qol.png)
+![Light QOL showing the weather warning, traffic, sound options and the two separate downloads](images/1134/qol.png)
 
-- **Weather fix** tries to keep Photo Mode weather in free roam. Some sessions reset it. While it is on, avoid **Default** and **Reset** for both time and weather. **FH6 can crash.** Build 1133 adds a warning. The crash is still possible.
+- **Weather fix** tries to keep Photo Mode weather in free roam. Some sessions reset it. While it is on, avoid **Default** and **Reset** for both time and weather. **FH6 can crash even with the warning visible.**
 - **No Traffic** removes traffic and Drivatars in free roam. Street races may lose traffic too.
 
 ## Crowd and horns

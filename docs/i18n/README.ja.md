@@ -14,10 +14,10 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO は単体で使
 4. **競合したら**　FH6 と VHO を終了します。バックアップと他の MOD は残したまま VHO を開き直し、まず競合する機能をオフにします。
 
 <details>
-<summary><b>Light、追加の GEN5 マップ、Full Suite 1136 実験版</b></summary>
+<summary><b>Light、追加の Gen 5 Redraw (Gen 5) マップ、Full Suite 1136 実験版</b></summary>
 
 - [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) には HUD、HUD Maker、ダークメニューが含まれます。Light に切り替えて設定を適用すると、Full Suite 専用の機能は削除されます。
-- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) はミニマップとポーズ画面の地図を鮮明にします。Full Suite には同梱されています。 Light の初期設定は GEN2 です。GEN5 を使う場合は `VHO.exe` と同じフォルダーに追加データを展開します。`maps` フォルダーを統合し、`maps/GEN5` があることを確認します。**HUD** で **VHO+** または **VHO+ Mono** などの地形付きプリセットを選び、**GEN5 Map** をオンにして **適用** を押します。
+- [Gen 5](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) は四季を通してミニマップとポーズ画面の全体マップで道路と地形を鮮明に表示します。Full Suite には同梱されています。 Light の初期設定は GEN2 です。Gen 5 を使う場合は `VHO.exe` と同じフォルダーに追加データを展開します。`maps` フォルダーを統合し、`maps/GEN5` があることを確認します。**HUD** で **VHO+** または **VHO+ Mono** などの地形付きプリセットを選び、**GEN5 Map** をオンにして **適用** を押します。
 - Full Suite では **GEN5 Map**、**HD scenery**、**Vehicle customization** が初期設定でオンです。それぞれ個別に変更できます。
 - [Full Suite 1136 実験版](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) ではシンプルな HUD、バイナル編集画面の表示行の追加、大黒の小物やタイヤスモークのテストを試せます。ゲーム内での確認はこれからです。
 

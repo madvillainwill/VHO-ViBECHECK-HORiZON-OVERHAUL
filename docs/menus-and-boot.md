@@ -92,9 +92,11 @@ The set covers signs, festival flags and screens, club icons, flower clusters, a
 
 Extract the whole download and keep the `Custom` and `maps` folders next to `VHO.exe`. Streamed world textures are experimental, so FH6 may still show the original artwork.
 
-## GEN5 HD Textures
+<a name="gen5-hd-textures"></a>
 
-In Full Suite, choose **HD scenery** for the detailed world textures below. **GEN5 Map** controls the 340 minimap and pause map tiles separately. In Light, [install the map add-on](hud-maker.md#gen5-in-light) to get those tiles.
+## HD scenery and maps
+
+In Full Suite, choose **HD scenery** for the detailed world textures below. **Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. The **GEN5 Map** checkbox works independently of scenery. In Light, [install the map add-on](hud-maker.md#gen5-in-light) to get those tiles.
 
 - **Cherry trees:** a 4K spring texture, three other seasonal canopies and three bark textures.
 - **Foliage and trees:** 22 leaf and petal textures, plus 47 tree atlas and bark textures.

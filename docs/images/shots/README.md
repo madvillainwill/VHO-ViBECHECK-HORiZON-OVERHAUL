@@ -1,17 +1,17 @@
 # In-game photos
 
-[Back to VHO](../../README.md) · [Compare the Fairlady trim](../../custom.md#fairlady-z-432)
+[Back to VHO](../../README.md) · [Car options](../../custom.md#car-options) · [HUD Maker](../../hud-maker.md) · [Menus](../../menus-and-boot.md)
 
-Open a photo for the full view.
+Open any photo for a closer look. The WRX drift was captured before the tire smoke experiment.
 
-| **Purple on black** | **Smoked Corvette taillights** | **Corvette cockpit HUD** |
+| **WRX STI · Smoked tails** | **Corvette · Car card** | **Mazdaspeed3 · Black badge** |
 | :---: | :---: | :---: |
-| ![Black wagon with purple accents and black wheels](01-purple-on-black.jpg) | ![Red and black Corvette with smoked taillights and black lettering](02-corvette-smoked-lights.jpg) | ![Corvette cockpit with the minimap at lower left, car card at upper right and drift radar below](03-corvette-cockpit.jpg) |
+| [![WRX STI sliding through a bend with a dark rear lens under the wing](01-wrx-drift.jpg)](01-wrx-drift.jpg) | [![Corvette cockpit with its matching red car card in the upper right](02-cockpit.jpg)](02-cockpit.jpg) | [![Black Mazda emblem on the white nose of a Mazdaspeed3](03-mazda.jpg)](03-mazda.jpg) |
 
-| **Z 432 · After (black trim)** | **Convoy HUD in the city** | **Skyline through the turn** |
+| **Soarer · Wet Look tires** | **R32 · Tint at night** | **Vinyl editor · Dark menus** |
 | :---: | :---: | :---: |
-| ![Green Fairlady Z 432 with black trim around the rear lights and bumper](04-fairlady-black-trim.jpg) | ![Rear view of the car in a city convoy with the HUD at the edges of the screen](05-city-convoy.jpg) | ![Light blue Nissan Skyline rounding a right-hand bend](06-skyline-corner.jpg) |
+| [![Sunlight on the glossy sidewall of a Toyota Soarer tire](04-soarer.jpg)](04-soarer.jpg) | [![Skyline GT-R under purple lights with the red rings lit behind smoked lenses](05-r32-night.jpg)](05-r32-night.jpg) | [![Dark layer list beside the side view of a black and red livery in the vinyl editor](06-vinyl-editor.jpg)](06-vinyl-editor.jpg) |
 
-| **Roadside flowers** | **Cherry trees in bloom** | **Z 432 · Before (chrome trim)** |
+| **Fairlady Z 432 · Black vs. chrome** | **Skyline · Headlight surrounds** | **Street run · Tachometer** |
 | :---: | :---: | :---: |
-| ![Pink and purple flowers in the roadside ground cover](07-roadside-flowers.jpg) | ![Cherry blossom branches over the grass beside the road](08-cherry-blossoms.jpg) | ![The same Fairlady Z 432 with chrome around the rear lights and bumper](09-fairlady-chrome-trim.jpg) |
+| [![Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right](07-fairlady.jpg)](07-fairlady.jpg) | [![Low front view of a 1971 Skyline with dark surrounds around the twin headlights](08-skyline.jpg)](08-skyline.jpg) | [![The round rev counter below the radar on a street run past the fuel station](09-gauges.jpg)](09-gauges.jpg) |

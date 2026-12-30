@@ -10,15 +10,11 @@ Why did the chevrons vanish at the Estate? Why did changing the sky have no effe
 
 [Earlier visual effects studies](visual-fx-and-dev-notes.pdf) · Illustrations from the 5.4.8 research archive.
 
-[Car card and menu research](car-card-and-menu-research.md) · [5.4.8 and earlier](release-history-through-5.4.8.md) · [Current changes](../CHANGELOG.md)
+[Latest changes](../CHANGELOG.md) · [Car card and menu research](car-card-and-menu-research.md) · [Early releases](release-history-through-5.4.8.md)
 
 ## Detailed reference
 
-My reference notes for modding the game's UI and visuals without guessing. Each one was built by reading the stock
-files in full (not samples) and then re-checked; each ends with a "Verification" section that says what it was
-checked against. Paths are relative to the game's `Content` folder (`media/...`) or to the root of the UI archive
-`media/UI.zip` (`Controls/...`, `Scenes/...`, `MapProfiles/...`). "(guess)" marks anything not proven by a stock file
-or an in-game test.
+Use these notes to trace a screen back to the files that draw it. They describe the game files available when each study was written. Check your installed version before reusing a value. Paths start inside the game’s `Content` folder or inside `media/UI.zip`.
 
 | Note | What it is |
 |---|---|

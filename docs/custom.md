@@ -1,8 +1,8 @@
 # Cars, loading screens and videos
 
-[← Back to VHO](README.md) · [Car options](#car-options) · [Media](#media) · [Make a Bink 2 video](#make-a-bink-2-video) · [Improved audio](#improved-audio)
+[← Back to VHO](README.md) · [Car options](#car-options) · [Media](#media) · [Make a Bink 2 video](#make-a-bink-2-video) · [Revolusound Audio](#improved-audio)
 
-Close FH6 before applying changes. To make a large selection, set the car groups and finishes first, then press **APPLY** once. Full Suite can write up to four new car files at a time. It checks replacements individually and keeps temporary data for undo. Leave free space for that copy until the operation finishes.
+Close FH6 before applying changes. To make a large selection, set the car groups and finishes first, then press **APPLY** once. HD can write up to four new car files at a time. It checks replacements individually and keeps temporary data for undo. Leave free space for that copy until the operation finishes.
 
 If Windows blocks a file, close the app using it. Check the result for a **Vehicle restore** folder before trying again. VHO keeps earlier car files there when another file occupies their destination. The examples below still need in-game checks.
 
@@ -10,11 +10,13 @@ If Windows blocks a file, close the app using it. Check the result for a **Vehic
 
 ## Car options
 
-**Testing a ZIP in experimental Full Suite 1136** requires one compatible car. Turn on **HUD → Vehicle customization**, then select **CARS → Custom car → Browse**. Check the detected car and file count before pressing **APPLY**. To switch cars, uncheck **Custom car** and press **APPLY** first. A matching archive structure cannot guarantee that a third-party model will display correctly.
+Use HD for cosmetics. Try one car first. Keep its custom ZIP and VHO finish changes separate.
 
-In Full Suite, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. For a group, choose a feature from the main list. Review the supported cars, then press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
+**Testing a ZIP in HD** requires one compatible car. Turn on **HUD → Vehicle customization**, then select **CARS → Custom car → Browse**. Check the detected car and file count before pressing **APPLY**. To switch cars, uncheck **Custom car** and press **APPLY** first. A matching archive structure cannot guarantee that a third-party model will display correctly.
 
-![Full Suite CARS tab with the search box and group options for lights, grilles, badges and more](images/1134/cars.png)
+In HD, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. For a group, choose a feature from the main list. Review the supported cars, then press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
+
+![HD CARS tab with the search box and group options for lights, grilles, badges and more](images/1137/cars.png)
 
 | Option | What it changes |
 | --- | --- |
@@ -32,9 +34,9 @@ In Full Suite, turn on **HUD → Vehicle customization** to show the **CARS** ta
 | **Painted panel instead of the plate holder** | The rear of the 1987 Skyline GTS-R, so vinyls reach across it |
 | **Exhaust pipes** | 389 cars. Stock size, 25% wider or 50% wider, in the stock finish, flat black, gloss black or burnt titanium |
 
-The numbers include traffic versions. Open **Supported cars** under an option to see its list. Full Suite also offers Wet Look tires, sharper wheels at speed and retimed backfires.
+The numbers include traffic versions. Open **Supported cars** under an option to see its list. HD also offers Wet Look tires, sharper wheels at speed and retimed backfires.
 
-**Updating from 6.0?** Use Full Suite and check **Vehicle customization** before you apply. If an option says **Earlier selection kept**, check it to include every supported car, then press **APPLY**.
+**Updating from 6.0?** Use HD and check **Vehicle customization** before you apply. If an option says **Earlier selection kept**, check it to include every supported car, then press **APPLY**.
 
 On the 1974 Mazda 808 wagon, **Badges** controls the grille and the trim above the plate. To darken both, select black badges. On the Mercedes-Benz 190E the grille also follows **Badges**. BMW and Subaru logos are darkened less, so you can still read them. Brightness still needs an in-game check. Compare your lights in daylight and at dusk.
 
@@ -46,9 +48,9 @@ Compare the bumper below the taillights. The left view has **Chrome blackout** e
 
 ## Media
 
-Open **MEDIA** in Full Suite for pictures and videos. For sound, use **QOL** in either installer.
+Open **MEDIA** in HD for pictures and videos. For sound, use **QOL** in either installer.
 
-![Media tab with splash images, loader icon, pictures and videos](images/1134/media.png)
+![Media tab with splash images, loader icon, pictures and videos](images/1137/media.png)
 
 ### Splash screen
 
@@ -97,16 +99,18 @@ The game only plays Bink 2 files (`.bk2`).
 
 If VHO says the file isn't a finished Bink 2 video, it was still being written or it's the older `.bik` type.
 
-## Improved audio
+<a name="improved-audio"></a>
+
+## Revolusound Audio
 
 Both editions use your own compatible 2.0.1 pack. Download it separately.
 
 **This pack includes a loader DLL (`wevtapi.dll`), and VHO copies it into the game folder.** Leave it off if you don’t want one.
 
-1. Open **QOL → Improved audio**, press **Browse…** and pick the pack (.zip, .rar or .7z). It can be in any folder.
+1. Open **QOL → Revolusound Audio**, press **Browse…** and pick the pack (.zip, .rar or .7z). It can be in any folder.
    You can also press **Open folder** and drop the pack there. VHO notices it by itself.
 2. VHO checks the supported audio files and required loader components. It skips unrelated splash and interface files.
-3. Close FH6, check **Improved audio** and press **APPLY**. To remove the files VHO installed, clear the box and apply again.
+3. Close FH6, check **Revolusound Audio** and press **APPLY**. To remove the files VHO installed, clear the box and apply again.
 
 VHO remembers where the pack is, so you only pick it once.
 

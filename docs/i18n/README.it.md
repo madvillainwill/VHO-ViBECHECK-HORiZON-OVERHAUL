@@ -1,8 +1,8 @@
-<h1 align="center">ViBECHECK HORiZON OVERHAUL</h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL" width="100%"></picture></h1>
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="Station wagon nera con dettagli viola e cerchi neri"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="Corvette rossa e nera con fanali posteriori fumé"></p>
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI in derapata con fanali posteriori fumé"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="Stemma Mazda nero sulla carrozzeria bianca"></p>
 <p align="center"><a href="../images/shots/README.md">Vedi tutte e nove le immagini</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
@@ -52,9 +52,9 @@ Se un aggiornamento di Fast Startup fallisce, puoi riprovare. Se manca il regist
 
 ## HUD e finiture
 
-<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="Abitacolo della Corvette con la minimappa a sinistra e la scheda auto a destra">
+<img src="../images/shots/02-cockpit.jpg" width="100%" alt="Abitacolo della Corvette con la scheda auto in alto a destra">
 
-<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Fairlady Z 432 con finiture nere"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="La stessa auto con finiture cromate"></p>
+<img src="../images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 con paraurti nero a sinistra e cromato a destra">
 <p align="center"><em>Fairlady Z 432 · Dopo (nero) / Prima (cromature)</em></p>
 
 [Minimappa e mappa del mondo](../hud-maker.md#hd-map)

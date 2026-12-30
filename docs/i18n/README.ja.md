@@ -2,37 +2,31 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="スモークテールを装着してドリフトするWRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白いボディに黒いマツダのエンブレム"></p>
-<p align="center"><a href="../images/shots/README.md">ゲーム内の写真を全9枚見る</a></p>
+## ダウンロード
 
-**VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
+**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 通常版 · 7z
 
-Full Suite で車両ファイルの新規インストールを高速化しました。どちらのエディションも、ファイルの削除前にフォルダーの参照先が変更されていないか確認します。ゲーム内での動作は未確認です。 [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO は単体で使えます。互換性を確認したのは、よく使われる一部の MOD とアドオンです。
 
-<p align="center"><b>PC 版 Forza Horizon 6 用のインストーラーをどちらか一つ選んでください。</b></p>
+1. **展開する**　FH6 を終了し、ゲームフォルダーの外に新しいフォルダーを作って全ファイルを展開します。Light から移行する場合は、元のフォルダーとバックアップを残してください。アンインストールは不要です。
+2. **導入する**　`VHO.exe` の署名が **vibecheck, LLC** であることを確認して起動します。Windows では自分の操作に対応する要求だけを許可します。ゲームの場所と設定を確認し、**適用** を押します。
+3. **元に戻す**　機能のチェックを外して **適用** を押します。通常の変更をまとめて戻すには **ツール → 導入済みの Mod を削除** を選びます。
+4. **競合したら**　FH6 と VHO を終了します。バックアップと他の MOD は残したまま VHO を開き直し、まず競合する機能をオフにします。
 
-| エディション | 内容 |
-| --- | --- |
-| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) | VHO の HUD、HUD Maker、GEN2 マップ、GPS、メーター、コンボイ一覧、ダークメニュー、基本設定。 |
-| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z) | Light の全機能に加え、GEN5、車の外観変更、視覚効果、HD の風景や標識、読み込み画面、カスタムメディア。 |
+<details>
+<summary><b>Light、追加の GEN5 マップ、Full Suite 1136 実験版</b></summary>
 
-**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Light 用の任意の追加データです。ミニマップとポーズ画面の地図が鮮明になります。Full Suite には同梱されています。
-
-ミニマルな HUD と表示行数が増えたバイナルエディターを試すには、[VHO 1.0 Beta · Build 1136（実験版）](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) をご利用ください。Full Suite 専用で、導入は任意です。
-
-これまで Light を使っていた場合でも、車の外観変更、独自の画像や動画、Drive Lab を引き続き使うには Full Suite を選んでください。HUD のプリセット名は **VHO Lite** から **VHO Compact** に変わりました。
-
-## インストールと更新
-
-FH6 を終了し、どちらか一方を新しいフォルダーに展開します。以前の VHO フォルダーとバックアップは保管してください。
-
-Light の初期設定は GEN2 です。GEN5 を使う場合は `VHO.exe` と同じフォルダーに追加データを展開します。`maps` フォルダーを統合し、`maps/GEN5` があることを確認します。**HUD** で **VHO+** または **VHO+ Mono** などの地形付きプリセットを選び、**GEN5 Map** をオンにします。
-
-Full Suite では **GEN5 Map**、**HD scenery**、**Vehicle customization** が最初からオンです。個別に切り替えられます。設定を確認し、ゲームを終了した状態で **APPLY** を押してください。
-
-適用すると、チェックを外した導入済みの機能は削除されます。Light に切り替える場合は Full Suite 専用の機能も削除されます。
+- [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) には HUD、HUD Maker、ダークメニューが含まれます。Light に切り替えて設定を適用すると、Full Suite 専用の機能は削除されます。
+- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) はミニマップとポーズ画面の地図を鮮明にします。Full Suite には同梱されています。 Light の初期設定は GEN2 です。GEN5 を使う場合は `VHO.exe` と同じフォルダーに追加データを展開します。`maps` フォルダーを統合し、`maps/GEN5` があることを確認します。**HUD** で **VHO+** または **VHO+ Mono** などの地形付きプリセットを選び、**GEN5 Map** をオンにして **適用** を押します。
+- Full Suite では **GEN5 Map**、**HD scenery**、**Vehicle customization** が初期設定でオンです。それぞれ個別に変更できます。
+- [Full Suite 1136 実験版](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) ではシンプルな HUD、バイナル編集画面の表示行の追加、大黒の小物やタイヤスモークのテストを試せます。ゲーム内での確認はこれからです。
 
 <img src="../images/1134/hud-light.png" width="47%" alt="VHO Light · Build 1134">&nbsp;&nbsp;<img src="../images/1134/hud-full.png" width="47%" alt="VHO Full Suite · Build 1134">
+
+</details>
+
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="スモークテールを装着してドリフトするWRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白いボディに黒いマツダのエンブレム"></p>
+<p align="center"><a href="../images/shots/README.md">ゲーム内の写真を全9枚見る</a></p>
 
 Full Suite で **Vehicle customization** をオンにすると **CARS** タブが表示されます。画像や動画は **MEDIA** で設定します。**HD scenery** をオンにすると **TOOLS → Drive Lab** が使えます。
 
@@ -44,9 +38,11 @@ UI スケールを 66% に設定し、セーフゾーンのスライダーを両
 
 ## 復元方法
 
-ビルド 1136 のテスト機能は通常のアンインストールでは解除されません。別のバージョンに切り替える前や削除する前に **TOOLS → Restore tests** を選んでください。
+1136 のテスト機能は別に解除します。FH6 を終了し、**ツール → Local experiments** を開きます。処理が中断された場合は **Recover tests** を使い、バージョン変更やアンインストールの前に **Restore tests** を選びます。
 
-FH6 を終了し、**TOOLS** で **Remove installed mods** を選びます。編集した画面ファイルは **Set aside** に移動される場合があります。インストール記録がない場合は、続行する前にファイル一覧を確認してください。Xbox アプリでゲームを検証、修復する前に、ほかの MOD のバックアップを取ってください。
+導入記録がない場合は続行前にファイル一覧を確認してください。編集した画面は **Set aside** に退避されることがあります。`mediapc` フォルダー（例：`C:\XboxGames\Forza Horizon 6\Content\mediapc`）には他の MOD やバックアップ先を示すファイルが入っている場合があるので、そのまま残してください。
+
+元のファイルがまだ見つからない場合は、他の MOD をバックアップしてから Xbox アプリでゲームファイルを確認、修復します。
 
 Fast Startup の更新に失敗しても再試行できます。インストール記録がない場合は、観客とクラクションの音の変更も確認します。
 
@@ -61,4 +57,4 @@ Fast Startup の更新に失敗しても再試行できます。インストー�
 
 ## ガイドと資料
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [今後の予定](ROADMAP.ja.md) · [リリースノート（英語）](../CHANGELOG.md#build-1134)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [今後の予定](ROADMAP.ja.md) · [リリースノート（英語）](../CHANGELOG.md#build-1134) · [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

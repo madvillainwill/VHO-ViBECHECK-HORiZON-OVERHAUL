@@ -1,5 +1,17 @@
 # VHO release notes
 
+## Experimental Full Suite
+
+[Build 1136](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) is an optional Full Suite prerelease. [Build 1134](README.md#download) remains the regular download.
+
+- **Minimalist HUD** places a translucent map below the compass. Set FH6’s proximity radar to bottom right and check the rear warning at maximum third-person field of view.
+- **VHO Dark Tree Menus** targets four or five rows in the vinyl catalog and editor. Check thumbnail edges, labels, controller focus and resharing. The upgrade picker keeps its horizontal strip. Check focus as you move between parts.
+- **CARS → Custom car → Browse** accepts one compatible car ZIP at a time. Check the model in game with an external ZIP. Uncheck **Custom car** and press **APPLY** to restore it before trying another.
+- **TOOLS → Local experiments** starts with both tests off. Keep `Experiments.zip` packed beside `VHO.exe`. Close FH6 before using **Apply tests**. To remove both tests, use **Restore tests** before switching builds. Regular removal leaves them installed.
+  - **Daikoku** — Try **World → Marker → Cones**, then **Scene** on the same route. Check which markers appear before comparing **Detail**.
+  - **Tire smoke** — Compare **Native 2K** and **Upscale 4K** on the same drift. Check smoke, mist and frame time. File verification cannot confirm that FH6 displays either experiment.
+- **Photo Mode** — With **Weather fix** enabled, check that the warning appears even with the HUD and menus off. **Default** and **Reset** can crash FH6 for both weather and time of day. Avoid both actions. The warning does not block them.
+
 ## Build 1134
 
 - **Full Suite** writes new vehicle files in small groups. It skips a second preparation pass for unchanged cars and keeps a verified copy for rollback when replacing or removing files.

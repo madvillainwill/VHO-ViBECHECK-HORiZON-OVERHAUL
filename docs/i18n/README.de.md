@@ -14,10 +14,10 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO läuft eigenst�
 4. **Konflikt?** Schließe FH6 und VHO. Behalte die Sicherungen und anderen Mods. Öffne VHO erneut und schalte zuerst die betroffene Option aus.
 
 <details>
-<summary><b>Light, optionale GEN5-Karte und experimentelle Full Suite 1136</b></summary>
+<summary><b>Light, optionale Gen 5 Redraw (Gen 5)-Karte und experimentelle Full Suite 1136</b></summary>
 
 - [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) enthält das HUD, den HUD Maker und dunkle Menüs. Beim Wechsel zu Light entfernt **ANWENDEN** die Extras der Full Suite.
-- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) schärft Minikarte und Karte im Pausenmenü. Die Full Suite enthält die Dateien bereits. Light startet mit GEN2. Für GEN5 entpacke die Zusatzdateien im Ordner mit `VHO.exe`. Führe die Ordner `maps` zusammen, sodass dort `maps/GEN5` liegt. Wähle unter **HUD** ein Geländeprofil wie **VHO+** oder **VHO+ Mono**, aktiviere **GEN5 Map** und klicke auf **ANWENDEN**.
+- [Gen 5](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) zeigt Straßen und Gelände auf der Minikarte und der Karte im Pausenmenü in allen vier Jahreszeiten schärfer. Die Full Suite enthält die Dateien bereits. Light startet mit GEN2. Für Gen 5 entpacke die Zusatzdateien im Ordner mit `VHO.exe`. Führe die Ordner `maps` zusammen, sodass dort `maps/GEN5` liegt. Wähle unter **HUD** ein Geländeprofil wie **VHO+** oder **VHO+ Mono**, aktiviere **GEN5 Map** und klicke auf **ANWENDEN**.
 - In der Full Suite sind **GEN5 Map**, **HD scenery** und **Vehicle customization** anfangs aktiv. Du kannst sie einzeln umschalten.
 - [Die experimentelle Full Suite 1136](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) bietet ein minimalistisches HUD, zusätzliche Reihen im Folieneditor und optionale Tests für Daikoku-Objekte und Reifenrauch. Die Prüfung im Spiel steht noch aus.
 

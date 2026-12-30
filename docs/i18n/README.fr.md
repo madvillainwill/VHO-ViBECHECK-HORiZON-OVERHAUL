@@ -18,6 +18,8 @@ Full Suite accélère la première installation des fichiers de véhicules. Les 
 
 **[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Extension facultative pour Light. Améliore la netteté de la minicarte et de la carte du menu pause. Déjà incluse dans Full Suite.
 
+Testez le HUD minimaliste et les rangées supplémentaires de l’éditeur de vinyles dans [VHO 1.0 Beta · Build 1136 (version expérimentale)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1). Essai facultatif réservé à Full Suite.
+
 Si vous utilisiez la personnalisation des voitures, vos propres médias ou Drive Lab, choisissez Full Suite, même si vous aviez Light. Le préréglage **VHO Lite** s’appelle désormais **VHO Compact**.
 
 ## Installation et mise à jour
@@ -41,6 +43,8 @@ Si **Weather fix** est actif, évitez **Default** et **Reset** pour l’heure et
 Réglez l’interface sur 66 % et déplacez les deux curseurs de zone de sécurité tout à gauche.
 
 ## Restauration
+
+Si vous avez activé les essais de la version 1136, choisissez **TOOLS → Restore tests** avant de changer de version ou de désinstaller VHO. La désinstallation normale laisse les essais actifs.
 
 Fermez FH6. Dans **TOOLS**, choisissez **Remove installed mods**. VHO peut sauvegarder les écrans modifiés dans **Set aside**. Si le journal d’installation manque, vérifiez la liste des fichiers avant de continuer. Sauvegardez les autres mods avant de vérifier et réparer le jeu dans l’application Xbox.
 

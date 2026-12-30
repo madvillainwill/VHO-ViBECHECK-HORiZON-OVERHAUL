@@ -58,3 +58,9 @@ Fast Startup 업데이트에 실패하면 다시 시도할 수 있습니다. 설
 ## 가이드 및 문서
 
 [FH6 모딩 가이드 (PDF, 영어)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [메뉴](../menus-and-boot.md) · [차량](../custom.md) · [연구 자료](../notes/README.md) · [릴리스 노트(영어)](../CHANGELOG.md#build-1137) · [제작에 도움을 주신 분들](../README.md#credits) · [의견 보내기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+
+## 정식 출시 전에 VHO를 테스트해 주세요
+
+VHO는 저사양부터 중간 사양, 고사양 PC까지 고려해 설계했습니다. 정식 출시 전에 테스트에 참여하신 분은 런처 크레딧에 이름을 올려 드립니다. 표시할 이름을 알려 주세요. 익명으로 참여하셔도 됩니다. 한 번만 발생한 버그라도 제보해 주시면 큰 도움이 됩니다.
+
+[버그 제보하기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [Discord 참여하기](https://discord.gg/JWDcbVCrRS)

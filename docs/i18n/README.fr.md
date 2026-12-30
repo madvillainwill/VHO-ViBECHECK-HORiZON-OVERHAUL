@@ -58,3 +58,9 @@ Vous pouvez réessayer si la mise à jour de Fast Startup échoue. En l’absenc
 ## Guides et documentation
 
 [Guide des mods de FH6 (PDF, en anglais)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [Menus](../menus-and-boot.md) · [Voitures](../custom.md) · [Notes techniques](../notes/README.md) · [Notes de version en anglais](../CHANGELOG.md#build-1137) · [Crédits](../README.md#credits) · [Donner mon avis](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+
+## Testez VHO avant sa sortie
+
+VHO est conçu pour les PC d’entrée, de milieu et de haut de gamme. Si vous le testez avant la sortie de la version finale, votre nom figurera dans les crédits du lanceur. Indiquez le pseudonyme à afficher ou précisez si vous préférez rester anonyme. Chaque signalement nous aide, même si le problème ne s’est produit qu’une fois.
+
+[Signaler un bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [Rejoindre le Discord](https://discord.gg/JWDcbVCrRS)

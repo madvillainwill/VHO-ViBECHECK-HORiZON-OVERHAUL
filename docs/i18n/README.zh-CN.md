@@ -58,3 +58,9 @@ Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检
 ## 指南和资料
 
 [FH6 模组制作手册 (PDF, 英文)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [发行说明（英文）](../CHANGELOG.md#build-1137) · [鸣谢](../README.md#credits) · [提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+
+## 参与 VHO 正式发布前的测试
+
+我们在设计 VHO 时兼顾了低、中、高配置的电脑。凡是在正式版发布前参与测试的玩家，我们都会在启动器的鸣谢名单中署名。请告诉我们你希望展示的昵称，也可以选择匿名。即使问题只出现过一次，也欢迎反馈。
+
+[报告问题](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [加入 Discord](https://discord.gg/JWDcbVCrRS)

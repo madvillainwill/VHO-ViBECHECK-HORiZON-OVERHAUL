@@ -18,6 +18,8 @@ Full Suite で車両ファイルの新規インストールを高速化しまし
 
 **[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Light 用の任意の追加データです。ミニマップとポーズ画面の地図が鮮明になります。Full Suite には同梱されています。
 
+ミニマルな HUD と表示行数が増えたバイナルエディターを試すには、[VHO 1.0 Beta · Build 1136（実験版）](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) をご利用ください。Full Suite 専用で、導入は任意です。
+
 これまで Light を使っていた場合でも、車の外観変更、独自の画像や動画、Drive Lab を引き続き使うには Full Suite を選んでください。HUD のプリセット名は **VHO Lite** から **VHO Compact** に変わりました。
 
 ## インストールと更新
@@ -41,6 +43,8 @@ Fast Startup と Improved audio は **QOL** にあります。必要なものを
 UI スケールを 66% に設定し、セーフゾーンのスライダーを両方とも左端に移動します。
 
 ## 復元方法
+
+ビルド 1136 のテスト機能は通常のアンインストールでは解除されません。別のバージョンに切り替える前や削除する前に **TOOLS → Restore tests** を選んでください。
 
 FH6 を終了し、**TOOLS** で **Remove installed mods** を選びます。編集した画面ファイルは **Set aside** に移動される場合があります。インストール記録がない場合は、続行する前にファイル一覧を確認してください。Xbox アプリでゲームを検証、修復する前に、ほかの MOD のバックアップを取ってください。
 

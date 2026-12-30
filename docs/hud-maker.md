@@ -31,7 +31,9 @@ Then **Save layout** and **APPLY** with the game closed. The layout preview is a
 
 ## Driving HUD
 
-<img src="images/shots/05-city-convoy.jpg" width="100%" alt="Rear view of the car in a city convoy with the HUD at the edges of the screen">
+<img src="images/shots/09-gauges.jpg" width="100%" alt="The round rev counter below the radar on a street run past the fuel station">
+
+The tachometer sits below the circular radar. In HUD Maker, check the gap between them after changing the size of either one.
 
 - The GPS and Live Stats panels share the same edge fade. Menu and driving car cards match in size and tilt.
 - Enable the frame counter in FH6 to show it inside the minimap at the lower left. It is small and see-through. The number stays white through 30 FPS, then gradually turns violet. It stays violet from 120 FPS up. Some localized readings may use violet throughout.

@@ -1,4 +1,6 @@
-# HUD controls: stock catalogue and data map
+# HUD controls and their data sources
+
+Start with the [control catalogue](#per-control-catalogue) if you know the XAML filename. If all you have is a screenshot, check the [scene list](hud-scenes.md) first. A signal in a tire particle effect is not necessarily available to a HUD control.
 
 Reference for `media/UI.zip` -> `Controls/*.xaml` (stock copy extracted from the game, 46 files). Every number below was produced by a small set of Python scripts I wrote (an analysis pass, a host scan, a dormant-data scan and a resource-closure check; not published) run over the stock files; line numbers are 1-based lines in the stock file. A loose override goes to `mediapc/UI/Controls/<File>.xaml` (entry rule: `media/UI.zip` entry `Controls/X.xaml` -> `mediapc/UI/Controls/X.xaml`).
 

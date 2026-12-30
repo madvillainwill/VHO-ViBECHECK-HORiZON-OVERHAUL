@@ -1,8 +1,8 @@
-<h1 align="center">ViBECHECK HORiZON OVERHAUL</h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL" width="100%"></picture></h1>
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="Schwarzer Kombi mit violetten Akzenten und schwarzen Felgen"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="Rot-schwarze Corvette mit getönten Rückleuchten"></p>
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI im Drift mit abgedunkelten Rückleuchten"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="Schwarzes Mazda-Emblem auf weißem Lack"></p>
 <p align="center"><a href="../images/shots/README.md">Alle neun Bilder ansehen</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
@@ -52,9 +52,9 @@ Nach einem fehlgeschlagenen Fast Startup-Update kannst du es erneut versuchen. B
 
 ## HUD und Zierleisten
 
-<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="Corvette aus der Cockpitperspektive mit Minikarte links und Fahrzeugkarte rechts">
+<img src="../images/shots/02-cockpit.jpg" width="100%" alt="Corvette-Cockpit mit Fahrzeugkarte oben rechts">
 
-<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Fairlady Z 432 mit schwarzen Zierleisten"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="Dasselbe Auto mit Chromleisten"></p>
+<img src="../images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 mit schwarzer Stoßstange links und verchromter Stoßstange rechts">
 <p align="center"><em>Fairlady Z 432 · Nachher (schwarz) / Vorher (Chrom)</em></p>
 
 [Minikarte und Weltkarte](../hud-maker.md#hd-map)

@@ -14,10 +14,10 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO fonctionne seul
 4. **Un conflit ?** Fermez FH6 et VHO. Conservez vos sauvegardes et les autres mods. Relancez VHO et désactivez d’abord l’option en cause.
 
 <details>
-<summary><b>Light, carte GEN5 facultative et Full Suite 1136 expérimentale</b></summary>
+<summary><b>Light, carte Gen 5 Redraw (Gen 5) facultative et Full Suite 1136 expérimentale</b></summary>
 
 - [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) comprend le HUD, HUD Maker et les menus sombres. Appliquer les réglages de Light supprime les options propres à Full Suite.
-- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) améliore la minicarte et la carte du menu pause. Full Suite l’inclut déjà. Light utilise GEN2 par défaut. Pour utiliser GEN5, extrayez l’extension dans le dossier contenant `VHO.exe`. Fusionnez les dossiers `maps` pour obtenir `maps/GEN5`. Dans **HUD**, choisissez un préréglage avec relief comme **VHO+** ou **VHO+ Mono**, cochez **GEN5 Map** et cliquez sur **APPLIQUER**.
+- [Gen 5](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) affine les routes et le relief sur la minicarte et la carte du menu pause au fil des quatre saisons. Full Suite l’inclut déjà. Light utilise GEN2 par défaut. Pour utiliser Gen 5, extrayez l’extension dans le dossier contenant `VHO.exe`. Fusionnez les dossiers `maps` pour obtenir `maps/GEN5`. Dans **HUD**, choisissez un préréglage avec relief comme **VHO+** ou **VHO+ Mono**, cochez **GEN5 Map** et cliquez sur **APPLIQUER**.
 - Dans Full Suite, **GEN5 Map**, **HD scenery** et **Vehicle customization** sont actifs par défaut. Chaque option se règle séparément.
 - [Full Suite 1136 expérimentale](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) propose un HUD minimaliste, plus de rangées dans l’éditeur de vinyles et des essais facultatifs sur les objets de Daikoku et la fumée des pneus. Ces nouveautés restent à vérifier en jeu.
 

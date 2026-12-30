@@ -1,4 +1,6 @@
-<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL" width="100%"></picture></h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — WRX STI con emblema negro, pilotos traseros ahumados y una salida de escape más grande" width="100%"></picture></h1>
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/garage.png"><img src="../images/intro/garage.gif" alt="Seis coches personalizados del garaje de ViBECHECK" width="100%"></picture></p>
 
 <p align="center"><a href="../README.md#download">English</a> · <b>Español</b> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 

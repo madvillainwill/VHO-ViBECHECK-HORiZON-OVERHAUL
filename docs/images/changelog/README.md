@@ -4,9 +4,9 @@ These images show how the map artwork changed in builds 35 and 36. They predate 
 
 ## Hakone
 
-Compare the same bend in spring and winter. Look at the outside of the curve and the space between the switchbacks. The earlier artwork sits above the redraw.
+Spring is on the left and winter is on the right. The top row shows the original roads. In the bottom row, follow the dark pavement around the tight turns. The red edges make the inside of each bend easier to pick out against snow and trees.
 
-![Spring and winter map tiles at Hakone](map-hakone.jpg)
+![Four Hakone map tiles showing how dark asphalt separates the switchbacks from spring foliage and winter snow](hakone-spring-winter-comparison.jpg)
 
 ## Drift zones
 

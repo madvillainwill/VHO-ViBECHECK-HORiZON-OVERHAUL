@@ -186,13 +186,7 @@ Options stay closed until you pick a category, and picking it again closes them.
 <details>
 <summary><b>Redrawn minimap · Builds 35 and 36</b></summary>
 
-![Hakone and the roads around it before and after the redraw, in spring and winter](../images/changelog/map-hakone.jpg)
-
-The roads around 18 drift zones are redrawn for all four seasons: clean dark asphalt, red corners, bridges and dirt tracks, so the hairpins stay readable while you’re sideways.
-
-![Six more drift zones before and after the redraw](../images/changelog/map-drift-zones.jpg)
-
-*Map art straight from the mod files.*
+Redrew roads around 18 drift zones across four seasons. [Compare the Hakone hairpins and six more drift zones](../images/changelog/README.md#hakone).
 
 Tokyo North Quay, Daikoku, Ito Airfield and the Main Festival have their own hand-drawn landmarks.
 

@@ -4,7 +4,7 @@
 
 ## Download
 
-**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · Versione standard · 7z
+**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 7z · [Controlla la versione più recente](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funziona da solo. Abbiamo verificato la compatibilità con alcune mod ed estensioni diffuse.
 
@@ -57,4 +57,4 @@ Se un aggiornamento di Fast Startup fallisce, puoi riprovare. Se manca il regist
 
 ## Guide e documentazione
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menu](../menus-and-boot.md) · [Auto](../custom.md) · [Note tecniche](../notes/README.md) · [Prossimi passi](ROADMAP.it.md) · [Note di rilascio in inglese](../CHANGELOG.md#build-1134) · [Invia un commento](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[Manuale di modding per FH6 (PDF, in inglese)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [Menu](../menus-and-boot.md) · [Auto](../custom.md) · [Note tecniche](../notes/README.md) · [Prossimi passi](ROADMAP.it.md) · [Note di rilascio in inglese](../CHANGELOG.md#build-1134) · [Invia un commento](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

@@ -18,6 +18,8 @@ Full Suite 加快了新车辆文件的安装速度。两个版本都会在删除
 
 **[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Light 的可选地图包，提升小地图和暂停菜单地图的清晰度。Full Suite 已包含此地图包。
 
+想体验极简 HUD 和可显示更多行的贴花编辑器，可选用 [VHO 1.0 Beta · Build 1136（实验版）](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1)。仅限 Full Suite。
+
 即使之前用的是 Light，若要继续使用车辆外观定制、自定义媒体或 Drive Lab，请选择 Full Suite。原来的 **VHO Lite** HUD 预设已更名为 **VHO Compact**。
 
 ## 安装和升级
@@ -41,6 +43,8 @@ Full Suite 默认开启 **GEN5 Map**、**HD scenery** 和 **Vehicle customizatio
 将界面缩放设为 66%，两个安全区滑块都移到最左端。
 
 ## 恢复
+
+常规卸载不会移除版本 1136 的实验功能。若已启用，请先选择 **TOOLS → Restore tests**，再切换版本或卸载。
 
 关闭 FH6，在 **TOOLS** 中选择 **Remove installed mods**。VHO 可能会将修改过的界面文件移到 **Set aside** 文件夹。如果缺少安装记录，请先检查文件列表再继续。在 Xbox 应用中验证和修复游戏之前，请备份其他模组。
 

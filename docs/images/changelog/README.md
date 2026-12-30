@@ -10,7 +10,13 @@ Spring is on the left and winter is on the right. The top row shows the original
 
 ## Drift zones
 
-The six pairs show how the redraw changed the road edge at different corners. These are texture comparisons. The game also scales and blends the tiles as you drive.
+Each pair reads left to right, from the original artwork to the redraw. Start with the runway in the top left or the road through the trees in the bottom right. The game scales and blends these tiles as you drive.
+
+| Row | Left pair | Right pair |
+| --- | --- | --- |
+| Top | Kodachi Run · spring | Mt. Haruna · winter |
+| Middle | Thunderbird · winter | Shirakawa Curves · autumn |
+| Bottom | Turbine Trail · spring | Seaside Trail · summer |
 
 ![Six road detail comparisons](map-drift-zones.jpg)
 

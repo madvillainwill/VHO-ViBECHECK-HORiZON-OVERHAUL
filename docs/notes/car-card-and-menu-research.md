@@ -1,6 +1,6 @@
 # Car card and menu research
 
-VHO 5.4.8 Build 64, reviewed against the current HUD source and native binding catalog.
+These measurements describe the driving card in VHO 5.4.8 Build 64. Compare the [current driving effects](../hud-maker.md#car-card-effects) with the [pause screen](../hud-maker.md#pause-screen). The purple haze in Pause and the [smoke behind a drifting car](../menus-and-boot.md#roadside-textures-and-tire-smoke) come from different effects.
 
 ## Driving card
 

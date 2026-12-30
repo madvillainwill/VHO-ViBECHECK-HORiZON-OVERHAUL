@@ -40,14 +40,16 @@ In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the
 
 </details>
 
-<p align="center"><img src="images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI sliding through a bend with a dark rear lens under the wing"> <img src="images/shots/03-mazda.jpg" width="49%" alt="Black Mazda emblem on the white nose of a Mazdaspeed3"></p>
-<p align="center"><a href="images/shots/README.md">Explore nine labeled views</a></p>
+<p align="center"><a href="images/shots/bmw-upgrades.jpg"><img src="images/shots/bmw-upgrades.jpg" width="49%" alt="BMW 850CSi · Dark upgrade menu and front lenses"></a> <a href="images/shots/skyline-trim.jpg"><img src="images/shots/skyline-trim.jpg" width="49%" alt="Skyline GT-R · Black badge, bumper and twin exhaust tips"></a></p>
+<p align="center"><a href="images/shots/README.md">In-game gallery</a></p>
 
 ## Driving HUD
 
 Start with **VHO+**. For a smaller display, try **Minimalist** with the game’s proximity radar set to bottom right.
 
-<img src="images/shots/02-cockpit.jpg" width="100%" alt="Corvette cockpit with its matching red car card in the upper right">
+<img src="images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer · Drift HUD with radar and tachometer">
+
+<img src="images/shots/silvia-pause-map.jpg" width="100%" alt="Silvia K’s · Pause map and matching car card">
 
 The minimap shows real roads and buildings. Your own car, in its own paint, sits in the corner. Move, resize or hide any part with the HUD Maker.
 

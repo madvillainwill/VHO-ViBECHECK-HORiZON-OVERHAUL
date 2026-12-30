@@ -17,6 +17,14 @@ Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its ow
 
 Keep your previous VHO folder so VHO can find your saved presets and [restore original files](#if-something-goes-wrong).
 
+## Help test VHO before launch
+
+VHO is designed for low-end, midrange and high-end PCs. **If you help test before the full release, you’ll get a credit in the VHO launcher.** Tell us the name you’d like us to use, or let us know if you’d prefer to stay anonymous.
+
+Every bug report helps, even if it only happened once. Tell us your build, whether you used HD or Lite, and what you were doing when it happened. PC specs and screenshots are welcome.
+
+**[Report a VHO bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml)** · [Join the Discord](https://discord.gg/JWDcbVCrRS)
+
 <details>
 <summary><b>What comes with HD?</b></summary>
 

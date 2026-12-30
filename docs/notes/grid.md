@@ -1,4 +1,6 @@
-# The HUD grid: talking about layout in lines
+# HUD spacing in 12-unit steps
+
+For a screenshot, use the [grid overlay tool](../../tools/hud_grid.py) with the HUD scale from the capture. If two markers line up at the center but drift apart toward the edges, check the [page and HUD coordinate systems](layout.md) before moving either one.
 
 One spacing unit for the whole HUD so a layout can be said out loud ("pad everything one line", "line the convoy list
 up with the GPS box", "speedo two lines in") and land the same on every screen.

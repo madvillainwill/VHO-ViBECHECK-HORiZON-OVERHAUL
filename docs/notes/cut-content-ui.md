@@ -1,4 +1,6 @@
-# Cut, hidden, debug and unused content in the stock UI
+# Hidden controls and unused screens
+
+A command that works in one scene can be absent from another. For example, the Car Meets HUD binds `CinematicCameraCommand`. The stock Pause menu has no matching binding. Check the [host scene](hud-scenes.md) before trying a control from a debug screen.
 
 Reference for what the shipped UI files contain but never show, and which of it is worth turning on.
 Everything here was counted by script over the whole stock set, not sampled.

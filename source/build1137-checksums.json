@@ -1,0 +1,27 @@
+{
+  "version": "1.0 Beta",
+  "build": 1137,
+  "publisher": "vibecheck, LLC",
+  "downloads": [
+    {
+      "edition": "HD",
+      "filename": "VHO-1.0-Beta-Build-1137-HD-Update.zip",
+      "bytes": 885961804,
+      "sha256": "a923db4b204d513efcf462a39e2e97028a3ad2f80a4bbbdce85ebffc21412ce7",
+      "VHO.exe": {
+        "bytes": 165212960,
+        "sha256": "745cf5911c1fd4c6e8381b106ac78930dacadca981e3280ac0c60397a0ab5da4"
+      }
+    },
+    {
+      "edition": "Lite",
+      "filename": "VHO-1.0-Beta-Build-1137-Lite-Update.zip",
+      "bytes": 50147912,
+      "sha256": "94cf15a7178d86ffb0926a18320872a121a43c6423496e9d161cff739aeb6b07",
+      "VHO.exe": {
+        "bytes": 84904736,
+        "sha256": "4a35a109314b5f7bbe7ff87d3458b8388086470eb5019da1b0df182300704040"
+      }
+    }
+  ]
+}

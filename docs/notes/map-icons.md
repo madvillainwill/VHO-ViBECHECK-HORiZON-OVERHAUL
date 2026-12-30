@@ -1,4 +1,6 @@
-# Map rendering part 2: vehicles, players, icons and filters
+# Vehicles, icons and map filters
+
+For a missing convoy arrow, compare the same driver on the minimap, its edge, the compass and the pause map, both inside and outside the Estate. Keep the [camera](map-roads.md) fixed for that comparison. The [field notes](../VHO-Methods-to-Retire.pdf) explain why enlarging every marker made the test harder to read.
 
 Reference for the vector map renderer's icon layer in `media/UI.zip` -> `MapProfiles/` (stock `UI.zip` dated 2026-11-03). It covers how player and NPC vehicles reach the minimap, the pause map and the edge arrows: the tag vocabulary the game attaches to map elements, the filter grammar, groups and symbolizers, icon atlases, transforms, sizes, colours, sort order, visibility ranges and animations. A later section explains, in filter terms, what makes player icons pop in or vanish.
 

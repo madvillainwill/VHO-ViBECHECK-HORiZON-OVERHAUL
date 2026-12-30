@@ -1,0 +1,36 @@
+name: Report a VHO bug
+description: Tell us what happened on your PC, even if it only happened once.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing ViBECHECK HORiZON OVERHAUL! Every bug report helps. **This report is public.** Remove personal information from text and screenshots. Please leave out saves and account details.
+        Prefer to chat? [Join the Discord](https://discord.gg/JWDcbVCrRS).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What were you trying to do? What did you expect, and what happened instead?
+      placeholder: "I applied the Minimalist HUD. The radar covered the speedometer."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: VHO build and edition
+      placeholder: "e.g. 1.0 Beta 1137, HD or Lite"
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the options you chose, other active mods and where in the game you saw it. A screenshot or exact error message helps.
+  - type: input
+    id: system
+    attributes:
+      label: PC specs
+      description: Share whatever you know about your CPU, GPU, RAM and Windows version.
+  - type: input
+    id: credit
+    attributes:
+      label: Launcher credit (optional)
+      description: Pre-release testers will be credited in the launcher. Enter your preferred public alias, or write “no credit” to opt out.

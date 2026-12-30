@@ -4,6 +4,10 @@
 
 Start with the developer comments on page 2. Compare four fonts on page 6, follow a petal to its particle effect on page 8, or see the original and modified textures side by side on page 11.
 
+**[Methods to Retire](../VHO-Methods-to-Retire.pdf)** · 8 pages · PDF
+
+Why did the chevrons vanish at the Estate? Why did changing the sky have no effect? These are the dead ends I wish I’d known about, with the tests I’d use instead.
+
 [Earlier visual effects studies](visual-fx-and-dev-notes.pdf) · Illustrations from the 5.4.8 research archive.
 
 [Car card and menu research](car-card-and-menu-research.md) · [5.4.8 and earlier](release-history-through-5.4.8.md) · [Current changes](../CHANGELOG.md)

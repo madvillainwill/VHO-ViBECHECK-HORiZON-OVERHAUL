@@ -14,10 +14,10 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funziona da sol
 4. **Un conflitto?** Chiudi FH6 e VHO. Conserva i backup e le altre mod. Riapri VHO e disattiva prima l’opzione in conflitto.
 
 <details>
-<summary><b>Light, mappa GEN5 facoltativa e Full Suite 1136 sperimentale</b></summary>
+<summary><b>Light, mappa Gen 5 Redraw (Gen 5) facoltativa e Full Suite 1136 sperimentale</b></summary>
 
 - [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) include HUD, HUD Maker e menu scuri. Passando a Light, **APPLY** rimuove le funzioni esclusive di Full Suite.
-- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) migliora la minimappa e la mappa del menu di pausa. È già inclusa in Full Suite. Light usa GEN2 per impostazione predefinita. Per usare GEN5, estrai il componente nella cartella di `VHO.exe`. Unisci le cartelle `maps` per ottenere `maps/GEN5`. In **HUD**, seleziona un profilo con rilievi come **VHO+** o **VHO+ Mono**, attiva **GEN5 Map** e premi **APPLY**.
+- [Gen 5](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) rende più nitidi strade e terreno sulla minimappa e sulla mappa del menu di pausa in tutte e quattro le stagioni. È già inclusa in Full Suite. Light usa GEN2 per impostazione predefinita. Per usare Gen 5, estrai il componente nella cartella di `VHO.exe`. Unisci le cartelle `maps` per ottenere `maps/GEN5`. In **HUD**, seleziona un profilo con rilievi come **VHO+** o **VHO+ Mono**, attiva **GEN5 Map** e premi **APPLY**.
 - In Full Suite, **GEN5 Map**, **HD scenery** e **Vehicle customization** sono attivi all’avvio. Puoi cambiarli singolarmente.
 - [Full Suite 1136 sperimentale](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) offre un HUD minimalista, più righe nell’editor di vinili e prove facoltative sugli oggetti di Daikoku e sul fumo degli pneumatici. Le novità vanno ancora verificate nel gioco.
 

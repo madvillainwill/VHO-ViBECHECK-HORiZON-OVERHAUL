@@ -1,8 +1,8 @@
-<h1 align="center">ViBECHECK HORiZON OVERHAUL</h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL" width="100%"></picture></h1>
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="Break noir avec des touches de violet et des jantes noires"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="Corvette rouge et noire aux feux arrière fumés"></p>
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI en dérapage avec feux arrière fumés"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="Emblème Mazda noir sur peinture blanche"></p>
 <p align="center"><a href="../images/shots/README.md">Voir les neuf captures</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
@@ -52,9 +52,9 @@ Vous pouvez réessayer si la mise à jour de Fast Startup échoue. En l’absenc
 
 ## ATH et finitions
 
-<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="Vue depuis le cockpit de la Corvette avec la minicarte à gauche et la fiche du véhicule à droite">
+<img src="../images/shots/02-cockpit.jpg" width="100%" alt="Vue du cockpit de la Corvette avec la fiche du véhicule en haut à droite">
 
-<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Fairlady Z 432 avec des baguettes noires"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="La même voiture avec des baguettes chromées"></p>
+<img src="../images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 avec pare-chocs noir à gauche et chromé à droite">
 <p align="center"><em>Fairlady Z 432 · Après (noir) / Avant (chrome)</em></p>
 
 [Minicarte et carte du monde](../hud-maker.md#hd-map)

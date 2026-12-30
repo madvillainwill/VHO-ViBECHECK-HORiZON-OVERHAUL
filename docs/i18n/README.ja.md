@@ -4,7 +4,7 @@
 
 ## ダウンロード
 
-**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 通常版 · 7z
+**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 7z · [最新版を確認](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO は単体で使えます。互換性を確認したのは、よく使われる一部の MOD とアドオンです。
 
@@ -57,4 +57,4 @@ Fast Startup の更新に失敗しても再試行できます。インストー�
 
 ## ガイドと資料
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [今後の予定](ROADMAP.ja.md) · [リリースノート（英語）](../CHANGELOG.md#build-1134) · [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[FH6 MOD 制作ガイド (PDF, 英語)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [今後の予定](ROADMAP.ja.md) · [リリースノート（英語）](../CHANGELOG.md#build-1134) · [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

@@ -2,7 +2,7 @@
 
 [← Back to VHO](README.md)
 
-In experimental Full Suite 1136, **VHO Dark Tree Menus** gives the vinyl catalog and editor picker four rows, or five when space allows. Check a wide design and a tall one for clipping before resharing. The upgrade strip stays horizontal. Try its last part, open the basket and go back to check that focus returns to the same part.
+In experimental Full Suite 1136, the **VHO Dark Tree Menus** layout gives the vinyl catalog and editor picker four rows, or five when space allows. Check a wide design and a tall one for clipping before resharing. The upgrade strip stays horizontal. Try its last part, open the basket and go back to check that focus returns to the same part.
 
 If another theme redirects a menu folder, switch back to the original folder in the theme manager before you apply or remove VHO. The installer checks that folder even when both themes use an identical page.
 
@@ -13,6 +13,10 @@ Pick one under **HUD → Menu layout**. Your HUD preset doesn't change it.
 | **Stock Menus + Dark Mode** | The original layout with VHO's dark look |
 | **VHO Dark Tree Menus** | Pause and garage as lists on the left, with nested trees |
 | **Vanilla Menus** | The original menus |
+
+<img src="images/shots/06-vinyl-editor.jpg" width="100%" alt="Dark layer list beside the side view of a black and red livery in the vinyl editor">
+
+This view shows the dark layer list in the livery editor. The extra rows in the experimental vinyl picker still need an in-game check.
 
 Title controls sit at the top left. The game and VHO versions stay at the bottom left.
 
@@ -89,8 +93,6 @@ The set covers signs, festival flags and screens, club icons, flower clusters, a
 Extract the whole download and keep the `Custom` and `maps` folders next to `VHO.exe`. Streamed world textures are experimental, so FH6 may still show the original artwork.
 
 ## GEN5 HD Textures
-
-<p align="center"><img src="images/shots/07-roadside-flowers.jpg" width="49%" alt="Pink and purple flowers in the roadside ground cover"> <img src="images/shots/08-cherry-blossoms.jpg" width="49%" alt="Cherry blossom branches over the grass beside the road"></p>
 
 In Full Suite, choose **HD scenery** for the detailed world textures below. **GEN5 Map** controls the 340 minimap and pause map tiles separately. In Light, [install the map add-on](hud-maker.md#gen5-in-light) to get those tiles.
 

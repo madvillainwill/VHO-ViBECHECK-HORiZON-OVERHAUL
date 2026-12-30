@@ -14,10 +14,10 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. O VHO funciona sozi
 4. **Algum conflito?** Feche o FH6 e o VHO. Preserve os backups e os outros mods. Abra o VHO novamente e desative primeiro a opção em conflito.
 
 <details>
-<summary><b>Light, mapa GEN5 opcional e Full Suite 1136 experimental</b></summary>
+<summary><b>Light, mapa Gen 5 Redraw (Gen 5) opcional e Full Suite 1136 experimental</b></summary>
 
 - [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) inclui HUD, HUD Maker e menus escuros. Ao mudar para o Light e aplicar as opções, você remove os extras do Full Suite.
-- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) melhora o minimapa e o mapa de pausa. O Full Suite já inclui esses arquivos. O Light usa GEN2 por padrão. Para usar GEN5, extraia o complemento na pasta que contém `VHO.exe`. Mescle as pastas `maps` para obter `maps/GEN5`. Em **HUD**, escolha uma predefinição com relevo, como **VHO+** ou **VHO+ Mono**, marque **GEN5 Map** e clique em **APLICAR**.
+- [Gen 5](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) deixa as estradas e o terreno mais nítidos no minimapa e no mapa do menu de pausa nas quatro estações. O Full Suite já inclui esses arquivos. O Light usa GEN2 por padrão. Para usar Gen 5, extraia o complemento na pasta que contém `VHO.exe`. Mescle as pastas `maps` para obter `maps/GEN5`. Em **HUD**, escolha uma predefinição com relevo, como **VHO+** ou **VHO+ Mono**, marque **GEN5 Map** e clique em **APLICAR**.
 - No Full Suite, **GEN5 Map**, **HD scenery** e **Vehicle customization** vêm ativados. Você pode mudar cada um separadamente.
 - [Full Suite 1136 experimental](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) traz HUD minimalista, mais linhas no editor de vinis e testes opcionais de objetos em Daikoku e fumaça dos pneus. Ainda falta testar no jogo.
 

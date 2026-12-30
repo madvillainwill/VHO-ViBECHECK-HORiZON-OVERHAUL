@@ -10,6 +10,8 @@ If Windows blocks a file, close the app using it. Check the result for a **Vehic
 
 ## Car options
 
+**Testing a ZIP in experimental Full Suite 1136** requires one compatible car. Turn on **HUD → Vehicle customization**, then select **CARS → Custom car → Browse**. Check the detected car and file count before pressing **APPLY**. To switch cars, uncheck **Custom car** and press **APPLY** first. A matching archive structure cannot guarantee that a third-party model will display correctly.
+
 In Full Suite, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. For a group, choose a feature from the main list. Review the supported cars, then press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
 
 ![Full Suite CARS tab with the search box and group options for lights, grilles, badges and more](images/1134/cars.png)

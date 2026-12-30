@@ -32,7 +32,7 @@ Then **Save layout** and **APPLY** with the game closed. The layout preview is a
 
 ## Driving HUD
 
-<img src="images/shots/09-gauges.jpg" width="100%" alt="The round rev counter below the radar on a street run past the fuel station">
+<img src="images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer in a drift with a close-up of the radar, tachometer, gear and speed">
 
 The tachometer sits below the circular radar. In HUD Maker, check the gap between them after changing the size of either one.
 

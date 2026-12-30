@@ -1,4 +1,6 @@
-# Layout: how on-screen placement works (and how to turn a screenshot into margins)
+# Converting screen positions into HUD margins
+
+Record the resolution, interface scale and safe area before measuring. At 3840 × 1600 and 66% scale, a [12-unit grid step](grid.md#the-unit) spans about 11.7 pixels. At 1920 × 1080 with the same scale it spans about 7.9 pixels.
 
 Reference for placing HUD and page elements exactly. Sources are the stock UI archive `media/UI.zip`
 (386 `.xaml` + 69 `.xml`), the English string table `media/Stripped/stringtables/EN.zip`, and my own in-game

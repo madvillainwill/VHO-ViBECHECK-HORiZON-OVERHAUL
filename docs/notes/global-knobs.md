@@ -1,4 +1,6 @@
-# Global knobs: shared tunable resources in the stock UI
+# Shared styles and UI settings
+
+When a change unexpectedly reaches several menus, look up the resource in [dictionary load order](#dictionary-load-order), then check [local overrides](#local-redefinitions-of-global-keys). A page can define the same key again.
 
 Census of every keyed resource in the stock UI archive (`media/UI.zip`), what each one is worth as a "knob" (how much UI one value moves or recolours), and how the game finds a key when a mod redefines it. The full data tables behind it (every global key, 3,705 rows, and 455 value keys defined inside HUD controls and HUD scenes) and the scripts that produced every number here are not published (see [Regenerating](#regenerating)).
 

@@ -8,10 +8,12 @@
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. O VHO funciona sozinho. Só testamos a compatibilidade com alguns mods e complementos populares.
 
-1. **Extraia os arquivos.** Feche o FH6 e extraia tudo em uma pasta nova fora do jogo. Se usa o Light, mantenha a pasta e os backups. Não precisa desinstalá-lo.
-2. **Instale.** Confira se `VHO.exe` tem a assinatura de **vibecheck, LLC**. Abra o programa e aceite apenas a solicitação esperada do Windows. Confira a pasta do jogo e as opções. Clique em **APLICAR**.
-3. **Desfaça uma mudança.** Desmarque a opção e clique em **APLICAR**. Para remover todas as alterações normais do VHO, use **FERRAMENTAS → Remover mods instalados**.
-4. **Algum conflito?** Feche o FH6 e o VHO. Preserve os backups e os outros mods. Abra o VHO novamente e desative primeiro a opção em conflito.
+1. Feche o FH6. Extraia o VHO em uma pasta própria e execute `VHO.exe`. Se o Windows pedir permissão, confira se o fornecedor é **vibecheck, LLC** antes de aceitar.
+2. Na primeira vez, clique em **APLICAR** para usar a configuração que recomendo ou escolha suas opções antes de aplicar.
+3. Deixe o VHO aberto até a instalação terminar. Inicie o FH6 pela janela de confirmação ou feche o VHO e abra o jogo por conta própria.
+4. Quer mudar algo? Feche o FH6, abra o VHO de novo, marque ou desmarque a opção e clique novamente em **APLICAR**.
+
+Guarde a pasta anterior do VHO para que ele encontre suas predefinições salvas e restaure os arquivos originais.
 
 <details>
 <summary><b>Light, mapa Gen 5 Redraw (Gen 5) opcional e Full Suite 1136 experimental</b></summary>
@@ -37,6 +39,8 @@ Com **Weather fix** ativado, evite **Default** e **Reset** tanto para a hora qua
 Defina a escala da interface como 66% e mova os dois controles de zona segura até a extremidade esquerda.
 
 ## Recuperação
+
+Feche o FH6. Para desfazer as alterações normais do VHO, use **FERRAMENTAS → Remover mods instalados**. Para remover o Fast Startup, escolha **QOL → Fast Startup → Remover**.
 
 Os testes da versão 1136 têm remoção própria. Com o FH6 fechado, abra **FERRAMENTAS → Local experiments**. Se houve interrupção, use **Recover tests**. Antes de mudar de versão ou desinstalar, clique em **Restore tests**.
 

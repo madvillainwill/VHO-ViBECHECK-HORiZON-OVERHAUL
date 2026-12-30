@@ -2,7 +2,9 @@
 
 [← Back to VHO](README.md) · [Try it in your browser ↗](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize)
 
-Choose a layout under **HUD → VHO presets**. Both editions include the five presets below. **VHO Compact** is the new name for **VHO Lite**.
+Choose a layout under **HUD → VHO presets**. Both editions of Build 1134 include the five presets below. **VHO Compact** is the new name for **VHO Lite**.
+
+Experimental Full Suite 1136 adds **Minimalist**. Set the FH6 proximity radar to bottom right. Look for one translucent map under the compass and check the white rear warning at maximum third-person field of view.
 
 Under the preset list, use **Customize HUD** to edit your layout. **Restore HUD** appears when VHO has a backup. Choose a saved `HUD-*.zip`, review the layout and press **APPLY** to restore it. Under **In-game photos**, select **190E** or **Supra · HUD** to enlarge an earlier game capture.
 

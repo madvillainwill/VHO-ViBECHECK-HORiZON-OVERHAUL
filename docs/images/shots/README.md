@@ -4,6 +4,11 @@
 
 Open a photo to inspect the marked details. The Soarer gauges and Silvia map details are enlarged from their original frames. The WRX shot predates the tire smoke test.
 
+| **Drift livery** | **HD scenery** |
+| :--- | :--- |
+| [![ViBECHECK lettering and smoked rear lenses in the same drift sequence](drift-livery.jpg)](drift-livery.jpg) | [![Cherry blossoms and roadside foliage with enlarged details from the same frame](cherry-blossoms.jpg)](cherry-blossoms.jpg) |
+| ViBECHECK lettering and smoked rear lenses in the same drift sequence | Cherry blossoms and roadside foliage with enlarged details from the same frame |
+
 | **WRX STI** | **Silvia K’s** |
 | :--- | :--- |
 | [![Black emblem, smoked taillights and larger exhaust tip](wrx-drift.jpg)](wrx-drift.jpg) | [![Pause map, player marker and matching Silvia car card](silvia-pause-map.jpg)](silvia-pause-map.jpg) |

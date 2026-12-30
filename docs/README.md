@@ -8,10 +8,12 @@
 
 Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its own. We’ve tested it with a few popular mods and add-ons.
 
-1. **Extract.** Close FH6. Unpack the entire archive into its own new folder outside the game. Already using Light? Keep its folder and backups.
-2. **Install.** Check `VHO.exe` is signed by **vibecheck, LLC**. Run it and approve only the expected Windows prompt. Choose your features and press **APPLY**. Full Suite takes over from Light in the same game folder.
-3. **Undo.** Uncheck a feature and press **APPLY**. For all regular VHO changes, use **TOOLS → Remove installed mods**.
-4. **Conflict?** Close FH6 and VHO. Keep your backups and other mods. Reopen VHO and undo the conflicting option first. [Recovery steps](#if-something-goes-wrong)
+1. Close FH6. Extract VHO into its own folder and run `VHO.exe`. If Windows asks for permission, check that the publisher is **vibecheck, LLC** before approving.
+2. On your first run, press **APPLY** for my recommended setup, or pick your own options first.
+3. Leave VHO open until it finishes. Launch FH6 from the prompt or close VHO and start the game yourself.
+4. Want to change something? Quit FH6, reopen VHO, check or uncheck the option and press **APPLY** again.
+
+Keep your previous VHO folder so VHO can find your saved presets and [restore original files](#if-something-goes-wrong).
 
 <details>
 <summary><b>Light, map options and experimental Full Suite 1136</b></summary>
@@ -64,6 +66,8 @@ In both editions, **QOL** includes [Improved audio](custom.md#improved-audio) an
 </details>
 
 ## If something goes wrong
+
+Close FH6. For regular VHO changes, use **TOOLS → Remove installed mods**. To remove Fast Startup, go to **QOL → Fast Startup → Remove**.
 
 **Build 1136 experiments** stay installed after regular removal. With FH6 closed, open **TOOLS → Local experiments**. Use **Recover tests** if interrupted, then **Restore tests** before switching builds or uninstalling.
 

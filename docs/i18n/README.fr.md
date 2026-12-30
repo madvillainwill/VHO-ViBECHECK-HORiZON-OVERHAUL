@@ -8,10 +8,12 @@
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO fonctionne seul. Nous avons vérifié sa compatibilité avec quelques mods et extensions populaires.
 
-1. **Extraction.** Fermez FH6 et décompressez toute l’archive dans un nouveau dossier en dehors du jeu. Si vous utilisez Light, gardez son dossier et ses sauvegardes. Inutile de le désinstaller.
-2. **Installation.** Vérifiez que `VHO.exe` est signé par **vibecheck, LLC**. Lancez-le et acceptez uniquement la demande attendue de Windows. Vérifiez le dossier du jeu et vos choix, puis cliquez sur **APPLIQUER**.
-3. **Annulation.** Décochez une option et cliquez sur **APPLIQUER**. Pour retirer toutes les modifications classiques de VHO, choisissez **OUTILS → Désinstaller les mods**.
-4. **Un conflit ?** Fermez FH6 et VHO. Conservez vos sauvegardes et les autres mods. Relancez VHO et désactivez d’abord l’option en cause.
+1. Fermez FH6. Extrayez VHO dans son propre dossier et lancez `VHO.exe`. Si Windows demande votre autorisation, vérifiez que l’éditeur est bien **vibecheck, LLC** avant d’accepter.
+2. Au premier lancement, cliquez sur **APPLIQUER** pour utiliser mes réglages recommandés ou choisissez d’abord vos options.
+3. Laissez VHO ouvert jusqu’à la fin. Lancez FH6 depuis la fenêtre qui s’affiche ou fermez VHO et ouvrez le jeu vous-même.
+4. Envie de changer un réglage ? Quittez FH6, rouvrez VHO, cochez ou décochez l’option et cliquez à nouveau sur **APPLIQUER**.
+
+Gardez votre ancien dossier VHO pour que VHO retrouve vos préréglages et puisse restaurer les fichiers d’origine.
 
 <details>
 <summary><b>Light, carte Gen 5 Redraw (Gen 5) facultative et Full Suite 1136 expérimentale</b></summary>
@@ -37,6 +39,8 @@ Si **Weather fix** est actif, évitez **Default** et **Reset** pour l’heure et
 Réglez l’interface sur 66 % et déplacez les deux curseurs de zone de sécurité tout à gauche.
 
 ## Restauration
+
+Fermez FH6. Pour annuler les modifications courantes de VHO, choisissez **OUTILS → Désinstaller les mods**. Pour retirer Fast Startup, choisissez **QOL → Fast Startup → Retirer**.
 
 Les essais de la version 1136 se retirent séparément. Fermez FH6, puis ouvrez **OUTILS → Local experiments**. En cas d’interruption, utilisez **Recover tests**. Avant de changer de version ou de désinstaller VHO, cliquez sur **Restore tests**.
 

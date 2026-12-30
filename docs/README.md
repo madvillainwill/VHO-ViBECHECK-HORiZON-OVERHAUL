@@ -14,11 +14,11 @@ Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its ow
 4. **Conflict?** Close FH6 and VHO. Keep your backups and other mods. Reopen VHO and undo the conflicting option first. [Recovery steps](#if-something-goes-wrong)
 
 <details>
-<summary><b>Light, optional GEN5 map and experimental Full Suite 1136</b></summary>
+<summary><b>Light, map options and experimental Full Suite 1136</b></summary>
 
 - [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) includes the HUD, HUD Maker, GPS, gauges, convoy list, dark menus and GEN2 map. Applying Light over Full Suite removes installed Full extras.
-- [GEN5 Map for Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) adds a sharper minimap and pause map. Extract it beside `VHO.exe` and merge the `maps` folders. [Check the layout](hud-maker.md#gen5-in-light). In **HUD**, select **VHO+** or **VHO+ Mono**, check **GEN5 Map** and press **APPLY**.
-- Full Suite includes GEN5. It starts with **GEN5 Map**, **HD scenery** and **Vehicle customization** enabled. You can toggle each separately. The old **VHO Lite** HUD preset is now **VHO Compact**.
+- [Gen 5 Redraw (Gen 5)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. For Light, extract it beside `VHO.exe` and merge the `maps` folders. [Check the layout](hud-maker.md#gen5-in-light). In **HUD**, select **VHO+** or **VHO+ Mono**, check **GEN5 Map** and press **APPLY**.
+- Full Suite includes Gen 5. It starts with **GEN5 Map**, **HD scenery** and **Vehicle customization** enabled. You can toggle each separately. The old **VHO Lite** HUD preset is now **VHO Compact**.
 - [Experimental Full Suite 1136](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) adds the minimalist HUD, extra vinyl rows and optional Daikoku and tire smoke tests. These changes still need in-game testing.
 
 <img src="images/1134/hud-light.png" width="48%" alt="VHO Light with its HUD presets and map control"> <img src="images/1134/hud-full.png" width="48%" alt="VHO Full Suite with independent map, scenery and vehicle options">

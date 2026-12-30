@@ -2,37 +2,31 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></p>
 
-<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="装有熏黑尾灯的 WRX STI 正在漂移"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白色车身上的黑色马自达车标"></p>
-<p align="center"><a href="../images/shots/README.md">查看全部九张游戏截图</a></p>
+## 下载
 
-**VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
+**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 常规版 · 7z
 
-Full Suite 加快了新车辆文件的安装速度。两个版本都会在删除文件前检查文件夹是否被重定向。尚未在游戏内验证。 [提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO 可独立运行。我们只测试了它与部分热门模组和附加组件的兼容性。
 
-<p align="center"><b>请选择一个适用于 PC 版《极限竞速：地平线 6》的安装程序。</b></p>
+1. **解压。** 关闭 FH6，在游戏目录外新建一个文件夹，把整个压缩包解压进去。从 Light 升级时，请保留原文件夹和备份，无需先卸载。
+2. **安装。** 确认 `VHO.exe` 的数字签名来自 **vibecheck, LLC**，再运行程序。只批准由你本次操作触发的 Windows 权限请求。核对游戏目录和选项，点击 **应用**。
+3. **撤销。** 取消勾选相应功能并点击 **应用**。要撤销 VHO 的全部常规更改，请选择 **工具 → 移除已安装的模组**。
+4. **遇到冲突？** 关闭 FH6 和 VHO，保留备份和其他模组。重新打开 VHO，先关闭有冲突的功能。
 
-| 版本 | 内容 |
-| --- | --- |
-| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) | VHO 驾驶界面、HUD Maker、GEN2 地图、GPS、仪表、车队列表、深色菜单和基础设置。 |
-| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z) | 包含 Light 的全部功能，另有 GEN5 地图、车辆外观定制、视觉特效、高清场景和标牌、加载画面及自定义媒体。 |
+<details>
+<summary><b>Light、可选 GEN5 地图和 Full Suite 1136 实验版</b></summary>
 
-**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Light 的可选地图包，提升小地图和暂停菜单地图的清晰度。Full Suite 已包含此地图包。
-
-想体验极简 HUD 和可显示更多行的贴花编辑器，可选用 [VHO 1.0 Beta · Build 1136（实验版）](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1)。仅限 Full Suite。
-
-即使之前用的是 Light，若要继续使用车辆外观定制、自定义媒体或 Drive Lab，请选择 Full Suite。原来的 **VHO Lite** HUD 预设已更名为 **VHO Compact**。
-
-## 安装和升级
-
-关闭 FH6，将其中一个版本解压到新文件夹。请保留旧版 VHO 文件夹和备份。
-
-Light 默认使用 GEN2。如需 GEN5，请将地图包解压到 `VHO.exe` 所在文件夹，合并 `maps` 文件夹并确认存在 `maps/GEN5`。在 **HUD** 中选择 **VHO+** 或 **VHO+ Mono** 等带地形的预设，再勾选 **GEN5 Map**。
-
-Full Suite 默认开启 **GEN5 Map**、**HD scenery** 和 **Vehicle customization**，这三项可以单独切换。确认选择后，在游戏关闭的状态下点击 **APPLY**。
-
-应用时，VHO 会移除已安装但未勾选的功能。切换到 Light 时，Full Suite 独有的功能也会被移除。
+- [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) 内含 HUD、HUD Maker 和深色菜单。切换到 Light 并应用设置后，Full Suite 独有的功能会被移除。
+- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) 可让小地图和暂停菜单中的地图更清晰。Full Suite 已包含该地图包。 Light 默认使用 GEN2。如需 GEN5，请将地图包解压到 `VHO.exe` 所在文件夹，合并 `maps` 文件夹并确认存在 `maps/GEN5`。在 **HUD** 中选择 **VHO+** 或 **VHO+ Mono** 等带地形的预设，勾选 **GEN5 Map** 后点击 **应用**。
+- Full Suite 默认开启 **GEN5 Map**、**HD scenery** 和 **Vehicle customization**，三项均可单独开关。
+- [Full Suite 1136 实验版](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) 提供极简 HUD、更多贴花编辑器行数，以及大黑地区道具和轮胎烟雾的可选测试。这些改动仍需在游戏中验证。
 
 <img src="../images/1134/hud-light.png" width="47%" alt="VHO Light · Build 1134">&nbsp;&nbsp;<img src="../images/1134/hud-full.png" width="47%" alt="VHO Full Suite · Build 1134">
+
+</details>
+
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="装有熏黑尾灯的 WRX STI 正在漂移"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白色车身上的黑色马自达车标"></p>
+<p align="center"><a href="../images/shots/README.md">查看全部九张游戏截图</a></p>
 
 在 Full Suite 中开启 **Vehicle customization** 即可显示 **CARS** 选项卡。图片和视频在 **MEDIA** 中设置。开启 **HD scenery** 后可使用 **TOOLS → Drive Lab**。
 
@@ -44,9 +38,11 @@ Full Suite 默认开启 **GEN5 Map**、**HD scenery** 和 **Vehicle customizatio
 
 ## 恢复
 
-常规卸载不会移除版本 1136 的实验功能。若已启用，请先选择 **TOOLS → Restore tests**，再切换版本或卸载。
+1136 的实验功能需要单独移除。关闭 FH6，打开 **工具 → Local experiments**。如果操作中断，请先使用 **Recover tests**。切换版本或卸载前，请点击 **Restore tests**。
 
-关闭 FH6，在 **TOOLS** 中选择 **Remove installed mods**。VHO 可能会将修改过的界面文件移到 **Set aside** 文件夹。如果缺少安装记录，请先检查文件列表再继续。在 Xbox 应用中验证和修复游戏之前，请备份其他模组。
+如果缺少安装记录，请先核对文件列表再确认。VHO 可能会将修改过的界面文件保存在 **Set aside** 中。请保留原来的 `mediapc` 文件夹（例如 `C:\XboxGames\Forza Horizon 6\Content\mediapc`），其中可能包含其他模组和指向备份位置的文件。
+
+如果仍有原始文件缺失，请先备份其他模组，再通过 Xbox 应用验证并修复游戏文件。
 
 Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检查观众和喇叭音效的修改。
 
@@ -61,4 +57,4 @@ Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检
 
 ## 指南和资料
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [后续计划](ROADMAP.zh-CN.md) · [发行说明（英文）](../CHANGELOG.md#build-1134)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [后续计划](ROADMAP.zh-CN.md) · [发行说明（英文）](../CHANGELOG.md#build-1134) · [提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

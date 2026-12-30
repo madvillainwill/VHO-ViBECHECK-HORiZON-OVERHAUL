@@ -1,4 +1,6 @@
-# HUD and overlay scenes (stock UI)
+# HUD scenes and overlays
+
+To locate an unfamiliar score panel, capture the whole screen, including the event and adjacent HUD. Compare the candidates in this catalogue, then check the [bindings on the matching control](hud-controls.md#how-a-hud-control-gets-its-data).
 
 Reference for the driving HUD, the in-world (AR) labels and the full-screen overlays of Forza Horizon 6 (PC), read from the stock UI archive. Use it to go from "something on screen" to the file, element, binding and setting that controls it.
 

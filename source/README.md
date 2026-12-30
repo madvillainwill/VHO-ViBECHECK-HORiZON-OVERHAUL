@@ -1,12 +1,18 @@
-# VHO 1.0 Beta · Build 1134
+# Installer files and checksums
 
-[Release and downloads](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1134) · [Archive SHA-256 values](release-manifest.json) · [Installation guide](../docs/README.md)
+[HD and Lite downloads](../docs/README.md#download) · [Build 1137 checksums](build1137-checksums.json)
 
-## Installer source
+To check your download in PowerShell, run `Get-FileHash .\VHO-1.0-Beta-Build-1137-HD-Update.zip` from the folder containing the ZIP. Substitute the Lite filename if needed. Compare the result with the matching archive entry. The separate VHO.exe entry is for the signed installer after extraction.
+
+## Build 1134 source archive
+
+The source and instructions below apply to [Build 1134](../docs/CHANGELOG.md#build-1134) only. This snapshot cannot reproduce Build 1137.
+
+[Archive SHA-256 values](release-manifest.json)
 
 [Light](build1134/Light.cs) includes the installer and an empty `audio` folder. [Full Suite](build1134/Full.cs) includes the car tools, 145 world files, 95 additional scenery resources, 340 GEN5 map tiles and the same audio folder. Neither installer bundles a third-party plug-in.
 
-The optional GEN5 Map archive is for Light. Extract it in the folder containing `VHO.exe` so that `maps/GEN5` sits under that folder. It contains only the map files already present in Full Suite. Both the pause map and the minimap use the same set of tiles.
+The optional map archive for Light contained the same tiles as Full Suite. Current releases include the redraw in HD.
 
 The display version has restarted at 1.0 Beta. Compare builds by the cumulative build number. The historical counters include early development work and are approximate.
 

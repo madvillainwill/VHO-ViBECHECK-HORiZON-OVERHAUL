@@ -27,11 +27,12 @@
 <a class="dl" href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z"><b>VHO Full Suite</b><i>Download ↓</i><span>7z · Windows 10/11 · Xbox app or PC Game Pass</span></a>
 <p><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest">Check the latest release</a> before installing. VHO runs on its own. We’ve tested it with a few popular mods and add-ons.</p>
 <ul class="steps cards">
-  <li><b>Extract.</b> Close FH6. Unpack the entire archive into a new folder outside the game. Already using Light? Keep its folder and backups.</li>
-  <li><b>Install.</b> Check <code>VHO.exe</code> is signed by <b>vibecheck, LLC</b>. Run it and approve only the expected Windows prompt. Choose your features and press <b>APPLY</b>. Full Suite takes over from Light in the same game folder.</li>
-  <li><b>Undo.</b> Uncheck a feature and press <b>APPLY</b>. To remove all regular VHO changes, choose <b>TOOLS → Remove installed mods</b>.</li>
-  <li><b>Conflict?</b> Close FH6 and VHO. Keep your backups and other mods. Reopen VHO and undo the conflicting option first. <a href="#help">Recovery steps</a></li>
+  <li>Close FH6. Extract VHO into its own folder and run <code>VHO.exe</code>. If Windows asks for permission, check that the publisher is <b>vibecheck, LLC</b> before approving.</li>
+  <li>On your first run, press <b>APPLY</b> for my recommended setup, or pick your own options first.</li>
+  <li>Leave VHO open until it finishes. Launch FH6 from the prompt or close VHO and start the game yourself.</li>
+  <li>Want to change something? Quit FH6, reopen VHO, check or uncheck the option and press <b>APPLY</b> again.</li>
 </ul>
+<p>Keep your previous VHO folder so VHO can find your saved presets and <a href="#help">restore original files</a>.</p>
 <details>
   <summary><b>Light, map options and experimental Full Suite 1136</b></summary>
   <p><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z">VHO Light</a> includes the HUD, HUD Maker, GEN2 map, GPS, gauges, convoy list and dark menus. Applying Light over Full Suite removes installed Full extras.</p>
@@ -121,8 +122,9 @@
 <ul><li>If a Fast Startup update fails, VHO keeps track of the installed file so you can retry or remove it. The <b>Browse and install</b> button asks you to confirm the destination.</li><li>If the install record goes missing, VHO checks for sound edits even when you installed only crowd or horn changes. It asks before restoring verified originals and lists files that still need attention.</li></ul>
 
 <h3>Restore your setup</h3>
+<p>Close FH6. For regular VHO changes, use <b>TOOLS → Remove installed mods</b>. To remove Fast Startup, go to <b>QOL → Fast Startup → Remove</b>.</p>
 <p><b>Build 1136 experiments</b> stay installed after regular removal. Close FH6 and open <b>TOOLS → Local experiments</b>. Use <b>Recover tests</b> if interrupted, then <b>Restore tests</b> before switching builds or uninstalling.</p>
-<p>To undo a single setting, uncheck it and press <b>APPLY</b>. For regular removal use <b>TOOLS → Remove installed mods</b>. If the install record is missing, review the file list before approving a move. Look for edited screens under <b>Set aside</b> in the results.</p>
+<p>If the install record is missing, review the file list before approving a move. Look for edited screens under <b>Set aside</b> in the results.</p>
 <p>Keep your installer and backups together. If a file is locked, close the app using it. If another mod manager redirected a folder, restore its original location in that manager and retry.</p>
 <p>Leave <code>mediapc</code> in place. For example, <code>C:\XboxGames\Forza Horizon 6\Content\mediapc</code> can hold other mods and the file that tells VHO where to find your backups. Moving it won’t restore audio or remove separate DLLs.</p>
 <p>If original files are still missing, back up your other mods, then use <b>Verify and repair</b> in the Xbox app. Check the menu music, crowd and horns before reinstalling VHO.</p>

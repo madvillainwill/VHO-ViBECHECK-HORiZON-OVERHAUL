@@ -8,10 +8,12 @@
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO는 단독으로 실행됩니다. 일부 인기 모드와 추가 기능에 대해서만 호환성을 확인했습니다.
 
-1. **압축 풀기**　FH6를 종료하고 게임 폴더 밖에 새 폴더를 만들어 전체 압축을 푸세요. Light에서 전환할 때는 기존 폴더와 백업을 보관하세요. 먼저 삭제할 필요는 없습니다.
-2. **설치하기**　`VHO.exe`의 서명자가 **vibecheck, LLC** 인지 확인한 뒤 실행하세요. 직접 요청한 Windows 권한 창만 승인하세요. 게임 폴더와 설정을 확인하고 **APPLY**를 누르세요.
-3. **되돌리기**　기능을 선택 해제하고 **APPLY**를 누르세요. VHO의 일반 변경 사항은 **TOOLS → Remove installed mods**에서 한꺼번에 제거할 수 있습니다.
-4. **충돌이 생기면**　FH6와 VHO를 종료하세요. 백업과 다른 모드는 보관하세요. VHO를 다시 열고 충돌하는 기능부터 해제하세요.
+1. FH6를 종료하세요. VHO를 별도 폴더에 압축 해제하고 `VHO.exe`를 실행하세요. Windows에서 권한을 요청하면 게시자가 **vibecheck, LLC** 인지 확인한 뒤 허용하세요.
+2. 처음 실행할 때 **APPLY** 를 누르면 제가 추천하는 설정이 적용됩니다. 먼저 원하는 옵션을 직접 선택해도 됩니다.
+3. 작업이 끝날 때까지 VHO를 열어 두세요. 완료 창에서 FH6를 실행하거나 VHO를 닫고 직접 게임을 시작하세요.
+4. 설정을 바꾸려면 FH6를 종료하고 VHO를 다시 여세요. 옵션을 선택하거나 해제한 다음 **APPLY** 를 다시 누르세요.
+
+VHO가 저장된 프리셋을 찾고 원본 파일을 복원할 수 있도록 이전 VHO 폴더를 보관하세요.
 
 <details>
 <summary><b>Light, 선택 사항인 Gen 5 Redraw (Gen 5) 지도, Full Suite 1136 실험판</b></summary>
@@ -37,6 +39,8 @@ Full Suite에서 **Vehicle customization**을 켜면 **CARS** 탭이 나타납�
 UI 크기를 66%로 설정하고 안전 영역 슬라이더를 모두 왼쪽 끝까지 이동하세요.
 
 ## 복구
+
+FH6를 종료하세요. 일반 변경 사항은 **TOOLS → Remove installed mods**에서 되돌리세요. Fast Startup은 **QOL → Fast Startup → Remove**에서 제거하세요.
 
 1136의 실험 기능은 별도로 제거해야 합니다. FH6를 종료하고 **TOOLS → Local experiments**를 여세요. 작업이 중단됐다면 **Recover tests**를 누르세요. 버전을 바꾸거나 제거하기 전에 **Restore tests**를 선택하세요.
 

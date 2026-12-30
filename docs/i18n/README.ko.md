@@ -1,8 +1,8 @@
-<h1 align="center">ViBECHECK HORiZON OVERHAUL</h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL" width="100%"></picture></h1>
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="보라색 포인트와 검은색 휠이 돋보이는 검은색 왜건"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="후미등을 어둡게 한 빨간색과 검은색 조합의 콜벳"></p>
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="스모크 후미등을 장착하고 드리프트하는 WRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="흰 차체에 검은색 마쓰다 엠블럼"></p>
 <p align="center"><a href="../images/shots/README.md">게임 사진 9장 모두 보기</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
@@ -52,9 +52,9 @@ Fast Startup 업데이트에 실패하면 다시 시도할 수 있습니다. 설
 
 ## HUD와 외장 트림
 
-<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="왼쪽에 미니맵, 오른쪽에 차량 카드가 보이는 콜벳 운전석 시점">
+<img src="../images/shots/02-cockpit.jpg" width="100%" alt="콜벳 운전석 시점에서 오른쪽 위에 표시되는 차량 카드">
 
-<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="블랙 트림을 적용한 페어레이디 Z 432"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="같은 차량의 크롬 트림"></p>
+<img src="../images/shots/07-fairlady.jpg" width="100%" alt="페어레이디 Z 432의 검은색 범퍼(왼쪽)와 크롬 범퍼(오른쪽)">
 <p align="center"><em>페어레이디 Z 432 · 변경 후(블랙) / 변경 전(크롬)</em></p>
 
 [미니맵과 월드 맵](../hud-maker.md#hd-map)

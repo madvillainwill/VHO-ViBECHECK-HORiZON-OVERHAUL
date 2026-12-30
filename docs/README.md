@@ -4,7 +4,9 @@
 
 ## Download
 
-**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 7z · [Check the latest release](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
+**[Download VHO HD](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-HD-Update.zip)** · [Download VHO Lite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-Lite-Update.zip) · [1.0 Beta · Build 1137](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
+
+Choose **HD** for cars, scenery and media. Choose **Lite** for the HUD, dark menus and everyday settings. Both include HUD Maker.
 
 Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its own. We’ve tested it with a few popular mods and add-ons.
 
@@ -16,60 +18,65 @@ Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its ow
 Keep your previous VHO folder so VHO can find your saved presets and [restore original files](#if-something-goes-wrong).
 
 <details>
-<summary><b>Light, map options and experimental Full Suite 1136</b></summary>
+<summary><b>What comes with HD?</b></summary>
 
-- [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) includes the HUD, HUD Maker, GPS, gauges, convoy list, dark menus and GEN2 map. Applying Light over Full Suite removes installed Full extras.
-- [Gen 5 Redraw (Gen 5)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. For Light, extract it beside `VHO.exe` and merge the `maps` folders. [Check the layout](hud-maker.md#gen5-in-light). In **HUD**, select **VHO+** or **VHO+ Mono**, check **GEN5 Map** and press **APPLY**.
-- Full Suite includes Gen 5. It starts with **GEN5 Map**, **HD scenery** and **Vehicle customization** enabled. You can toggle each separately. The old **VHO Lite** HUD preset is now **VHO Compact**.
-- [Experimental Full Suite 1136](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) adds the minimalist HUD, extra vinyl rows and optional Daikoku and tire smoke tests. These changes still need in-game testing.
+**Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Use **GEN5 Map**, **HD scenery** and **Vehicle customization** independently. Lite starts with the GEN2 map. Applying Lite over HD removes installed HD extras.
 
-<img src="images/1134/hud-light.png" width="48%" alt="VHO Light with its HUD presets and map control"> <img src="images/1134/hud-full.png" width="48%" alt="VHO Full Suite with independent map, scenery and vehicle options">
+<img src="images/1137/lite.png" width="48%" alt="Lite HUD presets and HUD Maker"> <img src="images/1137/hd.png" width="48%" alt="HD with map, vehicle and roadside controls">
 
 </details>
 
 <p align="center"><img src="images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI sliding through a bend with a dark rear lens under the wing"> <img src="images/shots/03-mazda.jpg" width="49%" alt="Black Mazda emblem on the white nose of a Mazdaspeed3"></p>
 <p align="center"><a href="images/shots/README.md">Explore nine labeled views</a></p>
 
-## A driving screen you can read at a glance
+## Driving HUD
+
+Start with **VHO+**. For a smaller display, try **Minimalist** with the game’s proximity radar set to bottom right.
 
 <img src="images/shots/02-cockpit.jpg" width="100%" alt="Corvette cockpit with its matching red car card in the upper right">
 
 The minimap shows real roads and buildings. Your own car, in its own paint, sits in the corner. Move, resize or hide any part with the HUD Maker.
 
-## Vehicle customization in Full Suite
+## Vehicle customization in HD
 
 Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. A slider sets how dark the lights get. You can also change the badge color, take the badges off, or fit bigger exhaust pipes.
 
 <img src="images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right">
 <p align="center"><em>Fairlady Z 432 · After (black trim) / Before (chrome trim)</em></p>
 
-## Scenery in Full Suite
+## Scenery in HD
 
-Turn on **HD scenery** for sharper [cherry trees and foliage](menus-and-boot.md#gen5-hd-textures), roads and signs. You can keep GEN2 with the new scenery or use the GEN5 map with the original scenery. With HD scenery on, open [TOOLS → Drive Lab](menus-and-boot.md#drive-lab) for tree and grass settings.
+Turn on **HD scenery** for sharper [cherry trees and foliage](menus-and-boot.md#gen5-hd-textures), roads and signs. You can keep GEN2 with the new scenery or use Gen 5 with the original scenery. With HD scenery on, open [TOOLS → Drive Lab](menus-and-boot.md#drive-lab) for tree and grass settings.
 
 ## Custom media and optional downloads
 
-In Full Suite, open **MEDIA** to choose your own startup picture, loading screens, loading icon and menu video. [See media formats and sizes](custom.md#media).
+In HD, open **MEDIA** to choose your own startup picture, loading screens, loading icon and menu video. [See media formats and sizes](custom.md#media).
 
-In both editions, **QOL** includes [Improved audio](custom.md#improved-audio) and [Fast Startup](menus-and-boot.md#fast-startup). Download them separately if you want them. Each installs a DLL in the game folder.
+In both editions, **QOL** includes [Revolusound Audio](custom.md#improved-audio) and [Fast Startup](menus-and-boot.md#fast-startup). Download them separately if you want them. Each installs a DLL in the game folder.
 
 <details>
 <summary><b>Good to know</b></summary>
 
-- **HD scenery** in Full Suite also changes the atmosphere with a VHO HUD. Nights are darker and fog is thicker.
-- **Full Suite** offers cosmetic effects such as retimed backfires and sharper wheels at speed.
+- **HD scenery** in HD also changes the atmosphere with a VHO HUD. Nights are darker and fog is thicker.
+- **HD** offers cosmetic effects such as retimed backfires and sharper wheels at speed.
 - **HUD fit.** Try 66% interface scale and both safe-zone sliders all the way left.
-- **Traffic is off by default.** Some street races may lose their traffic too. You can turn it back on in VHO.
+- **No Traffic** starts unchecked. Turning it on can remove traffic from street races too.
 - With **Weather fix** enabled, avoid **Default** and **Reset** for both time and weather in Photo Mode. **FH6 can crash.**
 - **Sharper scenery can use more video memory.** Keep HD scenery off if your card is short on it.
 
 </details>
 
+## Updates and controls
+
+**Quick start** opens the guide included in VHO. **GitHub guide** opens the latest illustrated instructions. In HUD Maker press **F1** for help. Music starts off. Press **F8** to mute it during Apply.
+
+Under **TOOLS**, clear **Check on launch** to stop checking GitHub automatically. You can still check manually. VHO asks before downloading an update and keeps your previous folder.
+
 ## If something goes wrong
 
 Close FH6. For regular VHO changes, use **TOOLS → Remove installed mods**. To remove Fast Startup, go to **QOL → Fast Startup → Remove**.
 
-**Build 1136 experiments** stay installed after regular removal. With FH6 closed, open **TOOLS → Local experiments**. Use **Recover tests** if interrupted, then **Restore tests** before switching builds or uninstalling.
+Basic **Roadside textures** comes off with regular removal. For tire smoke and custom Daikoku tests, open **TOOLS → Local experiments**. Use **Recover tests** after an interruption and **Restore tests** before switching builds. Restore a separate tester with its own controls.
 
 <details>
 <summary><b>Restore a HUD, check a conflict or repair game files</b></summary>
@@ -90,7 +97,15 @@ Some car titles can overlap the character on the car card. On the 1974 Mazda 808
 
 See the game’s typefaces, trace a cherry blossom to its particle effect and compare stock textures with the Full Suite versions. The first few pages collect comments the developers left in the menus.
 
+[Methods to Retire](VHO-Methods-to-Retire.pdf) · 8 pages · PDF
+
+The chevrons disappeared at the Estate. I tried the icons first. The camera turned out to be the clue. Here’s what I’d try next time, and what I’d skip.
+
 VHO changes game screens, textures and XML files. Modding still carries account risk.
+
+## Credits
+
+Created by **madvillainwill**. Thanks to HUUSTL3R, Extressado, MikeSaito, Bigdaddy2I42, TheBlackHand666, TigerHix, MadMERCY, ItsReaperGirl, TheCordisDie and Nelethor for the tools and ideas that inspired VHO.
 
 [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318) · [Send feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 

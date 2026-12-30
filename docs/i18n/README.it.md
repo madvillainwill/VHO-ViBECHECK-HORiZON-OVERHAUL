@@ -8,10 +8,12 @@
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funziona da solo. Abbiamo verificato la compatibilità con alcune mod ed estensioni diffuse.
 
-1. **Estrai i file.** Chiudi FH6 ed estrai l’intero archivio in una nuova cartella fuori da quella del gioco. Se usi Light, conserva la cartella e i backup. Non serve disinstallarlo.
-2. **Installa.** Verifica che `VHO.exe` sia firmato da **vibecheck, LLC**. Avvialo e accetta solo la richiesta prevista di Windows. Controlla la cartella del gioco e le opzioni, poi premi **APPLY**.
-3. **Annulla.** Togli la spunta e premi **APPLY**. Per rimuovere tutte le modifiche ordinarie di VHO scegli **TOOLS → Remove installed mods**.
-4. **Un conflitto?** Chiudi FH6 e VHO. Conserva i backup e le altre mod. Riapri VHO e disattiva prima l’opzione in conflitto.
+1. Chiudi FH6. Estrai VHO in una cartella dedicata e avvia `VHO.exe`. Se Windows chiede l’autorizzazione, verifica che l’autore sia **vibecheck, LLC** prima di confermare.
+2. Al primo avvio premi **APPLY** per usare la configurazione che ti consiglio, oppure scegli prima le tue opzioni.
+3. Lascia VHO aperto fino alla fine. Avvia FH6 dalla finestra che compare oppure chiudi VHO e avvia il gioco direttamente.
+4. Vuoi cambiare qualcosa? Chiudi FH6, riapri VHO, seleziona o deseleziona l’opzione e premi di nuovo **APPLY**.
+
+Conserva la cartella precedente di VHO per consentire a VHO di trovare i profili salvati e ripristinare i file originali.
 
 <details>
 <summary><b>Light, mappa Gen 5 Redraw (Gen 5) facoltativa e Full Suite 1136 sperimentale</b></summary>
@@ -37,6 +39,8 @@ Con **Weather fix** attivo, evita **Default** e **Reset** sia per l’ora che pe
 Imposta la scala dell’interfaccia al 66% e sposta entrambi i cursori dell’area sicura tutto a sinistra.
 
 ## Ripristino
+
+Chiudi FH6. Per annullare le modifiche ordinarie di VHO scegli **TOOLS → Remove installed mods**. Per rimuovere Fast Startup scegli **QOL → Fast Startup → Remove**.
 
 Le prove della versione 1136 si rimuovono separatamente. Chiudi FH6 e vai in **TOOLS → Local experiments**. Se una modifica si è interrotta, usa **Recover tests**. Prima di cambiare versione o disinstallare, premi **Restore tests**.
 

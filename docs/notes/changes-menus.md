@@ -1,6 +1,6 @@
 # Menus and boot
 
-_These notes cover the older menus. For the latest build see [the menu and startup options](../README.md)._
+**Archived menu changes.** Use the [current menu guide](../menus-and-boot.md) for the garage layout and [startup guide](../menus-and-boot.md#fast-startup) for Fast Startup. With Weather fix active, avoid Default and Reset for both time and weather in Photo Mode. Either can crash FH6.
 
 This page covers the menu and start-up side of VHO, from when it was still called VML Lite: the **DARK GRADIENT MENUS** theme, the launch splash, the quiet boot, the silent start menu, the weather fix, the menu video, the loading videos and the loading logo.
 

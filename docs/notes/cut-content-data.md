@@ -1,4 +1,6 @@
-# Cut, disabled and tunable visual data (outside the UI)
+# Disabled visual settings and unused game data
+
+For a graphics change, check which file the game reads before comparing quality levels. A switch in a platform section can look promising even when a different file supplies the value. The [field notes](../VHO-Methods-to-Retire.pdf) cover experiments where that distinction mattered.
 
 What the game's non-UI data files hold for visuals: switches that are off, settings that are commented out, slots nothing fills, quality tiers, limits, platform sections, duplicates, and leftovers from earlier games. Everything below was read from the stock files; every number comes from a script run over all files of a kind, not a sample. Anything not seen directly is marked **(guess)**.
 

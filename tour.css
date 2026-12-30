@@ -19,8 +19,6 @@ main { width: min(1550px,94%); margin: 0 auto; padding: clamp(18px,2vw,36px) 0 3
 p, h1, figure, ol { margin: 0 }
 header,.intro { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px }
 h1 { font-size: clamp(21px,2.15vw,34px); letter-spacing: -.04em; line-height: 1.15 }
-h1 span { display: inline-block; margin-right: .36em; font: 1000 italic 1.04em/1.2 "Arial Black", sans-serif; letter-spacing: -.065em }
-h1 em { color: var(--lilac) }
 a { color: var(--mint); font-weight: 600; font-size: 15px; text-decoration: none }
 nav { display: flex; align-items: center; gap: 18px }
 nav a:first-child { color: var(--lilac) }
@@ -96,7 +94,7 @@ h2 small { color: var(--mint); font-size: 13px; text-transform: uppercase; lette
 #customize b { color: var(--ink) }
 .editor { margin: 14px 0 10px; padding: 12px; border: 1px solid #514365; display: grid; gap: 14px; grid-template-columns: minmax(0,1fr) minmax(178px,19%); align-items: center; background: #14101f; border-radius: 12px }
 .workbench { container-type: inline-size }
-#stage { isolation: isolate; position: relative; aspect-ratio: 1942 / 809; background: linear-gradient(#09061e2b,#09061e45), url(assets/shot-skyline-corner.jpg) center/cover; border-radius: 6px; overflow: hidden }
+#stage { isolation: isolate; position: relative; aspect-ratio: 1942 / 809; background: linear-gradient(#09061e2b,#09061e45), url(assets/skyline-flyover-poster.jpg) center/cover; border-radius: 6px; overflow: hidden }
 .block { position: absolute; display: flex; align-items: center; justify-content: center; color: #fff; background: #090919cb; border: 1px solid #c5adffc4; border-radius: 4px; font-size: clamp(10px,1.36cqw,22px); font-weight: 650; touch-action: none; user-select: none; cursor: grab; white-space: nowrap; line-height: 1; padding: .56em .8em; min-height: 22px; }
 .block:active { cursor: grabbing }
 .block[aria-pressed="true"] { color: #0b1020; border-color: #d1fff4; background: var(--mint); box-shadow: 0 0 14px #43ffdf70; z-index: 2 }
@@ -132,7 +130,7 @@ h2 small { color: var(--mint); font-size: 13px; text-transform: uppercase; lette
 
 /* The page is a tree: thin line, teal chevrons, dark boxes. */
 :root { --teal: #76edd5; --line: #9aa0ad; --box: #000000eb; --violet: #a970ff }
-body { background: linear-gradient(#0b0a12d9,#0b0a12f2 70%), url(assets/shot-skyline-corner.jpg) center top/cover fixed, #0b0a12 }
+body { background: linear-gradient(#0b0a12d9,#0b0a12f2 70%), url(assets/skyline-flyover-poster.jpg) center top/cover fixed, #0b0a12 }
 main { width: min(1720px,95%) }
 header { justify-content: flex-start; align-items: baseline; gap: 4px 18px; flex-wrap: wrap; margin-bottom: 22px }
 header p { color: var(--soft); font-size: 15px }
@@ -264,3 +262,6 @@ section code { color: var(--ink); overflow-wrap: anywhere }
 @media (max-width: 410px) {
   #install .dl { grid-template-columns: 1fr }
 }
+
+header h1 { max-width: 720px; line-height: 0 }
+header picture, header h1 img { display: block; width: 100%; height: auto }

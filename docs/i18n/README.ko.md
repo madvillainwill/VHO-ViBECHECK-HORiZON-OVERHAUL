@@ -14,10 +14,10 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO는 단독으로
 4. **충돌이 생기면**　FH6와 VHO를 종료하세요. 백업과 다른 모드는 보관하세요. VHO를 다시 열고 충돌하는 기능부터 해제하세요.
 
 <details>
-<summary><b>Light, 선택 사항인 GEN5 지도, Full Suite 1136 실험판</b></summary>
+<summary><b>Light, 선택 사항인 Gen 5 Redraw (Gen 5) 지도, Full Suite 1136 실험판</b></summary>
 
 - [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z)에는 HUD, HUD Maker와 어두운 메뉴가 포함됩니다. Light로 전환해 설정을 적용하면 Full Suite 전용 기능은 제거됩니다.
-- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)은 미니맵과 일시 정지 화면의 지도를 더 선명하게 만듭니다. Full Suite에는 이미 포함되어 있습니다. Light의 기본 지도는 GEN2입니다. GEN5를 사용하려면 `VHO.exe`가 있는 폴더에 추가 파일을 압축 해제하세요. `maps` 폴더를 병합해 `maps/GEN5`가 생겼는지 확인하세요. **HUD**에서 **VHO+** 또는 **VHO+ Mono**와 같은 지형 프리셋을 고른 후 **GEN5 Map**을 켜고 **APPLY**를 누르세요.
+- [Gen 5](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)는 사계절 내내 미니맵과 일시 정지 메뉴의 전체 지도에서 도로와 지형을 더 선명하게 표시합니다. Full Suite에는 이미 포함되어 있습니다. Light의 기본 지도는 GEN2입니다. Gen 5를 사용하려면 `VHO.exe`가 있는 폴더에 추가 파일을 압축 해제하세요. `maps` 폴더를 병합해 `maps/GEN5`가 생겼는지 확인하세요. **HUD**에서 **VHO+** 또는 **VHO+ Mono**와 같은 지형 프리셋을 고른 후 **GEN5 Map**을 켜고 **APPLY**를 누르세요.
 - Full Suite에서는 **GEN5 Map**, **HD scenery**, **Vehicle customization**이 기본으로 켜져 있습니다. 각각 따로 바꿀 수 있습니다.
 - [Full Suite 1136 실험판](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1)에서는 미니멀 HUD, 비닐 편집기의 추가 행, 다이코쿠 소품과 타이어 연기 실험을 선택할 수 있습니다. 게임 내 확인은 아직 필요합니다.
 

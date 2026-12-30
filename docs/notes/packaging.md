@@ -1,4 +1,6 @@
-# Packaging: how the game's files are stored, and how to write one it accepts
+# Game archives and file layout
+
+Use the [archive checks](../../tools/README.md#game-archives) on game content. The normal download ZIP contains an installer and its companion files. Extract it into its own folder and leave the inner `Experiments.zip` intact. The alignment rules below apply to the archives FH6 loads.
 
 Reference for every container under `Content/media/` and for the conventions the shipped files follow, so a
 replacement file can be made to look exactly like the stock one. All counts come from scripts run over the whole

@@ -1,4 +1,6 @@
-# FH6 UI toolkit: what the game's XAML supports
+# XAML elements supported by FH6
+
+If a screen opens with the wrong font, compare the type samples on page 6 of the [handbook](../VHO-Handbook.pdf). Then follow the key through the [shared resources](global-knobs.md#dictionary-load-order) before changing a style that other screens use.
 
 A reference for building UI mods from stock evidence. Everything below was counted over the stock UI
 archive (`media/UI.zip`, extracted: 386 `.xaml` + 69 `.xml`) with comments stripped, plus

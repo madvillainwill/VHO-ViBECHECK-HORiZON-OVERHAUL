@@ -18,6 +18,8 @@ Full Suite에서 새 차량 파일을 더 빠르게 설치합니다. 두 버전 
 
 **[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Light용 선택 항목입니다. 미니맵과 일시 정지 화면의 지도가 더 선명해집니다. Full Suite에는 이미 포함되어 있습니다.
 
+간결한 HUD와 표시 줄 수가 늘어난 비닐 편집기를 [VHO 1.0 Beta · Build 1136 실험판](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1)에서 체험해 보세요. Full Suite 전용이며 설치는 선택 사항입니다.
+
 기존에 Light를 사용했더라도 차량 외관 변경, 사용자 지정 미디어 또는 Drive Lab을 계속 사용하려면 Full Suite를 선택하세요. HUD 프리셋 **VHO Lite**의 이름은 **VHO Compact**로 바뀌었습니다.
 
 ## 설치 및 업데이트
@@ -41,6 +43,8 @@ Full Suite에서 **Vehicle customization**을 켜면 **CARS** 탭이 나타납�
 UI 크기를 66%로 설정하고 안전 영역 슬라이더를 모두 왼쪽 끝까지 이동하세요.
 
 ## 복구
+
+빌드 1136의 실험 기능은 일반 삭제 후에도 남아 있습니다. 버전을 바꾸거나 삭제하기 전에 **TOOLS → Restore tests** 를 선택하세요.
 
 FH6를 종료하고 **TOOLS**에서 **Remove installed mods**를 선택하세요. 수정한 화면 파일은 **Set aside** 폴더로 이동할 수 있습니다. 설치 기록이 없으면 계속하기 전에 파일 목록을 확인하세요. Xbox 앱에서 게임을 확인하고 복구하기 전에 다른 모드를 백업하세요.
 

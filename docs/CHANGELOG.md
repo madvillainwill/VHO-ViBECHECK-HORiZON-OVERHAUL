@@ -1,23 +1,31 @@
 # VHO release notes
 
-## Experimental Full Suite
+## Build 1137
 
-[Build 1136](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) is an optional Full Suite prerelease. [Build 1134](README.md#download) remains the regular download.
+[Download HD or Lite](README.md#download) · [Signed file checksums](../source/build1137-checksums.json)
 
-- **Minimalist HUD** places a translucent map below the compass. Set FH6’s proximity radar to bottom right and check the rear warning at maximum third-person field of view.
-- **VHO Dark Tree Menus** targets four or five rows in the vinyl catalog and editor. Check thumbnail edges, labels, controller focus and resharing. The upgrade picker keeps its horizontal strip. Check focus as you move between parts.
-- **CARS → Custom car → Browse** accepts one compatible car ZIP at a time. Check the model in game with an external ZIP. Uncheck **Custom car** and press **APPLY** to restore it before trying another.
-- **TOOLS → Local experiments** starts with both tests off. Keep `Experiments.zip` packed beside `VHO.exe`. Close FH6 before using **Apply tests**. To remove both tests, use **Restore tests** before switching builds. Regular removal leaves them installed.
-  - **Daikoku** — Try **World → Marker → Cones**, then **Scene** on the same route. Check which markers appear before comparing **Detail**.
-  - **Tire smoke** — Compare **Native 2K** and **Upscale 4K** on the same drift. Check smoke, mist and frame time. File verification cannot confirm that FH6 displays either experiment.
-- **Photo Mode** — With **Weather fix** enabled, check that the warning appears even with the HUD and menus off. **Default** and **Reset** can crash FH6 for both weather and time of day. Avoid both actions. The warning does not block them.
+**Lite and HD** replace Light and Full Suite. Both include HUD Maker. HD adds cars, scenery, media and the Gen 5 Redraw (Gen 5) for the minimap and pause map. Keep your old folder and backups when switching. Applying Lite removes installed HD extras.
+
+- **Help and updates.** Quick start opens offline help. GitHub guide opens illustrated instructions. The installer asks before downloading an update, checks the signed files and opens a fresh copy. You can disable startup checks in TOOLS. The signed ZIPs passed staging tests. Restarting into a future build still needs a full test.
+- **Defaults.** Installer music starts off. Press F8 to mute during Apply. No Traffic starts unchecked. Check the audio fade and the installation status for HD Pack and Revolusound Audio on your PC.
+- **Photo Mode.** Weather fix adds a red warning for time and weather even if the HUD and menu changes are off. Verify the warning visually. **Default** and **Reset** can still crash FH6. Avoid both.
+- **Pause and driving HUD.** Check the top-center pause label and the softer purple haze behind the car. For Minimalist, set the proximity radar to bottom right. Check that only one map appears below the compass and try the rear warning at maximum field of view.
+- **Garage.** Check four or five vinyl rows for cropped thumbnails and labels. Try resharing a group and changing parts on the horizontal upgrade strip with a controller.
+- **Cars in HD.** Try a compatible single-car ZIP under CARS. Check the model in-game, then uncheck Custom car and press APPLY with FH6 closed. External archives still need real-world testing.
+- **Roads and smoke in HD.** Roadside textures uses regular APPLY and removal. Watch cones, barriers and fences at Daikoku. Separately, try stock smoke, Native 2K and Upscale 4K on the same corner. Use TOOLS → Local experiments → Restore tests for smoke and custom markers. Restore any separate tester with its own controls first.
+
+Install, conflict and recovery tests used isolated folders. The visual checks above still need a drive.
+
+## Build 1136
+
+The experimental Full Suite introduced the single-car picker, roadside markers and tire smoke trials. Build 1137 carries those tests forward in HD.
 
 ## Build 1134
 
 - **Full Suite** writes new vehicle files in small groups. It skips a second preparation pass for unchanged cars and keeps a verified copy for rollback when replacing or removing files.
 - **Both editions** save progress in groups of up to 64 verified loose removals. Restoring an original still gets its own check. The installer stops if a linked folder would redirect the operation.
 - **Backups** use the install record to identify the files VHO owns. If another program blocks a destination, keep its files intact, close the program and retry. A failed rollback now reports which files need attention.
-- **Upgrading** from 1133 requires only the [new installer](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1134). Keep the existing backups. The optional GEN5 files are unchanged.
+- **Upgrading** from 1133 requires only the 1134 installer. Keep the existing backups. The optional GEN5 files are unchanged.
 
 ## Build 1133
 

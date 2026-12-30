@@ -2,37 +2,31 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="스모크 후미등을 장착하고 드리프트하는 WRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="흰 차체에 검은색 마쓰다 엠블럼"></p>
-<p align="center"><a href="../images/shots/README.md">게임 사진 9장 모두 보기</a></p>
+## 다운로드
 
-**VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
+**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 일반 버전 · 7z
 
-Full Suite에서 새 차량 파일을 더 빠르게 설치합니다. 두 버전 모두 파일을 삭제하기 전에 폴더가 다른 위치로 연결되어 있는지 확인합니다. 게임 내 동작은 아직 확인하지 않았습니다. [의견 보내기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO는 단독으로 실행됩니다. 일부 인기 모드와 추가 기능에 대해서만 호환성을 확인했습니다.
 
-<p align="center"><b>PC용 Forza Horizon 6 설치 프로그램을 하나 선택하세요.</b></p>
+1. **압축 풀기**　FH6를 종료하고 게임 폴더 밖에 새 폴더를 만들어 전체 압축을 푸세요. Light에서 전환할 때는 기존 폴더와 백업을 보관하세요. 먼저 삭제할 필요는 없습니다.
+2. **설치하기**　`VHO.exe`의 서명자가 **vibecheck, LLC** 인지 확인한 뒤 실행하세요. 직접 요청한 Windows 권한 창만 승인하세요. 게임 폴더와 설정을 확인하고 **APPLY**를 누르세요.
+3. **되돌리기**　기능을 선택 해제하고 **APPLY**를 누르세요. VHO의 일반 변경 사항은 **TOOLS → Remove installed mods**에서 한꺼번에 제거할 수 있습니다.
+4. **충돌이 생기면**　FH6와 VHO를 종료하세요. 백업과 다른 모드는 보관하세요. VHO를 다시 열고 충돌하는 기능부터 해제하세요.
 
-| 에디션 | 구성 |
-| --- | --- |
-| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) | VHO HUD, HUD Maker, GEN2 지도, GPS, 계기판, 호송대 목록, 어두운 메뉴, 기본 설정. |
-| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z) | Light의 모든 기능에 GEN5 지도, 차량 외관 꾸미기, 시각 효과, HD 풍경과 표지판, 로딩 화면, 사용자 미디어를 추가합니다. |
+<details>
+<summary><b>Light, 선택 사항인 GEN5 지도, Full Suite 1136 실험판</b></summary>
 
-**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Light용 선택 항목입니다. 미니맵과 일시 정지 화면의 지도가 더 선명해집니다. Full Suite에는 이미 포함되어 있습니다.
-
-간결한 HUD와 표시 줄 수가 늘어난 비닐 편집기를 [VHO 1.0 Beta · Build 1136 실험판](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1)에서 체험해 보세요. Full Suite 전용이며 설치는 선택 사항입니다.
-
-기존에 Light를 사용했더라도 차량 외관 변경, 사용자 지정 미디어 또는 Drive Lab을 계속 사용하려면 Full Suite를 선택하세요. HUD 프리셋 **VHO Lite**의 이름은 **VHO Compact**로 바뀌었습니다.
-
-## 설치 및 업데이트
-
-FH6를 종료하고 한 에디션을 새 폴더에 압축 해제하세요. 이전 VHO 폴더와 백업은 보관하세요.
-
-Light의 기본 지도는 GEN2입니다. GEN5를 사용하려면 `VHO.exe`가 있는 폴더에 추가 파일을 압축 해제하세요. `maps` 폴더를 병합해 `maps/GEN5`가 생겼는지 확인하세요. **HUD**에서 **VHO+** 또는 **VHO+ Mono**와 같은 지형 프리셋을 고른 후 **GEN5 Map**을 켜세요.
-
-Full Suite에서는 **GEN5 Map**, **HD scenery**, **Vehicle customization**이 기본으로 켜져 있습니다. 각각 따로 설정할 수 있습니다. 선택 사항을 확인한 다음 게임을 종료한 상태에서 **APPLY**를 누르세요.
-
-적용하면 설치된 기능 중 선택을 해제한 항목이 삭제됩니다. Light로 전환하면 Full Suite 전용 기능도 삭제됩니다.
+- [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z)에는 HUD, HUD Maker와 어두운 메뉴가 포함됩니다. Light로 전환해 설정을 적용하면 Full Suite 전용 기능은 제거됩니다.
+- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)은 미니맵과 일시 정지 화면의 지도를 더 선명하게 만듭니다. Full Suite에는 이미 포함되어 있습니다. Light의 기본 지도는 GEN2입니다. GEN5를 사용하려면 `VHO.exe`가 있는 폴더에 추가 파일을 압축 해제하세요. `maps` 폴더를 병합해 `maps/GEN5`가 생겼는지 확인하세요. **HUD**에서 **VHO+** 또는 **VHO+ Mono**와 같은 지형 프리셋을 고른 후 **GEN5 Map**을 켜고 **APPLY**를 누르세요.
+- Full Suite에서는 **GEN5 Map**, **HD scenery**, **Vehicle customization**이 기본으로 켜져 있습니다. 각각 따로 바꿀 수 있습니다.
+- [Full Suite 1136 실험판](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1)에서는 미니멀 HUD, 비닐 편집기의 추가 행, 다이코쿠 소품과 타이어 연기 실험을 선택할 수 있습니다. 게임 내 확인은 아직 필요합니다.
 
 <img src="../images/1134/hud-light.png" width="47%" alt="VHO Light · Build 1134">&nbsp;&nbsp;<img src="../images/1134/hud-full.png" width="47%" alt="VHO Full Suite · Build 1134">
+
+</details>
+
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="스모크 후미등을 장착하고 드리프트하는 WRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="흰 차체에 검은색 마쓰다 엠블럼"></p>
+<p align="center"><a href="../images/shots/README.md">게임 사진 9장 모두 보기</a></p>
 
 Full Suite에서 **Vehicle customization**을 켜면 **CARS** 탭이 나타납니다. 사진과 동영상은 **MEDIA**에서 설정하세요. **HD scenery**를 켜면 **TOOLS → Drive Lab**을 사용할 수 있습니다.
 
@@ -44,9 +38,11 @@ UI 크기를 66%로 설정하고 안전 영역 슬라이더를 모두 왼쪽 끝
 
 ## 복구
 
-빌드 1136의 실험 기능은 일반 삭제 후에도 남아 있습니다. 버전을 바꾸거나 삭제하기 전에 **TOOLS → Restore tests** 를 선택하세요.
+1136의 실험 기능은 별도로 제거해야 합니다. FH6를 종료하고 **TOOLS → Local experiments**를 여세요. 작업이 중단됐다면 **Recover tests**를 누르세요. 버전을 바꾸거나 제거하기 전에 **Restore tests**를 선택하세요.
 
-FH6를 종료하고 **TOOLS**에서 **Remove installed mods**를 선택하세요. 수정한 화면 파일은 **Set aside** 폴더로 이동할 수 있습니다. 설치 기록이 없으면 계속하기 전에 파일 목록을 확인하세요. Xbox 앱에서 게임을 확인하고 복구하기 전에 다른 모드를 백업하세요.
+설치 기록이 없으면 진행하기 전에 파일 목록을 확인하세요. 수정된 화면 파일은 **Set aside**에 보관될 수 있습니다. `mediapc` 폴더(예: `C:\XboxGames\Forza Horizon 6\Content\mediapc`)에는 다른 모드나 백업 위치를 알려 주는 파일이 있을 수 있으니 그대로 두세요.
+
+원본 파일이 여전히 누락된 경우 다른 모드를 백업한 다음 Xbox 앱에서 게임 파일을 확인하고 복구하세요.
 
 Fast Startup 업데이트에 실패하면 다시 시도할 수 있습니다. 설치 기록이 없어도 관중과 경적 소리 변경 사항을 확인합니다.
 
@@ -61,4 +57,4 @@ Fast Startup 업데이트에 실패하면 다시 시도할 수 있습니다. 설
 
 ## 가이드 및 문서
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [메뉴](../menus-and-boot.md) · [차량](../custom.md) · [연구 자료](../notes/README.md) · [향후 계획](ROADMAP.ko.md) · [릴리스 노트(영어)](../CHANGELOG.md#build-1134)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [메뉴](../menus-and-boot.md) · [차량](../custom.md) · [연구 자료](../notes/README.md) · [향후 계획](ROADMAP.ko.md) · [릴리스 노트(영어)](../CHANGELOG.md#build-1134) · [의견 보내기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

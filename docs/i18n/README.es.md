@@ -14,10 +14,10 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funciona por s�
 4. **¿Hay un conflicto?** Cierra FH6 y VHO. Conserva las copias y los demás mods. Vuelve a abrir VHO y desactiva primero la opción que causa el problema.
 
 <details>
-<summary><b>Light, mapa GEN5 opcional y Full Suite 1136 experimental</b></summary>
+<summary><b>Light, mapa Gen 5 Redraw (Gen 5) opcional y Full Suite 1136 experimental</b></summary>
 
 - [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) incluye el HUD, HUD Maker y los menús oscuros. Al pasar a Light y aplicar los cambios, se quitan los extras de Full Suite.
-- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) mejora el minimapa y el mapa de pausa. Ya viene en Full Suite. Light usa GEN2 de forma predeterminada. Para usar GEN5, extrae el complemento en la carpeta que contiene `VHO.exe`. Combina las carpetas `maps` para obtener `maps/GEN5`. En **HUD**, elige un perfil con relieve como **VHO+** o **VHO+ Mono**, activa **GEN5 Map** y pulsa **APLICAR**.
+- [Gen 5](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) mejora las carreteras y el terreno del minimapa y del mapa del menú de pausa en las cuatro estaciones. Ya viene en Full Suite. Light usa GEN2 de forma predeterminada. Para usar Gen 5, extrae el complemento en la carpeta que contiene `VHO.exe`. Combina las carpetas `maps` para obtener `maps/GEN5`. En **HUD**, elige un perfil con relieve como **VHO+** o **VHO+ Mono**, activa **GEN5 Map** y pulsa **APLICAR**.
 - En Full Suite puedes activar por separado **GEN5 Map**, **HD scenery** y **Vehicle customization**. Las tres opciones vienen activadas.
 - [Full Suite 1136 experimental](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) añade un HUD minimalista, más filas para los vinilos y pruebas opcionales en Daikoku y de humo de neumáticos. Falta probarlos en el juego.
 

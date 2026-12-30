@@ -1,6 +1,6 @@
 # Gauges and feeds
 
-_These gauges predate the current HUD. For the latest build see [the current car and score layout](../hud-maker.md)._
+This archive covers the earlier speedometer and score feed. Use [HUD Maker](../hud-maker.md#driving-hud) for the current layout. To trace a score to its data, start in the [HUD control catalogue](hud-controls.md#per-control-catalogue) and check the [scene that hosts it](hud-scenes.md).
 
 This page covers the parts of the VHO HUD that sit around your car and your score:
 

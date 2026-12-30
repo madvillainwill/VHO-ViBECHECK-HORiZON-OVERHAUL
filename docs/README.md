@@ -16,6 +16,8 @@
 
 **[Optional GEN5 Map for Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** sharpens the minimap and pause map. Full Suite already includes it. The add-on contains map files only.
 
+Try the minimalist HUD and extra vinyl editor rows with [VHO 1.0 Beta · Build 1136 (Experimental)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1). Optional, Full Suite only.
+
 **Upgrading from 6.0?** Choose Full Suite if you used car cosmetics, custom media or Drive Lab. The former VHO Lite HUD preset is now **VHO Compact** in both installers.
 
 ### Install
@@ -68,6 +70,8 @@ In both editions, **QOL** includes [Improved audio](custom.md#improved-audio) an
 If VHO reports a linked file or folder, close the game and check whether a theme or mod manager redirected that folder. Restore its original location in that manager and retry. Leave the other folder and your backups intact. If a file is locked, close the app using it before trying again.
 
 Close FH6. To restore just the HUD, choose **HUD Maker → Restore HUD** if a backup is available. Review it and press **APPLY**.
+
+For Build 1136 experiments, use **TOOLS → Restore tests** before switching versions or uninstalling. The regular removal button leaves those tests in place.
 
 To uninstall, open **TOOLS** and choose **Remove installed mods**. VHO can move edited screens to **Set aside**. Check the location in the results. If the install record is missing, review the file list before approving the move.
 

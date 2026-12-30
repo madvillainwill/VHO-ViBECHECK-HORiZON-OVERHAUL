@@ -1,4 +1,6 @@
-# Map rendering, part 1: roads, terrain tiles, fog of war, routes, camera
+# Roads, terrain and the map camera
+
+For a change in the road surface, compare the [early Hakone tiles](../images/changelog/README.md#hakone) with the [current map settings](../hud-maker.md#hd-map). For a missing car, start with the [vehicle filters](map-icons.md). Enlarging the artwork alone cannot make a filtered marker appear.
 
 Reference for editing the minimap (HUD) and pause/main map look by file, without guessing. Sources: the stock UI
 archive `media/UI.zip` (all 455 entries checked byte-identical to the installed archive), the map tile archives

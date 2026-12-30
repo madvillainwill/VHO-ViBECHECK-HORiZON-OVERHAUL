@@ -8,10 +8,12 @@
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO läuft eigenständig. Wir haben die Kompatibilität mit einigen beliebten Mods und Erweiterungen getestet.
 
-1. **Entpacken.** Schließe FH6. Entpacke das gesamte Archiv in einen neuen Ordner außerhalb des Spiels. Bewahre beim Wechsel von Light den bisherigen Ordner und die Sicherungen auf. Du musst Light nicht deinstallieren.
-2. **Installieren.** Prüfe, ob `VHO.exe` von **vibecheck, LLC** signiert ist. Starte die Datei und bestätige nur die erwartete Windows-Abfrage. Prüfe Spielordner und Auswahl, dann klicke auf **ANWENDEN**.
-3. **Rückgängig machen.** Entferne das Häkchen und klicke auf **ANWENDEN**. Alle regulären VHO-Änderungen entfernst du über **TOOLS → Installierte Mods entfernen**.
-4. **Konflikt?** Schließe FH6 und VHO. Behalte die Sicherungen und anderen Mods. Öffne VHO erneut und schalte zuerst die betroffene Option aus.
+1. Schließe FH6. Entpacke VHO in einen eigenen Ordner und starte `VHO.exe`. Fragt Windows nach deiner Zustimmung, prüfe zuerst, ob **vibecheck, LLC** als Herausgeber angegeben ist.
+2. Klicke beim ersten Start auf **ANWENDEN**, um meine Empfehlungen zu übernehmen, oder wähle vorher selbst die Optionen aus.
+3. Lass VHO geöffnet, bis der Vorgang abgeschlossen ist. Starte FH6 direkt im Dialog oder schließe VHO und starte das Spiel selbst.
+4. Du willst etwas ändern? Beende FH6, öffne VHO erneut, setze oder entferne das Häkchen und klicke wieder auf **ANWENDEN**.
+
+Behalte deinen bisherigen VHO-Ordner, damit VHO deine gespeicherten Profile findet und die Originaldateien wiederherstellen kann.
 
 <details>
 <summary><b>Light, optionale Gen 5 Redraw (Gen 5)-Karte und experimentelle Full Suite 1136</b></summary>
@@ -37,6 +39,8 @@ Wenn **Weather fix** aktiv ist, vermeide im Fotomodus **Default** und **Reset** 
 Richte die Benutzeroberfläche auf 66 % ein und schiebe beide Regler für den sicheren Bereich ganz nach links.
 
 ## Wiederherstellung
+
+Schließe FH6. Über **TOOLS → Installierte Mods entfernen** machst du die regulären Änderungen rückgängig. Für Fast Startup wähle **QOL → Fast Startup → Entfernen**.
 
 Entferne die Tests aus Build 1136 separat. Schließe FH6 und öffne **TOOLS → Local experiments**. Wähle bei einer Unterbrechung **Recover tests**. Nutze vor einem Versionswechsel oder der Deinstallation **Restore tests**.
 

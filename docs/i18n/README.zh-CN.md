@@ -14,10 +14,10 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO 可独立运行
 4. **遇到冲突？** 关闭 FH6 和 VHO，保留备份和其他模组。重新打开 VHO，先关闭有冲突的功能。
 
 <details>
-<summary><b>Light、可选 GEN5 地图和 Full Suite 1136 实验版</b></summary>
+<summary><b>Light、可选 Gen 5 Redraw (Gen 5) 地图和 Full Suite 1136 实验版</b></summary>
 
 - [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) 内含 HUD、HUD Maker 和深色菜单。切换到 Light 并应用设置后，Full Suite 独有的功能会被移除。
-- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) 可让小地图和暂停菜单中的地图更清晰。Full Suite 已包含该地图包。 Light 默认使用 GEN2。如需 GEN5，请将地图包解压到 `VHO.exe` 所在文件夹，合并 `maps` 文件夹并确认存在 `maps/GEN5`。在 **HUD** 中选择 **VHO+** 或 **VHO+ Mono** 等带地形的预设，勾选 **GEN5 Map** 后点击 **应用**。
+- [Gen 5](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) 让四季的小地图和暂停菜单中的完整地图都能更清晰地显示道路与地形。Full Suite 已包含该地图包。 Light 默认使用 GEN2。如需 Gen 5，请将地图包解压到 `VHO.exe` 所在文件夹，合并 `maps` 文件夹并确认存在 `maps/GEN5`。在 **HUD** 中选择 **VHO+** 或 **VHO+ Mono** 等带地形的预设，勾选 **GEN5 Map** 后点击 **应用**。
 - Full Suite 默认开启 **GEN5 Map**、**HD scenery** 和 **Vehicle customization**，三项均可单独开关。
 - [Full Suite 1136 实验版](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) 提供极简 HUD、更多贴花编辑器行数，以及大黑地区道具和轮胎烟雾的可选测试。这些改动仍需在游戏中验证。
 

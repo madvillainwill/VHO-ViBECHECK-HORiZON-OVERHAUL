@@ -6,7 +6,7 @@ To check your download in PowerShell, run `Get-FileHash .\VHO-1.0-Beta-Build-113
 
 ## Build 1134 source archive
 
-The source and instructions below apply to [Build 1134](../docs/CHANGELOG.md#build-1134) only. This snapshot cannot reproduce Build 1137.
+The source and instructions below apply to [Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/fa063647a729df2d43a1840aa71fba86e30dea90/docs/CHANGELOG.md#build-1134) only. This snapshot cannot reproduce Build 1137.
 
 [Archive SHA-256 values](release-manifest.json)
 

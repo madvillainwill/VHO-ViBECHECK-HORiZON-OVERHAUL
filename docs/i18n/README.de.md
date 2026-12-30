@@ -2,37 +2,31 @@
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI im Drift mit abgedunkelten Rückleuchten"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="Schwarzes Mazda-Emblem auf weißem Lack"></p>
-<p align="center"><a href="../images/shots/README.md">Alle neun Bilder ansehen</a></p>
+## Download
 
-**VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
+**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · Reguläre Version · 7z
 
-Full Suite installiert neue Fahrzeugdateien schneller. Beide Editionen prüfen vor dem Entfernen, ob Ordner umgeleitet wurden. Der Test im Spiel steht noch aus. [Rückmeldung geben](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO läuft eigenständig. Wir haben die Kompatibilität mit einigen beliebten Mods und Erweiterungen getestet.
 
-<p align="center"><b>Wähle einen Installer für Forza Horizon 6 auf dem PC.</b></p>
+1. **Entpacken.** Schließe FH6. Entpacke das gesamte Archiv in einen neuen Ordner außerhalb des Spiels. Bewahre beim Wechsel von Light den bisherigen Ordner und die Sicherungen auf. Du musst Light nicht deinstallieren.
+2. **Installieren.** Prüfe, ob `VHO.exe` von **vibecheck, LLC** signiert ist. Starte die Datei und bestätige nur die erwartete Windows-Abfrage. Prüfe Spielordner und Auswahl, dann klicke auf **ANWENDEN**.
+3. **Rückgängig machen.** Entferne das Häkchen und klicke auf **ANWENDEN**. Alle regulären VHO-Änderungen entfernst du über **TOOLS → Installierte Mods entfernen**.
+4. **Konflikt?** Schließe FH6 und VHO. Behalte die Sicherungen und anderen Mods. Öffne VHO erneut und schalte zuerst die betroffene Option aus.
 
-| Ausgabe | Inhalt |
-| --- | --- |
-| [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) | VHO-HUD, HUD Maker, GEN2-Karte, GPS, Instrumente, Kolonnenliste, dunkle Menüs und grundlegende Einstellungen. |
-| [VHO Full Suite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z) | Alles aus Light sowie GEN5, Fahrzeugdesign, optische Effekte, HD-Landschaften, Schilder, Ladebilder und eigene Medien. |
+<details>
+<summary><b>Light, optionale GEN5-Karte und experimentelle Full Suite 1136</b></summary>
 
-**[GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z)** · Optional für Light. Schärfere Minikarte und Karte im Pausenmenü. In Full Suite bereits enthalten.
-
-Das minimalistische HUD und zusätzliche Reihen im Folieneditor lassen sich in [VHO 1.0 Beta · Build 1136 (experimentell)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) testen. Optional und nur für Full Suite.
-
-Für Fahrzeugdesign, eigene Medien oder Drive Lab brauchst du jetzt Full Suite, auch wenn du bisher Light genutzt hast. **VHO Lite** heißt als HUD-Profil jetzt **VHO Compact**.
-
-## Installation und Wechsel
-
-Schließe FH6 und entpacke eine Edition in einen neuen Ordner. Bewahre den alten VHO-Ordner und die Sicherungskopien auf.
-
-Light startet mit GEN2. Für GEN5 entpacke die Zusatzdateien im Ordner mit `VHO.exe`. Führe die Ordner `maps` zusammen, sodass dort `maps/GEN5` liegt. Wähle unter **HUD** ein Geländeprofil wie **VHO+** oder **VHO+ Mono** und aktiviere **GEN5 Map**.
-
-In Full Suite sind **GEN5 Map**, **HD scenery** und **Vehicle customization** zunächst aktiv. Du kannst sie unabhängig voneinander ein- und ausschalten. Prüfe deine Auswahl und klicke bei geschlossenem Spiel auf **APPLY**.
-
-Beim Anwenden entfernt VHO abgewählte Änderungen, auch Funktionen von Full Suite beim Wechsel zu Light.
+- [VHO Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) enthält das HUD, den HUD Maker und dunkle Menüs. Beim Wechsel zu Light entfernt **ANWENDEN** die Extras der Full Suite.
+- [GEN5 Map](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) schärft Minikarte und Karte im Pausenmenü. Die Full Suite enthält die Dateien bereits. Light startet mit GEN2. Für GEN5 entpacke die Zusatzdateien im Ordner mit `VHO.exe`. Führe die Ordner `maps` zusammen, sodass dort `maps/GEN5` liegt. Wähle unter **HUD** ein Geländeprofil wie **VHO+** oder **VHO+ Mono**, aktiviere **GEN5 Map** und klicke auf **ANWENDEN**.
+- In der Full Suite sind **GEN5 Map**, **HD scenery** und **Vehicle customization** anfangs aktiv. Du kannst sie einzeln umschalten.
+- [Die experimentelle Full Suite 1136](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1136-experimental.1) bietet ein minimalistisches HUD, zusätzliche Reihen im Folieneditor und optionale Tests für Daikoku-Objekte und Reifenrauch. Die Prüfung im Spiel steht noch aus.
 
 <img src="../images/1134/hud-light.png" width="47%" alt="VHO Light · Build 1134">&nbsp;&nbsp;<img src="../images/1134/hud-full.png" width="47%" alt="VHO Full Suite · Build 1134">
+
+</details>
+
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI im Drift mit abgedunkelten Rückleuchten"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="Schwarzes Mazda-Emblem auf weißem Lack"></p>
+<p align="center"><a href="../images/shots/README.md">Alle neun Bilder ansehen</a></p>
 
 In Full Suite blendet **Vehicle customization** den Reiter **CARS** ein. **MEDIA** ist für Bilder und Videos. Aktiviere **HD scenery** für **TOOLS → Drive Lab**.
 
@@ -44,9 +38,11 @@ Richte die Benutzeroberfläche auf 66 % ein und schiebe beide Regler für den si
 
 ## Wiederherstellung
 
-Vor einem Wechsel oder der Deinstallation mit aktiven Tests in Build 1136 zuerst **TOOLS → Restore tests** wählen. Die normale Deinstallation lässt die Tests aktiv.
+Entferne die Tests aus Build 1136 separat. Schließe FH6 und öffne **TOOLS → Local experiments**. Wähle bei einer Unterbrechung **Recover tests**. Nutze vor einem Versionswechsel oder der Deinstallation **Restore tests**.
 
-Schließe FH6. Wähle in **TOOLS** die Option **Remove installed mods**. VHO kann bearbeitete Menüs unter **Set aside** sichern. Prüfe die Dateiliste, falls der Installationsnachweis fehlt. Sichere andere Mods, bevor du in der Xbox-App die Spieldateien überprüfst und reparierst.
+Fehlt das Installationsprotokoll, prüfe vor der Bestätigung die Dateiliste. VHO kann geänderte Bildschirme in **Set aside** sichern. Lass den Ordner `mediapc` an seinem Platz (z. B. `C:\XboxGames\Forza Horizon 6\Content\mediapc`). Darin können andere Mods und der Verweis auf deine Sicherungen liegen.
+
+Fehlen weiterhin Originaldateien, sichere die übrigen Mods und nutze **Überprüfen und reparieren** in der Xbox-App.
 
 Nach einem fehlgeschlagenen Fast Startup-Update kannst du es erneut versuchen. Bei fehlendem Installationsnachweis prüft VHO auch Änderungen an Zuschauergeräuschen und Hupen.
 
@@ -61,4 +57,4 @@ Nach einem fehlgeschlagenen Fast Startup-Update kannst du es erneut versuchen. B
 
 ## Anleitungen und Dokumentation
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menüs](../menus-and-boot.md) · [Autos](../custom.md) · [Technische Notizen](../notes/README.md) · [Ausblick](ROADMAP.de.md) · [Versionshinweise auf Englisch](../CHANGELOG.md#build-1134)
+[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [Menüs](../menus-and-boot.md) · [Autos](../custom.md) · [Technische Notizen](../notes/README.md) · [Ausblick](ROADMAP.de.md) · [Versionshinweise auf Englisch](../CHANGELOG.md#build-1134) · [Rückmeldung geben](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

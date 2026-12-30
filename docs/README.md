@@ -4,12 +4,12 @@
 
 ## Download
 
-**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · Regular release · 7z
+**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 7z · [Check the latest release](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
 
 Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its own. We’ve tested it with a few popular mods and add-ons.
 
-1. **Extract.** Close FH6. Unpack the entire archive into its own new folder outside the game. Coming from Light? Keep its folder and backups. No need to uninstall it first.
-2. **Install.** Check `VHO.exe` is signed by **vibecheck, LLC**. Run it and approve only the expected Windows prompt. Check the game folder and your choices, then press **APPLY**.
+1. **Extract.** Close FH6. Unpack the entire archive into its own new folder outside the game. Already using Light? Keep its folder and backups.
+2. **Install.** Check `VHO.exe` is signed by **vibecheck, LLC**. Run it and approve only the expected Windows prompt. Choose your features and press **APPLY**. Full Suite takes over from Light in the same game folder.
 3. **Undo.** Uncheck a feature and press **APPLY**. For all regular VHO changes, use **TOOLS → Remove installed mods**.
 4. **Conflict?** Close FH6 and VHO. Keep your backups and other mods. Reopen VHO and undo the conflicting option first. [Recovery steps](#if-something-goes-wrong)
 
@@ -81,6 +81,10 @@ In both editions, **QOL** includes [Improved audio](custom.md#improved-audio) an
 Some car titles can overlap the character on the car card. On the 1974 Mazda 808 wagon, the grille and trim above the plate follow the Badges setting.
 
 ## How it works
+
+[The FH6 Modding Handbook](VHO-Handbook.pdf) · 14 pages · PDF
+
+See the game’s typefaces, trace a cherry blossom to its particle effect and compare stock textures with the Full Suite versions. The first few pages collect comments the developers left in the menus.
 
 VHO changes game screens, textures and XML files. Modding still carries account risk.
 

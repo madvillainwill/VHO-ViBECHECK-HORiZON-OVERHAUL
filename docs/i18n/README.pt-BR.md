@@ -4,7 +4,9 @@
 
 ## Download
 
-**[Baixar VHO HD](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-HD-Update.zip)** · [Baixar VHO Lite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-Lite-Update.zip) · 1.0 Beta · Build 1137
+**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+
+Na versão 1137, baixe a 2.0 manualmente. A edição HD agora se chama Full.
 
 Ambos incluem o HUD Maker. Só o HD inclui **Gen 5 Redraw (Gen 5)** para o minimapa e o mapa do menu de pausa, cenários em HD e personalização de carros. O Lite traz menus escuros e o mapa GEN2.
 
@@ -20,7 +22,7 @@ Guarde a pasta anterior do VHO para que ele encontre suas predefinições salvas
 <p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI em drift com lanternas traseiras escurecidas"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="Emblema preto da Mazda sobre pintura branca"></p>
 <p align="center"><a href="../images/shots/README.md">Ver as nove capturas</a></p>
 
-No VHO HD, ative **Vehicle customization** para exibir a aba **CARS**. Use **MEDIA** para imagens e vídeos. Ative **HD scenery** para acessar **TOOLS → Drive Lab**.
+No VHO Full, ative **Vehicle customization** para exibir a aba **CARS**. Use **MEDIA** para imagens e vídeos. Ative **HD scenery** para acessar **TOOLS → Drive Lab**.
 
 **No Traffic** e a música do instalador começam desligados. No Traffic também pode tirar o trânsito das corridas de rua. Pressione **F8** para silenciar a música.
 
@@ -57,7 +59,7 @@ Se uma atualização do Fast Startup falhar, você pode tentar de novo. Sem o re
 
 ## Guias e documentação
 
-[Guia de mods do FH6 (PDF, em inglês)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [Menus](../menus-and-boot.md) · [Carros](../custom.md) · [Pesquisa](../notes/README.md) · [Notas da versão em inglês](../CHANGELOG.md#build-1137) · [Créditos](../README.md#credits) · [Enviar sugestões](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[Guia de mods do FH6 (PDF, em inglês)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [Menus](../menus-and-boot.md) · [Carros](../custom.md) · [Pesquisa](../notes/README.md) · [Notas da versão em inglês](../CHANGELOG.md#vho-20) · [Créditos](../README.md#credits) · [Enviar sugestões](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
 ## Teste o VHO antes do lançamento
 

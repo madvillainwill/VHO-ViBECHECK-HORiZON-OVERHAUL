@@ -4,9 +4,11 @@
 
 ## Download
 
-**[Download VHO HD](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-HD-Update.zip)** · [Download VHO Lite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-Lite-Update.zip) · [1.0 Beta · Build 1137](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
+**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
 
-Choose **HD** for cars, scenery and media. Choose **Lite** for the HUD, dark menus and everyday settings. Both include HUD Maker.
+Moving from **1137**? Download 2.0 manually once and extract it to a fresh folder. Full was previously called HD.
+
+Choose **Full** for cars, scenery and media. Choose **Lite** for the HUD, dark menus and everyday settings. Both include HUD Maker.
 
 Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its own. We’ve tested it with a few popular mods and add-ons.
 
@@ -26,11 +28,13 @@ Every bug report helps, even if it only happened once. Tell us your build, wheth
 **[Report a VHO bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml)** · [Join the Discord](https://discord.gg/JWDcbVCrRS)
 
 <details>
-<summary><b>What comes with HD?</b></summary>
+<summary><b>What comes with Full?</b></summary>
 
-**Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Use **GEN5 Map**, **HD scenery** and **Vehicle customization** independently. Lite starts with the GEN2 map. Applying Lite over HD removes installed HD extras.
+**Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Use **GEN5 Map**, **HD scenery** and **Vehicle customization** independently. Lite starts with the GEN2 map. Applying Lite over Full removes installed Full extras.
 
-<img src="images/1137/lite.png" width="48%" alt="Lite HUD presets and HUD Maker"> <img src="images/1137/hd.png" width="48%" alt="HD with map, vehicle and roadside controls">
+In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the arrows, choose whether to hide Shop and set menu transparency. Save the layout before Apply.
+
+<img src="images/484/layout.png" width="480" alt="Full 484 pause menu controls for heading order, Hide Shop and menu transparency">
 
 </details>
 
@@ -45,28 +49,28 @@ Start with **VHO+**. For a smaller display, try **Minimalist** with the game’s
 
 The minimap shows real roads and buildings. Your own car, in its own paint, sits in the corner. Move, resize or hide any part with the HUD Maker.
 
-## Vehicle customization in HD
+## Vehicle customization in Full
 
 Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. A slider sets how dark the lights get. You can also change the badge color, take the badges off, or fit bigger exhaust pipes.
 
 <img src="images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right">
 <p align="center"><em>Fairlady Z 432 · After (black trim) / Before (chrome trim)</em></p>
 
-## Scenery in HD
+## Scenery in Full
 
 Turn on **HD scenery** for sharper [cherry trees and foliage](menus-and-boot.md#gen5-hd-textures), roads and signs. You can keep GEN2 with the new scenery or use Gen 5 with the original scenery. With HD scenery on, open [TOOLS → Drive Lab](menus-and-boot.md#drive-lab) for tree and grass settings.
 
 ## Custom media and optional downloads
 
-In HD, open **MEDIA** to choose your own startup picture, loading screens, loading icon and menu video. [See media formats and sizes](custom.md#media).
+In Full, open **MEDIA** to choose your own startup picture, loading screens, loading icon and menu video. [See media formats and sizes](custom.md#media).
 
 In both editions, **QOL** includes [Revolusound Audio](custom.md#improved-audio) and [Fast Startup](menus-and-boot.md#fast-startup). Download them separately if you want them. Each installs a DLL in the game folder.
 
 <details>
 <summary><b>Good to know</b></summary>
 
-- **HD scenery** in HD also changes the atmosphere with a VHO HUD. Nights are darker and fog is thicker.
-- **HD** offers cosmetic effects such as retimed backfires and sharper wheels at speed.
+- **HD scenery** in Full also changes the atmosphere with a VHO HUD. Nights are darker and fog is thicker.
+- **Full** offers cosmetic effects such as retimed backfires and sharper wheels at speed.
 - **HUD fit.** Try 66% interface scale and both safe-zone sliders all the way left.
 - **No Traffic** starts unchecked. Turning it on can remove traffic from street races too.
 - With **Weather fix** enabled, avoid **Default** and **Reset** for both time and weather in Photo Mode. **FH6 can crash.**

@@ -4,7 +4,9 @@
 
 ## ダウンロード
 
-**[VHO HD をダウンロード](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-HD-Update.zip)** · [VHO Lite をダウンロード](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-Lite-Update.zip) · 1.0 Beta · Build 1137
+**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+
+1137 からの更新は 2.0 を手動でダウンロードしてください。HD 版は Full 版に名称が変わりました。
 
 どちらにも HUD Maker が含まれます。 ミニマップとポーズ画面の地図を更新する **Gen 5 Redraw (Gen 5)**、高精細な風景、車のカスタマイズは HD 限定です。Lite ではダークメニューと GEN2 マップを使えます。
 
@@ -20,7 +22,7 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO は単体で使
 <p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="スモークテールを装着してドリフトするWRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白いボディに黒いマツダのエンブレム"></p>
 <p align="center"><a href="../images/shots/README.md">ゲーム内の写真を全9枚見る</a></p>
 
-VHO HD で **Vehicle customization** をオンにすると **CARS** タブが表示されます。画像や動画は **MEDIA** で設定します。**HD scenery** をオンにすると **TOOLS → Drive Lab** が使えます。
+VHO Full で **Vehicle customization** をオンにすると **CARS** タブが表示されます。画像や動画は **MEDIA** で設定します。**HD scenery** をオンにすると **TOOLS → Drive Lab** が使えます。
 
 **No Traffic** とインストーラーの音楽は初期設定ではオフです。No Traffic を有効にするとストリートレースでも一般車が消える場合があります。音楽は **F8** で消音できます。
 
@@ -57,7 +59,7 @@ Fast Startup の更新に失敗しても再試行できます。インストー�
 
 ## ガイドと資料
 
-[FH6 MOD 制作ガイド (PDF, 英語)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [リリースノート（英語）](../CHANGELOG.md#build-1137) · [クレジット](../README.md#credits) · [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[FH6 MOD 制作ガイド (PDF, 英語)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [リリースノート（英語）](../CHANGELOG.md#vho-20) · [クレジット](../README.md#credits) · [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
 ## 正式リリース前のテストにご協力ください
 

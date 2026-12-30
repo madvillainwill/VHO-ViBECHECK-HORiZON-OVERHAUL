@@ -4,7 +4,9 @@
 
 ## 다운로드
 
-**[VHO HD 다운로드](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-HD-Update.zip)** · [VHO Lite 다운로드](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-Lite-Update.zip) · 1.0 Beta · Build 1137
+**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+
+1137 사용자는 2.0을 직접 다운로드하세요. HD의 새 이름은 Full입니다.
 
 두 버전 모두 HUD Maker를 제공합니다. 미니맵과 일시 정지 메뉴의 지도를 바꾸는 **Gen 5 Redraw (Gen 5)**, HD 배경, 차량 꾸미기는 HD 전용입니다. Lite에는 어두운 메뉴와 GEN2 지도가 포함됩니다.
 
@@ -20,7 +22,7 @@ VHO가 저장된 프리셋을 찾고 원본 파일을 복원할 수 있도록 �
 <p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="스모크 후미등을 장착하고 드리프트하는 WRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="흰 차체에 검은색 마쓰다 엠블럼"></p>
 <p align="center"><a href="../images/shots/README.md">게임 사진 9장 모두 보기</a></p>
 
-VHO HD에서 <strong>Vehicle customization</strong>을 켜면 <strong>CARS</strong>탭이 나타납니다. 사진과 동영상은 <strong>MEDIA</strong>에서 설정하세요. <strong>HD scenery</strong>를 켜면 <strong>TOOLS → Drive Lab</strong>을 사용할 수 있습니다.
+VHO Full에서 <strong>Vehicle customization</strong>을 켜면 <strong>CARS</strong>탭이 나타납니다. 사진과 동영상은 <strong>MEDIA</strong>에서 설정하세요. <strong>HD scenery</strong>를 켜면 <strong>TOOLS → Drive Lab</strong>을 사용할 수 있습니다.
 
 **No Traffic** 옵션과 설치 프로그램의 음악은 기본적으로 꺼져 있습니다. No Traffic을 켜면 길거리 레이스에서도 일반 차량이 사라질 수 있습니다. **F8** 키를 누르면 음악이 꺼집니다.
 
@@ -57,7 +59,7 @@ Fast Startup 업데이트에 실패하면 다시 시도할 수 있습니다. 설
 
 ## 가이드 및 문서
 
-[FH6 모딩 가이드 (PDF, 영어)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [메뉴](../menus-and-boot.md) · [차량](../custom.md) · [연구 자료](../notes/README.md) · [릴리스 노트(영어)](../CHANGELOG.md#build-1137) · [제작에 도움을 주신 분들](../README.md#credits) · [의견 보내기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[FH6 모딩 가이드 (PDF, 영어)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [메뉴](../menus-and-boot.md) · [차량](../custom.md) · [연구 자료](../notes/README.md) · [릴리스 노트(영어)](../CHANGELOG.md#vho-20) · [제작에 도움을 주신 분들](../README.md#credits) · [의견 보내기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
 ## 정식 출시 전에 VHO를 테스트해 주세요
 

@@ -1,12 +1,12 @@
 # Installer files and checksums
 
-[HD and Lite downloads](../docs/README.md#download) · [Build 1137 checksums](build1137-checksums.json)
+[Full and Lite downloads](../docs/README.md#download) · [VHO 2.0 checksums](vho-2.0-checksums.json) · [Build 1137 checksums](build1137-checksums.json)
 
-To check your download in PowerShell, run `Get-FileHash .\VHO-1.0-Beta-Build-1137-HD-Update.zip` from the folder containing the ZIP. Substitute the Lite filename if needed. Compare the result with the matching archive entry. The separate VHO.exe entry is for the signed installer after extraction.
+To check your download in PowerShell, run `Get-FileHash .\VHO-2.0-Build-484-Full-Update.zip` from the folder containing the ZIP. Substitute the Lite filename if needed. Compare the result with the matching archive entry. The separate VHO.exe entry is for the signed installer after extraction.
 
 ## Build 1134 source archive
 
-The source and instructions below apply to [Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/fa063647a729df2d43a1840aa71fba86e30dea90/docs/CHANGELOG.md#build-1134) only. This snapshot cannot reproduce Build 1137.
+The source and instructions below apply to [Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/fa063647a729df2d43a1840aa71fba86e30dea90/docs/CHANGELOG.md#build-1134) only. This snapshot predates VHO 2.0.
 
 [Archive SHA-256 values](release-manifest.json)
 

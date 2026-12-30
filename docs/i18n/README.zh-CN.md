@@ -4,7 +4,9 @@
 
 ## 下载
 
-**[下载 VHO HD](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-HD-Update.zip)** · [下载 VHO Lite](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1137/VHO-1.0-Beta-Build-1137-Lite-Update.zip) · 1.0 Beta · Build 1137
+**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+
+从 1137 升级时，请手动下载 2.0。HD 版现已更名为 Full 版。
 
 两个版本均包含 HUD Maker。 只有 HD 版提供 **Gen 5 Redraw (Gen 5)** 小地图和暂停菜单地图、高清场景及车辆外观定制。Lite 版包含深色菜单和 GEN2 地图。
 
@@ -20,7 +22,7 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO 可独立运行
 <p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="装有熏黑尾灯的 WRX STI 正在漂移"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白色车身上的黑色马自达车标"></p>
 <p align="center"><a href="../images/shots/README.md">查看全部九张游戏截图</a></p>
 
-在 VHO HD 中开启 **Vehicle customization** 即可显示 **CARS** 选项卡。图片和视频在 **MEDIA** 中设置。开启 **HD scenery** 后可使用 **TOOLS → Drive Lab**。
+在 VHO Full 中开启 **Vehicle customization** 即可显示 **CARS** 选项卡。图片和视频在 **MEDIA** 中设置。开启 **HD scenery** 后可使用 **TOOLS → Drive Lab**。
 
 **No Traffic** 和安装程序音乐默认关闭。启用 No Traffic 也可能移除街头赛中的交通车辆。按 **F8** 可静音。
 
@@ -57,7 +59,7 @@ Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检
 
 ## 指南和资料
 
-[FH6 模组制作手册 (PDF, 英文)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [发行说明（英文）](../CHANGELOG.md#build-1137) · [鸣谢](../README.md#credits) · [提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[FH6 模组制作手册 (PDF, 英文)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [菜单](../menus-and-boot.md) · [车辆](../custom.md) · [研究笔记](../notes/README.md) · [发行说明（英文）](../CHANGELOG.md#vho-20) · [鸣谢](../README.md#credits) · [提交反馈](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
 ## 参与 VHO 正式发布前的测试
 

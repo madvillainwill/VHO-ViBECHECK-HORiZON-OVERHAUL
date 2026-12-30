@@ -1,23 +1,15 @@
 # VHO release notes
 
+## VHO 2.0
+
+[Downloads and installation](README.md#download) · [SHA-256 checksums](../source/vho-2.0-checksums.json)
+
+**Full 484** adds installer search, draggable pause menu headings, six Favorites and adjustable transparency. It also repositions the skill payout, adjusts the RPM label and reduces the size of convoy markers. In-game visibility and alignment still need testing.
+
+**Lite 476** keeps the smaller HUD and menu installer. Both 2.0 editions check the version, edition, signature and download hash before staging an update. Download the first 2.0 ZIP manually from 1137.
+
+**Photo Mode warning** — With Weather fix on, avoid Default and Reset for both time and weather. Either can crash FH6.
+
 ## Build 1137
 
-[Download HD or Lite](README.md#download) · [Checksums](../source/build1137-checksums.json)
-
-- **HD and Lite** include HUD Maker, offline help and optional update checks. VHO asks before downloading a signed update. Music starts off. Press **F8** to mute during Apply.
-- **HD** adds separate controls for the Gen 5 Redraw (Gen 5), scenery and cars. Regular removal now includes Roadside textures. Use **TOOLS → Local experiments → Restore tests** for smoke and custom markers.
-- **Photo Mode** now shows a red warning with Weather fix, even with the HUD and menus off. **Avoid Default and Reset for both time and weather. Either can still crash FH6.**
-
-### Still needs a drive
-
-1. **Garage** — Try the upgrade strip and basket with a controller. Check all four or five vinyl rows for cropped designs before resharing.
-2. **HUD** — Check the Minimalist map, rear warning at maximum field of view, top-center pause label and purple haze.
-3. **HD** — Try a single-car ZIP, roadside detail and each tire smoke option separately. Restore any standalone tester first.
-
-Installer and recovery checks used isolated folders. Both signed ZIPs passed update staging. Restarting into a future release still needs a full test.
-
-## Build 1136
-
-Previewed custom car ZIPs, Daikoku markers and tire smoke.
-
-[Earlier changes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/fa063647a729df2d43a1840aa71fba86e30dea90/docs/CHANGELOG.md#build-1134)
+The previous HD and Lite release added offline help and optional update checks. [Earlier notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/ea44baa1761ffa8e01d6c20c4c210c923a61013b/docs/CHANGELOG.md)

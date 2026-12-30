@@ -1,0 +1,16 @@
+{
+  "Full 484": {
+    "zip": "VHO-2.0-Build-484-Full-Update.zip",
+    "zipBytes": 884964031,
+    "zipSha": "2312a92a05bd055d5cdcb5c3d8a9bcd233805320883986d621a63d9fef420fb2",
+    "exeBytes": 168892704,
+    "exeSha": "69710c8ac6163166d7111d9329b6e61a3653f70b3a3843c37d21b7d53d19c682"
+  },
+  "Lite 476": {
+    "zip": "VHO-2.0-Build-476-Lite-Update.zip",
+    "zipBytes": 49717283,
+    "zipSha": "01e6225d47506f202cb92bb4dfbdd03f24525d9522e33a0b7fc19924e57a6153",
+    "exeBytes": 84907808,
+    "exeSha": "18be4f6c6dd78dbbf171d6a9b37ca051ef962d1de9bd706add1ae75f1b080b52"
+  }
+}

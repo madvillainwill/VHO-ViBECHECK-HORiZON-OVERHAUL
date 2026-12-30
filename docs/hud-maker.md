@@ -2,9 +2,9 @@
 
 [← Back to VHO](README.md) · [Try it in your browser ↗](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize)
 
-Choose a layout under **HUD → VHO presets**. Both editions of Build 1134 include the five presets below. **VHO Compact** is the new name for **VHO Lite**.
+Start with **VHO+**. Choose **HUD → HUD Maker → Quick start** for offline help or press **F1** in the editor. Save a layout before experimenting.
 
-Experimental Full Suite 1136 adds **Minimalist**. Set the FH6 proximity radar to bottom right. Look for one translucent map under the compass and check the white rear warning at maximum third-person field of view.
+Both editions include **Minimalist**. Set the game’s proximity radar to bottom right. Check the single translucent map below the compass and the rear warning at maximum third-person field of view.
 
 Under the preset list, use **Customize HUD** to edit your layout. **Restore HUD** appears when VHO has a backup. Choose a saved `HUD-*.zip`, review the layout and press **APPLY** to restore it. Under **In-game photos**, select **190E** or **Supra · HUD** to enlarge an earlier game capture.
 
@@ -14,9 +14,10 @@ Under the preset list, use **Customize HUD** to edit your layout. **Restore HUD*
 | **VHO+ Mono** | VHO+ in black, white and grey. The map keeps its colors |
 | **VHO (no terrain)** | The same HUD with the original minimap style |
 | **VHO Compact** | A compact classic minimap with VHO driving features |
+| **Minimalist** | Compass, translucent map and rear warning. Check the timing in game. |
 | **Vanilla** | The original driving HUD with VHO markers |
 
-![Build 1134 HUD Maker showing the selected minimap, layer controls and Save layout](images/1134/maker.png)
+![HUD Maker showing the selected minimap, layer controls and Save layout](images/1137/maker.png)
 
 | Do this | To |
 | --- | --- |
@@ -43,42 +44,13 @@ Check counter placement, colors and warning timing in FH6 with your usual HUD sc
 
 ## HD map
 
-**GEN2** is the default map in Light. **Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Full Suite includes Gen 5 and starts with it on. You can turn it off independently of HD scenery and vehicle customization.
+**Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. HD includes it. Lite starts with GEN2.
 
 <a name="gen5-in-light"></a>
 
-### Gen 5 in Light
+In HD choose **VHO+** or **VHO+ Mono**, then check **GEN5 Map**. To return to GEN2, clear it. Changing to a different type of HUD also clears it. Press **APPLY** with FH6 closed.
 
-If a separate map tool redirects a seasonal map folder or the profile folder, switch it back in that tool before applying or removing VHO. Keep its files intact.
-
-1. Close FH6 and VHO. If you installed a legacy standalone HD map, use its original rollback tool first.
-2. Extract [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) to a new folder. Open the folder containing `VHO.exe`.
-3. Extract the [Gen 5 map files](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) **into that folder**. Merge the `maps` directory. Keep the files out of the game’s Content folder.
-
-```text
-VHO 1.0 Beta Build 1134 Light/
-├── VHO.exe
-└── maps/
-    └── GEN5/
-        └── mediapc/
-            └── UI/
-                └── Textures/
-                    └── Data_Bound/
-                        ├── Map_Brio_Spring/
-                        ├── Map_Brio_Summer/
-                        ├── Map_Brio_Autumn/
-                        └── Map_Brio_Winter/
-```
-
-Reopen VHO and select a terrain preset such as **VHO+** or **VHO+ Mono**. Under **HUD**, check **GEN5 Map**, then press **APPLY**. The same terrain requirement applies in Full Suite. Choosing a non-terrain layout clears the Gen 5 selection.
-
-If the checkbox stays grey, check the preset and look for an extra folder such as `maps/maps/GEN5`. The image below shows Light after detecting the files. GEN2 stays selected until you check the box.
-
-![GEN5 Map available in VHO Light with VHO+ selected and the optional map files present](images/1134/hud-addon.png)
-
-To return to GEN2, keep a terrain preset, clear **GEN5 Map** and apply again.
-
-To keep the original minimap style instead of a terrain preset, choose **VHO (no terrain)**.
+If an older map tool redirects a folder, use that tool to restore the original location first. Keep its backups.
 
 ### Check the map in FH6
 
@@ -90,15 +62,19 @@ The overhead minimap turns with your car. It zooms out as you speed up in free r
 
 There are 340 map tiles, 85 per season. Gen 5 reserves the 24 highest-detail tiles for busy areas and drift zones. The other 61 use a lower resolution to keep the download smaller.
 
-[Explore Full Suite scenery](menus-and-boot.md#gen5-hd-textures)
+[Explore HD scenery](menus-and-boot.md#gen5-hd-textures)
+
+## Pause screen
+
+Choose **VHO Dark Tree Menus** for a larger **PAUSED** label at the top. A faint violet trail behind the parked car replaces the moving lines. Check the name and location at your usual HUD scale. This effect is separate from driving smoke.
 
 ## Car-card effects
 
-Full Suite includes additional cosmetic effects. Tire smoke comes off the rear tires on the car card and builds with speed. When the car speeds up further, sparks and a trail follow it. The card shows cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Speed streaks start behind the front tire. These effects still need an in-game check in Build 1134.
+HD includes additional cosmetic effects. Tire smoke comes off the rear tires on the car card and builds with speed. When the car speeds up further, sparks and a trail follow it. The card shows cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Speed streaks start behind the front tire. These effects still need an in-game check in Build 1137.
 
 ## Night effects
 
-With a VHO HUD in Full Suite, **Night FX** adds lighting to the driving card. Look for headlight glow and a red rear edge on supported car cards when the lights are on. It only changes the card, not the world around you. The headlight glow is a warm cream color. [Research notes](notes/car-card-and-menu-research.md).
+With a VHO HUD in HD, **Night FX** adds lighting to the driving card. Look for headlight glow and a red rear edge on supported car cards when the lights are on. It only changes the card, not the world around you. The headlight glow is a warm cream color. [Research notes](notes/car-card-and-menu-research.md).
 
 HUD colors are also 15% brighter at night. Actual brightness still needs a check in FH6.
 

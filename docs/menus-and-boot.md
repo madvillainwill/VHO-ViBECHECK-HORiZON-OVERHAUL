@@ -2,7 +2,7 @@
 
 [← Back to VHO](README.md)
 
-The darker panels and sharper outlines still need an in-game check for spacing and navigation.
+In experimental Full Suite 1136, **VHO Dark Tree Menus** gives the vinyl catalog and editor picker four rows, or five when space allows. Check a wide design and a tall one for clipping before resharing. The upgrade strip stays horizontal. Try its last part, open the basket and go back to check that focus returns to the same part.
 
 If another theme redirects a menu folder, switch back to the original folder in the theme manager before you apply or remove VHO. The installer checks that folder even when both themes use an identical page.
 

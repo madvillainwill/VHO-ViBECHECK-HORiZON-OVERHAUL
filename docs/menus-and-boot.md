@@ -2,7 +2,7 @@
 
 [← Back to VHO](README.md)
 
-In experimental Full Suite 1136, the **VHO Dark Tree Menus** layout gives the vinyl catalog and editor picker four rows, or five when space allows. Check a wide design and a tall one for clipping before resharing. The upgrade strip stays horizontal. Try its last part, open the basket and go back to check that focus returns to the same part.
+In both editions, the **VHO Dark Tree Menus** layout gives the vinyl catalog and editor picker four rows, or five when space allows. Check a wide design and a tall one for clipping before resharing. The upgrade strip stays horizontal. Try its last part, open the basket and go back to check that focus returns to the same part.
 
 If another theme redirects a menu folder, switch back to the original folder in the theme manager before you apply or remove VHO. The installer checks that folder even when both themes use an identical page.
 
@@ -42,9 +42,17 @@ Upgrade and paint menus, keyboard and controller prompts, Tune spacing and Convo
 
 Having trouble with a menu? Close FH6, choose **Vanilla Menus** and press **APPLY**. If the supercharger screen crashes, please [report the car, input device and last action](mailto:will@vibecheckcarclub.net). The cause is still open.
 
+## Roadside textures and tire smoke
+
+Keep both off for the original scenery. These options in HD need a driving check.
+
+- **HUD → Roadside textures** applies Detail to cones, barriers and fences. Uncheck it and press **APPLY** to undo. Restore a separate Daikoku tester first.
+- **TOOLS → Local experiments** lets you test one source at a time. Marker adds bright pink and cyan checks on purpose. Choose Detail to see the finish.
+- **Tire smoke** starts with Native 2K. Try Upscale 4K separately and compare mist and frame times. Use **Apply tests** and **Restore tests** with FH6 closed. Keep `Experiments.zip` packed beside `VHO.exe`.
+
 ## Drive Lab
 
-In Full Suite, turn on **HUD → HD scenery** to unlock **TOOLS → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
+In HD, turn on **HUD → HD scenery** to unlock **TOOLS → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
 
 - **Distant trees → Detail only**. VHO builds the extra tree detail from the matching original FH6 archive. If your game files differ, leave tree detail off. Keep your original VHO folder for its backup.
 - **Fades only** lets tree animation and shading fade farther out. **Detail + fades** combines both changes. Neither setting moves the tree models.
@@ -54,9 +62,9 @@ Start with one scenery option on a familiar road. If you have little free video 
 
 ## Weather fix and No Traffic
 
-Both installers put the following options under **QOL**. The suggested setup enables No Traffic.
+Both installers put the following options under **QOL**. No Traffic and Weather fix start unchecked.
 
-![Light QOL showing the weather warning, traffic, sound options and the two separate downloads](images/1134/qol.png)
+![Lite QOL showing the weather warning, traffic, sound options and the two separate downloads](images/1137/qol.png)
 
 - **Weather fix** tries to keep Photo Mode weather in free roam. Some sessions reset it. While it is on, avoid **Default** and **Reset** for both time and weather. **FH6 can crash even with the warning visible.**
 - **No Traffic** removes traffic and Drivatars in free roam. Street races may lose traffic too.
@@ -86,7 +94,7 @@ If another mod already put a `version.dll` there, VHO leaves it alone.
 
 ## Overhauled signage
 
-Enable **HD scenery** in Full Suite to include the new signage. The map add-on for Light contains only map tiles.
+Enable **HD scenery** in HD to include the new signage.
 
 The set covers signs, festival flags and screens, club icons, flower clusters, a tunnel sign and a workshop crate.
 
@@ -96,7 +104,7 @@ Extract the whole download and keep the `Custom` and `maps` folders next to `VHO
 
 ## HD scenery and maps
 
-In Full Suite, choose **HD scenery** for the detailed world textures below. **Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. The **GEN5 Map** checkbox works independently of scenery. In Light, [install the map add-on](hud-maker.md#gen5-in-light) to get those tiles.
+In HD, choose **HD scenery** for the detailed world textures below. **Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. The **GEN5 Map** checkbox works independently of scenery.
 
 - **Cherry trees:** a 4K spring texture, three other seasonal canopies and three bark textures.
 - **Foliage and trees:** 22 leaf and petal textures, plus 47 tree atlas and bark textures.

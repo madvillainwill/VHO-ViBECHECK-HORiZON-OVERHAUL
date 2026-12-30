@@ -76,7 +76,7 @@ Under **TOOLS**, clear **Check on launch** to stop checking GitHub automatically
 
 Close FH6. For regular VHO changes, use **TOOLS → Remove installed mods**. To remove Fast Startup, go to **QOL → Fast Startup → Remove**.
 
-Basic **Roadside textures** comes off with regular removal. For tire smoke and custom Daikoku tests, open **TOOLS → Local experiments**. Use **Recover tests** after an interruption and **Restore tests** before switching builds. Restore a separate tester with its own controls.
+Regular removal also clears the basic **Roadside textures** option. For tire smoke and custom Daikoku tests, open **TOOLS → Local experiments**. Use **Recover tests** after an interruption and **Restore tests** before switching builds. Restore a separate tester with its own controls.
 
 <details>
 <summary><b>Restore a HUD, check a conflict or repair game files</b></summary>
@@ -95,7 +95,7 @@ Some car titles can overlap the character on the car card. On the 1974 Mazda 808
 
 [The FH6 Modding Handbook](VHO-Handbook.pdf) · 14 pages · PDF
 
-See the game’s typefaces, trace a cherry blossom to its particle effect and compare stock textures with the Full Suite versions. The first few pages collect comments the developers left in the menus.
+See the game’s typefaces, trace a cherry blossom to its particle effect and compare stock textures with the HD versions. The first few pages collect comments the developers left in the menus.
 
 [Methods to Retire](VHO-Methods-to-Retire.pdf) · 8 pages · PDF
 

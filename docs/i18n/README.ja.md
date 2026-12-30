@@ -21,8 +21,8 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO は単体で使
 
 保存したプリセットの読み込みと元のファイルの復元に使うため、以前の VHO フォルダーは残してください。
 
-<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="スモークテールを装着してドリフトするWRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白いボディに黒いマツダのエンブレム"></p>
-<p align="center"><a href="../images/shots/README.md">ゲーム内の写真を全9枚見る</a></p>
+<p align="center"><a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt="BMW 850CSi · 暗色のアップグレードメニューとスモークレンズ"></a> <a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt="Skyline GT-R · 黒いエンブレムとバンパー、2本のマフラー"></a></p>
+<p align="center"><a href="../images/shots/README.md">ゲーム内のギャラリー</a></p>
 
 VHO Full で **Vehicle customization** をオンにすると **CARS** タブが表示されます。画像や動画は **MEDIA** で設定します。**HD scenery** をオンにすると **TOOLS → Drive Lab** が使えます。
 
@@ -52,7 +52,9 @@ Fast Startup の更新に失敗しても再試行できます。インストー�
 
 ## HUDと外装トリム
 
-<img src="../images/shots/02-cockpit.jpg" width="100%" alt="コルベットの運転席から見た画面右上の車両カード">
+<img src="../images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer · ドリフト中のレーダーと回転計">
+
+<img src="../images/shots/silvia-pause-map.jpg" width="100%" alt="Silvia K’s · ポーズ画面のマップと車両カード">
 
 <img src="../images/shots/07-fairlady.jpg" width="100%" alt="フェアレディZ 432のバンパーを比較。左はブラック、右は純正クローム">
 <p align="center"><em>フェアレディZ 432　変更後（ブラック）／変更前（クローム）</em></p>

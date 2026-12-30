@@ -21,8 +21,8 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO läuft eigenst�
 
 Behalte deinen bisherigen VHO-Ordner, damit VHO deine gespeicherten Profile findet und die Originaldateien wiederherstellen kann.
 
-<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI im Drift mit abgedunkelten Rückleuchten"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="Schwarzes Mazda-Emblem auf weißem Lack"></p>
-<p align="center"><a href="../images/shots/README.md">Alle neun Bilder ansehen</a></p>
+<p align="center"><a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt="BMW 850CSi · Dunkles Tuningmenü und abgedunkelte Leuchten"></a> <a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt="Skyline GT-R · Schwarzes Emblem, schwarzer Stoßfänger und zwei Endrohre"></a></p>
+<p align="center"><a href="../images/shots/README.md">Bilder aus dem Spiel</a></p>
 
 In VHO Full blendet **Vehicle customization** den Reiter **CARS** ein. **MEDIA** ist für Bilder und Videos. Aktiviere **HD scenery** für **TOOLS → Drive Lab**.
 
@@ -52,7 +52,9 @@ Nach einem fehlgeschlagenen Fast Startup-Update kannst du es erneut versuchen. B
 
 ## HUD und Zierleisten
 
-<img src="../images/shots/02-cockpit.jpg" width="100%" alt="Corvette-Cockpit mit Fahrzeugkarte oben rechts">
+<img src="../images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer · Radar und Drehzahlmesser beim Driften">
+
+<img src="../images/shots/silvia-pause-map.jpg" width="100%" alt="Silvia K’s · Karte im Pausenmenü mit Fahrzeugkarte">
 
 <img src="../images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 mit schwarzer Stoßstange links und verchromter Stoßstange rechts">
 <p align="center"><em>Fairlady Z 432 · Nachher (schwarz) / Vorher (Chrom)</em></p>

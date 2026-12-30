@@ -21,8 +21,8 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO 可独立运行
 
 请保留之前的 VHO 文件夹，以便 VHO 找到已保存的预设并还原原始文件。
 
-<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="装有熏黑尾灯的 WRX STI 正在漂移"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白色车身上的黑色马自达车标"></p>
-<p align="center"><a href="../images/shots/README.md">查看全部九张游戏截图</a></p>
+<p align="center"><a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt="BMW 850CSi · 深色升级菜单和熏黑前灯"></a> <a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt="Skyline GT-R · 黑色车标、保险杠和双排气尾管"></a></p>
+<p align="center"><a href="../images/shots/README.md">游戏内画廊</a></p>
 
 在 VHO Full 中开启 **Vehicle customization** 即可显示 **CARS** 选项卡。图片和视频在 **MEDIA** 中设置。开启 **HD scenery** 后可使用 **TOOLS → Drive Lab**。
 
@@ -52,7 +52,9 @@ Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检
 
 ## 驾驶界面与车身饰条
 
-<img src="../images/shots/02-cockpit.jpg" width="100%" alt="从科尔维特驾驶舱看右上角的车辆卡片">
+<img src="../images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer · 漂移时的雷达和转速表">
+
+<img src="../images/shots/silvia-pause-map.jpg" width="100%" alt="Silvia K’s · 暂停地图和车辆卡片">
 
 <img src="../images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 后保险杠对比，左侧为黑色，右侧为原厂镀铬">
 <p align="center"><em>Fairlady Z 432 · 改装后（黑色）／改装前（镀铬）</em></p>

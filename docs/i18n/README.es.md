@@ -21,8 +21,8 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funciona por s�
 
 Conserva la carpeta anterior de VHO para que pueda encontrar tus ajustes guardados y restaurar los archivos originales.
 
-<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI derrapando con pilotos traseros ahumados"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="Emblema negro de Mazda sobre pintura blanca"></p>
-<p align="center"><a href="../images/shots/README.md">Ver las nueve capturas</a></p>
+<p align="center"><a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt="BMW 850CSi · Menú de mejoras oscuro y faros oscurecidos"></a> <a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt="Skyline GT-R · Emblema y parachoques negros y doble escape"></a></p>
+<p align="center"><a href="../images/shots/README.md">Galería del juego</a></p>
 
 En VHO Full, activa **Vehicle customization** para ver la pestaña **CARS**. Usa **MEDIA** para las imágenes y los vídeos. Activa **HD scenery** para acceder a **TOOLS → Drive Lab**.
 
@@ -52,7 +52,9 @@ Ahora puedes reintentar una actualización fallida de Fast Startup. Si falta el 
 
 ## HUD y acabados
 
-<img src="../images/shots/02-cockpit.jpg" width="100%" alt="Vista desde el Corvette con la ficha del coche arriba a la derecha">
+<img src="../images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer · Radar y tacómetro durante un derrape">
+
+<img src="../images/shots/silvia-pause-map.jpg" width="100%" alt="Silvia K’s · Mapa de pausa y ficha del coche">
 
 <img src="../images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 con el parachoques negro a la izquierda y cromado a la derecha">
 <p align="center"><em>Fairlady Z 432 · Después (negro) / Antes (cromo)</em></p>

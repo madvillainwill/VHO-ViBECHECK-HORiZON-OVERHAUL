@@ -21,8 +21,8 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO는 단독으로
 
 VHO가 저장된 프리셋을 찾고 원본 파일을 복원할 수 있도록 이전 VHO 폴더를 보관하세요.
 
-<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="스모크 후미등을 장착하고 드리프트하는 WRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="흰 차체에 검은색 마쓰다 엠블럼"></p>
-<p align="center"><a href="../images/shots/README.md">게임 사진 9장 모두 보기</a></p>
+<p align="center"><a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt="BMW 850CSi · 어두운 업그레이드 메뉴와 전면 렌즈"></a> <a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt="Skyline GT-R · 검은 엠블럼과 범퍼, 듀얼 배기구"></a></p>
+<p align="center"><a href="../images/shots/README.md">게임 내 갤러리</a></p>
 
 VHO Full에서 <strong>Vehicle customization</strong>을 켜면 <strong>CARS</strong>탭이 나타납니다. 사진과 동영상은 <strong>MEDIA</strong>에서 설정하세요. <strong>HD scenery</strong>를 켜면 <strong>TOOLS → Drive Lab</strong>을 사용할 수 있습니다.
 
@@ -52,7 +52,9 @@ Fast Startup 업데이트에 실패하면 다시 시도할 수 있습니다. 설
 
 ## HUD와 외장 트림
 
-<img src="../images/shots/02-cockpit.jpg" width="100%" alt="콜벳 운전석 시점에서 오른쪽 위에 표시되는 차량 카드">
+<img src="../images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer · 드리프트 중 레이더와 회전 속도계">
+
+<img src="../images/shots/silvia-pause-map.jpg" width="100%" alt="Silvia K’s · 일시 정지 지도와 차량 카드">
 
 <img src="../images/shots/07-fairlady.jpg" width="100%" alt="페어레이디 Z 432의 검은색 범퍼(왼쪽)와 크롬 범퍼(오른쪽)">
 <p align="center"><em>페어레이디 Z 432 · 변경 후(블랙) / 변경 전(크롬)</em></p>

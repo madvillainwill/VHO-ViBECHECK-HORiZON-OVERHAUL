@@ -1,8 +1,8 @@
-<h1 align="center">ViBECHECK HORiZON OVERHAUL</h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL" width="100%"></picture></h1>
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></p>
 
-<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="带紫色点缀和黑色轮毂的黑色旅行车"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="装有熏黑尾灯的红黑双色科尔维特"></p>
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="装有熏黑尾灯的 WRX STI 正在漂移"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白色车身上的黑色马自达车标"></p>
 <p align="center"><a href="../images/shots/README.md">查看全部九张游戏截图</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
@@ -52,9 +52,9 @@ Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检
 
 ## 驾驶界面与车身饰条
 
-<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="科尔维特驾驶舱视角，左侧为小地图，右侧为车辆卡片">
+<img src="../images/shots/02-cockpit.jpg" width="100%" alt="从科尔维特驾驶舱看右上角的车辆卡片">
 
-<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="使用黑色饰条的 Fairlady Z 432"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="同一辆车原来的镀铬饰条"></p>
+<img src="../images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 后保险杠对比，左侧为黑色，右侧为原厂镀铬">
 <p align="center"><em>Fairlady Z 432 · 改装后（黑色）／改装前（镀铬）</em></p>
 
 [小地图与世界地图](../hud-maker.md#hd-map)

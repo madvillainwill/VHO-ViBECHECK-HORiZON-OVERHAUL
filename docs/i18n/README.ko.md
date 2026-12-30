@@ -4,7 +4,7 @@
 
 ## 다운로드
 
-**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 일반 버전 · 7z
+**[VHO Full Suite · 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Full-Suite.7z)** · 7z · [최신 버전 확인](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/latest)
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO는 단독으로 실행됩니다. 일부 인기 모드와 추가 기능에 대해서만 호환성을 확인했습니다.
 
@@ -57,4 +57,4 @@ Fast Startup 업데이트에 실패하면 다시 시도할 수 있습니다. 설
 
 ## 가이드 및 문서
 
-[Visual FX & Dev Notes (PDF)](../notes/visual-fx-and-dev-notes.pdf) · [HUD](../hud-maker.md) · [메뉴](../menus-and-boot.md) · [차량](../custom.md) · [연구 자료](../notes/README.md) · [향후 계획](ROADMAP.ko.md) · [릴리스 노트(영어)](../CHANGELOG.md#build-1134) · [의견 보내기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[FH6 모딩 가이드 (PDF, 영어)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [메뉴](../menus-and-boot.md) · [차량](../custom.md) · [연구 자료](../notes/README.md) · [향후 계획](ROADMAP.ko.md) · [릴리스 노트(영어)](../CHANGELOG.md#build-1134) · [의견 보내기](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)

@@ -43,15 +43,17 @@ Check counter placement, colors and warning timing in FH6 with your usual HUD sc
 
 ## HD map
 
-**GEN2** is the default map in Light. **GEN5 Map** sharpens the minimap and pause map using 340 tiles across four seasons. Full Suite includes GEN5 and starts with it on. You can turn it off independently of HD scenery and vehicle customization.
+**GEN2** is the default map in Light. **Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Full Suite includes Gen 5 and starts with it on. You can turn it off independently of HD scenery and vehicle customization.
 
-### GEN5 in Light
+<a name="gen5-in-light"></a>
+
+### Gen 5 in Light
 
 If a separate map tool redirects a seasonal map folder or the profile folder, switch it back in that tool before applying or removing VHO. Keep its files intact.
 
 1. Close FH6 and VHO. If you installed a legacy standalone HD map, use its original rollback tool first.
 2. Extract [Light](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-Light.7z) to a new folder. Open the folder containing `VHO.exe`.
-3. Extract the [GEN5 Map add-on](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) **into that folder**. Merge the `maps` directory. Keep the files out of the game’s Content folder.
+3. Extract the [Gen 5 map files](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v1.0-beta.1134/VHO-1.0-Beta-Build-1134-GEN5-Map.7z) **into that folder**. Merge the `maps` directory. Keep the files out of the game’s Content folder.
 
 ```text
 VHO 1.0 Beta Build 1134 Light/
@@ -68,7 +70,7 @@ VHO 1.0 Beta Build 1134 Light/
                         └── Map_Brio_Winter/
 ```
 
-Reopen VHO and select a terrain preset such as **VHO+** or **VHO+ Mono**. Under **HUD**, check **GEN5 Map**, then press **APPLY**. The same terrain requirement applies in Full Suite. Choosing a non-terrain layout clears the GEN5 selection.
+Reopen VHO and select a terrain preset such as **VHO+** or **VHO+ Mono**. Under **HUD**, check **GEN5 Map**, then press **APPLY**. The same terrain requirement applies in Full Suite. Choosing a non-terrain layout clears the Gen 5 selection.
 
 If the checkbox stays grey, check the preset and look for an extra folder such as `maps/maps/GEN5`. The image below shows Light after detecting the files. GEN2 stays selected until you check the box.
 
@@ -82,9 +84,11 @@ To keep the original minimap style instead of a terrain preset, choose **VHO (no
 
 The overhead minimap turns with your car. It zooms out as you speed up in free roam and stays closer in races. To check a missing arrow, compare the same convoy partner on the minimap, at its edge, on the compass and on the pause map. Stop and drive slowly. Repeat at the Estate and after leaving it. Arrow visibility still needs in-game confirmation.
 
-### GEN5 terrain detail
+<a name="gen5-terrain-detail"></a>
 
-Each season uses 85 map tiles. GEN5 reserves the 24 highest-detail tiles for busy areas and drift zones. The other 61 use a lower resolution to keep the download smaller.
+### Gen 5 terrain detail
+
+There are 340 map tiles, 85 per season. Gen 5 reserves the 24 highest-detail tiles for busy areas and drift zones. The other 61 use a lower resolution to keep the download smaller.
 
 [Explore Full Suite scenery](menus-and-boot.md#gen5-hd-textures)
 

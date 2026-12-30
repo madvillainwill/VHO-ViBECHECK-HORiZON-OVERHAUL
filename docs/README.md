@@ -1,9 +1,9 @@
-# ViBECHECK HORiZON OVERHAUL
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL" width="100%"></picture></h1>
 
 <p align="center"><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="images/shots/01-purple-on-black.jpg" width="49%" alt="Black wagon with purple accents and black wheels"> <img src="images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="Red and black Corvette with smoked taillights and black lettering"></p>
-<p align="center"><a href="images/shots/README.md">View all nine photos</a></p>
+<p align="center"><img src="images/shots/01-wrx-drift.jpg" width="49%" alt="WRX STI sliding through a bend with a dark rear lens under the wing"> <img src="images/shots/03-mazda.jpg" width="49%" alt="Black Mazda emblem on the white nose of a Mazdaspeed3"></p>
+<p align="center"><a href="images/shots/README.md">Explore nine labeled views</a></p>
 
 **[VHO 1.0 Beta · Build 1134](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v1.0-beta.1134)** speeds up large car installations and checks for redirected folders before removal. Choose one installer for Forza Horizon 6 on Windows 10 or 11 with the Xbox app or PC Game Pass.
 
@@ -33,7 +33,7 @@ Try the minimalist HUD and extra vinyl editor rows with [VHO 1.0 Beta · Build 1
 
 ## A driving screen you can read at a glance
 
-<img src="images/shots/03-corvette-cockpit.jpg" width="100%" alt="Corvette cockpit with the minimap at lower left, car card at upper right and drift radar below">
+<img src="images/shots/02-cockpit.jpg" width="100%" alt="Corvette cockpit with its matching red car card in the upper right">
 
 The minimap shows real roads and buildings. Your own car, in its own paint, sits in the corner. Move, resize or hide any part with the HUD Maker.
 
@@ -41,7 +41,7 @@ The minimap shows real roads and buildings. Your own car, in its own paint, sits
 
 Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. A slider sets how dark the lights get. You can also change the badge color, take the badges off, or fit bigger exhaust pipes.
 
-<p align="center"><img src="images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Green Fairlady Z 432 with black trim around the rear lights and bumper"> <img src="images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="The same Fairlady Z 432 with chrome around the rear lights and bumper"></p>
+<img src="images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right">
 <p align="center"><em>Fairlady Z 432 · After (black trim) / Before (chrome trim)</em></p>
 
 ## Scenery in Full Suite

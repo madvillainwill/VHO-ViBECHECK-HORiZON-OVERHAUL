@@ -40,10 +40,9 @@ On the 1974 Mazda 808 wagon, **Badges** controls the grille and the trim above t
 
 ### Fairlady Z 432
 
-Look at the bumper and the trim around the tail lights. The two photos show the same car from different angles.
+Compare the bumper below the taillights. The left view has **Chrome blackout** enabled. The right shows the earlier chrome finish from a lower angle.
 
-<p align="center"><img src="images/shots/04-fairlady-black-trim.jpg" width="49%" alt="Green Fairlady Z 432 with black trim around the rear lights and bumper"> <img src="images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="The same Fairlady Z 432 with chrome around the rear lights and bumper"></p>
-<p align="center"><em>After · Black trim / Before · Chrome trim</em></p>
+<img src="images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right">
 
 ## Media
 

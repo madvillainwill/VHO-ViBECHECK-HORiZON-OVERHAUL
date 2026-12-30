@@ -1,8 +1,8 @@
-<h1 align="center">ViBECHECK HORiZON OVERHAUL</h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL" width="100%"></picture></h1>
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="../images/shots/01-purple-on-black.jpg" width="49%" alt="紫のアクセントと黒いホイールを備えた黒のワゴン"> <img src="../images/shots/02-corvette-smoked-lights.jpg" width="49%" alt="スモークテールを装着した赤と黒のコルベット"></p>
+<p align="center"><img src="../images/shots/01-wrx-drift.jpg" width="49%" alt="スモークテールを装着してドリフトするWRX STI"> <img src="../images/shots/03-mazda.jpg" width="49%" alt="白いボディに黒いマツダのエンブレム"></p>
 <p align="center"><a href="../images/shots/README.md">ゲーム内の写真を全9枚見る</a></p>
 
 **VHO 1.0 Beta · Build 1134** · Windows 10/11 · Xbox app · PC Game Pass · vibecheck, LLC
@@ -52,9 +52,9 @@ Fast Startup の更新に失敗しても再試行できます。インストー�
 
 ## HUDと外装トリム
 
-<img src="../images/shots/03-corvette-cockpit.jpg" width="100%" alt="コルベットの運転席から見たHUD。左にミニマップ、右に車両カード">
+<img src="../images/shots/02-cockpit.jpg" width="100%" alt="コルベットの運転席から見た画面右上の車両カード">
 
-<p align="center"><img src="../images/shots/04-fairlady-black-trim.jpg" width="49%" alt="トリムを黒くしたフェアレディZ 432"> <img src="../images/shots/09-fairlady-chrome-trim.jpg" width="49%" alt="同じ車のクロームトリム"></p>
+<img src="../images/shots/07-fairlady.jpg" width="100%" alt="フェアレディZ 432のバンパーを比較。左はブラック、右は純正クローム">
 <p align="center"><em>フェアレディZ 432　変更後（ブラック）／変更前（クローム）</em></p>
 
 [ミニマップとワールドマップ](../hud-maker.md#hd-map)

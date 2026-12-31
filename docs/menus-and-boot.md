@@ -2,9 +2,11 @@
 
 [← Back to VHO](README.md)
 
-In either edition, try **VHO Dark Tree Menus** for the garage. Both dark layouts target four rows in the vinyl catalog and editor picker, or five when space allows. Check a wide design and a tall one for clipping before resharing. The upgrade strip stays horizontal. Try its last part, open the basket and go back to check that focus returns to the same part.
+Full and Lite both have the dark menus. The dark layouts aim for four rows in the vinyl catalog and editor picker, or five if there’s room. The upgrade strip stays horizontal.
 
-If another theme redirects a menu folder, switch back to the original folder in the theme manager before you apply or remove VHO. The installer checks that folder even when both themes use an identical page.
+Still to check in the game: the extra vinyl rows, upgrade and paint menus, button prompts, Tune spacing and Convoy.
+
+Using another theme that redirects a menu folder? Switch back to the original folder in that theme manager before you apply or remove VHO.
 
 Pick one under **HUD → Menu layout**. Your HUD preset doesn't change it.
 
@@ -16,39 +18,37 @@ Pick one under **HUD → Menu layout**. Your HUD preset doesn't change it.
 
 <img src="images/shots/06-vinyl-editor.jpg" width="100%" alt="Dark layer list beside the side view of a black and red livery in the vinyl editor">
 
-This view shows the dark layer list in the livery editor. The extra rows in the experimental vinyl picker still need an in-game check.
+The dark layer list in the livery editor.
 
 Title controls sit at the top left. The game and VHO versions stay at the bottom left.
 
-In Pause and its submenus, the shared button prompts sit beside your profile at the top left. Each prompt has a plain light grey outline. With VHO Dark Tree Menus, look for **PAUSED** at the top center and a subtle purple haze behind the car. Check that your name stays readable on the darker backdrop.
+In Pause and its submenus, the shared button prompts sit beside your profile at the top left. Each prompt has a plain light grey outline. With VHO Dark Tree Menus, you also get **PAUSED** at the top center and a faint purple haze behind the car.
 
 The start menu buttons are one size, each with a thin single-color outline. Arrows mark rows that open another list.
 
 **VHO Dark Tree Menus**
 
 - A main row shows its list beside it when you land on it. In the garage, that takes a quarter of a second, so holding the key doesn't race through the rows. Enter or Right goes in, Left or Esc comes back. The column you aren't in fades.
-- The map stays at the bottom left. The driving minimap uses the same overhead angle as the pause map and rotates with your car. [Friend and convoy arrows](hud-maker.md#hd-map) still need a check in free roam and at the Estate.
+- The map stays at the bottom left. The driving minimap uses the same overhead angle as the pause map and rotates with your car. [More on the map](hud-maker.md#hd-map).
 - Each garage submenu starts level with its category, including **Cars → My Cars** and **Buy & Sell → Autoshow**. Right targets the first available item. Left targets its parent category.
-- With **VHO Dark Tree Menus**, upgrade and paint menus show details on the left and a row of big tiles along the bottom, with the car in clear view. Look for **Engine Swaps and Bodykits** in English. The basket and the saved tune and design lists keep their old look for now.
+- With **VHO Dark Tree Menus**, upgrade and paint menus show details on the left and a row of big tiles along the bottom, with the car in clear view. The basket and the saved tune and design lists keep their old look for now.
 - In **Tune**, branches connect each category to its settings, including **Brake**. Driving physics stay unchanged.
 - With **VHO Dark Tree Menus**, the world map is already picked when you pause, so one press opens it. Down from **Exit Game** gets you there too.
 - The tab for new and used cars is now just **Buy Cars**.
 - **Convoy** gives the driver and car columns more room. The roster keeps the car class. The floating class badge is hidden.
 - The menu and driving car cards share the same size and tilt. The player strip keeps the CREDITS label.
 
-Upgrade and paint menus, keyboard and controller prompts, Tune spacing and Convoy navigation still need in-game checks.
-
 **Menu opacity** in the HUD tab fades the panels down to 30%. Words and pop-ups stay solid.
 
-Having trouble with a menu? Close FH6, choose **Vanilla Menus** and press **APPLY**. If the supercharger screen crashes, please [report the car, input device and last action](mailto:will@vibecheckcarclub.net). The cause is still open.
+Having trouble with a menu? Close FH6, choose **Vanilla Menus** and press **APPLY**. If the supercharger screen crashes, [send me a bug report](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) with the car, the controller or keyboard you used and the last thing you pressed. I haven’t found the cause yet.
 
 ## Roadside textures and tire smoke
 
-Keep both off for the original scenery. These options in HD need a driving check.
+Leave both off for the original look. I still need to drive with these in HD.
 
 - **HUD → Roadside textures** applies Detail to cones, barriers and fences. Uncheck it and press **APPLY** to undo. Restore a separate Daikoku tester first.
-- **TOOLS → Local experiments** lets you test one source at a time. Marker adds bright pink and cyan checks on purpose. Choose Detail to see the finish.
-- **Tire smoke** starts with Native 2K. Try Upscale 4K separately and compare mist and frame times. Use **Apply tests** and **Restore tests** with FH6 closed. Keep `Experiments.zip` packed beside `VHO.exe`.
+- **TOOLS → Local experiments** changes one thing at a time. Marker is bright pink and cyan on purpose. Detail is the real finish.
+- **Tire smoke** starts with Native 2K. Upscale 4K is a separate option. Use **Apply tests** and **Restore tests** with FH6 closed. Keep `Experiments.zip` packed beside `VHO.exe`.
 
 ## Drive Lab
 
@@ -58,11 +58,11 @@ In Full, turn on **HUD → HD scenery** to unlock **TOOLS → Drive Lab**. All t
 - **Fades only** lets tree animation and shading fade farther out. **Detail + fades** combines both changes. Neither setting moves the tree models.
 - **Grass → Longer fade** extends visibility. **Dense · higher cost** keeps the longer range and adds layers. Pick one.
 
-Start with one scenery option on a familiar road. If you have little free video memory, skip distant tree detail and dense grass. I still need in-game comparisons of memory use and how abruptly scenery appears.
+Turn on one at a time and drive a road you know. If you’re short on video memory, skip distant tree detail and dense grass. I haven’t measured memory use in the game yet.
 
 ## Weather fix and No Traffic
 
-Both installers put the following options under **QOL**. No Traffic and Weather fix start unchecked.
+These are under **QOL** in Full and Lite. Both start unchecked.
 
 ![Lite QOL showing the weather warning, traffic, sound options and the two separate downloads](images/1137/qol.png)
 
@@ -110,4 +110,4 @@ In Full, choose **HD scenery** for the detailed world textures below. **GEN6** s
 - **Foliage and trees:** 22 leaf and petal textures, plus 47 tree atlas and bark textures.
 - **Ground:** 14 road and ground textures, four groundcover textures and a higher-detail festival grass.
 
-Actual performance depends on the game’s streaming. To go back to the original scenery, clear **HD scenery** and press **APPLY**. You can leave **GEN6 Map** on.
+How it runs depends on how FH6 streams textures. To go back to the original scenery, clear **HD scenery** and press **APPLY**. You can leave **GEN6 Map** on.

@@ -25,8 +25,6 @@ Before returning to 484, close FH6 and use **TOOLS → Remove installed mods** i
 
 ## Report a bug
 
-Preview testers can get a credit in the VHO launcher. Tell me which name to use or ask to stay anonymous.
-
 Include your build number, Full or Lite edition and the steps that led to the issue. For fitment problems, add the car, bumper and a side or rear screenshot.
 
 **[Report a VHO bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml)** · [Join the Discord](https://discord.gg/JWDcbVCrRS)
@@ -122,6 +120,6 @@ VHO changes game screens, textures and XML files. Modding still carries account 
 
 Created by **madvillainwill**. Thanks to HUUSTL3R, Extressado, MikeSaito, Bigdaddy2I42, TheBlackHand666, TigerHix, MadMERCY, ItsReaperGirl, TheCordisDie and Nelethor for the tools and ideas that inspired VHO.
 
-[Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318) · [Send feedback](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318) · [Report a bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
 <sub>[HUD Maker](hud-maker.md) · [Menus](menus-and-boot.md) · [Cars and media](custom.md) · [Release notes](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Source](../source/README.md) · [Research](notes/README.md) · [Try it in your browser](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/)</sub>

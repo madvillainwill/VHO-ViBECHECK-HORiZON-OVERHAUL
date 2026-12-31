@@ -67,8 +67,6 @@ Fast Startup の更新に失敗しても再試行できます。インストー�
 
 [FH6 MOD 制作ガイド (PDF, 英語)](../VHO-Handbook.pdf) · [HUD](../hud-maker.md) · [メニュー](../menus-and-boot.md) · [車両](../custom.md) · [調査資料](../notes/README.md) · [リリースノート（英語）](../CHANGELOG.md#vho-20) · [クレジット](../README.md#credits) · [意見を送る](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
 
-## 正式リリース前のテストにご協力ください
-
-VHO はエントリーモデルからミドルレンジ、ハイエンドまで幅広い PC を想定して設計しています。正式リリース前にテストにご協力いただいた方のお名前をランチャーのクレジットに掲載します。掲載するお名前をお知らせください。匿名も選べます。一度しか起きなかった不具合でも、ご報告いただけると助かります。
+## 不具合を報告する
 
 [不具合を報告する](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [Discord に参加する](https://discord.gg/JWDcbVCrRS)

@@ -2,9 +2,11 @@
 
 [← Back to VHO](README.md) · [Try it in your browser ↗](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize)
 
-Start with **VHO+**. Choose **HUD → HUD Maker → Quick start** for offline help or press **F1** in the editor. Save a layout before experimenting.
+Start with **VHO+**. Choose **HUD → HUD Maker → Quick start** for offline help or press **F1** in the editor. Save a layout before you start moving things.
 
-Both editions include **Minimalist**. Set the game’s proximity radar to bottom right. Check the single translucent map below the compass and the rear warning at maximum third-person field of view.
+Still to check in the game: arrows around the Estate, rear warning timing, the car card effects and night brightness.
+
+**Minimalist** is in Full and Lite. Set the FH6 proximity radar to bottom right. You get one see-through map below the compass and the rear warning.
 
 Under the preset list, use **Customize HUD** to edit your layout. **Restore HUD** appears when VHO has a backup. Choose a saved `HUD-*.zip`, review the layout and press **APPLY** to restore it. Under **In-game photos**, select **190E** or **Supra · HUD** to enlarge an earlier game capture.
 
@@ -14,7 +16,7 @@ Under the preset list, use **Customize HUD** to edit your layout. **Restore HUD*
 | **VHO+ Mono** | VHO+ in black, white and grey. The map keeps its colors |
 | **VHO (no terrain)** | The same HUD with the original minimap style |
 | **VHO Compact** | A compact classic minimap with VHO driving features |
-| **Minimalist** | Compass, translucent map and rear warning. Check the timing in game. |
+| **Minimalist** | Compass, see-through map and rear warning |
 | **Vanilla** | The original driving HUD with VHO markers |
 
 ![HUD Maker showing the selected minimap, layer controls and Save layout](images/1137/maker.png)
@@ -28,19 +30,17 @@ Under the preset list, use **Customize HUD** to edit your layout. **Restore HUD*
 | **Reset this side** | Put everything back |
 | **Save as...** | Keep the layout as a preset. Up to 10, and they show up in the HUD tab. |
 
-Then **Save layout** and **APPLY** with the game closed. The layout preview is approximate. Check the result in your car.
+Then **Save layout** and **APPLY** with the game closed. The preview is close, not exact.
 
 ## Driving HUD
 
 <img src="images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer in a drift with a close-up of the radar, tachometer, gear and speed">
 
-The tachometer sits below the circular radar. In HUD Maker, check the gap between them after changing the size of either one.
+The tachometer sits below the circular radar. If you resize one in HUD Maker, check the gap between them.
 
 - The GPS and Live Stats panels share the same edge fade. Menu and driving car cards match in size and tilt.
-- Enable the frame counter in FH6 to show it inside the minimap at the lower left. It is small and see-through. The number stays white through 30 FPS, then gradually turns violet. It stays violet from 120 FPS up. Some localized readings may use violet throughout.
+- Enable the frame counter in FH6 to show it inside the minimap at the lower left. It is small and see-through. The number stays white through 30 FPS, then gradually turns violet. It stays violet from 120 FPS up. In some languages it may be violet the whole time.
 - The white rear warning sits closer to your car. It can appear earlier for friends and rivals when FH6 supplies a position. The game’s detection range stays the same.
-
-Check counter placement, colors and warning timing in FH6 with your usual HUD scale.
 
 ## HD map
 
@@ -52,9 +52,11 @@ In Full, choose **VHO+** or **VHO+ Mono**, then check **GEN6 Map**. To return to
 
 If an older map tool redirects a folder, use that tool to restore the original location first. Keep its backups.
 
-### Check the map in FH6
+<a name="check-the-map-in-fh6"></a>
 
-The overhead minimap turns with your car. It zooms out as you speed up in free roam and stays closer in races. To check a missing arrow, compare the same convoy partner on the minimap, at its edge, on the compass and on the pause map. Stop and drive slowly. Repeat at the Estate and after leaving it. Arrow visibility still needs in-game confirmation.
+### How the map moves
+
+The overhead minimap turns with your car. It zooms out as you speed up in free roam and stays closer in races. If an arrow goes missing, look for the same driver at the edge of the minimap, on the compass and on the pause map. The Estate is the usual trouble spot.
 
 <a name="gen5-terrain-detail"></a>
 
@@ -66,17 +68,17 @@ There are 340 map tiles, 85 per season. GEN6 reserves the 24 highest-detail tile
 
 ## Pause screen
 
-Choose **VHO Dark Tree Menus** for a larger **PAUSED** label at the top. A faint violet trail behind the parked car replaces the moving lines. Check the name and location at your usual HUD scale. This effect is separate from driving smoke.
+Choose **VHO Dark Tree Menus** for a larger **PAUSED** label at the top. A faint violet trail behind the parked car replaces the moving lines. It’s separate from driving smoke.
 
 ## Car-card effects
 
-Full includes additional cosmetic effects. Tire smoke comes off the rear tires on the car card and builds with speed. When the car speeds up further, sparks and a trail follow it. The card shows cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Speed streaks start behind the front tire. These effects still need an in-game check in Build 1137.
+Full includes additional cosmetic effects. Tire smoke comes off the rear tires on the car card and builds with speed. When the car speeds up further, sparks and a trail follow it. The card shows cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Speed streaks start behind the front tire.
 
 ## Night effects
 
-With a VHO HUD in HD, **Night FX** adds lighting to the driving card. Look for headlight glow and a red rear edge on supported car cards when the lights are on. It only changes the card, not the world around you. The headlight glow is a warm cream color. [Research notes](notes/car-card-and-menu-research.md).
+With a VHO HUD in HD, **Night FX** adds lighting to the driving card. On supported cars you get a headlight glow and a red rear edge when the lights are on. It only changes the card, not the world around you. The headlight glow is a warm cream color. [Research notes](notes/car-card-and-menu-research.md).
 
-HUD colors are also 15% brighter at night. Actual brightness still needs a check in FH6.
+HUD colors are also 15% brighter at night.
 
 ## Good to know
 
@@ -85,7 +87,7 @@ HUD colors are also 15% brighter at night. Actual brightness still needs a check
 - **Your arrow** points where the car is facing, even when you look around.
 - **The right side of the minimap** fades out while you drive, like it does on the pause screen.
 - **Map colors:** you're violet, friends are teal, the rest of your convoy is mint, everyone else is light grey. You, friends and convoy share one size. In free roam, strangers are 25% smaller and half see-through.
-- **See-ahead map:** a second, small see-through map at the top left. It's zoomed out to show the road further ahead. Available through Full 488 in the HUD tab. Full 489 hides it for now and keeps your saved choice.
+- **See-ahead map:** a second, small see-through map at the top left. It's zoomed out to show the road further ahead. It’s in the HUD tab up to Full 488. 489 hides it for now and keeps your saved choice.
 - **Convoy list:** 12 names. FORZALINK messages now come down from the top left, which leaves room for a taller minimap.
 - **Skill feed:** it sits under the car card and moves with it. Use **Reset this side** to put the layout back.
 - **HUD opacity:** the slider in the HUD tab fades the whole driving HUD, down to 5%. 100% is the game's own setting, and the VHO+ HUDs are designed around it. Pop-ups and menus stay visible.

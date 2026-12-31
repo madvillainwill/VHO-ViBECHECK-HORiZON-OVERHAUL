@@ -52,7 +52,7 @@ Keep both off for the original scenery. These options in HD need a driving check
 
 ## Drive Lab
 
-In HD, turn on **HUD → HD scenery** to unlock **TOOLS → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
+In Full, turn on **HUD → HD scenery** to unlock **TOOLS → Drive Lab**. All tests are off by default. Close FH6, pick a setting and select **Keep choices**. Press **APPLY** on the main screen. To undo a test, switch it off, keep your choices and apply again.
 
 - **Distant trees → Detail only**. VHO builds the extra tree detail from the matching original FH6 archive. If your game files differ, leave tree detail off. Keep your original VHO folder for its backup.
 - **Fades only** lets tree animation and shading fade farther out. **Detail + fades** combines both changes. Neither setting moves the tree models.
@@ -94,7 +94,7 @@ If another mod already put a `version.dll` there, VHO leaves it alone.
 
 ## Overhauled signage
 
-Enable **HD scenery** in HD to include the new signage.
+Enable **HD scenery** in Full to include the new signage.
 
 The set covers signs, festival flags and screens, club icons, flower clusters, a tunnel sign and a workshop crate.
 
@@ -104,10 +104,10 @@ Extract the whole download and keep the `Custom` and `maps` folders next to `VHO
 
 ## HD scenery and maps
 
-In HD, choose **HD scenery** for the detailed world textures below. **Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. The **GEN5 Map** checkbox works independently of scenery.
+In Full, choose **HD scenery** for the detailed world textures below. **GEN6** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. The **GEN6 Map** checkbox works independently of scenery.
 
 - **Cherry trees:** a 4K spring texture, three other seasonal canopies and three bark textures.
 - **Foliage and trees:** 22 leaf and petal textures, plus 47 tree atlas and bark textures.
 - **Ground:** 14 road and ground textures, four groundcover textures and a higher-detail festival grass.
 
-Actual performance depends on the game’s streaming. To go back to the original scenery, clear **HD scenery** and press **APPLY**. You can leave **GEN5 Map** on.
+Actual performance depends on the game’s streaming. To go back to the original scenery, clear **HD scenery** and press **APPLY**. You can leave **GEN6 Map** on.

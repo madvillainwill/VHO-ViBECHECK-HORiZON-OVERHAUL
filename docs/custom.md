@@ -2,7 +2,7 @@
 
 [← Back to VHO](README.md) · [Car options](#car-options) · [Media](#media) · [Make a Bink 2 video](#make-a-bink-2-video) · [Revolusound Audio](#improved-audio)
 
-Close FH6 before applying changes. To make a large selection, set the car groups and finishes first, then press **APPLY** once. HD can write up to four new car files at a time. It checks replacements individually and keeps temporary data for undo. Leave free space for that copy until the operation finishes.
+Close FH6 before applying changes. To make a large selection, set the car groups and finishes first, then press **APPLY** once. Full can write up to four new car files at a time. It checks replacements individually and keeps temporary data for undo. Leave free space for that copy until the operation finishes.
 
 If Windows blocks a file, close the app using it. Check the result for a **Vehicle restore** folder before trying again. VHO keeps earlier car files there when another file occupies their destination. The examples below still need in-game checks.
 
@@ -10,17 +10,18 @@ If Windows blocks a file, close the app using it. Check the result for a **Vehic
 
 ## Car options
 
-Use HD for cosmetics. Try one car first. Keep its custom ZIP and VHO finish changes separate.
+Use Full for cosmetics. Try one car first. Keep its custom ZIP and VHO finish changes separate.
 
-**Testing a ZIP in HD** requires one compatible car. Turn on **HUD → Vehicle customization**, then select **CARS → Custom car → Browse**. Check the detected car and file count before pressing **APPLY**. To switch cars, uncheck **Custom car** and press **APPLY** first. A matching archive structure cannot guarantee that a third-party model will display correctly.
+**Testing a ZIP in Full** requires one compatible car. Turn on **HUD → Vehicle customization**, then select **CARS → Custom car → Browse**. Check the detected car and file count before pressing **APPLY**. To switch cars, uncheck **Custom car** and press **APPLY** first. A matching archive structure cannot guarantee that a third-party model will display correctly.
 
-In HD, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. For a group, choose a feature from the main list. Review the supported cars, then press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
+In Full, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. In the 486 preview, open **Choose cars** under a feature. Search by make, model or year. Checking a make or the entire list affects only the search results. A partial check means some cars are selected. Review the selection and press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
 
-![HD CARS tab with the search box and group options for lights, grilles, badges and more](images/1137/cars.png)
+![Full CARS tab with the search box and group options for lights, grilles, badges and more](images/1137/cars.png)
 
 | Option | What it changes |
 | --- | --- |
 | **Smoked lights** | Darker tail lights, front lights, lenses and side markers |
+| **Clear rear lenses** | Full 486 supports 388 vehicles. One rear slider covers all selected vehicles in 5% steps from clear to 100% smoke. It overrides rear tint only and leaves front lights alone. |
 | **Tint strength** | A slider from 40% to 100% for how dark the smoked lights are. It starts at 85% |
 | **Light surrounds and bulbs** | Black surrounds and reflectors, bulbs 15% brighter, or both, on 666 cars |
 | **Dark interiors** | Silver trim in matte black on 640 cars |
@@ -32,11 +33,23 @@ In HD, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open 
 | **Badges** | Black, white, silver or gold on 638 variants. Show all of them, only the maker's logo, or none |
 | **Gold badges on the '87 Skyline GTS-R** | Gold in place of black, on this car only |
 | **Painted panel instead of the plate holder** | The rear of the 1987 Skyline GTS-R, so vinyls reach across it |
-| **Exhaust pipes** | 389 cars. Stock size, 25% wider or 50% wider, in the stock finish, flat black, gloss black or burnt titanium |
+| **Exhaust pipes** | 389 cars. Choose the original finish, flat black, gloss black or burnt titanium |
 
-The numbers include traffic versions. Open **Supported cars** under an option to see its list. HD also offers Wet Look tires, sharper wheels at speed and retimed backfires.
+**Exhaust tip diameter** adjusts in 1% steps. At 0% the tips keep their stock size and you can still change the finish. +15% is a good starting point. +100% requests double the diameter. Some closely spaced tips have lower limits.
 
-**Updating from 6.0?** Use HD and check **Vehicle customization** before you apply. If an option says **Earlier selection kept**, check it to include every supported car, then press **APPLY**.
+The burnt titanium finish has a cobalt rim and a narrow gold band fading into silver.
+
+Test the car with your chosen bumper. Check the rear and side views for overlapping tips or tips poking through the bumper. The warning is general. VHO does not measure clearance.
+
+**After changing lens tint**, check the brake lights, indicators and reversing lights in daylight and at night.
+
+**Going back to an older build?** Close FH6 and use **TOOLS → Remove installed mods** in 486 first. Older builds may reject the new exhaust settings. Reapply your choices in the older version.
+
+Counts include traffic variants. Full also offers Wet Look tires, sharper wheels at speed and retimed backfires.
+
+**Tire compatibility** — [Tire Overhaul V2 by Sagatron918](https://www.nexusmods.com/forzahorizon6/mods/1111) is a separate mod. Both use `GlobalCarAttributes.xml`. Avoid applying both sets of tire changes to the same installation.
+
+**Updating from 6.0?** Use Full and check **Vehicle customization** before you apply. If an option says **Earlier selection kept**, check it to include every supported car, then press **APPLY**.
 
 On the 1974 Mazda 808 wagon, **Badges** controls the grille and the trim above the plate. To darken both, select black badges. On the Mercedes-Benz 190E the grille also follows **Badges**. BMW and Subaru logos are darkened less, so you can still read them. Brightness still needs an in-game check. Compare your lights in daylight and at dusk.
 
@@ -48,7 +61,7 @@ Compare the bumper below the taillights. The left view has **Chrome blackout** e
 
 ## Media
 
-Open **MEDIA** in HD for pictures and videos. For sound, use **QOL** in either installer.
+Open **MEDIA** in Full for pictures and videos. For sound, use **QOL** in either installer.
 
 ![Media tab with splash images, loader icon, pictures and videos](images/1137/media.png)
 

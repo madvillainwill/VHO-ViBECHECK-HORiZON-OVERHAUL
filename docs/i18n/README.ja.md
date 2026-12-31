@@ -1,4 +1,4 @@
-<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — エンブレムのブラックアウト、スモークテールランプ、大径マフラーカッターを装着したWRX STI" width="100%"></picture></h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — 新アップデート：エンブレムのブラックアウト、スモークテールランプ、大径マフラーカッター。車両オプション、内装、走行HUD、HD風景も紹介" width="100%"></picture></h1>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/garage.png"><img src="../images/intro/garage.gif" alt="ViBECHECKのガレージに並ぶ6台のカスタムカー" width="100%"></picture></p>
 
@@ -6,7 +6,7 @@
 
 ## ダウンロード
 
-**[VHO Full 2.0 · 487 · GEN6 (プレビュー)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.487/VHO-2.0-Build-487-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
+**[VHO Full 2.0 · 488 · GEN6 (プレビュー)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.488/VHO-2.0-Build-488-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 1137 からの更新は 2.0 を手動でダウンロードしてください。HD 版は Full 版に名称が変わりました。
 

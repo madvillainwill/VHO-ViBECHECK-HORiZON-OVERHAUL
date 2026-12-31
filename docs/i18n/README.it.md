@@ -1,4 +1,4 @@
-<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — WRX STI con stemma nero, fanali posteriori oscurati e terminale di scarico maggiorato" width="100%"></picture></h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — Nuovo aggiornamento: stemmi neri, fanali posteriori oscurati e terminali di scarico maggiorati. Inoltre: opzioni auto, interni, HUD di guida e scenari HD" width="100%"></picture></h1>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/garage.png"><img src="../images/intro/garage.gif" alt="Sei auto personalizzate del garage ViBECHECK" width="100%"></picture></p>
 
@@ -6,7 +6,7 @@
 
 ## Download
 
-**[VHO Full 2.0 · 487 · GEN6 (Anteprima)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.487/VHO-2.0-Build-487-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
+**[VHO Full 2.0 · 488 · GEN6 (Anteprima)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.488/VHO-2.0-Build-488-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 Da 1137, scarica 2.0 manualmente. HD ora si chiama Full.
 

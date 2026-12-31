@@ -1,4 +1,4 @@
-<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — WRX STI mit geschwärztem Emblem, getönten Rückleuchten und größerem Auspuffendrohr" width="100%"></picture></h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — Neues Update: geschwärzte Embleme, getönte Rückleuchten und größere Auspuffendrohre. Außerdem: Fahrzeugoptionen, Innenräume, Fahr-HUD und HD-Landschaft" width="100%"></picture></h1>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/garage.png"><img src="../images/intro/garage.gif" alt="Sechs umgebaute Autos aus der ViBECHECK-Garage" width="100%"></picture></p>
 
@@ -6,7 +6,7 @@
 
 ## Download
 
-**[VHO Full 2.0 · 487 · GEN6 (Vorschau)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.487/VHO-2.0-Build-487-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
+**[VHO Full 2.0 · 488 · GEN6 (Vorschau)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.488/VHO-2.0-Build-488-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 Ab 1137 ist einmalig ein manueller Download von 2.0 nötig. HD heißt jetzt Full.
 

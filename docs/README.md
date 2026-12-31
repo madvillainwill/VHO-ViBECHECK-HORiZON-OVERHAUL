@@ -1,4 +1,4 @@
-<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — WRX STI with a blacked-out emblem, smoked taillights and a larger exhaust tip" width="100%"></picture></h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/garage.png"><img src="images/intro/garage.gif" alt="Six custom cars from the ViBECHECK garage" width="100%"></picture></p>
 
@@ -6,9 +6,9 @@
 
 ## Download
 
-**[VHO Full 2.0 · 487 · GEN6 (Preview)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.487/VHO-2.0-Build-487-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+**[VHO Full 2.0 · 488 · GEN6 (Preview)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.488/VHO-2.0-Build-488-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
 
-[Full 484 (stable)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484) is the current stable release. Install the 487 preview manually to try ten smoke strengths, smoked clear lenses, exhaust sizing and the revised burnt titanium finish.
+[Full 484 (stable)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484) is the current stable release. Install the 488 preview manually to try corrected exhaust tips, exhaust options on 423 cars, the regrouped **CARS** tab, ten smoke strengths and smoked clear lenses.
 
 Moving from **1137**? Download 2.0 manually once and extract it to a fresh folder.
 
@@ -21,7 +21,7 @@ Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its ow
 3. Leave VHO open until it finishes. Launch FH6 from the prompt or close VHO and start the game yourself.
 4. Want to change something? Quit FH6, reopen VHO, check or uncheck the option and press **APPLY** again.
 
-Before returning to 484, close FH6 and use **TOOLS → Remove installed mods** in 487. Keep your previous VHO folder so VHO can find your saved presets and [restore original files](#if-something-goes-wrong).
+Before returning to 484, close FH6 and use **TOOLS → Remove installed mods** in 488. Keep your previous VHO folder so VHO can find your saved presets and [restore original files](#if-something-goes-wrong).
 
 ## Report a bug
 
@@ -47,7 +47,7 @@ In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the
 
 ## Driving HUD
 
-In Full 487, the car card has brighter wheel edges, tapered speed lines and softer lights at night. Start with **VHO+**. For a smaller display, try **Minimalist** with the game’s proximity radar set to bottom right.
+In Full 488, the car card has brighter wheel edges, tapered speed lines and softer lights at night. Start with **VHO+**. For a smaller display, try **Minimalist** with the game’s proximity radar set to bottom right.
 
 Open **HUD Maker** to move, resize or hide individual gauges. On the pause map, the car card shows your car in its current paint.
 
@@ -55,7 +55,7 @@ Open **HUD Maker** to move, resize or hide individual gauges. On the pause map, 
 
 ## Vehicle customization in Full
 
-Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. In the 487 preview, filter by make, model or year. Smoke the stock taillights or switch 388 variants to smoked clear lenses. Exhaust diameter and finish are independent. **0%** keeps the stock diameter. **+100%** requests twice that size. Check clearance with your chosen bumper.
+Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. In the 488 preview, filter by make, model or year. Smoke the stock taillights or switch 388 variants to smoked clear lenses. Exhaust diameter and finish are independent. **0%** keeps the stock diameter. **+100%** requests twice that size. Check clearance with your chosen bumper.
 
 <img src="images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right">
 

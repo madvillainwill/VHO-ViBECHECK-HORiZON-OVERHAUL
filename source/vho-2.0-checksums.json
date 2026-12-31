@@ -1,4 +1,11 @@
 {
+  "Full 488": {
+    "zip": "VHO-2.0-Build-488-Full-Update.zip",
+    "zipBytes": 894612393,
+    "zipSha": "00a15a6f3fd15f356f43a7fc6042bf1b2f73fb08c2c627034c814b6aab1d2b0a",
+    "exeBytes": 179943712,
+    "exeSha": "c7c4b5105eb56abdca4afc7fa26c53b606297456d7c7513e26bd589339e3d8cf"
+  },
   "Full 487": {
     "zip": "VHO-2.0-Build-487-Full-Update.zip",
     "zipBytes": 892082642,

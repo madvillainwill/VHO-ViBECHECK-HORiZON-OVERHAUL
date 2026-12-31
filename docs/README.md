@@ -20,7 +20,8 @@
 
 1. Close Forza Horizon 6.
 2. [Download VHO](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip), unzip it to a new folder and run `VHO.exe`.
-3. Press **APPLY**.
+Note - Lite gives you all the important stuff with less customization. Download FULL for the best experience on mid to high-end machines.
+3. Press **APPLY** and chill, it can take awhile the first time you and/or you apply a bunch of changes at once. Rest assured this is to maintain file integrity.
 
 ## If something goes wrong
 

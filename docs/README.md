@@ -1,6 +1,6 @@
 https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/README.md<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 
-<p align="center"><b>Complete overhaul of the menus, UI, features, customizations. Repaired and optimized in game code. Restored in-game assets. New, never before released features for FH6. <br> Made for folks who are afraid they might break something. </b><br><br>One self-updating app. Limitless options. Presets make testing as easy as uninstalling.</p>
+<p align="center"><b>Complete overhaul of the menus, UI, features, customizations. Repaired and optimized in game code. <br>Optimized and repaired existing code. Restored hidden assets. <br>And new, never before released features for FH6. <br><br> Made for folks who are afraid they might break something. </b><br><br>One self-updating app. Limitless options. Presets make testing as easy as uninstalling.</p>
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ Download VHO</a></h2>
 

@@ -16,19 +16,16 @@
 
 ## Known Bugs
 
-<p align="left">
-  
-1. Customizing the menus/favorites is hidden by another layer, fix in next release
+<p align="left"> 1. Customizing the menus/favorites is hidden by another layer, fix in next release<br>
+<p align="left"> 2. Car card layer covers the make asset, can be hard to see with some models
 <br>
-2. Car card layer covers the make asset, can be hard to see with some models
+<p align="left"> 3. Car card particle FX are a few pixels off target which impacts transparency mat that blends the car into the game
 <br>
-3. Car card particle FX are a few pixels off target which impacts transparency mat that blends the car into the game
+<p align="left"> 4. Some badges and grilles remain silver (i.e. Nissan R400)
 <br>
-4. Some badges and grilles remain silver (i.e. Nissan R400)
+<p align="left"> 5. Installer can hang when loading/changing the loading screen options
 <br>
-5. Installer can hang when loading/changing the loading screen options
-<br>
-6. May need to manually locate the Revosound and FastStart .ZIPs if 'scan for files' fails. Once it's found, it will show green and confirm it's active.
+<p align="left"> 6. May need to manually locate the Revosound and FastStart .ZIPs if 'scan for files' fails. Once it's found, it will show green and confirm it's active.
 
 </p>
 

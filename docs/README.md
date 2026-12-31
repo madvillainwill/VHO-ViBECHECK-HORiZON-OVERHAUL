@@ -23,5 +23,7 @@ Close the game, open VHO and press **TOOLS → Remove installed mods**. That tak
 <p align="center"><a href="guide.md"><b>Full guide</b></a> · <a href="images/shots/README.md">More photos</a> · <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml">Report a bug</a> · <a href="https://discord.gg/JWDcbVCrRS">Discord</a> · <a href="https://www.nexusmods.com/forzahorizon6/mods/2318">Nexus Mods</a> · <a href="https://github.com/madvillainwill/VHO-ViNYL-SHOP">VHO - ViNYL SHOP</a></p>
 
 <p align="center"><sub>Created by <b>madvillainwill</b>. Thanks to HUUSTL3R, Extressado, MikeSaito, Bigdaddy2I42, TheBlackHand666, TigerHix, MadMERCY, ItsReaperGirl, TheCordisDie and Nelethor for the tools and ideas that inspired VHO.<br>Modding still carries account risk.</sub></p>
-
+<br>
+<br>
+<br>
 <p align="center"><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></p>

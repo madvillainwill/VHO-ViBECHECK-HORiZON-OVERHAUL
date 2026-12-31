@@ -17,17 +17,19 @@
 <p align="leftr"><a href="images/shots/skyline-trim.jpg"><img src="images/shots/skyline-trim.jpg" width="49%" alt="Black badge, bumper and twin exhaust tips"></a> <a href="images/shots/wrx-drift.jpg"><img src="images/shots/wrx-drift.jpg" width="49%" alt="Black emblem, smoked taillights and larger exhaust tip"></a></p>
 
 ## Known Bugs
-<p align="center"><list>Customizing the menus/favorites is hidden by another layer, fix in next release>
+<p align="left"><list>
+  
+1. Customizing the menus/favorites is hidden by another layer, fix in next release>
 <br>
-Car card layer covers the make asset, can be hard to see with some models
+2. Car card layer covers the make asset, can be hard to see with some models
 <br>
-Car card particle FX are a few pixels off target which impacts transparency mat that blends the car into the game
+3. Car card particle FX are a few pixels off target which impacts transparency mat that blends the car into the game
 <br>
-Some badges and grilles remain silver (i.e. Nissan R400)
+4. Some badges and grilles remain silver (i.e. Nissan R400)
 <br>
-Installer can hang when loading/changing the loading screen options
+5. Installer can hang when loading/changing the loading screen options
 <br>
-May need to manually locate the Revosound and FastStart .ZIPs if 'scan for files' fails. Once it's found, it will show green and confirm it's active.
+6. May need to manually locate the Revosound and FastStart .ZIPs if 'scan for files' fails. Once it's found, it will show green and confirm it's active.
 
 </list></p>
 

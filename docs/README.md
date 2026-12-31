@@ -1,4 +1,6 @@
-<p align="center"><b><fontsize=large>## VHO - ViBECHECK HORiZON OVERHAUL! The "safest" way to customize your FH6 experience!</fontsize></b>
+## WELCOME!
+
+<p align="center"><b><fontsize=large>VHO - ViBECHECK HORiZON OVERHAUL! The "safest" way to customize your FH6 experience!</fontsize></b>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 

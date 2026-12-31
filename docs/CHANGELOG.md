@@ -1,10 +1,13 @@
-# VHO release notes
-
-## VHO 2.0
+# VHO 2.0 release notes
 
 [Downloads and installation](README.md#download) · [SHA-256 checksums](../source/vho-2.0-checksums.json)
 
-**Full 486 · GEN6 preview** lets you search by make, model or year for each car option. Set rear smoke independently on 388 vehicles. On 389 cars, adjust the exhaust tips from stock to +100% and try the revised burnt titanium finish. Check clearance with your bumper before settling on a size. The driving card has new wheel highlights, tapered speed lines and softer night lighting. Check brightness as you enter and leave tunnels.
+## Full 486 · GEN6 preview
+
+- Filter each car option by make, model or year.
+- Adjust rear lens tint independently of the front lights on 388 vehicles.
+- Choose an exhaust finish and adjust the tip diameter on 389 cars. The revised burnt titanium finish has a cobalt rim. Check bumper clearance before increasing the size.
+- Look for brighter wheel edges, tapered speed lines and softer night lighting on the car card. Check brightness as you enter and leave tunnels.
 
 Before switching to an older build, close FH6 and use **TOOLS → Remove installed mods** in 486. Reapply your settings in the older version.
 

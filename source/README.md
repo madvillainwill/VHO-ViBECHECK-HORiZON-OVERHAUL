@@ -2,7 +2,7 @@
 
 [Full and Lite downloads](../docs/README.md#download) · [VHO 2.0 checksums](vho-2.0-checksums.json) · [Build 1137 checksums](build1137-checksums.json)
 
-To check your download in PowerShell, run `Get-FileHash .\VHO-2.0-Build-*.zip` from the folder containing the ZIP. Compare the result with the matching archive entry. The separate VHO.exe entry is for the signed installer after extraction.
+Want to check your download? Open PowerShell in the folder with the ZIP and run `Get-FileHash .\VHO-2.0-Build-*.zip`. Compare it with the archive entry for your build. The VHO.exe entry is for the installer after you extract it.
 
 ## Build 1134 source archive
 
@@ -41,4 +41,4 @@ Both released executables have timestamped signatures from vibecheck, LLC. The s
 
 [Build 82](build82/) · [5.4.8 review](archive/README-5.4.8.md) · [Earlier source listings](review/)
 
-Gameplay and appearance still require in-game verification. See the [release notes](../docs/CHANGELOG.md) for known limitations.
+[Release notes](../docs/CHANGELOG.md)

@@ -1,6 +1,6 @@
 # Reading the early map comparisons
 
-These images show how the map artwork changed in builds 35 and 36. They predate the current [Gen 5 map](../../hud-maker.md#hd-map).
+These images show how the map artwork changed in builds 35 and 36. They predate the current [GEN6 map](../../hud-maker.md#hd-map).
 
 ## Hakone
 

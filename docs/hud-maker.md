@@ -44,11 +44,11 @@ Check counter placement, colors and warning timing in FH6 with your usual HUD sc
 
 ## HD map
 
-**Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. HD includes it. Lite starts with GEN2.
+**GEN6** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Full includes it. Lite starts with GEN2.
 
 <a name="gen5-in-light"></a>
 
-In HD choose **VHO+** or **VHO+ Mono**, then check **GEN5 Map**. To return to GEN2, clear it. Changing to a different type of HUD also clears it. Press **APPLY** with FH6 closed.
+In Full, choose **VHO+** or **VHO+ Mono**, then check **GEN6 Map**. To return to GEN2, clear it. Changing to a different type of HUD also clears it. Press **APPLY** with FH6 closed.
 
 If an older map tool redirects a folder, use that tool to restore the original location first. Keep its backups.
 
@@ -58,9 +58,9 @@ The overhead minimap turns with your car. It zooms out as you speed up in free r
 
 <a name="gen5-terrain-detail"></a>
 
-### Gen 5 terrain detail
+### GEN6 terrain detail
 
-There are 340 map tiles, 85 per season. Gen 5 reserves the 24 highest-detail tiles for busy areas and drift zones. The other 61 use a lower resolution to keep the download smaller.
+There are 340 map tiles, 85 per season. GEN6 reserves the 24 highest-detail tiles for busy areas and drift zones. The other 61 use a lower resolution to keep the download smaller.
 
 [Explore HD scenery](menus-and-boot.md#gen5-hd-textures)
 
@@ -70,7 +70,7 @@ Choose **VHO Dark Tree Menus** for a larger **PAUSED** label at the top. A faint
 
 ## Car-card effects
 
-HD includes additional cosmetic effects. Tire smoke comes off the rear tires on the car card and builds with speed. When the car speeds up further, sparks and a trail follow it. The card shows cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Speed streaks start behind the front tire. These effects still need an in-game check in Build 1137.
+Full includes additional cosmetic effects. Tire smoke comes off the rear tires on the car card and builds with speed. When the car speeds up further, sparks and a trail follow it. The card shows cherry petals in spring and summer, leaves in autumn, and snow with dry leaves in winter. Speed streaks start behind the front tire. These effects still need an in-game check in Build 1137.
 
 ## Night effects
 

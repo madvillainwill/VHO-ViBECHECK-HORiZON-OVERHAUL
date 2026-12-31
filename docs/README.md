@@ -4,35 +4,37 @@
 
 <p align="center"><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></p>
 
+Move the minimap, resize your gauges, darken the menus and change how your cars look, all from one Windows app. You can put things back the same way.
+
 ## Download
 
 **[VHO Full 2.0 · 489 · GEN6 (Preview)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
 
-[Full 484 (stable)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484) is the current stable release. Install the 489 preview manually to try updated menus, corrected exhaust tips, exhaust options on 423 cars, the regrouped **CARS** tab, ten smoke strengths and smoked clear lenses.
+[Full 484 (stable)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484) is the stable one. 489 is a preview you install yourself. It lines up the start and pause menus, spaces out the car names and puts a white background behind vinyl layers so dark ones are easier to see. It also has everything from 488, like exhaust options on 423 cars.
 
-Moving from **1137**? Download 2.0 manually once and extract it to a fresh folder.
+Still on **1137**? Download 2.0 yourself once and extract it to a fresh folder.
 
-Choose **Full** for cars, scenery and media. Choose **Lite** for the HUD, dark menus and everyday settings. Both include HUD Maker.
+**Full** has everything: cars, scenery and your own loading screens and videos. **Lite** is a much smaller download with the driving HUD, dark menus and everyday settings. HUD Maker is in both.
 
-Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its own.
+You need Forza Horizon 6 from the Xbox app or PC Game Pass, on Windows 10 or 11. VHO runs on its own.
 
-1. Close FH6. Extract VHO into its own folder and run `VHO.exe`. If Windows asks for permission, check that the publisher is **vibecheck, LLC** before approving.
-2. On your first run, press **APPLY** for the recommended setup, or pick your own options first.
-3. Leave VHO open until it finishes. Launch FH6 from the prompt or close VHO and start the game yourself.
-4. Want to change something? Quit FH6, reopen VHO, check or uncheck the option and press **APPLY** again.
+1. Close FH6. Extract Full or Lite into its own folder and run `VHO.exe`. If Windows asks, make sure the publisher is **vibecheck, LLC**.
+2. First time? Press **APPLY** for the recommended setup, or pick your own options first.
+3. Leave VHO open until it finishes, then launch FH6 from the prompt or start it yourself.
+4. Changed your mind on something? Quit FH6, open VHO, check or uncheck it and press **APPLY** again.
 
-Before returning to 484, close FH6 and use **TOOLS → Remove installed mods** in 489. Keep your previous VHO folder so VHO can find your saved presets and [restore original files](#if-something-goes-wrong).
+Going back to 484? Close FH6 and use **TOOLS → Remove installed mods** in 489 first. Don’t delete your old VHO folder. VHO uses it to find your presets and [put the original files back](#if-something-goes-wrong).
 
 ## Report a bug
 
-Include your build number, Full or Lite edition and the steps that led to the issue. For fitment problems, add the car, bumper and a side or rear screenshot.
+Tell me your build number, whether it’s Full or Lite, and what you did right before it happened. If something doesn’t fit, add the car, the bumper and a side or rear screenshot.
 
 **[Report a VHO bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml)** · [Join the Discord](https://discord.gg/JWDcbVCrRS)
 
 <details>
 <summary><b>What comes with Full?</b></summary>
 
-**GEN6** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Use the map, **HD scenery** and **Vehicle customization** independently. Lite starts with the GEN2 map. Applying Lite over Full removes installed Full extras.
+**GEN6** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. The map, **HD scenery** and **Vehicle customization** each have their own switch. If you go from Full to Lite, applying Lite removes the Full extras and starts you on GEN2.
 
 In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the arrows, choose whether to hide Shop and set menu transparency. Save the layout before Apply.
 
@@ -45,15 +47,15 @@ In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the
 
 ## Driving HUD
 
-In Full 489, the car card has brighter wheel edges, tapered speed lines and softer lights at night. Start with **VHO+**. For a smaller display, try **Minimalist** with the game’s proximity radar set to bottom right.
+Start with **VHO+**. If you want less on screen, try **Minimalist** with the FH6 proximity radar set to bottom right.
 
-Open **HUD Maker** to move, resize or hide individual gauges. On the pause map, the car card shows your car in its current paint.
+Open **HUD Maker** to move, resize or hide any gauge. The car card shows your car in its current paint on the pause map.
 
 <p align="center"><a href="images/shots/soarer-drift-hud.jpg"><img src="images/shots/soarer-drift-hud.jpg" width="49%" alt="Soarer · Proximity radar and tachometer in a drift"></a> <a href="images/shots/silvia-pause-map.jpg"><img src="images/shots/silvia-pause-map.jpg" width="49%" alt="Silvia K’s · Pause map, player marker and car card"></a></p>
 
 ## Vehicle customization in Full
 
-Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. In the 489 preview, filter by make, model or year. Smoke the stock taillights or switch 388 variants to smoked clear lenses. Exhaust diameter and finish are independent. **0%** keeps the stock diameter. **+100%** requests twice that size. Check clearance with your chosen bumper.
+Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. You can filter by make, model or year. Smoke the stock taillights or switch 388 variants to smoked clear lenses. Exhaust size and finish are separate, so you can change one and leave the other. **0%** is stock and **+100%** asks for double. Bumpers vary, so check the fit on yours.
 
 <img src="images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right">
 
@@ -75,21 +77,21 @@ In both editions, **QOL** includes [Revolusound Audio](custom.md#improved-audio)
 - **HUD fit.** Try 66% interface scale and both safe-zone sliders all the way left.
 - **No Traffic** starts unchecked. Turning it on can remove traffic from street races too.
 - With **Weather fix** enabled, avoid **Default** and **Reset** for both time and weather in Photo Mode. **FH6 can crash.**
-- **Sharper scenery can use more video memory.** Keep HD scenery off if your card is short on it.
+- **Sharper scenery can use more video memory.** If your card is short on it, leave HD scenery off.
 
 </details>
 
 ## Updates and controls
 
-**Quick start** opens the guide included in VHO. **GitHub guide** opens the latest illustrated instructions. In HUD Maker press **F1** for help. Music starts off. Press **F8** to mute it during Apply.
+**Quick start** works offline, and **GitHub guide** opens the one with pictures. **F1** opens help in HUD Maker. Music starts off, and **F8** mutes it during Apply.
 
-Under **TOOLS**, clear **Check on launch** to stop checking GitHub automatically. You can still check manually. VHO asks before downloading an update and keeps your previous folder.
+VHO asks before it downloads an update and keeps your old folder. If you’d rather check yourself, clear **TOOLS → Check on launch**.
 
 ## If something goes wrong
 
 Close FH6. For regular VHO changes, use **TOOLS → Remove installed mods**. To remove Fast Startup, go to **QOL → Fast Startup → Remove**.
 
-Regular removal also clears the basic **Roadside textures** option. For tire smoke and custom Daikoku tests, open **TOOLS → Local experiments**. Use **Recover tests** after an interruption and **Restore tests** before switching builds. Restore a separate tester with its own controls.
+Regular removal also clears the basic **Roadside textures** option. For tire smoke and custom Daikoku tests, open **TOOLS → Local experiments**. Use **Recover tests** if one got interrupted and **Restore tests** before you switch builds. If you used a separate tester, restore it from that tester.
 
 <details>
 <summary><b>Restore a HUD, check a conflict or repair game files</b></summary>
@@ -108,11 +110,11 @@ Some car titles can overlap the character on the car card. On the 1974 Mazda 808
 
 [The FH6 Modding Handbook](VHO-Handbook.pdf) · 14 pages · PDF
 
-See the game’s typefaces, trace a cherry blossom to its particle effect and compare stock textures with the HD versions. The first few pages collect comments the developers left in the menus.
+In-game fonts, particle effects and texture comparisons. The first few pages are comments the developers left in the menus.
 
 [Methods to Retire](VHO-Methods-to-Retire.pdf) · 8 pages · PDF
 
-See how the map camera affected the missing Estate chevrons and which texture changes added size without a visible improvement.
+What failed, what worked instead and what wasn’t worth the extra size.
 
 VHO changes game screens, textures and XML files. Modding still carries account risk.
 
@@ -120,6 +122,6 @@ VHO changes game screens, textures and XML files. Modding still carries account 
 
 Created by **madvillainwill**. Thanks to HUUSTL3R, Extressado, MikeSaito, Bigdaddy2I42, TheBlackHand666, TigerHix, MadMERCY, ItsReaperGirl, TheCordisDie and Nelethor for the tools and ideas that inspired VHO.
 
-[Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318) · [Report a bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues)
+[Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2318) · [VHO - ViNYL SHOP](https://github.com/madvillainwill/VHO-ViNYL-SHOP)
 
 <sub>[HUD Maker](hud-maker.md) · [Menus](menus-and-boot.md) · [Cars and media](custom.md) · [Release notes](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Source](../source/README.md) · [Research](notes/README.md) · [Try it in your browser](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/)</sub>

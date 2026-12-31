@@ -6,8 +6,6 @@
 
 <p align="center"><b>The all-in-one self-updating app that archives and verifies every file before applying changes.</b><br>For the non-technically inclined and veterans alike. No need to download a dozen different mods and worry about their update status.</p>
 
-<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ Download VHO</a></h2>
-
 ## Quick Notes
 
 <p align="left">VHO - FULL v2.0 b489 · Windows 10/11 · GAMEPASS (XBOX APP) ONLY, NEED TESTERS FOR STEAM!<br>
@@ -17,7 +15,8 @@
 <p align="leftr"><a href="images/shots/skyline-trim.jpg"><img src="images/shots/skyline-trim.jpg" width="49%" alt="Black badge, bumper and twin exhaust tips"></a> <a href="images/shots/wrx-drift.jpg"><img src="images/shots/wrx-drift.jpg" width="49%" alt="Black emblem, smoked taillights and larger exhaust tip"></a></p>
 
 ## Known Bugs
-<p align="left"><list>
+
+<p align="left">
   
 1. Customizing the menus/favorites is hidden by another layer, fix in next release>
 <br>

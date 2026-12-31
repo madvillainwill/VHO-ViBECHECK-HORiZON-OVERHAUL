@@ -8,16 +8,16 @@
 
 **[VHO Full 2.0 · 486 · GEN6 (Preview)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.486/VHO-2.0-Build-486-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
 
-[Full 484 (stable)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484) remains available. Install the 486 preview manually to try the new car options.
+[Full 484 (stable)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484) is the current stable release. Install the 486 preview manually to try independent rear tint, exhaust sizing and the revised burnt titanium finish.
 
-Moving from **1137**? Download 2.0 manually once and extract it to a fresh folder. Full was previously called HD.
+Moving from **1137**? Download 2.0 manually once and extract it to a fresh folder.
 
 Choose **Full** for cars, scenery and media. Choose **Lite** for the HUD, dark menus and everyday settings. Both include HUD Maker.
 
-Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its own. We’ve tested it with a few popular mods and add-ons.
+Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its own.
 
 1. Close FH6. Extract VHO into its own folder and run `VHO.exe`. If Windows asks for permission, check that the publisher is **vibecheck, LLC** before approving.
-2. On your first run, press **APPLY** for my recommended setup, or pick your own options first.
+2. On your first run, press **APPLY** for the recommended setup, or pick your own options first.
 3. Leave VHO open until it finishes. Launch FH6 from the prompt or close VHO and start the game yourself.
 4. Want to change something? Quit FH6, reopen VHO, check or uncheck the option and press **APPLY** again.
 
@@ -38,7 +38,7 @@ Include your build number, Full or Lite edition and the steps that led to the is
 
 In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the arrows, choose whether to hide Shop and set menu transparency. Save the layout before Apply.
 
-<img src="images/484/layout.png" width="480" alt="Full 484 pause menu controls for heading order, Hide Shop and menu transparency">
+<img src="images/484/layout.png" width="480" alt="Pause menu controls for heading order, Hide Shop and menu transparency">
 
 </details>
 
@@ -49,18 +49,15 @@ In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the
 
 In Full 486, the car card has brighter wheel edges, tapered speed lines and softer lights at night. Start with **VHO+**. For a smaller display, try **Minimalist** with the game’s proximity radar set to bottom right.
 
-<img src="images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer · Drift HUD with radar and tachometer">
+Open **HUD Maker** to move, resize or hide individual gauges. On the pause map, the car card shows your car in its current paint.
 
-<img src="images/shots/silvia-pause-map.jpg" width="100%" alt="Silvia K’s · Pause map and matching car card">
-
-The minimap shows real roads and buildings. Your own car, in its own paint, sits in the corner. Move, resize or hide any part with the HUD Maker.
+<p align="center"><a href="images/shots/soarer-drift-hud.jpg"><img src="images/shots/soarer-drift-hud.jpg" width="49%" alt="Soarer · Proximity radar and tachometer in a drift"></a> <a href="images/shots/silvia-pause-map.jpg"><img src="images/shots/silvia-pause-map.jpg" width="49%" alt="Silvia K’s · Pause map, player marker and car card"></a></p>
 
 ## Vehicle customization in Full
 
 Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. In the 486 preview, filter by make, model or year and set rear tint separately on 388 vehicles. Exhaust diameter and finish are independent. **0%** keeps the stock diameter. **+100%** requests twice that size. Check clearance with your chosen bumper.
 
 <img src="images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right">
-<p align="center"><em>Fairlady Z 432 · After (black trim) / Before (chrome trim)</em></p>
 
 ## Scenery in Full
 
@@ -117,7 +114,7 @@ See the game’s typefaces, trace a cherry blossom to its particle effect and co
 
 [Methods to Retire](VHO-Methods-to-Retire.pdf) · 8 pages · PDF
 
-The chevrons disappeared at the Estate. I tried the icons first. The camera turned out to be the clue. Here’s what I’d try next time, and what I’d skip.
+See how the map camera affected the missing Estate chevrons and which texture changes added size without a visible improvement.
 
 VHO changes game screens, textures and XML files. Modding still carries account risk.
 

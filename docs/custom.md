@@ -2,19 +2,21 @@
 
 [← Back to VHO](README.md) · [Car options](#car-options) · [Media](#media) · [Make a Bink 2 video](#make-a-bink-2-video) · [Revolusound Audio](#improved-audio)
 
-Close FH6 before applying changes. To make a large selection, set the car groups and finishes first, then press **APPLY** once. Full can write up to four new car files at a time. It checks replacements individually and keeps temporary data for undo. Leave free space for that copy until the operation finishes.
+Close FH6 before you apply anything. If you’re changing a lot of cars, set all the groups and finishes first and press **APPLY** once. VHO keeps a temporary copy so it can undo, so leave some free space until it’s done.
 
-If Windows blocks a file, close the app using it. Check the result for a **Vehicle restore** folder before trying again. VHO keeps earlier car files there when another file occupies their destination. The examples below still need in-game checks.
+If Windows blocks a file, close whatever is using it. Look for a **Vehicle restore** folder in the results before you try again. VHO puts your earlier car files there if something else is in their spot.
+
+Not everything here has been checked in the game yet, mainly lens and badge brightness and how each exhaust fits.
 
 <a name="custom"></a>
 
 ## Car options
 
-Use Full for cosmetics. Try one car first. Keep its custom ZIP and VHO finish changes separate.
+Car options are in Full. Start with one car, and don’t mix a custom ZIP with VHO finishes on the same car.
 
-**Testing a ZIP in Full** requires one compatible car. Turn on **HUD → Vehicle customization**, then select **CARS → Custom car → Browse**. Check the detected car and file count before pressing **APPLY**. To switch cars, uncheck **Custom car** and press **APPLY** first. A matching archive structure cannot guarantee that a third-party model will display correctly.
+**Using a custom car ZIP?** It needs to hold one compatible car. Turn on **HUD → Vehicle customization**, then select **CARS → Custom car → Browse**. Check the detected car and file count before pressing **APPLY**. To switch cars, uncheck **Custom car** and press **APPLY** first. VHO can tell if the files line up, but not if someone else’s model will look right.
 
-In Full, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. In the 489 preview, open **Choose cars** under a feature. Search by make, model or year. Checking a make or the entire list affects only the search results. A partial check means some cars are selected. Review the selection and press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
+In Full, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. To do a group, open **Choose cars** under a feature and search the same way. Checking a make or the whole list only touches what’s in your search results. A partial check means some cars are picked. Look it over and press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
 
 ![Full CARS tab with the search box and group options for lights, grilles, badges and more](images/1137/cars.png)
 
@@ -36,27 +38,27 @@ In Full, turn on **HUD → Vehicle customization** to show the **CARS** tab. Ope
 | **Painted panel instead of the plate holder** | The rear of the 1987 Skyline GTS-R, so vinyls reach across it |
 | **Exhaust pipes** | 423 cars. Some have lower size limits or fewer finishes. Choose the original finish, flat black, gloss black or burnt titanium |
 
-**Exhaust tip diameter** adjusts in 1% steps. At 0% the tips keep their stock size and you can still change the finish. +15% is a good starting point. +100% requests double the diameter. Some closely spaced tips have lower limits.
+**Exhaust tip diameter** adjusts in 1% steps. At 0% the tips keep their stock size and you can still change the finish. +15% is a good starting point and +100% asks for double. Tips that sit close together have lower limits.
 
 The burnt titanium finish has a cobalt rim and a narrow gold band fading into silver.
 
-Test the car with your chosen bumper. Check the rear and side views for overlapping tips or tips poking through the bumper. The warning is general. VHO does not measure clearance.
+VHO doesn’t measure clearance, so look at the car from the back and side with your bumper on. Big tips can overlap or poke through.
 
-**After changing lens tint**, check the brake lights, indicators and reversing lights in daylight and at night.
+**Changed the lens tint?** Make sure you can still see your brake lights, indicators and reversing lights, day and night.
 
-**Going back to an older build?** Close FH6 and use **TOOLS → Remove installed mods** in 489 first. Older builds may reject the new exhaust settings. Reapply your choices in the older version.
+**Going back to an older build?** Close FH6 and use **TOOLS → Remove installed mods** in 489 first. Older builds may reject the new exhaust settings, so set those again.
 
 Counts include traffic variants. Full also offers Wet Look tires, sharper wheels at speed and retimed backfires.
 
-**Tire compatibility** — [Tire Overhaul V2 by Sagatron918](https://www.nexusmods.com/forzahorizon6/mods/1111) is a separate mod. Both use `GlobalCarAttributes.xml`. Avoid applying both sets of tire changes to the same installation.
+**Tire compatibility** — [Tire Overhaul V2 by Sagatron918](https://www.nexusmods.com/forzahorizon6/mods/1111) is a separate mod. Both change `GlobalCarAttributes.xml`, so pick one.
 
 **Updating from 6.0?** Use Full and check **Vehicle customization** before you apply. If an option says **Earlier selection kept**, check it to include every supported car, then press **APPLY**.
 
-On the 1974 Mazda 808 wagon, **Badges** controls the grille and the trim above the plate. To darken both, select black badges. On the Mercedes-Benz 190E the grille also follows **Badges**. BMW and Subaru logos are darkened less, so you can still read them. Brightness still needs an in-game check. Compare your lights in daylight and at dusk.
+On the 1974 Mazda 808 wagon, **Badges** controls the grille and the trim above the plate. To darken both, select black badges. On the Mercedes-Benz 190E the grille also follows **Badges**. BMW and Subaru logos are darkened less, so you can still read them.
 
 ### Fairlady Z 432
 
-Compare the bumper below the taillights. The left view has **Chrome blackout** enabled. The right shows the earlier chrome finish from a lower angle.
+Look at the bumper below the taillights. The left has **Chrome blackout** on. The right is the chrome from before, shot a bit lower.
 
 <img src="images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right">
 

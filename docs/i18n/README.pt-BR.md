@@ -1,6 +1,6 @@
 <h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — Nova atualização: emblemas pretos, lanternas traseiras fumê e ponteiras de escape maiores. Também: opções de carros, interiores, HUD de direção e cenário HD" width="100%"></picture></h1>
 
-<p align="center"><b>Um HUD novo, menus escuros e opções para os carros no Forza Horizon 6.</b><br>Um app. Um botão. Fácil de desfazer.</p>
+<p align="center"><b>Um HUD novo, menus escuros e opções para os carros no Forza Horizon 6.</b><br>Um app. Fácil de desfazer.</p>
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ Baixar o VHO</a></h2>
 

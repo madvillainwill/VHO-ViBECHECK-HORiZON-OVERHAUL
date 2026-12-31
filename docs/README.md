@@ -1,6 +1,6 @@
 <h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 
-<p align="center"><b>A new HUD, dark menus and car options for Forza Horizon 6.</b><br>One app. One button. Easy to undo.</p>
+<p align="center"><b>A new HUD, dark menus and car options for Forza Horizon 6.</b><br>One app. Easy to undo.</p>
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ Download VHO</a></h2>
 

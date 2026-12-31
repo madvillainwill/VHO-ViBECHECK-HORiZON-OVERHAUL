@@ -1,6 +1,6 @@
 <h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — 새 업데이트: 블랙 엠블럼, 스모크 테일램프, 대구경 머플러 팁. 차량 옵션, 실내, 주행 HUD, HD 풍경도 소개" width="100%"></picture></h1>
 
-<p align="center"><b>Forza Horizon 6를 위한 새 HUD, 다크 메뉴, 차량 옵션.</b><br>앱 하나, 버튼 하나. 되돌리기도 쉽습니다.</p>
+<p align="center"><b>Forza Horizon 6를 위한 새 HUD, 다크 메뉴, 차량 옵션.</b><br>앱 하나. 되돌리기도 쉽습니다.</p>
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ VHO 다운로드</a></h2>
 

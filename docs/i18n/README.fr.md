@@ -1,6 +1,6 @@
 <h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — Nouvelle mise à jour : emblèmes noirs, feux arrière fumés et embouts d’échappement élargis. Aussi : options des voitures, intérieurs, HUD de conduite et décors HD" width="100%"></picture></h1>
 
-<p align="center"><b>Un nouveau HUD, des menus sombres et des options pour vos voitures dans Forza Horizon 6.</b><br>Une appli. Un bouton. Facile à annuler.</p>
+<p align="center"><b>Un nouveau HUD, des menus sombres et des options pour vos voitures dans Forza Horizon 6.</b><br>Une appli. Facile à annuler.</p>
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ Télécharger VHO</a></h2>
 

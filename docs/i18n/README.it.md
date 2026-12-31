@@ -1,6 +1,6 @@
 <h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — Nuovo aggiornamento: stemmi neri, fanali posteriori oscurati e terminali di scarico maggiorati. Inoltre: opzioni auto, interni, HUD di guida e scenari HD" width="100%"></picture></h1>
 
-<p align="center"><b>Un nuovo HUD, menu scuri e opzioni per le auto in Forza Horizon 6.</b><br>Un’app. Un pulsante. Facile da annullare.</p>
+<p align="center"><b>Un nuovo HUD, menu scuri e opzioni per le auto in Forza Horizon 6.</b><br>Un’app. Facile da annullare.</p>
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ Scarica VHO</a></h2>
 

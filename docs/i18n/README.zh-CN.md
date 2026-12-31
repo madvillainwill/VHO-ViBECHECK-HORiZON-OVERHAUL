@@ -1,6 +1,6 @@
 <h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — 新更新：黑化车标、熏黑尾灯和加大排气尾管。另有车辆选项、内饰、驾驶 HUD 和高清场景" width="100%"></picture></h1>
 
-<p align="center"><b>为 Forza Horizon 6 带来全新 HUD、深色菜单和车辆选项。</b><br>一个应用，一个按钮，随时可以还原。</p>
+<p align="center"><b>为 Forza Horizon 6 带来全新 HUD、深色菜单和车辆选项。</b><br>一个应用，随时可以还原。</p>
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ 下载 VHO</a></h2>
 

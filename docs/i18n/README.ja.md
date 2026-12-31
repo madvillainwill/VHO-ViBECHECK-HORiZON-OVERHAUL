@@ -1,6 +1,6 @@
 <h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../images/intro/vho.png"><img src="../images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — 新アップデート：エンブレムのブラックアウト、スモークテールランプ、大径マフラーカッター。車両オプション、内装、走行HUD、HD風景も紹介" width="100%"></picture></h1>
 
-<p align="center"><b>Forza Horizon 6 に新しい HUD、ダークメニュー、車のカスタム設定を。</b><br>アプリひとつ、ボタンひとつ。元に戻すのも簡単です。</p>
+<p align="center"><b>Forza Horizon 6 に新しい HUD、ダークメニュー、車のカスタム設定を。</b><br>アプリひとつ。元に戻すのも簡単です。</p>
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ VHO をダウンロード</a></h2>
 

@@ -4,7 +4,7 @@
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ Download VHO</a></h2>
 
-<p align="center">Build 489 · Windows 10/11 · Xbox app or PC Game Pass<br><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip">Want a smaller download? Get VHO Lite</a></p>
+<p align="center">VHO v2.0 build489 · Windows 10/11 · Xbox app or PC Game Pass<br><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip">Want a smaller download? Get VHO Lite</a></p>
 
 <p align="center"><a href="images/shots/soarer-drift-hud.jpg"><img src="images/shots/soarer-drift-hud.jpg" width="49%" alt="Driving HUD with the radar and tachometer in a drift"></a> <a href="images/shots/bmw-upgrades.jpg"><img src="images/shots/bmw-upgrades.jpg" width="49%" alt="Dark upgrade menu"></a></p>
 <p align="center"><a href="images/shots/skyline-trim.jpg"><img src="images/shots/skyline-trim.jpg" width="49%" alt="Black badge, bumper and twin exhaust tips"></a> <a href="images/shots/wrx-drift.jpg"><img src="images/shots/wrx-drift.jpg" width="49%" alt="Black emblem, smoked taillights and larger exhaust tip"></a></p>

@@ -6,11 +6,11 @@ https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/
 
 ## Quick Notes
 
-<p align="center">VHO - FULL v2.0 b489 · Windows 10/11 · GAMEPASS (XBOX APP) ONLY, NEED TESTERS FOR STEAM!<br>
-<p align="center">New updates include sliders to fine-tune choices, exhaust pipe customization, refined tree menus and improved support for DPAD, Keyboard and analog stick navigation
+<p align="left">VHO - FULL v2.0 b489 · Windows 10/11 · GAMEPASS (XBOX APP) ONLY, NEED TESTERS FOR STEAM!<br>
+<p align="left">New updates include sliders to fine-tune choices, exhaust pipe customization, refined tree menus and improved support for DPAD, Keyboard and analog stick navigation
 
-<p align="center"><a href="images/shots/soarer-drift-hud.jpg"><img src="images/shots/soarer-drift-hud.jpg" width="49%" alt="Driving HUD with the radar and tachometer in a drift"></a> <a href="images/shots/bmw-upgrades.jpg"><img src="images/shots/bmw-upgrades.jpg" width="49%" alt="Dark upgrade menu"></a></p>
-<p align="center"><a href="images/shots/skyline-trim.jpg"><img src="images/shots/skyline-trim.jpg" width="49%" alt="Black badge, bumper and twin exhaust tips"></a> <a href="images/shots/wrx-drift.jpg"><img src="images/shots/wrx-drift.jpg" width="49%" alt="Black emblem, smoked taillights and larger exhaust tip"></a></p>
+<p align="left"><a href="images/shots/soarer-drift-hud.jpg"><img src="images/shots/soarer-drift-hud.jpg" width="49%" alt="Driving HUD with the radar and tachometer in a drift"></a> <a href="images/shots/bmw-upgrades.jpg"><img src="images/shots/bmw-upgrades.jpg" width="49%" alt="Dark upgrade menu"></a></p>
+<p align="leftr"><a href="images/shots/skyline-trim.jpg"><img src="images/shots/skyline-trim.jpg" width="49%" alt="Black badge, bumper and twin exhaust tips"></a> <a href="images/shots/wrx-drift.jpg"><img src="images/shots/wrx-drift.jpg" width="49%" alt="Black emblem, smoked taillights and larger exhaust tip"></a></p>
 
 ## Download
 

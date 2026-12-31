@@ -12,12 +12,12 @@
 ## Download
 
 1. Close Forza Horizon 6.
-2. [Download VHO](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip), unzip it and run `VHO.exe`.
+2. [Download VHO](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip), unzip it to a new folder and run `VHO.exe`.
 3. Press **APPLY**.
 
 ## If something goes wrong
 
-Close the game, open VHO and press **TOOLS → Remove installed mods**. That puts everything back. [More help](guide.md#if-something-goes-wrong)
+Close the game, open VHO and press **TOOLS → Remove installed mods**. That takes VHO off and restores your backed-up files, so keep the VHO folder. [More help](guide.md#if-something-goes-wrong)
 
 <p align="center"><a href="guide.md"><b>Full guide</b></a> · <a href="images/shots/README.md">More photos</a> · <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml">Report a bug</a> · <a href="https://discord.gg/JWDcbVCrRS">Discord</a> · <a href="https://www.nexusmods.com/forzahorizon6/mods/2318">Nexus Mods</a> · <a href="https://github.com/madvillainwill/VHO-ViNYL-SHOP">VHO - ViNYL SHOP</a></p>
 

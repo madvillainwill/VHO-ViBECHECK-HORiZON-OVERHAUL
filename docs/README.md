@@ -6,7 +6,9 @@
 
 ## Download
 
-**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+**[VHO Full 2.0 · 486 · GEN6 (Preview)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.486/VHO-2.0-Build-486-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+
+[Full 484 (stable)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484) remains available. Install the 486 preview manually to try the new car options.
 
 Moving from **1137**? Download 2.0 manually once and extract it to a fresh folder. Full was previously called HD.
 
@@ -19,20 +21,20 @@ Forza Horizon 6 · Windows 10/11 · Xbox app or PC Game Pass. VHO runs on its ow
 3. Leave VHO open until it finishes. Launch FH6 from the prompt or close VHO and start the game yourself.
 4. Want to change something? Quit FH6, reopen VHO, check or uncheck the option and press **APPLY** again.
 
-Keep your previous VHO folder so VHO can find your saved presets and [restore original files](#if-something-goes-wrong).
+Before returning to 484, close FH6 and use **TOOLS → Remove installed mods** in 486. Keep your previous VHO folder so VHO can find your saved presets and [restore original files](#if-something-goes-wrong).
 
-## Help test VHO before launch
+## Report a bug
 
-VHO is designed for low-end, midrange and high-end PCs. **If you help test before the full release, you’ll get a credit in the VHO launcher.** Tell us the name you’d like us to use, or let us know if you’d prefer to stay anonymous.
+Preview testers can get a credit in the VHO launcher. Tell us which name to use or ask to stay anonymous.
 
-Every bug report helps, even if it only happened once. Tell us your build, whether you used HD or Lite, and what you were doing when it happened. PC specs and screenshots are welcome.
+Include your build number, Full or Lite edition and the steps that led to the issue. For fitment problems, add the car, bumper and a side or rear screenshot.
 
 **[Report a VHO bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml)** · [Join the Discord](https://discord.gg/JWDcbVCrRS)
 
 <details>
 <summary><b>What comes with Full?</b></summary>
 
-**Gen 5 Redraw (Gen 5)** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Use **GEN5 Map**, **HD scenery** and **Vehicle customization** independently. Lite starts with the GEN2 map. Applying Lite over Full removes installed Full extras.
+**GEN6** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Use the map, **HD scenery** and **Vehicle customization** independently. Lite starts with the GEN2 map. Applying Lite over Full removes installed Full extras.
 
 In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the arrows, choose whether to hide Shop and set menu transparency. Save the layout before Apply.
 
@@ -45,7 +47,7 @@ In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the
 
 ## Driving HUD
 
-Start with **VHO+**. For a smaller display, try **Minimalist** with the game’s proximity radar set to bottom right.
+In Full 486, the car card has brighter wheel edges, tapered speed lines and softer lights at night. Start with **VHO+**. For a smaller display, try **Minimalist** with the game’s proximity radar set to bottom right.
 
 <img src="images/shots/soarer-drift-hud.jpg" width="100%" alt="Soarer · Drift HUD with radar and tachometer">
 
@@ -55,14 +57,14 @@ The minimap shows real roads and buildings. Your own car, in its own paint, sits
 
 ## Vehicle customization in Full
 
-Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. A slider sets how dark the lights get. You can also change the badge color, take the badges off, or fit bigger exhaust pipes.
+Turn on **HUD → Vehicle customization** to reveal the **CARS** tab. [Pick one car or a group](custom.md#car-options) to change the lights, badges, chrome and interiors of supported cars. In the 486 preview, filter by make, model or year and set rear tint separately on 388 vehicles. Exhaust diameter and finish are independent. **0%** keeps the stock diameter. **+100%** requests twice that size. Check clearance with your chosen bumper.
 
 <img src="images/shots/07-fairlady.jpg" width="100%" alt="Fairlady Z 432 bumper in black on the left and the earlier chrome finish on the right">
 <p align="center"><em>Fairlady Z 432 · After (black trim) / Before (chrome trim)</em></p>
 
 ## Scenery in Full
 
-Turn on **HD scenery** for sharper [cherry trees and foliage](menus-and-boot.md#gen5-hd-textures), roads and signs. You can keep GEN2 with the new scenery or use Gen 5 with the original scenery. With HD scenery on, open [TOOLS → Drive Lab](menus-and-boot.md#drive-lab) for tree and grass settings.
+Turn on **HD scenery** for sharper [cherry trees and foliage](menus-and-boot.md#gen5-hd-textures), roads and signs. You can keep GEN2 with the new scenery or use GEN6 with the original scenery. With HD scenery on, open [TOOLS → Drive Lab](menus-and-boot.md#drive-lab) for tree and grass settings.
 
 ## Custom media and optional downloads
 

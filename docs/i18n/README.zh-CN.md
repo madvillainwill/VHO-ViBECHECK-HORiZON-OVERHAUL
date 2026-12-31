@@ -14,7 +14,7 @@
 
 Full 版支持调整排气尾嘴直径，从 0%（原厂）到 +100%（两倍）。请在所选车辆上测试保险杠，检查尾嘴是否穿模。 可按品牌、车型或年份搜索。388 款车辆支持单独调节尾灯熏黑程度。
 
-Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO 可独立运行。我们只测试了它与部分热门模组和附加组件的兼容性。
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO 可独立运行。我只测试了它与部分热门模组和附加组件的兼容性。
 
 1. 关闭 FH6。将 VHO 解压到单独的文件夹中，运行 `VHO.exe`。如果 Windows 请求权限，请先确认发布者为 **vibecheck, LLC**，再允许操作。
 2. 首次运行时，点击 **应用** 即可使用我推荐的设置，也可以先自行选择选项。
@@ -69,6 +69,6 @@ Fast Startup 更新失败后可以重试。安装记录丢失时，VHO 也会检
 
 ## 参与 VHO 正式发布前的测试
 
-我们在设计 VHO 时兼顾了低、中、高配置的电脑。凡是在正式版发布前参与测试的玩家，我们都会在启动器的鸣谢名单中署名。请告诉我们你希望展示的昵称，也可以选择匿名。即使问题只出现过一次，也欢迎反馈。
+我在设计 VHO 时兼顾了低、中、高配置的电脑。凡是在正式版发布前参与测试的玩家，我都会在启动器的鸣谢名单中署名。请告诉我你希望展示的昵称，也可以选择匿名。即使问题只出现过一次，也欢迎反馈。
 
 [报告问题](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [加入 Discord](https://discord.gg/JWDcbVCrRS)

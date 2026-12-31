@@ -14,7 +14,7 @@ Beide enthalten HUD Maker. Nur Full enthält **GEN6** für die Minikarte und die
 
 In Full reicht der Regler für die Endrohre von 0 % (Serie) bis +100 % (doppelter Durchmesser). Prüfe am Auto, ob die Endrohre durch die gewählte Stoßstange ragen. Suche nach Marke, Modell oder Baujahr. Bei 388 Fahrzeugen lässt sich die Tönung der Rückleuchten separat einstellen.
 
-Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO läuft eigenständig. Wir haben die Kompatibilität mit einigen beliebten Mods und Erweiterungen getestet.
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO läuft eigenständig. Ich habe die Kompatibilität mit einigen beliebten Mods und Erweiterungen getestet.
 
 1. Schließe FH6. Entpacke VHO in einen eigenen Ordner und starte `VHO.exe`. Fragt Windows nach deiner Zustimmung, prüfe zuerst, ob **vibecheck, LLC** als Herausgeber angegeben ist.
 2. Klicke beim ersten Start auf **ANWENDEN**, um meine Empfehlungen zu übernehmen, oder wähle vorher selbst die Optionen aus.
@@ -69,6 +69,6 @@ Nach einem fehlgeschlagenen Fast Startup-Update kannst du es erneut versuchen. B
 
 ## Teste VHO vor der Veröffentlichung
 
-Wir haben VHO für Einsteiger-, Mittelklasse- und High-End-PCs entwickelt. Wer VHO vor der Vollversion testet, wird in den Credits des Launchers genannt. Sag uns, welchen Namen wir verwenden sollen oder ob du anonym bleiben möchtest. Jeder Fehlerbericht hilft, selbst wenn der Fehler nur einmal aufgetreten ist.
+Ich habe VHO für Einsteiger-, Mittelklasse- und High-End-PCs entwickelt. Wer VHO vor der Vollversion testet, wird in den Credits des Launchers genannt. Sag mir, welchen Namen ich verwenden soll oder ob du anonym bleiben möchtest. Jeder Fehlerbericht hilft, selbst wenn der Fehler nur einmal aufgetreten ist.
 
 [Fehler melden](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [Discord beitreten](https://discord.gg/JWDcbVCrRS)

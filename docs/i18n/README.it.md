@@ -14,7 +14,7 @@ Entrambi includono HUD Maker. Solo Full include **GEN6** per la minimappa e la m
 
 In Full puoi regolare il diametro dei terminali dallo 0% (originale) al +100% (il doppio). Controlla che i terminali non sporgano attraverso il paraurti scelto. Cerca per marca, modello o anno. Su 388 veicoli puoi regolare separatamente la tonalità dei fanali posteriori.
 
-Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funziona da solo. Abbiamo verificato la compatibilità con alcune mod ed estensioni diffuse.
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funziona da solo. Ho verificato la compatibilità con alcune mod ed estensioni diffuse.
 
 1. Chiudi FH6. Estrai VHO in una cartella dedicata e avvia `VHO.exe`. Se Windows chiede l’autorizzazione, verifica che l’autore sia **vibecheck, LLC** prima di confermare.
 2. Al primo avvio premi **APPLY** per usare la configurazione che ti consiglio, oppure scegli prima le tue opzioni.
@@ -69,6 +69,6 @@ Se un aggiornamento di Fast Startup fallisce, puoi riprovare. Se manca il regist
 
 ## Prova VHO prima del lancio
 
-Abbiamo progettato VHO per PC di fascia bassa, media e alta. Se provi VHO prima dell’uscita della versione definitiva, inseriremo il tuo nome nei riconoscimenti del launcher. Dicci quale nome usare o se preferisci restare nell’anonimato. Ogni segnalazione è utile, anche se il problema si è verificato una sola volta.
+Ho progettato VHO per PC di fascia bassa, media e alta. Se provi VHO prima dell’uscita della versione definitiva, inserirò il tuo nome nei riconoscimenti del launcher. Dimmi quale nome usare o se preferisci restare nell’anonimato. Ogni segnalazione è utile, anche se il problema si è verificato una sola volta.
 
 [Segnala un bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [Unisciti a Discord](https://discord.gg/JWDcbVCrRS)

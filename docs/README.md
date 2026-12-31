@@ -25,7 +25,7 @@ Before returning to 484, close FH6 and use **TOOLS → Remove installed mods** i
 
 ## Report a bug
 
-Preview testers can get a credit in the VHO launcher. Tell us which name to use or ask to stay anonymous.
+Preview testers can get a credit in the VHO launcher. Tell me which name to use or ask to stay anonymous.
 
 Include your build number, Full or Lite edition and the steps that led to the issue. For fitment problems, add the car, bumper and a side or rear screenshot.
 

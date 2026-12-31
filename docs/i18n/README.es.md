@@ -14,7 +14,7 @@ Ambos incluyen HUD Maker. Solo Full ofrece **GEN6** para el minimapa y el mapa d
 
 En Full, elige el diámetro de las salidas de escape del 0 % (original) al +100 % (el doble). Prueba el coche con el parachoques elegido. Las salidas pueden atravesarlo. Busca por marca, modelo o año. En 388 vehículos puedes ajustar el ahumado de las luces traseras por separado.
 
-Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funciona por sí solo. Solo hemos probado la compatibilidad con algunos mods y complementos populares.
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funciona por sí solo. Solo he probado la compatibilidad con algunos mods y complementos populares.
 
 1. Cierra FH6. Extrae VHO en su propia carpeta y ejecuta `VHO.exe`. Si Windows te pide permiso, comprueba que el editor sea **vibecheck, LLC** antes de aceptar.
 2. La primera vez, pulsa **APLICAR** para usar mi configuración recomendada o elige antes tus propias opciones.
@@ -69,6 +69,6 @@ Ahora puedes reintentar una actualización fallida de Fast Startup. Si falta el 
 
 ## Prueba VHO antes del lanzamiento
 
-Diseñamos VHO para equipos de gama baja, media y alta. Si pruebas VHO antes de que salga la versión final, aparecerás en los créditos del lanzador. Dinos qué nombre quieres usar o si prefieres mantener el anonimato. Agradecemos todos los avisos de errores, aunque el fallo solo haya ocurrido una vez.
+Diseñé VHO para equipos de gama baja, media y alta. Si pruebas VHO antes de que salga la versión final, aparecerás en los créditos del lanzador. Dime qué nombre quieres usar o si prefieres mantener el anonimato. Agradezco todos los avisos de errores, aunque el fallo solo haya ocurrido una vez.
 
 [Informar de un error](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [Únete a Discord](https://discord.gg/JWDcbVCrRS)

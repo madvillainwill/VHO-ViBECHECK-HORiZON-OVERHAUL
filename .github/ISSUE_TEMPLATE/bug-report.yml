@@ -1,5 +1,5 @@
 name: Report a VHO bug
-description: Tell us what happened on your PC, even if it only happened once.
+description: Tell me what happened on your PC, even if it only happened once.
 body:
   - type: markdown
     attributes:
@@ -18,11 +18,11 @@ body:
     id: version
     attributes:
       label: VHO build and edition
-      placeholder: "e.g. 1.0 Beta 1137, HD or Lite"
+      placeholder: "e.g. 2.0 Build 476, Lite"
   - type: textarea
     id: steps
     attributes:
-      label: How can we reproduce it?
+      label: How can I reproduce it?
       description: Include the options you chose, other active mods and where in the game you saw it. A screenshot or exact error message helps.
   - type: input
     id: system

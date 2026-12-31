@@ -14,7 +14,7 @@ Les deux incluent HUD Maker. Seul Full propose **GEN6** pour la minicarte et la 
 
 Dans Full, réglez le diamètre des sorties de 0 % (origine) à +100 % (le double). Vérifiez sur la voiture que les sorties ne traversent pas le pare-chocs choisi. Recherchez par marque, modèle ou année. Sur 388 véhicules, la teinte des feux arrière se règle séparément.
 
-Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO fonctionne seul. Nous avons vérifié sa compatibilité avec quelques mods et extensions populaires.
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO fonctionne seul. J’ai vérifié sa compatibilité avec quelques mods et extensions populaires.
 
 1. Fermez FH6. Extrayez VHO dans son propre dossier et lancez `VHO.exe`. Si Windows demande votre autorisation, vérifiez que l’éditeur est bien **vibecheck, LLC** avant d’accepter.
 2. Au premier lancement, cliquez sur **APPLIQUER** pour utiliser mes réglages recommandés ou choisissez d’abord vos options.
@@ -69,6 +69,6 @@ Vous pouvez réessayer si la mise à jour de Fast Startup échoue. En l’absenc
 
 ## Testez VHO avant sa sortie
 
-VHO est conçu pour les PC d’entrée, de milieu et de haut de gamme. Si vous le testez avant la sortie de la version finale, votre nom figurera dans les crédits du lanceur. Indiquez le pseudonyme à afficher ou précisez si vous préférez rester anonyme. Chaque signalement nous aide, même si le problème ne s’est produit qu’une fois.
+VHO est conçu pour les PC d’entrée, de milieu et de haut de gamme. Si vous le testez avant la sortie de la version finale, votre nom figurera dans les crédits du lanceur. Indiquez le pseudonyme à afficher ou précisez si vous préférez rester anonyme. Chaque signalement m’aide, même si le problème ne s’est produit qu’une fois.
 
 [Signaler un bug](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [Rejoindre le Discord](https://discord.gg/JWDcbVCrRS)

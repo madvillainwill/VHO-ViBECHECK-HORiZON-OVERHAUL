@@ -14,7 +14,7 @@ Ambos incluem o HUD Maker. Só o Full inclui **GEN6** para o minimapa e o mapa d
 
 No Full, ajuste o diâmetro das ponteiras de 0% (original) a +100% (o dobro). Teste o carro com o para-choque escolhido. As ponteiras podem atravessá-lo. Busque por marca, modelo ou ano. Em 388 veículos, você pode ajustar o escurecimento das lanternas traseiras separadamente.
 
-Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. O VHO funciona sozinho. Só testamos a compatibilidade com alguns mods e complementos populares.
+Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. O VHO funciona sozinho. Só testei a compatibilidade com alguns mods e complementos populares.
 
 1. Feche o FH6. Extraia o VHO em uma pasta própria e execute `VHO.exe`. Se o Windows pedir permissão, confira se o fornecedor é **vibecheck, LLC** antes de aceitar.
 2. Na primeira vez, clique em **APLICAR** para usar a configuração que recomendo ou escolha suas opções antes de aplicar.
@@ -69,6 +69,6 @@ Se uma atualização do Fast Startup falhar, você pode tentar de novo. Sem o re
 
 ## Teste o VHO antes do lançamento
 
-Criamos o VHO para PCs de entrada, intermediários e de alto desempenho. Quem testar o VHO antes da versão final vai aparecer nos créditos do inicializador. Diga qual nome quer usar ou se prefere ficar no anonimato. Todo relato de erro ajuda, mesmo que o problema só tenha ocorrido uma vez.
+Criei o VHO para PCs de entrada, intermediários e de alto desempenho. Quem testar o VHO antes da versão final vai aparecer nos créditos do inicializador. Diga qual nome quer usar ou se prefere ficar no anonimato. Todo relato de erro ajuda, mesmo que o problema só tenha ocorrido uma vez.
 
 [Relatar um erro](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml) · [Entrar no Discord](https://discord.gg/JWDcbVCrRS)

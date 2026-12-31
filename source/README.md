@@ -2,7 +2,7 @@
 
 [Full and Lite downloads](../docs/README.md#download) · [VHO 2.0 checksums](vho-2.0-checksums.json) · [Build 1137 checksums](build1137-checksums.json)
 
-To check your download in PowerShell, run `Get-FileHash .\VHO-2.0-Build-484-Full-Update.zip` from the folder containing the ZIP. Substitute the Lite filename if needed. Compare the result with the matching archive entry. The separate VHO.exe entry is for the signed installer after extraction.
+To check your download in PowerShell, run `Get-FileHash .\VHO-2.0-Build-*.zip` from the folder containing the ZIP. Compare the result with the matching archive entry. The separate VHO.exe entry is for the signed installer after extraction.
 
 ## Build 1134 source archive
 

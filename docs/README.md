@@ -4,8 +4,10 @@ https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/
 
 <h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ Download VHO</a></h2>
 
+## Quick Notes
+
 <p align="center">VHO - FULL v2.0 b489 · Windows 10/11 · GAMEPASS (XBOX APP) ONLY, NEED TESTERS FOR STEAM!<br>
-<p align="center">New updates include sliders to fine-tune choices, exhaust pipe customization, menu customization<br>
+<p align="center">New updates include sliders to fine-tune choices, exhaust pipe customization, refined tree menus and improved support for DPAD, Keyboard and analog stick navigation
 
 <p align="center"><a href="images/shots/soarer-drift-hud.jpg"><img src="images/shots/soarer-drift-hud.jpg" width="49%" alt="Driving HUD with the radar and tachometer in a drift"></a> <a href="images/shots/bmw-upgrades.jpg"><img src="images/shots/bmw-upgrades.jpg" width="49%" alt="Dark upgrade menu"></a></p>
 <p align="center"><a href="images/shots/skyline-trim.jpg"><img src="images/shots/skyline-trim.jpg" width="49%" alt="Black badge, bumper and twin exhaust tips"></a> <a href="images/shots/wrx-drift.jpg"><img src="images/shots/wrx-drift.jpg" width="49%" alt="Black emblem, smoked taillights and larger exhaust tip"></a></p>
@@ -21,7 +23,7 @@ https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/main/docs/
 Close the game, open VHO and press **TOOLS → Remove installed mods**. That takes VHO off and restores your backed-up files, so keep the VHO folder. Emergency situation - simply remove 'MediaPC' [More help](guide.md#if-something-goes-wrong) note - this is designed as a standalone app and has not been tested with other mods. This does, however, support fastboot and revosound's audio pack in the FULL release.
 
 <p align="center"><a href="guide.md"><b>Full guide</b></a> · <a href="images/shots/README.md">More photos</a> · <a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/issues/new?template=bug-report.yml">Report a bug</a> · <a href="https://discord.gg/JWDcbVCrRS">Discord</a> · <a href="https://www.nexusmods.com/forzahorizon6/mods/2318">Nexus Mods</a> · <a href="https://github.com/madvillainwill/VHO-ViNYL-SHOP">VHO - ViNYL SHOP</a></p>
-
+<br><br><br>
 <p align="center"><sub>Created by <b>madvillainwill</b>. Thanks to HUUSTL3R, Extressado, MikeSaito, Bigdaddy2I42, TheBlackHand666, TigerHix, MadMERCY, ItsReaperGirl, TheCordisDie and Nelethor for the tools and ideas that inspired VHO.<br>Modding still carries account risk.</sub></p>
 <br>
 <br>

@@ -4,12 +4,12 @@
 
 [Downloads and installation](README.md#download) · [SHA-256 checksums](../source/vho-2.0-checksums.json)
 
-**Full 484** adds installer search, draggable pause menu headings, six Favorites and adjustable transparency. It also repositions the skill payout, adjusts the RPM label and reduces the size of convoy markers. In-game visibility and alignment still need testing.
+**Full 486 · GEN6 preview** lets you search by make, model or year for each car option. Set rear smoke independently on 388 vehicles. On 389 cars, adjust the exhaust tips from stock to +100% and try the revised burnt titanium finish. Check clearance with your bumper before settling on a size. The driving card has new wheel highlights, tapered speed lines and softer night lighting. Check brightness as you enter and leave tunnels.
+
+Before switching to an older build, close FH6 and use **TOOLS → Remove installed mods** in 486. Reapply your settings in the older version.
 
 **Lite 476** keeps the smaller HUD and menu installer. Both 2.0 editions check the version, edition, signature and download hash before staging an update. Download the first 2.0 ZIP manually from 1137.
 
 **Photo Mode warning** — With Weather fix on, avoid Default and Reset for both time and weather. Either can crash FH6.
 
-## Build 1137
-
-The previous HD and Lite release added offline help and optional update checks. [Earlier notes](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/blob/ea44baa1761ffa8e01d6c20c4c210c923a61013b/docs/CHANGELOG.md)
+**Full 484** added installer search, movable pause headings and six Favorites. [Earlier releases](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases)

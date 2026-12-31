@@ -14,15 +14,16 @@ Use Full for cosmetics. Try one car first. Keep its custom ZIP and VHO finish ch
 
 **Testing a ZIP in Full** requires one compatible car. Turn on **HUD → Vehicle customization**, then select **CARS → Custom car → Browse**. Check the detected car and file count before pressing **APPLY**. To switch cars, uncheck **Custom car** and press **APPLY** first. A matching archive structure cannot guarantee that a third-party model will display correctly.
 
-In Full, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. In the 486 preview, open **Choose cars** under a feature. Search by make, model or year. Checking a make or the entire list affects only the search results. A partial check means some cars are selected. Review the selection and press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
+In Full, turn on **HUD → Vehicle customization** to show the **CARS** tab. Open **CARS → Set up one car** and type a make, model or year. Choose a result to see its options. Use **Back to the list** to pick another car. In the 487 preview, open **Choose cars** under a feature. Search by make, model or year. Checking a make or the entire list affects only the search results. A partial check means some cars are selected. Review the selection and press **APPLY**. Turning off Vehicle customization hides **CARS** and removes those changes on the next Apply.
 
 ![Full CARS tab with the search box and group options for lights, grilles, badges and more](images/1137/cars.png)
 
 | Option | What it changes |
 | --- | --- |
-| **Smoked lights** | Darker tail lights, front lights, lenses and side markers |
-| **Clear rear lenses** | Full 486 supports 388 vehicles. One rear slider covers all selected vehicles in 5% steps from clear to 100% smoke. It overrides rear tint only and leaves front lights alone. |
-| **Tint strength** | A slider from 40% to 100% for how dark the smoked lights are. It starts at 85% |
+| **Smoked taillights** | Smoke over the stock red and amber lenses on 749 variants |
+| **Smoked clear lenses** | Replaces the red and amber with clear lenses, then smokes them. 388 variants. Each car uses one taillight style at a time |
+| **Smoke strength** | 1 to 10 for both taillight styles and the front lights. It starts at 8 |
+| **Smoked front lights** | 694 variants, with their own checkbox |
 | **Light surrounds and bulbs** | Black surrounds and reflectors, bulbs 15% brighter, or both, on 666 cars |
 | **Dark interiors** | Silver trim in matte black on 640 cars |
 | **Full black interior** | Black seats, doors, dash, carpet and steering wheel on 687 cars |
@@ -43,7 +44,7 @@ Test the car with your chosen bumper. Check the rear and side views for overlapp
 
 **After changing lens tint**, check the brake lights, indicators and reversing lights in daylight and at night.
 
-**Going back to an older build?** Close FH6 and use **TOOLS → Remove installed mods** in 486 first. Older builds may reject the new exhaust settings. Reapply your choices in the older version.
+**Going back to an older build?** Close FH6 and use **TOOLS → Remove installed mods** in 487 first. Older builds may reject the new exhaust settings. Reapply your choices in the older version.
 
 Counts include traffic variants. Full also offers Wet Look tires, sharper wheels at speed and retimed backfires.
 

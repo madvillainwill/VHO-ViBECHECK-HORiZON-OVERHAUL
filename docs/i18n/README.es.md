@@ -6,11 +6,13 @@
 
 ## Descarga
 
-**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+**[VHO Full 2.0 · 486 · GEN6 (Versión preliminar)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.486/VHO-2.0-Build-486-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 Desde 1137, descarga la versión 2.0 manualmente. La edición HD ahora se llama Full.
 
-Ambos incluyen HUD Maker. Solo HD ofrece **Gen 5 Redraw (Gen 5)** para el minimapa y el mapa de pausa, escenarios HD y personalización de coches. En Lite tienes menús oscuros y el mapa GEN2.
+Ambos incluyen HUD Maker. Solo Full ofrece **GEN6** para el minimapa y el mapa de pausa, escenarios HD y personalización de coches. En Lite tienes menús oscuros y el mapa GEN2.
+
+En Full, elige el diámetro de las salidas de escape del 0 % (original) al +100 % (el doble). Prueba el coche con el parachoques elegido. Las salidas pueden atravesarlo. Busca por marca, modelo o año. En 388 vehículos puedes ajustar el ahumado de las luces traseras por separado.
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funciona por sí solo. Solo hemos probado la compatibilidad con algunos mods y complementos populares.
 
@@ -42,7 +44,7 @@ Usa la escala de interfaz del 66 % y mueve los dos controles de zona segura hast
 
 Cierra FH6. Para deshacer los cambios normales de VHO, usa **HERRAMIENTAS → Quitar mods instalados**. Para quitar Fast Startup, elige **QOL → Fast Startup → Quitar**.
 
-En HD, la eliminación normal incluye las texturas básicas de **Roadside textures**. Para el humo de neumáticos y los marcadores de Daikoku, usa **HERRAMIENTAS → Local experiments → Restore tests**. Si se interrumpió una operación, usa primero **Recover tests**.
+En Full, la eliminación normal incluye las texturas básicas de **Roadside textures**. Para el humo de neumáticos y los marcadores de Daikoku, usa **HERRAMIENTAS → Local experiments → Restore tests**. Si se interrumpió una operación, usa primero **Recover tests**.
 
 Si falta el registro de instalación, revisa los archivos antes de aceptar. VHO puede guardar pantallas modificadas en **Set aside**. Conserva la carpeta `mediapc` en su sitio (por ejemplo, `C:\XboxGames\Forza Horizon 6\Content\mediapc`). Puede contener otros mods y la referencia a tus copias de seguridad.
 

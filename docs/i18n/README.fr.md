@@ -6,11 +6,13 @@
 
 ## Téléchargement
 
-**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+**[VHO Full 2.0 · 486 · GEN6 (Aperçu)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.486/VHO-2.0-Build-486-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 Depuis 1137, téléchargez la version 2.0 manuellement. HD devient Full.
 
-Les deux incluent HUD Maker. Seul HD propose **Gen 5 Redraw (Gen 5)** pour la minicarte et la carte du menu pause, les décors HD et la personnalisation des voitures. Lite comprend les menus sombres et la carte GEN2.
+Les deux incluent HUD Maker. Seul Full propose **GEN6** pour la minicarte et la carte du menu pause, les décors HD et la personnalisation des voitures. Lite comprend les menus sombres et la carte GEN2.
+
+Dans Full, réglez le diamètre des sorties de 0 % (origine) à +100 % (le double). Vérifiez sur la voiture que les sorties ne traversent pas le pare-chocs choisi. Recherchez par marque, modèle ou année. Sur 388 véhicules, la teinte des feux arrière se règle séparément.
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO fonctionne seul. Nous avons vérifié sa compatibilité avec quelques mods et extensions populaires.
 
@@ -42,7 +44,7 @@ Réglez l’interface sur 66 % et déplacez les deux curseurs de zone de sécuri
 
 Fermez FH6. Pour annuler les modifications courantes de VHO, choisissez **OUTILS → Désinstaller les mods**. Pour retirer Fast Startup, choisissez **QOL → Fast Startup → Retirer**.
 
-Dans HD, la désinstallation normale retire aussi les textures de base de **Roadside textures**. Pour la fumée des pneus et les repères de Daikoku, utilisez **OUTILS → Local experiments → Restore tests**. Après une interruption, choisissez d’abord **Recover tests**.
+Dans Full, la désinstallation normale retire aussi les textures de base de **Roadside textures**. Pour la fumée des pneus et les repères de Daikoku, utilisez **OUTILS → Local experiments → Restore tests**. Après une interruption, choisissez d’abord **Recover tests**.
 
 Si le journal d’installation manque, vérifiez les fichiers avant de confirmer. VHO peut conserver les écrans modifiés dans **Set aside**. Laissez le dossier `mediapc` en place (par exemple, `C:\XboxGames\Forza Horizon 6\Content\mediapc`). Ce dossier peut contenir d’autres mods et le chemin de vos sauvegardes.
 

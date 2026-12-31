@@ -6,11 +6,13 @@
 
 ## Download
 
-**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+**[VHO Full 2.0 · 486 · GEN6 (Anteprima)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.486/VHO-2.0-Build-486-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 Da 1137, scarica 2.0 manualmente. HD ora si chiama Full.
 
-Entrambi includono HUD Maker. Solo HD include **Gen 5 Redraw (Gen 5)** per la minimappa e la mappa nel menu di pausa, scenari HD e personalizzazione delle auto. Lite include menu scuri e la mappa GEN2.
+Entrambi includono HUD Maker. Solo Full include **GEN6** per la minimappa e la mappa nel menu di pausa, scenari HD e personalizzazione delle auto. Lite include menu scuri e la mappa GEN2.
+
+In Full puoi regolare il diametro dei terminali dallo 0% (originale) al +100% (il doppio). Controlla che i terminali non sporgano attraverso il paraurti scelto. Cerca per marca, modello o anno. Su 388 veicoli puoi regolare separatamente la tonalità dei fanali posteriori.
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO funziona da solo. Abbiamo verificato la compatibilità con alcune mod ed estensioni diffuse.
 
@@ -42,7 +44,7 @@ Imposta la scala dell’interfaccia al 66% e sposta entrambi i cursori dell’ar
 
 Chiudi FH6. Per annullare le modifiche ordinarie di VHO scegli **TOOLS → Remove installed mods**. Per rimuovere Fast Startup scegli **QOL → Fast Startup → Remove**.
 
-In HD la rimozione normale include le texture di base di **Roadside textures**. Per il fumo degli pneumatici e i marcatori di Daikoku usa **TOOLS → Local experiments → Restore tests**. Se un’operazione si è interrotta, scegli prima **Recover tests**.
+In Full la rimozione normale include le texture di base di **Roadside textures**. Per il fumo degli pneumatici e i marcatori di Daikoku usa **TOOLS → Local experiments → Restore tests**. Se un’operazione si è interrotta, scegli prima **Recover tests**.
 
 Se manca il registro di installazione, controlla i file prima di confermare. VHO può salvare le schermate modificate in **Set aside**. Lascia la cartella `mediapc` al suo posto (ad esempio, `C:\XboxGames\Forza Horizon 6\Content\mediapc`). Può contenere altre mod e il percorso dei backup.
 

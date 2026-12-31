@@ -6,11 +6,13 @@
 
 ## ダウンロード
 
-**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+**[VHO Full 2.0 · 486 · GEN6 (プレビュー)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.486/VHO-2.0-Build-486-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 1137 からの更新は 2.0 を手動でダウンロードしてください。HD 版は Full 版に名称が変わりました。
 
-どちらにも HUD Maker が含まれます。 ミニマップとポーズ画面の地図を更新する **Gen 5 Redraw (Gen 5)**、高精細な風景、車のカスタマイズは HD 限定です。Lite ではダークメニューと GEN2 マップを使えます。
+どちらにも HUD Maker が含まれます。 ミニマップとポーズ画面の地図を更新する **GEN6**、高精細な風景、車のカスタマイズは Full 限定です。Lite ではダークメニューと GEN2 マップを使えます。
+
+Full ではマフラーの径を 0%（標準）から +100%（2 倍）まで調整できます。選んだ車とバンパーの組み合わせでマフラーが突き抜けないか確認してください。 メーカー、車種、年式で検索できます。388 台でテールランプのスモーク濃度を個別に調整できます。
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO は単体で使えます。互換性を確認したのは、よく使われる一部の MOD とアドオンです。
 
@@ -42,7 +44,7 @@ UI スケールを 66% に設定し、セーフゾーンのスライダーを両
 
 FH6 を終了します。通常の変更を元に戻すには **ツール → 導入済みの Mod を削除** を選びます。Fast Startup の削除は **QOL → Fast Startup → 削除** から行います。
 
-HD の **Roadside textures** の基本設定は通常の削除で元に戻ります。タイヤスモークと大黒の目印には **ツール → Local experiments → Restore tests** を使います。処理が中断した場合は先に **Recover tests** を選んでください。
+Full の **Roadside textures** の基本設定は通常の削除で元に戻ります。タイヤスモークと大黒の目印には **ツール → Local experiments → Restore tests** を使います。処理が中断した場合は先に **Recover tests** を選んでください。
 
 導入記録がない場合は続行前にファイル一覧を確認してください。編集した画面は **Set aside** に退避されることがあります。`mediapc` フォルダー（例：`C:\XboxGames\Forza Horizon 6\Content\mediapc`）には他の MOD やバックアップ先を示すファイルが入っている場合があるので、そのまま残してください。
 

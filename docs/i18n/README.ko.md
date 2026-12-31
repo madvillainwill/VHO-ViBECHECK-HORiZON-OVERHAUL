@@ -6,11 +6,13 @@
 
 ## 다운로드
 
-**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+**[VHO Full 2.0 · 486 · GEN6 (미리 보기)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.486/VHO-2.0-Build-486-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 1137 사용자는 2.0을 직접 다운로드하세요. HD의 새 이름은 Full입니다.
 
-두 버전 모두 HUD Maker를 제공합니다. 미니맵과 일시 정지 메뉴의 지도를 바꾸는 **Gen 5 Redraw (Gen 5)**, HD 배경, 차량 꾸미기는 HD 전용입니다. Lite에는 어두운 메뉴와 GEN2 지도가 포함됩니다.
+두 버전 모두 HUD Maker를 제공합니다. 미니맵과 일시 정지 메뉴의 지도를 바꾸는 **GEN6**, HD 배경, 차량 꾸미기는 Full 전용입니다. Lite에는 어두운 메뉴와 GEN2 지도가 포함됩니다.
+
+Full에서는 배기구 지름을 0%(기본)부터 +100%(두 배)까지 조절할 수 있습니다. 선택한 차량과 범퍼에서 배기구가 범퍼를 뚫고 나오지 않는지 확인하세요. 제조사, 모델 또는 연식으로 검색하세요. 차량 388대에서 후미등의 농도를 따로 조절할 수 있습니다.
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO는 단독으로 실행됩니다. 일부 인기 모드와 추가 기능에 대해서만 호환성을 확인했습니다.
 
@@ -42,7 +44,7 @@ UI 크기를 66%로 설정하고 안전 영역 슬라이더를 모두 왼쪽 끝
 
 FH6를 종료하세요. 일반 변경 사항은 **TOOLS → Remove installed mods**에서 되돌리세요. Fast Startup은 **QOL → Fast Startup → Remove**에서 제거하세요.
 
-HD에서 일반 모드를 제거하면 기본 **Roadside textures** 설정도 해제됩니다. 타이어 연기와 다이코쿠 표시를 지우려면 <strong>TOOLS → Local experiments → Restore tests</strong>를 선택하세요. 작업이 중단됐다면 <strong>Recover tests</strong>를 먼저 누르세요.
+Full에서 일반 모드를 제거하면 기본 **Roadside textures** 설정도 해제됩니다. 타이어 연기와 다이코쿠 표시를 지우려면 <strong>TOOLS → Local experiments → Restore tests</strong>를 선택하세요. 작업이 중단됐다면 <strong>Recover tests</strong>를 먼저 누르세요.
 
 설치 기록이 없으면 진행하기 전에 파일 목록을 확인하세요. 수정된 화면 파일은 **Set aside**에 보관될 수 있습니다. `mediapc` 폴더(예: `C:\XboxGames\Forza Horizon 6\Content\mediapc`)에는 다른 모드나 백업 위치를 알려 주는 파일이 있을 수 있으니 그대로 두세요.
 

@@ -6,11 +6,13 @@
 
 ## Download
 
-**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+**[VHO Full 2.0 · 486 · GEN6 (Vorschau)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.486/VHO-2.0-Build-486-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 Ab 1137 ist einmalig ein manueller Download von 2.0 nötig. HD heißt jetzt Full.
 
-Beide enthalten HUD Maker. Nur HD enthält **Gen 5 Redraw (Gen 5)** für die Minikarte und die Karte im Pausenmenü, dazu HD-Landschaften und Fahrzeuganpassungen. Lite enthält dunkle Menüs und die GEN2-Karte.
+Beide enthalten HUD Maker. Nur Full enthält **GEN6** für die Minikarte und die Karte im Pausenmenü, dazu HD-Landschaften und Fahrzeuganpassungen. Lite enthält dunkle Menüs und die GEN2-Karte.
+
+In Full reicht der Regler für die Endrohre von 0 % (Serie) bis +100 % (doppelter Durchmesser). Prüfe am Auto, ob die Endrohre durch die gewählte Stoßstange ragen. Suche nach Marke, Modell oder Baujahr. Bei 388 Fahrzeugen lässt sich die Tönung der Rückleuchten separat einstellen.
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO läuft eigenständig. Wir haben die Kompatibilität mit einigen beliebten Mods und Erweiterungen getestet.
 
@@ -42,7 +44,7 @@ Richte die Benutzeroberfläche auf 66 % ein und schiebe beide Regler für den si
 
 Schließe FH6. Über **TOOLS → Installierte Mods entfernen** machst du die regulären Änderungen rückgängig. Für Fast Startup wähle **QOL → Fast Startup → Entfernen**.
 
-Bei HD entfernt die normale Deinstallation auch die einfachen **Roadside textures**. Für Reifenqualm und eigene Daikoku-Markierungen nutze **TOOLS → Local experiments → Restore tests**. Nach einer Unterbrechung zuerst **Recover tests** wählen.
+Bei Full entfernt die normale Deinstallation auch die einfachen **Roadside textures**. Für Reifenqualm und eigene Daikoku-Markierungen nutze **TOOLS → Local experiments → Restore tests**. Nach einer Unterbrechung zuerst **Recover tests** wählen.
 
 Fehlt das Installationsprotokoll, prüfe vor der Bestätigung die Dateiliste. VHO kann geänderte Bildschirme in **Set aside** sichern. Lass den Ordner `mediapc` an seinem Platz (z. B. `C:\XboxGames\Forza Horizon 6\Content\mediapc`). Darin können andere Mods und der Verweis auf deine Sicherungen liegen.
 

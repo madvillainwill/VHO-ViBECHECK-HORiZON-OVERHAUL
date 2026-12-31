@@ -6,11 +6,13 @@
 
 ## 下载
 
-**[VHO Full 2.0 · 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.484/VHO-2.0-Build-484-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)**
+**[VHO Full 2.0 · 486 · GEN6 (预览版)](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.486/VHO-2.0-Build-486-Full-Update.zip)** · **[VHO Lite 2.0 · 476](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.476/VHO-2.0-Build-476-Lite-Update.zip)** · [Full 484](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.484)
 
 从 1137 升级时，请手动下载 2.0。HD 版现已更名为 Full 版。
 
-两个版本均包含 HUD Maker。 只有 HD 版提供 **Gen 5 Redraw (Gen 5)** 小地图和暂停菜单地图、高清场景及车辆外观定制。Lite 版包含深色菜单和 GEN2 地图。
+两个版本均包含 HUD Maker。 只有 Full 版提供 **GEN6** 小地图和暂停菜单地图、高清场景及车辆外观定制。Lite 版包含深色菜单和 GEN2 地图。
+
+Full 版支持调整排气尾嘴直径，从 0%（原厂）到 +100%（两倍）。请在所选车辆上测试保险杠，检查尾嘴是否穿模。 可按品牌、车型或年份搜索。388 款车辆支持单独调节尾灯熏黑程度。
 
 Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO 可独立运行。我们只测试了它与部分热门模组和附加组件的兼容性。
 
@@ -42,7 +44,7 @@ Forza Horizon 6 · Windows 10/11 · Xbox app / PC Game Pass. VHO 可独立运行
 
 关闭 FH6。要撤销 VHO 的常规更改，请选择 **工具 → 移除已安装的模组**。要移除 Fast Startup，请选择 **QOL → Fast Startup → 移除**。
 
-HD 版的常规移除操作也会还原基础 **Roadside textures**。要移除轮胎烟雾和大黑码头的测试标记，请选择 **工具 → Local experiments → Restore tests**。如果上次操作中断，请先选择 **Recover tests**。
+Full 版的常规移除操作也会还原基础 **Roadside textures**。要移除轮胎烟雾和大黑码头的测试标记，请选择 **工具 → Local experiments → Restore tests**。如果上次操作中断，请先选择 **Recover tests**。
 
 如果缺少安装记录，请先核对文件列表再确认。VHO 可能会将修改过的界面文件保存在 **Set aside** 中。请保留原来的 `mediapc` 文件夹（例如 `C:\XboxGames\Forza Horizon 6\Content\mediapc`），其中可能包含其他模组和指向备份位置的文件。
 

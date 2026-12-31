@@ -18,7 +18,7 @@
 
 <p align="left">
   
-1. Customizing the menus/favorites is hidden by another layer, fix in next release>
+1. Customizing the menus/favorites is hidden by another layer, fix in next release
 <br>
 2. Car card layer covers the make asset, can be hard to see with some models
 <br>
@@ -30,7 +30,7 @@
 <br>
 6. May need to manually locate the Revosound and FastStart .ZIPs if 'scan for files' fails. Once it's found, it will show green and confirm it's active.
 
-</list></p>
+</p>
 
 ## Download
 

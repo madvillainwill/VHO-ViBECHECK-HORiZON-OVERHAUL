@@ -8,13 +8,12 @@ Customize as many elements as you like to improve your experience the way you wa
 
 ## Why VHO? Well, it's pretty damn safe
 
-<p align=left">After I got hit with a false-positive HW ban during the last anti-cheat update, I made sure to avoid that from happening in the future.<br
-<br>Like most, I blindly trusted mods available online by authors. So I decided to write my own, and then some.
+<p align=left">Like most, I blindly trusted mods available online by authors. When I caught a HWID ban (appealed successfully) I decided to write my own, and then some.
 <br><br>
-Each mod has been re-written from the ground up with the most recent anti-cheat update in mind.
-Every VHO (and VHO-VS) release is scanned for malware and digitally signed by vibecheck, LLC.
-Proper credit attributed here, in the readme.md and also at the bottom of the UI installer.
-Note: VHO (both FULL & Lite) do not include audio or .dll injector mods natively, but it does support 3rd party. Consult readme.
+- Each mod has been re-written from the ground up with the most recent anti-cheat update in mind.<br>
+- Every VHO (and VHO-VS) release is scanned for malware and digitally signed by vibecheck, LLC.<br>
+- Proper credit attributed here, in the readme.md and also at the bottom of the UI installer.<br>
+-- Note: VHO (both FULL & Lite) do not include audio or .dll injector mods natively, but it does support 3rd party. Consult readme.<br>
 And of course, you can def still get banned for any mods, but I built this with that in mind and am very confident. I mean, I use it myself
 
 

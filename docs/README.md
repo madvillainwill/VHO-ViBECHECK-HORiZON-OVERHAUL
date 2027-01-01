@@ -1,4 +1,4 @@
-## ENTHUSIAST BUILT OVERHAUL, FOR ENTHUSIASTS
+# BUILT BY AND FOR ENTHUSIASTS!
 
 <p align="center"><b>VHO - ViBECHECK HORiZON OVERHAUL!<br>The "safest" way to customize your FH6 experience!</b></p>
 

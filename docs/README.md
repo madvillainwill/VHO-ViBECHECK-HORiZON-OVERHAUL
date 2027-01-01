@@ -4,7 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 
-<p align="center"><b>The all-in-one self-updating app that archives and verifies every file before applying changes.</b><br>Each portion has been re-written from the ground up with the most recent anti-cheat update in mind. Credit was given for all the inspiration and specifically any re-used architecture.<br>Designed for the non-technically inclined, veteran and lazy bloke alike.<br> Never worry about the version or status of a mod ever again.</p>
+<p align="center"><b>The all-in-one self-updating app that archives and verifies every file before applying changes.</b><br>
+  
+<p align=left">Each portion has been re-written from the ground up with the most recent anti-cheat update in mind. Credit was given for all the inspiration and specifically any re-used architecture.<br>Designed for the non-technically inclined, veteran and lazy bloke alike.<br> Never worry about the version or status of a mod ever again.</p>
 
 ## Why VHO?
 

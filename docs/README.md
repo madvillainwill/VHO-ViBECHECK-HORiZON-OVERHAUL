@@ -25,22 +25,16 @@
 
 <p align="left"> 1. Customizing the menus/favorites is hidden by another layer, fix in next release<br>
 <p align="left"> 2. Car card layer covers the make asset, can be hard to see with some models
-<br>
 <p align="left"> 3. Car card particle FX are a few pixels off target which impacts transparency mat that blends the car into the game
-<br>
 <p align="left"> 4. Some badges and grilles remain silver (i.e. Nissan R400)
-<br>
 <p align="left"> 5. Installer can hang when loading/changing the loading screen options
-<br>
-<p align="left"> 6. May need to manually locate the Revosound and FastStart .ZIPs if 'scan for files' fails. Once it's found, it will show green and confirm it's active.
-
-</p>
+<p align="left"> 6. May need to manually locate the Revosound and FastStart .ZIPs if 'scan for files' fails. Once it's found, it will show green and confirm it's active.</p>
 
 ## Download
 
 1. Close Forza Horizon 6.
 2. [Download VHO](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip), unzip it to a new folder and run `VHO.exe`.
-Note - Lite gives you all the important stuff with less customization. Download FULL for the best experience on mid to high-end machines.
+<br>Note - Lite gives you all the important stuff with less customization. Download FULL for the best experience on mid to high-end machines.
 3. Press **APPLY** and chill, it can take awhile the first time you and/or you apply a bunch of changes at once. Rest assured this is to maintain file integrity.
 
 ## If something goes wrong

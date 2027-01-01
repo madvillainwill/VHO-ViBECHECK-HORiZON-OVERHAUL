@@ -19,7 +19,6 @@ And of course, you can def still get banned for any mods, but I built this with 
 
 ## Quick Notes
 
-<p align="left">VHO - FULL v2.0 b489 · Windows 10/11 · GAMEPASS (XBOX APP) ONLY, NEED TESTERS FOR STEAM!<br>
 <p align="left">New updates include sliders to fine-tune choices, exhaust pipe customization, refined tree menus and improved support for DPAD, Keyboard and analog stick navigation<br>Sliders to fine tune how dark tints are, how large the exhaust pipe is and transparency for UI/HUD objects.
 
 <p align="left"><a href="images/shots/soarer-drift-hud.jpg"><img src="images/shots/soarer-drift-hud.jpg" width="49%" alt="Driving HUD with the radar and tachometer in a drift"></a> <a href="images/shots/bmw-upgrades.jpg"><img src="images/shots/bmw-upgrades.jpg" width="49%" alt="Dark upgrade menu"></a></p>
@@ -34,12 +33,17 @@ And of course, you can def still get banned for any mods, but I built this with 
 <p align="left"> 5. Installer can hang when loading/changing the loading screen options
 <p align="left"> 6. May need to manually locate the Revosound and FastStart .ZIPs if 'scan for files' fails. Once it's found, it will show green and confirm it's active.</p>
 
+<p align="left">CURRENTLY ONLY AVAILABLE FOR GAMEPASS (XBOX APP) NEED TESTERS FOR STEAM! The steam version is just about ready.<br>
+
 ## Download
 
-1. Close Forza Horizon 6.
-2. [Download VHO](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip), unzip it to a new folder and run `VHO.exe`.
-<br>Note - Lite gives you all the important stuff with less customization. Download FULL for the best experience on mid to high-end machines.
-3. Press **APPLY** and chill, it can take awhile the first time you and/or you apply a bunch of changes at once. Rest assured this is to maintain file integrity.
+1. Close Forza Horizon 6
+2. Choose the latest release of either FULL or LiTE from the bar on the right
+3. Download and extract the .zip anywhere you like, run VHO.exe (confirm vibecheck, LLC is the author and allow the file)
+Note - the 'warning' is because it's a recently signed application. This will go away as more people utilize the app and Windows confirms.
+4. Choose a preset on page 1 or customize as many or few portions as you like. Save presets, tests features, restore configurations
+5. Press **APPLY** and chill, it can take ~5 minutes the first time you run it, and any time you apply a bunch of changes at once.
+Note - This minor delay is to maintain file integrity. The animations will remain active to reassure it's not crashed.
 
 ## If something goes wrong
 

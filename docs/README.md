@@ -1,8 +1,11 @@
 ## WELCOME!
 
-<p align="center"><b><fontsize=large>VHO - ViBECHECK HORiZON OVERHAUL!<br> The "safest" way to customize your FH6 experience!></p>
+<p align="center"><b>VHO - ViBECHECK HORiZON OVERHAUL!<br>The "safest" way to customize your FH6 experience!</b></p>
 
-<p align=Left"><br><br>Why VHO?<br>There is NO, zero, zilch **native** code injectors or readers of *ANY* sort.<br>Optimizes and repairs broken game code with clever XML edits of existing scripts<br>Repaired and restored legacy features, assets, timing while optimizing old and contradictory hooks and callbacks<br>Original GEN6 redraw of main map, pause menu live map and in-game mini-map completely changes the feel of the UI<br>One click options to black out all emblems, badges, chrome and tail lights or choose individual cars<br>Refine, scale, move or just remove entire portions of the HUD via the native HUD builder!<br>Plus, many.. many moreTested 1080P -> 4K with no impact on performance<br>Note: FastBoot and Revosound are **not** native but are options you can enable. Any kind of mod risks a ban, and although I find these safe, it is why I did not try to include anything like them natively.</b></p>
+## Why VHO?
+
+
+<p align=Left">Created for those who want an improved experience free of stress associated<br>There is no, zero, zilch **native** code injectors or readers of *ANY* sort so triggering anti-cheat is little to no concern<br>It optimizes and repairs broken game code with clever XML edits of existing scripts tied to native features<br>Repaired and restored legacy features, assets, timing while optimizing or removing old, contradictory hooks/callbacks<br>Original GEN6 redraw of main map, pause menu live map and in-game mini-map completely changes the feel of the UI<br>One click options to black out all emblems, badges, chrome and tail lights or choose individual cars<br>Refine, scale, move or just remove entire portions of the HUD via the native HUD builder!<br>Plus, many.. many moreTested 1080P -> 4K with no impact on performance<br>Note: FastBoot and Revosound are **not** native but are options you can enable. Any kind of mod risks a ban, and although I find these safe, it is why I did not try to include anything like them natively.</b></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 

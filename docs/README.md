@@ -1,12 +1,11 @@
 # BUILT BY AND FOR ENTHUSIASTS!
 
-<p align="center"><b>VHO - ViBECHECK HORiZON OVERHAUL!<br>The "safest" way to customize your FH6 experience!</b></p>
+<p align="center"><b>VHO - ViBECHECK HORiZON OVERHAUL!<br>The easiest way to safely customize & restore any changes.
+Customize as many elements as you like to improve your experience the way you want to.</b></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 
-<p align="center"><b>The all-in-one self-updating app that archives and verifies every file before applying changes.</b><br>
-
-## Why VHO? Wel, it's pretty damn safe
+## Why VHO? Well, it's pretty damn safe
 
 <p align=left">After I got hit with a false-positive HW ban during the last anti-cheat update, I made sure to avoid that from happening in the future.<br><br>Each portion has been re-written from the ground up with the most recent anti-cheat update in mind.
 There is no, zero, zilch **native** code injectors or readers of *ANY* sort so triggering anti-cheat is little to no concern. I reused existing assets, xml scripts and clever changes to functional portions of the game without impacting in the integrity of the game files.

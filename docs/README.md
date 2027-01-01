@@ -14,7 +14,7 @@
 ## Quick Notes
 
 <p align="left">VHO - FULL v2.0 b489 · Windows 10/11 · GAMEPASS (XBOX APP) ONLY, NEED TESTERS FOR STEAM!<br>
-<p align="left">New updates include sliders to fine-tune choices, exhaust pipe customization, refined tree menus and improved support for DPAD, Keyboard and analog stick navigation
+<p align="left">New updates include sliders to fine-tune choices, exhaust pipe customization, refined tree menus and improved support for DPAD, Keyboard and analog stick navigation<br>Sliders to fine tune how dark tints are, how large the exhaust pipe is and transparency for UI/HUD objects.
 
 <p align="left"><a href="images/shots/soarer-drift-hud.jpg"><img src="images/shots/soarer-drift-hud.jpg" width="49%" alt="Driving HUD with the radar and tachometer in a drift"></a> <a href="images/shots/bmw-upgrades.jpg"><img src="images/shots/bmw-upgrades.jpg" width="49%" alt="Dark upgrade menu"></a></p>
 <p align="leftr"><a href="images/shots/skyline-trim.jpg"><img src="images/shots/skyline-trim.jpg" width="49%" alt="Black badge, bumper and twin exhaust tips"></a> <a href="images/shots/wrx-drift.jpg"><img src="images/shots/wrx-drift.jpg" width="49%" alt="Black emblem, smoked taillights and larger exhaust tip"></a></p>

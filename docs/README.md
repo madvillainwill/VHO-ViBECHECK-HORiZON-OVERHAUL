@@ -6,9 +6,10 @@ Customize as many elements as you like to improve your experience the way you wa
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 
-## Why VHO? Well, it's convenient asf. and it's pretty damn safe
+## Why VHO? Well, it's convenient asf and it's pretty damn safe 🤷🏻
 
-<p align=left">Like most, I blindly trusted mods available online by authors. When I caught a HWID ban (appealed successfully) I decided to write my own, and then some.
+<p align=left">Like most, I blindly trusted mods available online by authors. When I caught a HWID ban (appealed successfully after learning what triggered it).<br>
+I decided to write my own, and then some..
 <br><br>
 - The installer has a built-in updater, no need to download new versions<br>
 - Each mod has been re-written from the ground up with the most recent anti-cheat update in mind.<br>

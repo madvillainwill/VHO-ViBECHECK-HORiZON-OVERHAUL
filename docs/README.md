@@ -1,5 +1,3 @@
-### WELCOME
-
 ## ENTHUSIAST BUILT OVERHAUL, FOR ENTHUSIASTS
 
 <p align="center"><b>VHO - ViBECHECK HORiZON OVERHAUL!<br>The "safest" way to customize your FH6 experience!</b></p>
@@ -50,3 +48,5 @@ Close the game, open VHO and press **TOOLS → Remove installed mods**. That tak
 <br>
 <br>
 <p align="center"><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></p>
+BR
+##

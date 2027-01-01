@@ -1,4 +1,4 @@
-# BUILT BY AND FOR ENTHUSIASTS!
+# BUILT BY AN ENTHUSIAST, FOR ENTHUSIASTS!
 
 <p align="center"><b>VHO - ViBECHECK HORiZON OVERHAUL!<br>The easiest way to safely customize & restore any changes.
 Customize as many elements as you like to improve your experience the way you want to.</b></p>

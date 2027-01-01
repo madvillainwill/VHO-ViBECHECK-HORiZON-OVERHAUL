@@ -6,12 +6,11 @@
 
 <p align="center"><b>The all-in-one self-updating app that archives and verifies every file before applying changes.</b><br>
 
-## Why VHO?
+## Why VHO? Wel, it's pretty damn safe
 
-# It's pretty damn safe
-
-<p align=left">Each portion has been re-written from the ground up with the most recent anti-cheat update in mind.<br>Designed for the non-technically inclined, veteran and lazy bloke alike.<br> Never worry about the version or status of a mod ever again.</p>Credit given for inspiration and specifically any re-used architecture at bottom, in the read-me and every release's installer(s).<br>
-There is no, zero, zilch **native** code injectors or readers of *ANY* sort so triggering anti-cheat is little to no concern<br>It optimizes and repairs broken game code with clever XML edits of existing scripts tied to native features<br>Repaired and restored legacy features, assets, timing while optimizing or removing old, contradictory hooks/callbacks<br>Original GEN6 redraw of main map, pause menu live map and in-game mini-map completely changes the experience<br> One click options to black out all emblems, badges, chrome and tail lights or choose individual cars<br>Refine, scale, move or just remove entire portions of the HUD via the native HUD builder!<br>Plus, many.. many moreTested 1080P -> 4K with no impact on performance<br>Note: FastBoot and Revosound are **not** native but are options you can enable. Any kind of mod risks a ban, and although I find these safe, it is why I did not try to include anything like them natively.</b></p>
+<p align=left">After I got hit with a false-positive HW ban during the last anti-cheat update, I made sure to avoid that from happening in the future.<br><br>Each portion has been re-written from the ground up with the most recent anti-cheat update in mind.
+There is no, zero, zilch **native** code injectors or readers of *ANY* sort so triggering anti-cheat is little to no concern. I reused existing assets, xml scripts and clever changes to functional portions of the game without impacting in the integrity of the game files.
+You can def still get banned for any mods, but I built this with that in mind.
 
 
 ## Quick Notes

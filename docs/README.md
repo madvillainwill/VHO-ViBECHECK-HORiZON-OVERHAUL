@@ -1,20 +1,22 @@
 # BUILT BY AN ENTHUSIAST, FOR ENTHUSIASTS!
 
 <p align="center">VHO - ViBECHECK HORiZON OVERHAUL!<br>
-The easiest way to safely customize & restore any changes.<br>
-Customize as many elements as you like to improve your experience the way you want to.</p>
+The easiest way to safely customize & restore any changes<br>
+Customize as many elements as you like to improve your experience the way you want to</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 
-## Why VHO? Well, it's pretty damn safe
+## Why VHO? Well, it's convenient asf. and it's pretty damn safe
 
 <p align=left">Like most, I blindly trusted mods available online by authors. When I caught a HWID ban (appealed successfully) I decided to write my own, and then some.
 <br><br>
+- The installer has a built-in updater, no need to download new versions<br>
 - Each mod has been re-written from the ground up with the most recent anti-cheat update in mind.<br>
-- Every VHO (and VHO-VS) release is scanned for malware and digitally signed by vibecheck, LLC.<br>
-- Proper credit attributed here, in the readme.md and also at the bottom of the UI installer.<br>
--- Note: VHO (both FULL & Lite) do not include audio or .dll injector mods natively, but it does support 3rd party. Consult readme.<br>
-And of course, you can def still get banned for any mods, but I built this with that in mind and am very confident. I mean, I use it myself
+- Custom builds are a breeze with a built in HUD editor, sliders for transparency and individual car settings vs blanket changes<br>
+- Every VHO (and VHO-VS) release is scanned for malware and digitally signed by vibecheck, LLC<br>
+- Proper credit attributed here, in the readme.md and also at the bottom of the UI installer<br>
+-- Note: VHO (both FULL & Lite) do not include audio or .dll injector mods natively, but it does support 3rd party - consult readme.<br>
+And of course, you can def still get banned for any mods, but I built this with that in mind and am very confident.. I mean, I use it myself
 
 
 ## Quick Notes

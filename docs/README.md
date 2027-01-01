@@ -1,7 +1,8 @@
 # BUILT BY AN ENTHUSIAST, FOR ENTHUSIASTS!
 
-<p align="center"><b>VHO - ViBECHECK HORiZON OVERHAUL!<br>The easiest way to safely customize & restore any changes.
-Customize as many elements as you like to improve your experience the way you want to.</b></p>
+<p align="center">VHO - ViBECHECK HORiZON OVERHAUL!
+The easiest way to safely customize & restore any changes.
+Customize as many elements as you like to improve your experience the way you want to.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 
@@ -10,7 +11,7 @@ Customize as many elements as you like to improve your experience the way you wa
 <p align=left">After I got hit with a false-positive HW ban during the last anti-cheat update, I made sure to avoid that from happening in the future.
 Like most, I blindly trusted mods available online by authors. So I decided to write my own, and then some.
 Each mod has been re-written from the ground up with the most recent anti-cheat update in mind.
-Proper credit attributed here, in the readme.md and also at the bottom of the UI installer
+Proper credit attributed here, in the readme.md and also at the bottom of the UI installer.
 Note: VHO (both FULL & Lite) do not include audio or .dll injector mods natively, but it does support 3rd party. Consult readme.
 And of course, you can def still get banned for any mods, but I built this with that in mind and am very confident. I mean, I use it myself!
 

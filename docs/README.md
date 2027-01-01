@@ -5,10 +5,10 @@
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 
 <p align="center"><b>The all-in-one self-updating app that archives and verifies every file before applying changes.</b><br>
-  
-<p align=left">Each portion has been re-written from the ground up with the most recent anti-cheat update in mind. Credit was given for all the inspiration and specifically any re-used architecture.<br>Designed for the non-technically inclined, veteran and lazy bloke alike.<br> Never worry about the version or status of a mod ever again.</p>
 
 ## Why VHO?
+  
+<p align=left">Each portion has been re-written from the ground up with the most recent anti-cheat update in mind. Credit was given for all the inspiration and specifically any re-used architecture.<br>Designed for the non-technically inclined, veteran and lazy bloke alike.<br> Never worry about the version or status of a mod ever again.</p>
 
 <p align=Left">Created for those who want an improved experience free of stress associated<br>There is no, zero, zilch **native** code injectors or readers of *ANY* sort so triggering anti-cheat is little to no concern<br>It optimizes and repairs broken game code with clever XML edits of existing scripts tied to native features<br>Repaired and restored legacy features, assets, timing while optimizing or removing old, contradictory hooks/callbacks<br>Original GEN6 redraw of main map, pause menu live map and in-game mini-map completely changes the experience<br> One click options to black out all emblems, badges, chrome and tail lights or choose individual cars<br>Refine, scale, move or just remove entire portions of the HUD via the native HUD builder!<br>Plus, many.. many moreTested 1080P -> 4K with no impact on performance<br>Note: FastBoot and Revosound are **not** native but are options you can enable. Any kind of mod risks a ban, and although I find these safe, it is why I did not try to include anything like them natively.</b></p>
 

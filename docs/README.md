@@ -1,6 +1,6 @@
 ## WELCOME!
 
-<p align="center"><b><fontsize=large>VHO - ViBECHECK HORiZON OVERHAUL! <br> The "safest" way to customize your FH6 experience!</fontsize></b>
+<p align="center"><b><fontsize=large>VHO - ViBECHECK HORiZON OVERHAUL! <br> The "safest" way to customize your FH6 experience!<br>Optimizes and repairs broken game code<br>Clever XML edits of existing scripts<br>Repaired and restored legacy features, and assets (i.e. removed xbox360 level limits to polygon renders on things like the festival airplane)<br>GEN6 redraw of main map, pause menu live map and in-game mini-map terrain, available in top down or isometric.<br></b>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>
 

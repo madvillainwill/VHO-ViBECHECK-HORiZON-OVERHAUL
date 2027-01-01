@@ -1,7 +1,7 @@
 # BUILT BY AN ENTHUSIAST, FOR ENTHUSIASTS!
 
-<p align="center">VHO - ViBECHECK HORiZON OVERHAUL!
-The easiest way to safely customize & restore any changes.
+<p align="center">VHO - ViBECHECK HORiZON OVERHAUL!<br>
+The easiest way to safely customize & restore any changes.<br>
 Customize as many elements as you like to improve your experience the way you want to.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/intro/vho.png"><img src="images/intro/vho.gif" alt="ViBECHECK HORiZON OVERHAUL — New update: blacked-out emblems, smoked taillights and larger exhaust tips. Also shown: car options, interiors, the driving HUD and HD scenery" width="100%"></picture></h1>

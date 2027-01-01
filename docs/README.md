@@ -40,10 +40,12 @@ And of course, you can def still get banned for any mods, but I built this with 
 1. Close Forza Horizon 6
 2. Choose the latest release of either FULL or LiTE from the bar on the right
 3. Download and extract the .zip anywhere you like, run VHO.exe (confirm vibecheck, LLC is the author and allow the file)
-Note - the 'warning' is because it's a recently signed application. This will go away as more people utilize the app and Windows confirms.
+<br>Note - the 'warning' is because it's a recently signed application. This will go away as more people utilize the app and Windows confirms.<br>
 4. Choose a preset on page 1 or customize as many or few portions as you like. Save presets, tests features, restore configurations
 5. Press **APPLY** and chill, it can take ~5 minutes the first time you run it, and any time you apply a bunch of changes at once.
-Note - This minor delay is to maintain file integrity. The animations will remain active to reassure it's not crashed.
+<br>Note - This minor delay is to maintain file integrity. The animations will remain active to reassure it's not crashed.<br>
+6. Close VHO -> Launch FH6 (not needed, but I always suggest as an admin + realtime processing priority)
+7. Enjoy!
 
 ## If something goes wrong
 

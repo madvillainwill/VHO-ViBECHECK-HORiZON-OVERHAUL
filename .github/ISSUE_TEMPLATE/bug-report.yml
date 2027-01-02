@@ -18,7 +18,7 @@ body:
     id: version
     attributes:
       label: VHO build and edition
-      placeholder: "e.g. VHO - LiTE v2.0 b476"
+      placeholder: "e.g. VHO - FULL v2.0 b493"
   - type: textarea
     id: steps
     attributes:

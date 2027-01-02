@@ -2,14 +2,27 @@
 
 [Downloads and installation](README.md#download) · [SHA-256 checksums](../source/vho-2.0-checksums.json)
 
-## Full 489 · GEN6 preview
+## Full 493 · Installer and recovery
 
-- The start menu buttons line up with the pause menu list, and pop-ups all share one width and position.
-- Adjusted double-clicking, sliders and D-pad movement in the menus.
-- Car names on the car card have more room, and you see the whole SUBARU badge when you pick a car.
-- Vinyl layers have a white background, so dark vinyls are easier to see.
-- The see-ahead map is hidden for now. Saved layouts keep the setting.
-- **MEDIA** and **TOOLS** no longer repeat the same links and setup steps.
+[Download manually](README.md#download) and extract the complete package into a new folder. Keep your previous installation and backups. Build 489 expects the older scenery layout.
+
+- The new `Scenery` folder holds individual files. Keep it next to `VHO.exe`.
+- A saved game path that is locked or missing no longer silently sends you to another installation.
+- An installer window with an outdated preset or install record asks you to reload before overwriting newer changes.
+- Refresh compares the contents of menu and HUD files even when their size and modification time match.
+- The installer can open without finding the game. Tools and the completion screen fit smaller windows.
+- Separate car and vinyl row settings only affect their respective screens.
+
+**Recovery.** If the game location or backup record is uncertain, leave both folders untouched and [check the recovery steps](guide.md#if-something-goes-wrong). When backups differ, **Set aside** may contain an extra copy of the original. Compare both copies before restoring either one.
+
+**Photo Mode.** With Weather fix enabled, select explicit time and weather values. Default and Reset can crash FH6.
+
+The installer was tested in isolated folders. In-game validation is still pending.
+
+**Full 489** improved menu navigation, car cards and vinyl layer visibility.
+
+<details>
+<summary>Earlier release notes</summary>
 
 ## Full 488 · GEN6 preview
 
@@ -32,10 +45,4 @@
 - Choose an exhaust finish and adjust the tip diameter on 389 cars. The revised burnt titanium finish has a cobalt rim. Check bumper clearance before increasing the size.
 - The car card has brighter wheel edges, tapered speed lines and softer lights at night.
 
-Going back to an older build? Close FH6 and use **TOOLS → Remove installed mods** in 489 first, then apply your settings in the older one.
-
-**Lite 476** keeps the smaller HUD and menu installer. Full and Lite both check the version, edition, signature and download hash before they update. Coming from 1137, download the first 2.0 ZIP yourself.
-
-**Photo Mode warning** — With Weather fix on, avoid Default and Reset for both time and weather. Either can crash FH6.
-
-**Full 484** added installer search, movable pause headings and six Favorites. [Earlier releases](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases)
+</details>

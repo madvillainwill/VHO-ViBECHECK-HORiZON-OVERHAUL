@@ -1,4 +1,12 @@
 {
+  "Full 498": {
+    "zip": "VHO-2.0-Build-498-Full.zip",
+    "zipBytes": 887433602,
+    "zipSha": "7a51f711ec6bd92e31d62da24b935e459a7625363eebb67fda4eeb159d10d3ce",
+    "exeBytes": 265085216,
+    "exeSha": "750f214a1dac09d2dc29b671b447144e7401fa48e33a50304ecdc919595c11c8",
+    "manifestSha": "095b4c415f8bab60bedd98c413cda92eae61acfce122ff48da708c95bfe2aec3"
+  },
   "Full 493": {
     "zip": "VHO-2.0-Build-493-Full.zip",
     "zipBytes": 887445288,

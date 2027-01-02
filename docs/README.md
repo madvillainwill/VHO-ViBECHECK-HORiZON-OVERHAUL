@@ -7,6 +7,8 @@ Customize your HUD, menus and cars, then restore your original files when you wa
 
 **[Download VHO Full 2.0 · Build 493](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip)** · [Release notes](CHANGELOG.md) · [Setup](#download)
 
+**[Signed Full 498 public test](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.498)** · Includes the current Favorites, menu, vinyl and gauge updates. The complete package and installer checks passed; in-game testing remains pending. Use a fresh folder and the manual download.
+
 ## Why I built VHO
 
 <p align="left">I used to install mods without a second thought. After a hardware ban and a successful appeal, I decided to write my own.</p>

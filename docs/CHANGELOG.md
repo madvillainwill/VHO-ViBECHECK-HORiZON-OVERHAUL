@@ -2,6 +2,10 @@
 
 [Downloads and installation](README.md#download) · [SHA-256 checksums](../source/vho-2.0-checksums.json)
 
+## Full 498 · Signed public test
+
+[Download the signed pre-release and complete checksum manifest](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/tag/v2.0.498). The 498 candidate includes Favorites navigation improvements, duplicate matchmaking banner removal, menu car-card alignment, paint and upgrade category layout, improved vinyl layer selection, RPM label positioning and white idle vapor. Package and isolated installer verification passed; gameplay, actual controller navigation and the startup transition remain pending. Extract to a fresh folder and keep the previous installer and backups.
+
 ## Full 493 · Installer and recovery
 
 [Download manually](README.md#download) and extract the complete package into a new folder. Keep your previous installation and backups. Build 489 expects the older scenery layout.

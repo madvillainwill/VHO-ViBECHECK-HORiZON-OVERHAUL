@@ -1,6 +1,6 @@
 # Installer files and checksums
 
-[Full and Lite downloads](../docs/README.md#download) · [VHO 2.0 checksums](vho-2.0-checksums.json) · [Build 1137 checksums](build1137-checksums.json)
+[Download Full 493](../docs/README.md#download) · [VHO 2.0 checksums](vho-2.0-checksums.json) · [Build 1137 checksums](build1137-checksums.json)
 
 Want to check your download? Open PowerShell in the folder with the ZIP and run `Get-FileHash .\VHO-2.0-Build-*.zip`. Compare it with the archive entry for your build. The VHO.exe entry is for the installer after you extract it.
 

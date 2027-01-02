@@ -2,9 +2,13 @@
 
 <p align="center"><b>Forza Horizon 6 に新しい HUD、ダークメニュー、車のカスタム設定を。</b><br>アプリひとつ。元に戻すのも簡単です。</p>
 
-<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ VHO をダウンロード</a></h2>
+<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip">⬇ VHO をダウンロード</a></h2>
 
-<p align="center">VHO - FULL v2.0 b489 · Windows 10/11 · Xbox app / PC Game Pass<br><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-476-Lite-Update.zip">もっと小さいダウンロードなら VHO - LiTE</a></p>
+<p align="center">VHO - FULL v2.0 b493 · Windows 10/11 · Xbox app / PC Game Pass</p>
+
+ビルド493ではインストール先を確認し、新しい変更を保護します。ゲーム内での検証はまだ完了していません。
+
+ビルド493は手動でダウンロードしてください。新しいフォルダーにすべて展開し、`Scenery` フォルダーと `VHO.exe` を同じ場所に置いてください。以前のフォルダーとバックアップは残してください。
 
 <p align="center"><a href="../images/shots/soarer-drift-hud.jpg"><img src="../images/shots/soarer-drift-hud.jpg" width="49%" alt=""></a> <a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt=""></a></p>
 <p align="center"><a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt=""></a> <a href="../images/shots/wrx-drift.jpg"><img src="../images/shots/wrx-drift.jpg" width="49%" alt=""></a></p>
@@ -12,8 +16,9 @@
 ## ダウンロード
 
 1. Forza Horizon 6 を終了します。
-2. [VHO をダウンロード](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip)し、新しいフォルダーに展開して `VHO.exe` を実行します。
-3. **適用** を押します。
+2. [VHO をダウンロード](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip)し、新しいフォルダーに展開して `VHO.exe` を実行します。
+3. 適用する前にゲームのフォルダーを確認してください。場所やバックアップがインストール先と一致しない場合は作業を中止し、両方のフォルダーを残してください。
+4. **適用** を押します。
 
 ## うまくいかないときは
 

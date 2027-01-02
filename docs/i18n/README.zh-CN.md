@@ -2,9 +2,13 @@
 
 <p align="center"><b>为 Forza Horizon 6 带来全新 HUD、深色菜单和车辆选项。</b><br>一个应用，随时可以还原。</p>
 
-<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ 下载 VHO</a></h2>
+<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip">⬇ 下载 VHO</a></h2>
 
-<p align="center">VHO - FULL v2.0 b489 · Windows 10/11 · Xbox app / PC Game Pass<br><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-476-Lite-Update.zip">想要更小的下载？试试 VHO - LiTE</a></p>
+<p align="center">VHO - FULL v2.0 b493 · Windows 10/11 · Xbox app / PC Game Pass</p>
+
+版本 493 会检查安装路径并保护最近的更改。游戏内测试尚未完成。
+
+请手动下载版本 493，将全部文件解压到新文件夹。将 `Scenery` 文件夹与 `VHO.exe` 放在同一目录下，并保留之前的文件夹和备份。
 
 <p align="center"><a href="../images/shots/soarer-drift-hud.jpg"><img src="../images/shots/soarer-drift-hud.jpg" width="49%" alt=""></a> <a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt=""></a></p>
 <p align="center"><a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt=""></a> <a href="../images/shots/wrx-drift.jpg"><img src="../images/shots/wrx-drift.jpg" width="49%" alt=""></a></p>
@@ -12,8 +16,9 @@
 ## 下载
 
 1. 关闭 Forza Horizon 6。
-2. [下载 VHO](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip)，解压到一个新文件夹，然后运行 `VHO.exe`。
-3. 点击 **应用**。
+2. [下载 VHO](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip)，解压到一个新文件夹，然后运行 `VHO.exe`。
+3. 应用更改前，请先核对游戏文件夹。如果路径或备份与当前安装不符，请停止操作并保留两个文件夹。
+4. 点击 **应用**。
 
 ## 遇到问题时
 

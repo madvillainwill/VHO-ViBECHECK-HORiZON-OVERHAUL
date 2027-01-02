@@ -2,9 +2,13 @@
 
 <p align="center"><b>Neues HUD, dunkle Menüs und Fahrzeugoptionen für Forza Horizon 6.</b><br>Eine App. Leicht rückgängig zu machen.</p>
 
-<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ VHO herunterladen</a></h2>
+<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip">⬇ VHO herunterladen</a></h2>
 
-<p align="center">VHO - FULL v2.0 b489 · Windows 10/11 · Xbox app / PC Game Pass<br><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-476-Lite-Update.zip">Lieber ein kleinerer Download? Hol dir VHO - LiTE</a></p>
+<p align="center">VHO - FULL v2.0 b493 · Windows 10/11 · Xbox app / PC Game Pass</p>
+
+Build 493 prüft den Speicherort und schützt neuere Änderungen. Tests im Spiel stehen noch aus.
+
+Lade Build 493 manuell herunter. Entpacke alle Dateien in einen neuen Ordner und lass `Scenery` neben `VHO.exe`. Bewahre den bisherigen Ordner und die Sicherungen auf.
 
 <p align="center"><a href="../images/shots/soarer-drift-hud.jpg"><img src="../images/shots/soarer-drift-hud.jpg" width="49%" alt=""></a> <a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt=""></a></p>
 <p align="center"><a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt=""></a> <a href="../images/shots/wrx-drift.jpg"><img src="../images/shots/wrx-drift.jpg" width="49%" alt=""></a></p>
@@ -12,8 +16,9 @@
 ## Download
 
 1. Schließe Forza Horizon 6.
-2. [VHO herunterladen](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip), in einen neuen Ordner entpacken und `VHO.exe` starten.
-3. Klicke auf **ANWENDEN**.
+2. [VHO herunterladen](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip), in einen neuen Ordner entpacken und `VHO.exe` starten.
+3. Prüfe vor dem Anwenden den Spielordner. Wenn der Ordner oder die Sicherung nicht zur Installation passt, brich ab und behalte beide Ordner.
+4. Klicke auf **ANWENDEN**.
 
 ## Wenn etwas schiefgeht
 

@@ -2,9 +2,13 @@
 
 <p align="center"><b>Um HUD novo, menus escuros e opções para os carros no Forza Horizon 6.</b><br>Um app. Fácil de desfazer.</p>
 
-<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ Baixar o VHO</a></h2>
+<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip">⬇ Baixar o VHO</a></h2>
 
-<p align="center">VHO - FULL v2.0 b489 · Windows 10/11 · Xbox app / PC Game Pass<br><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-476-Lite-Update.zip">Quer um download menor? Baixe o VHO - LiTE</a></p>
+<p align="center">VHO - FULL v2.0 b493 · Windows 10/11 · Xbox app / PC Game Pass</p>
+
+A versão 493 verifica o caminho e protege alterações recentes. Os testes dentro do jogo ainda estão pendentes.
+
+Baixe a versão 493 manualmente. Extraia tudo em uma pasta nova e mantenha `Scenery` ao lado de `VHO.exe`. Guarde a pasta anterior e os backups.
 
 <p align="center"><a href="../images/shots/soarer-drift-hud.jpg"><img src="../images/shots/soarer-drift-hud.jpg" width="49%" alt=""></a> <a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt=""></a></p>
 <p align="center"><a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt=""></a> <a href="../images/shots/wrx-drift.jpg"><img src="../images/shots/wrx-drift.jpg" width="49%" alt=""></a></p>
@@ -12,8 +16,9 @@
 ## Download
 
 1. Feche o Forza Horizon 6.
-2. [Baixe o VHO](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip), extraia em uma pasta nova e execute `VHO.exe`.
-3. Clique em **APLICAR**.
+2. [Baixe o VHO](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip), extraia em uma pasta nova e execute `VHO.exe`.
+3. Confira a pasta do jogo antes de aplicar as alterações. Se o caminho ou o backup não corresponder à instalação, pare e mantenha as duas pastas.
+4. Clique em **APLICAR**.
 
 ## Se algo der errado
 

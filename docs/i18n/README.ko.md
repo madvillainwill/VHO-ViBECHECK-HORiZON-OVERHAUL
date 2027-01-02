@@ -2,9 +2,13 @@
 
 <p align="center"><b>Forza Horizon 6를 위한 새 HUD, 다크 메뉴, 차량 옵션.</b><br>앱 하나. 되돌리기도 쉽습니다.</p>
 
-<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip">⬇ VHO 다운로드</a></h2>
+<h2 align="center"><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip">⬇ VHO 다운로드</a></h2>
 
-<p align="center">VHO - FULL v2.0 b489 · Windows 10/11 · Xbox app / PC Game Pass<br><a href="https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-476-Lite-Update.zip">더 작은 다운로드를 원하면 VHO - LiTE</a></p>
+<p align="center">VHO - FULL v2.0 b493 · Windows 10/11 · Xbox app / PC Game Pass</p>
+
+빌드 493는 설치 경로를 확인하고 최근 변경 내용을 보호합니다. 게임 내 테스트는 아직 완료되지 않았습니다.
+
+빌드 493은 직접 다운로드하세요. 새 폴더에 모든 파일을 압축 해제하고 `Scenery` 폴더와 `VHO.exe`를 같은 위치에 두세요. 이전 폴더와 백업은 보관하세요.
 
 <p align="center"><a href="../images/shots/soarer-drift-hud.jpg"><img src="../images/shots/soarer-drift-hud.jpg" width="49%" alt=""></a> <a href="../images/shots/bmw-upgrades.jpg"><img src="../images/shots/bmw-upgrades.jpg" width="49%" alt=""></a></p>
 <p align="center"><a href="../images/shots/skyline-trim.jpg"><img src="../images/shots/skyline-trim.jpg" width="49%" alt=""></a> <a href="../images/shots/wrx-drift.jpg"><img src="../images/shots/wrx-drift.jpg" width="49%" alt=""></a></p>
@@ -12,8 +16,9 @@
 ## 다운로드
 
 1. Forza Horizon 6를 종료합니다.
-2. [VHO를 다운로드](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.489/VHO-2.0-Build-489-Full-Update.zip)하고 새 폴더에 압축을 푼 뒤 `VHO.exe`를 실행합니다.
-3. **APPLY**를 누릅니다.
+2. [VHO를 다운로드](https://github.com/madvillainwill/VHO-ViBECHECK-HORiZON-OVERHAUL/releases/download/v2.0.493/VHO-2.0-Build-493-Full.zip)하고 새 폴더에 압축을 푼 뒤 `VHO.exe`를 실행합니다.
+3. 적용하기 전에 게임 폴더를 확인하세요. 경로나 백업이 설치 위치와 일치하지 않으면 작업을 중단하고 두 폴더를 모두 보관하세요.
+4. **APPLY**를 누릅니다.
 
 ## 문제가 생기면
 

@@ -2,7 +2,7 @@
 
 [← Back to VHO](README.md)
 
-Full and Lite both have the dark menus. The dark layouts aim for four rows in the vinyl catalog and editor picker, or five if there’s room. The upgrade strip stays horizontal.
+In Full 493, **Choose a car** supports Auto or three to five rows. **My vinyl groups** supports Auto or three to six rows. Each setting affects only its own screen. The upgrade strip stays horizontal.
 
 Still to check in the game: the extra vinyl rows, upgrade and paint menus, button prompts, Tune spacing and Convoy.
 
@@ -98,7 +98,7 @@ Enable **HD scenery** in Full to include the new signage.
 
 The set covers signs, festival flags and screens, club icons, flower clusters, a tunnel sign and a workshop crate.
 
-Extract the whole download and keep the `Custom` and `maps` folders next to `VHO.exe`. Streamed world textures are experimental, so FH6 may still show the original artwork.
+Extract the whole download and keep the `Custom`, `Scenery`, `audio` and `maps` folders next to `VHO.exe`. Streamed world textures are experimental, so FH6 may still show the original artwork.
 
 <a name="gen5-hd-textures"></a>
 

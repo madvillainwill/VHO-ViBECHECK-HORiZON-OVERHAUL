@@ -6,7 +6,7 @@ Start with **VHO+**. Choose **HUD → HUD Maker → Quick start** for offline he
 
 Still to check in the game: arrows around the Estate, rear warning timing, the car card effects and night brightness.
 
-**Minimalist** is in Full and Lite. Set the FH6 proximity radar to bottom right. You get one see-through map below the compass and the rear warning.
+Choose **Minimalist** for a smaller HUD. Set the FH6 proximity radar to bottom right. You get one see-through map below the compass and the rear warning.
 
 Under the preset list, use **Customize HUD** to edit your layout. **Restore HUD** appears when VHO has a backup. Choose a saved `HUD-*.zip`, review the layout and press **APPLY** to restore it. Under **In-game photos**, select **190E** or **Supra · HUD** to enlarge an earlier game capture.
 
@@ -44,7 +44,7 @@ The tachometer sits below the circular radar. If you resize one in HUD Maker, ch
 
 ## HD map
 
-**GEN6** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Full includes it. Lite starts with GEN2.
+**GEN6** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. Full 493 includes it.
 
 <a name="gen5-in-light"></a>
 
@@ -87,7 +87,7 @@ HUD colors are also 15% brighter at night.
 - **Your arrow** points where the car is facing, even when you look around.
 - **The right side of the minimap** fades out while you drive, like it does on the pause screen.
 - **Map colors:** you're violet, friends are teal, the rest of your convoy is mint, everyone else is light grey. You, friends and convoy share one size. In free roam, strangers are 25% smaller and half see-through.
-- **See-ahead map:** a second, small see-through map at the top left. It's zoomed out to show the road further ahead. It’s in the HUD tab up to Full 488. 489 hides it for now and keeps your saved choice.
+- **See-ahead map:** a second, small see-through map at the top left. It's zoomed out to show the road further ahead. It is hidden in this build. Your saved choice is retained.
 - **Convoy list:** 12 names. FORZALINK messages now come down from the top left, which leaves room for a taller minimap.
 - **Skill feed:** it sits under the car card and moves with it. Use **Reset this side** to put the layout back.
 - **HUD opacity:** the slider in the HUD tab fades the whole driving HUD, down to 5%. 100% is the game's own setting, and the VHO+ HUDs are designed around it. Pop-ups and menus stay visible.

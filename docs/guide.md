@@ -2,10 +2,20 @@
 
 [← Back to VHO](README.md)
 
+## Before you apply changes
+
+Close FH6 and VHO. [Download Full 493](README.md#download) manually and extract the entire ZIP into an empty folder. Keep the previous folder and its backups. Leave `Scenery`, `Custom`, `maps` and `audio` beside `VHO.exe`.
+
+Open the extracted installer and check the version at the bottom. If the game was not found, use **Tools** to confirm the installation folder before making changes.
+
+<img src="images/493/hud.png" width="790" alt="Full 493 installer with HUD presets and a missing game folder prompt">
+
+If two copies of VHO are open, close one. Reload any settings that another window has changed before you try to save again.
+
 <details>
 <summary><b>What comes with Full?</b></summary>
 
-**GEN6** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. The map, **HD scenery** and **Vehicle customization** each have their own switch. If you go from Full to Lite, applying Lite removes the Full extras and starts you on GEN2.
+**GEN6** sharpens roads and terrain on the minimap and the full map in the pause menu across all four seasons. The map, **HD scenery** and **Vehicle customization** each have their own switch. Build 493 is a Full release.
 
 In Full, choose **VHO Dark Tree Menus** in Menu Layout. Drag headings or use the arrows, choose whether to hide Shop and set menu transparency. Save the layout before Apply.
 
@@ -56,9 +66,13 @@ In both editions, **QOL** includes [Revolusound Audio](custom.md#improved-audio)
 
 **Quick start** works offline, and **GitHub guide** opens the one with pictures. **F1** opens help in HUD Maker. Music starts off, and **F8** mutes it during Apply.
 
-VHO asks before it downloads an update and keeps your old folder. If you’d rather check yourself, clear **TOOLS → Check on launch**.
+Build 489 expects the older scenery layout. Use the [manual download](README.md#download) for 493. VHO asks before downloading compatible future updates. If you’d rather check yourself, clear **TOOLS → Check on launch**.
 
 ## If something goes wrong
+
+**Check the installation first.** If the saved path is unavailable or the backup record belongs to a different location, leave both folders intact. Restore access to the original location. Confirm the correct game folder and its backups before you select a folder, apply changes or remove anything.
+
+**Check the result.** Closing the completion window with Esc leaves the changes in place. If VHO reports files kept, check the original path and the dated **Set aside** folder. When two backups differ, that folder may contain another copy of an unchanged original. Compare the files before replacing anything.
 
 Close FH6. For regular VHO changes, use **TOOLS → Remove installed mods**. To remove Fast Startup, go to **QOL → Fast Startup → Remove**.
 

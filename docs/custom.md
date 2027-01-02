@@ -46,7 +46,7 @@ VHO doesn’t measure clearance, so look at the car from the back and side with 
 
 **Changed the lens tint?** Make sure you can still see your brake lights, indicators and reversing lights, day and night.
 
-**Going back to an older build?** Close FH6 and use **TOOLS → Remove installed mods** in 489 first. Older builds may reject the new exhaust settings, so set those again.
+**Going back to an older build?** Close FH6 and use **TOOLS → Remove installed mods** in your current build first, once you have confirmed the game folder and backups. Earlier builds may require you to choose the exhaust settings again.
 
 Counts include traffic variants. Full also offers Wet Look tires, sharper wheels at speed and retimed backfires.
 
